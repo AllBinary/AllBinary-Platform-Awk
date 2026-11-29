@@ -1,0 +1,136 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.util.cache
+# jclass BasicArrayListPool extends AbstractArrayListPool
+# jglobal BasicArrayListPool__sinit
+function BasicArrayListPool__clinit() {
+    if ((BasicArrayListPool__sinit != 0)) {
+        return 0
+    }
+    BasicArrayListPool__sinit = 1
+    AbstractArrayListPool__clinit()
+    return 0
+    return 0
+}
+function BasicArrayListPool__initFields(this) {
+    return 0
+    return 0
+}
+function BasicArrayListPool__init_1(this, p_cacheableInterfaceFactoryInterface,    l_cacheableInterfaceFactoryInterface) {
+    l_cacheableInterfaceFactoryInterface = p_cacheableInterfaceFactoryInterface
+    AbstractArrayListPool__init_1(this, l_cacheableInterfaceFactoryInterface)
+    if ((jexc != 0)) {
+        return 0
+    }
+    BasicArrayListPool__initFields(this)
+    return 0
+    return 0
+}
+function BasicArrayListPool__new_1(p_cacheableInterfaceFactoryInterface,    this) {
+    BasicArrayListPool__clinit()
+    this = jnew(jcid_BasicArrayListPool, jsize_BasicArrayListPool)
+    BasicArrayListPool__init_1(this, p_cacheableInterfaceFactoryInterface)
+    if ((jexc != 0)) {
+        return 0
+    }
+    return this
+    return 0
+}
+function BasicArrayListPool__m_clear_0(this) {
+    jm_clear_0(BasicArrayListPool__uget_buffers(this))
+    if ((jexc != 0)) {
+        return 0
+    }
+    return 0
+    return 0
+}
+function BasicArrayListPool__m_remove_1__pO(this, p_key,    l_key, l_size) {
+    l_key = p_key
+    l_size = jm_size_0(BasicArrayListPool__uget_buffers(this))
+    if ((jexc != 0)) {
+        return 0
+    }
+    if (jt(jb((l_size > 0)))) {
+        return jm_removeAt_1__hI(BasicArrayListPool__uget_buffers(this), ji((l_size - 1)))
+    } else {
+        return jm_getInstance_1__hO(BasicArrayListPool__uget_cacheableInterfaceFactoryInterface(this), l_key)
+    }
+    return 0
+    return 0
+}
+function BasicArrayListPool__m_addAll_1__pO(this, p_usedList,    l_usedList, l_index, jfirst_N67181, l_anyType) {
+    l_usedList = p_usedList
+    l_index = jm_size_0(l_usedList)
+    jfirst_N67181 = 1
+    while (1) {
+        jfirst_N67181 = 0
+        if ((!jt(jb(((l_index = ji(l_index - 1)) >= 0))))) {
+            break
+        }
+        l_anyType = jr_aget(jgetf_objectArray(l_usedList), l_index)
+        if ((jexc != 0)) {
+            break
+        }
+        jm_add_1__hO(this, l_anyType)
+        if ((jexc != 0)) {
+            break
+        }
+    }
+    if ((jexc != 0)) {
+        return 0
+    }
+    jm_clear_0(l_usedList)
+    if ((jexc != 0)) {
+        return 0
+    }
+    return 0
+    return 0
+}
+function BasicArrayListPool__m_releaseUsedBackToPool_1__pO(this, p_usedList,    l_usedList, l_index, jfirst_N67421, l_list) {
+    l_usedList = p_usedList
+    l_index = jm_size_0(l_usedList)
+    jfirst_N67421 = 1
+    while (1) {
+        jfirst_N67421 = 0
+        if ((!jt(jb(((l_index = ji(l_index - 1)) >= 0))))) {
+            break
+        }
+        l_list = jr_aget(jgetf_objectArray(l_usedList), l_index)
+        if ((jexc != 0)) {
+            break
+        }
+        if (jt(jb((jm_size_0(l_list) == 0)))) {
+            jm_removeAt_1__hI(l_usedList, l_index)
+            if ((jexc != 0)) {
+                break
+            }
+            jm_add_1__hO(this, l_list)
+            if ((jexc != 0)) {
+                break
+            }
+        }
+    }
+    if ((jexc != 0)) {
+        return 0
+    }
+    return 0
+    return 0
+}
+# The globals and String literals (UTF-16 code units) of this file
+BEGIN {
+    BasicArrayListPool__sinit = 0
+}
+

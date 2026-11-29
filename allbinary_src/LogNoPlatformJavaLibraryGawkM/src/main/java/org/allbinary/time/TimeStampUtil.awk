@@ -1,0 +1,83 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.time
+# jclass TimeStampUtil extends Object
+# jglobal TimeStampUtil__sinit
+# jglobal TimeStampUtil__sv_instance
+function TimeStampUtil__sget_instance() {
+    TimeStampUtil__clinit()
+    return TimeStampUtil__sv_instance
+    return 0
+}
+function TimeStampUtil__sset_instance(v) {
+    TimeStampUtil__clinit()
+    TimeStampUtil__sv_instance = v
+    return v
+    return 0
+}
+function TimeStampUtil__clinit() {
+    if ((TimeStampUtil__sinit != 0)) {
+        return 0
+    }
+    TimeStampUtil__sinit = 1
+    Object__clinit()
+    TimeStampUtil__sv_instance = TimeStampUtil__new_0()
+    return 0
+    return 0
+}
+function TimeStampUtil__initFields(this) {
+    return 0
+    return 0
+}
+function TimeStampUtil__s_getInstance_0() {
+    TimeStampUtil__clinit()
+    return TimeStampUtil__sget_instance()
+    return 0
+    return 0
+}
+function TimeStampUtil__init_0(this) {
+    Object__init_0(this)
+    if ((jexc != 0)) {
+        return 0
+    }
+    TimeStampUtil__initFields(this)
+    return 0
+    return 0
+}
+function TimeStampUtil__new_0(    this) {
+    TimeStampUtil__clinit()
+    this = jnew(jcid_TimeStampUtil, jsize_TimeStampUtil)
+    TimeStampUtil__init_0(this)
+    if ((jexc != 0)) {
+        return 0
+    }
+    return this
+    return 0
+}
+function TimeStampUtil__m_getAsString_0(this) {
+    jthrow(RuntimeException__new_0())
+    if ((jexc != 0)) {
+        return 0
+    }
+    return 0
+    return 0
+}
+# The globals and String literals (UTF-16 code units) of this file
+BEGIN {
+    TimeStampUtil__sinit = 0
+    TimeStampUtil__sv_instance = 0
+}
+

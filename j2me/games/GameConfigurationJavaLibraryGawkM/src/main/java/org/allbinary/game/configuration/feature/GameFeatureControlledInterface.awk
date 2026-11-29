@@ -1,0 +1,34 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.configuration.feature
+# jinterface GameFeatureControlledInterface
+# jabstract GameFeatureControlledInterface init_1
+# jabstract GameFeatureControlledInterface isFeature_0
+# jabstract GameFeatureControlledInterface isLoadingLevel_1
+# jglobal GameFeatureControlledInterface__sinit
+function GameFeatureControlledInterface__clinit() {
+    if ((GameFeatureControlledInterface__sinit != 0)) {
+        return 0
+    }
+    GameFeatureControlledInterface__sinit = 1
+    return 0
+    return 0
+}
+# The globals and String literals (UTF-16 code units) of this file
+BEGIN {
+    GameFeatureControlledInterface__sinit = 0
+}
+

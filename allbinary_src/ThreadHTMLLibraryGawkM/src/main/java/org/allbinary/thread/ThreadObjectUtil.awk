@@ -1,0 +1,90 @@
+# Generated Code Do Not Modify
+# jpackage org.allbinary.thread
+# jclass ThreadObjectUtil extends Object
+# jfield ThreadObjectUtil NULL_PRIORITY_RUNNABLE
+# jglobal ThreadObjectUtil__sinit
+# jglobal ThreadObjectUtil__sv_instance
+function ThreadObjectUtil__sget_instance() {
+    ThreadObjectUtil__clinit()
+    return ThreadObjectUtil__sv_instance
+    return 0
+}
+function ThreadObjectUtil__sset_instance(v) {
+    ThreadObjectUtil__clinit()
+    ThreadObjectUtil__sv_instance = v
+    return v
+    return 0
+}
+function ThreadObjectUtil__clinit() {
+    if ((ThreadObjectUtil__sinit != 0)) {
+        return 0
+    }
+    ThreadObjectUtil__sinit = 1
+    Object__clinit()
+    ThreadObjectUtil__sv_instance = ThreadObjectUtil__new_0()
+    return 0
+    return 0
+}
+function ThreadObjectUtil__initFields(this) {
+    ThreadObjectUtil__uset_NULL_PRIORITY_RUNNABLE(this, NullPriorityRunnable__new_0())
+    if ((jexc != 0)) {
+        return 0
+    }
+    return 0
+    return 0
+}
+function ThreadObjectUtil__init_0(this) {
+    Object__init_0(this)
+    if ((jexc != 0)) {
+        return 0
+    }
+    return ThreadObjectUtil__initFields(this)
+    return 0
+}
+function ThreadObjectUtil__new_0(    this) {
+    ThreadObjectUtil__clinit()
+    this = jnew(jcid_ThreadObjectUtil, jsize_ThreadObjectUtil)
+    ThreadObjectUtil__init_0(this)
+    if ((jexc != 0)) {
+        return 0
+    }
+    return this
+    return 0
+}
+function ThreadObjectUtil__s_getInstance_0() {
+    ThreadObjectUtil__clinit()
+    return ThreadObjectUtil__sget_instance()
+    return 0
+    return 0
+}
+function ThreadObjectUtil__m_notifyObject_1__pO(this, p_anyType,    l_anyType) {
+    l_anyType = p_anyType
+    return 0
+    return 0
+}
+function ThreadObjectUtil__m_waitObject_1__pO(this, p_anyType,    l_anyType) {
+    l_anyType = p_anyType
+    return 0
+    return 0
+}
+function ThreadObjectUtil__m_waitObjectFor_2__pOL(this, p_anyType, p_delay,    l_anyType, l_delay) {
+    l_anyType = p_anyType
+    l_delay = p_delay
+    return 0
+    return 0
+}
+function ThreadObjectUtil__m_processThread_1__pO(this, p_runnable,    l_runnable) {
+    l_runnable = p_runnable
+    jm_run_0(l_runnable)
+    if ((jexc != 0)) {
+        return 0
+    }
+    return 0
+    return 0
+}
+# The globals and String literals (UTF-16 code units) of this file
+BEGIN {
+    ThreadObjectUtil__sinit = 0
+    ThreadObjectUtil__sv_instance = 0
+}
+

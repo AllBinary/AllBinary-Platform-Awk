@@ -1,0 +1,64 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics.form
+# jclass LockableFormPaintableFactory extends ItemPaintableFactory
+# jfield LockableFormPaintableFactory lockedIndex
+# jglobal LockableFormPaintableFactory__sinit
+function LockableFormPaintableFactory__clinit() {
+    if ((LockableFormPaintableFactory__sinit != 0)) {
+        return 0
+    }
+    LockableFormPaintableFactory__sinit = 1
+    ItemPaintableFactory__clinit()
+    return 0
+    return 0
+}
+function LockableFormPaintableFactory__initFields(this) {
+    return 0
+    return 0
+}
+function LockableFormPaintableFactory__init_1(this, p_lockedIndex,    l_lockedIndex) {
+    l_lockedIndex = p_lockedIndex
+    ItemPaintableFactory__init_0(this)
+    if ((jexc != 0)) {
+        return 0
+    }
+    LockableFormPaintableFactory__initFields(this)
+    LockableFormPaintableFactory__uset_lockedIndex(this, l_lockedIndex)
+    return 0
+    return 0
+}
+function LockableFormPaintableFactory__new_1(p_lockedIndex,    this) {
+    LockableFormPaintableFactory__clinit()
+    this = jnew(jcid_LockableFormPaintableFactory, jsize_LockableFormPaintableFactory)
+    LockableFormPaintableFactory__init_1(this, p_lockedIndex)
+    if ((jexc != 0)) {
+        return 0
+    }
+    return this
+    return 0
+}
+function LockableFormPaintableFactory__m_getInstanceItemPaintable_1__pO(this, p_paintableForm,    l_paintableForm) {
+    l_paintableForm = p_paintableForm
+    return LockablePaintable__new_1(LockableFormPaintableFactory__uget_lockedIndex(this))
+    return 0
+    return 0
+}
+# The globals and String literals (UTF-16 code units) of this file
+BEGIN {
+    LockableFormPaintableFactory__sinit = 0
+}
+

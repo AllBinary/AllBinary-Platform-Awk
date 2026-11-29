@@ -1,0 +1,86 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.tracking
+# jclass TrackingEventHandler extends BasicEventHandler
+# jglobal TrackingEventHandler__sinit
+# jglobal TrackingEventHandler__sv_instance
+function TrackingEventHandler__sget_instance() {
+    TrackingEventHandler__clinit()
+    return TrackingEventHandler__sv_instance
+    return 0
+}
+function TrackingEventHandler__sset_instance(v) {
+    TrackingEventHandler__clinit()
+    TrackingEventHandler__sv_instance = v
+    return v
+    return 0
+}
+function TrackingEventHandler__clinit() {
+    if ((TrackingEventHandler__sinit != 0)) {
+        return 0
+    }
+    TrackingEventHandler__sinit = 1
+    BasicEventHandler__clinit()
+    TrackingEventHandler__sv_instance = TrackingEventHandler__new_0()
+    return 0
+    return 0
+}
+function TrackingEventHandler__initFields(this) {
+    return 0
+    return 0
+}
+function TrackingEventHandler__s_getInstance_0() {
+    TrackingEventHandler__clinit()
+    return TrackingEventHandler__sget_instance()
+    return 0
+    return 0
+}
+function TrackingEventHandler__init_0(this) {
+    BasicEventHandler__init_0(this)
+    if ((jexc != 0)) {
+        return 0
+    }
+    TrackingEventHandler__initFields(this)
+    return 0
+    return 0
+}
+function TrackingEventHandler__new_0(    this) {
+    TrackingEventHandler__clinit()
+    this = jnew(jcid_TrackingEventHandler, jsize_TrackingEventHandler)
+    TrackingEventHandler__init_0(this)
+    if ((jexc != 0)) {
+        return 0
+    }
+    return this
+    return 0
+}
+function TrackingEventHandler__m_process_2__pOO(this, p_eventObject, p_eventListenerInterface,    l_eventObject, l_eventListenerInterface, l_trackingEventListenerInterface) {
+    l_eventObject = p_eventObject
+    l_eventListenerInterface = p_eventListenerInterface
+    l_trackingEventListenerInterface = l_eventListenerInterface
+    jm_onMovement_1__hO(l_trackingEventListenerInterface, l_eventObject)
+    if ((jexc != 0)) {
+        return 0
+    }
+    return 0
+    return 0
+}
+# The globals and String literals (UTF-16 code units) of this file
+BEGIN {
+    TrackingEventHandler__sinit = 0
+    TrackingEventHandler__sv_instance = 0
+}
+

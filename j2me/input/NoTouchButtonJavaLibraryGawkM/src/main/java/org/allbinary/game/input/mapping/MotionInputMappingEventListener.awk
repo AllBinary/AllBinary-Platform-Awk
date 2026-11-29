@@ -1,0 +1,68 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.input.mapping
+# jclass MotionInputMappingEventListener extends Object implements InputMappingEventListenerInterface
+# jglobal MotionInputMappingEventListener__sinit
+function MotionInputMappingEventListener__clinit() {
+    if ((MotionInputMappingEventListener__sinit != 0)) {
+        return 0
+    }
+    MotionInputMappingEventListener__sinit = 1
+    Object__clinit()
+    return 0
+    return 0
+}
+function MotionInputMappingEventListener__initFields(this) {
+    return 0
+    return 0
+}
+function MotionInputMappingEventListener__init_0(this) {
+    Object__init_0(this)
+    if ((jexc != 0)) {
+        return 0
+    }
+    return MotionInputMappingEventListener__initFields(this)
+    return 0
+}
+function MotionInputMappingEventListener__new_0(    this) {
+    MotionInputMappingEventListener__clinit()
+    this = jnew(jcid_MotionInputMappingEventListener, jsize_MotionInputMappingEventListener)
+    MotionInputMappingEventListener__init_0(this)
+    if ((jexc != 0)) {
+        return 0
+    }
+    return this
+    return 0
+}
+function MotionInputMappingEventListener__m_onEvent_1__pO(this, p_eventObject,    l_eventObject) {
+    l_eventObject = p_eventObject
+    ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
+    if ((jexc != 0)) {
+        return 0
+    }
+    return 0
+    return 0
+}
+function MotionInputMappingEventListener__m_onInputMappingEvent_1__pO(this, p_inputMappingEvent,    l_inputMappingEvent) {
+    l_inputMappingEvent = p_inputMappingEvent
+    return 0
+    return 0
+}
+# The globals and String literals (UTF-16 code units) of this file
+BEGIN {
+    MotionInputMappingEventListener__sinit = 0
+}
+

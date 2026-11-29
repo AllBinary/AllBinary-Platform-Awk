@@ -1,0 +1,90 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.tick
+# jclass NullTickable extends Object implements TickableInterface
+# jfield NullTickable NAME
+# jglobal NullTickable__sinit
+# jglobal NullTickable__sv_SINGLETON
+function NullTickable__sget_SINGLETON() {
+    NullTickable__clinit()
+    return NullTickable__sv_SINGLETON
+    return 0
+}
+function NullTickable__sset_SINGLETON(v) {
+    NullTickable__clinit()
+    NullTickable__sv_SINGLETON = v
+    return v
+    return 0
+}
+function NullTickable__clinit() {
+    if ((NullTickable__sinit != 0)) {
+        return 0
+    }
+    NullTickable__sinit = 1
+    Object__clinit()
+    NullTickable__sv_SINGLETON = NullTickable__new_0()
+    return 0
+    return 0
+}
+function NullTickable__initFields(this) {
+    NullTickable__uset_NAME(this, jr_str(jr_lit("jls_0ad697765fb27b15")))
+    if ((jexc != 0)) {
+        return 0
+    }
+    return 0
+    return 0
+}
+function NullTickable__init_0(this) {
+    Object__init_0(this)
+    if ((jexc != 0)) {
+        return 0
+    }
+    return NullTickable__initFields(this)
+    return 0
+}
+function NullTickable__new_0(    this) {
+    NullTickable__clinit()
+    this = jnew(jcid_NullTickable, jsize_NullTickable)
+    NullTickable__init_0(this)
+    if ((jexc != 0)) {
+        return 0
+    }
+    return this
+    return 0
+}
+function NullTickable__s_getInstance_0() {
+    NullTickable__clinit()
+    return NullTickable__sget_SINGLETON()
+    return 0
+    return 0
+}
+function NullTickable__m_processTick_1__pO(this, p_allBinaryLayerManager,    l_allBinaryLayerManager) {
+    l_allBinaryLayerManager = p_allBinaryLayerManager
+    return 0
+    return 0
+}
+function NullTickable__m_getName_0(this) {
+    return NullTickable__uget_NAME(this)
+    return 0
+    return 0
+}
+# The globals and String literals (UTF-16 code units) of this file
+BEGIN {
+    NullTickable__sinit = 0
+    NullTickable__sv_SINGLETON = 0
+    jlsc["jls_0ad697765fb27b15"] = "78 117 108 76 84 105 99 107 97 98 108 101"
+}
+

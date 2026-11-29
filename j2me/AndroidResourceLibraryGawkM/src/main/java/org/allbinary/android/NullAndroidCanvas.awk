@@ -1,0 +1,82 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2025 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.android
+# jclass NullAndroidCanvas extends Object
+# jglobal NullAndroidCanvas__sinit
+# jglobal NullAndroidCanvas__sv_NULL_CANVAS
+function NullAndroidCanvas__sget_NULL_CANVAS() {
+    NullAndroidCanvas__clinit()
+    return NullAndroidCanvas__sv_NULL_CANVAS
+    return 0
+}
+function NullAndroidCanvas__sset_NULL_CANVAS(v) {
+    NullAndroidCanvas__clinit()
+    NullAndroidCanvas__sv_NULL_CANVAS = v
+    return v
+    return 0
+}
+# jglobal NullAndroidCanvas__sv_NULL_MEDIA_PLAYER
+function NullAndroidCanvas__sget_NULL_MEDIA_PLAYER() {
+    NullAndroidCanvas__clinit()
+    return NullAndroidCanvas__sv_NULL_MEDIA_PLAYER
+    return 0
+}
+function NullAndroidCanvas__sset_NULL_MEDIA_PLAYER(v) {
+    NullAndroidCanvas__clinit()
+    NullAndroidCanvas__sv_NULL_MEDIA_PLAYER = v
+    return v
+    return 0
+}
+function NullAndroidCanvas__clinit() {
+    if ((NullAndroidCanvas__sinit != 0)) {
+        return 0
+    }
+    NullAndroidCanvas__sinit = 1
+    Object__clinit()
+    NullAndroidCanvas__sv_NULL_CANVAS = Canvas__new_0()
+    NullAndroidCanvas__sv_NULL_MEDIA_PLAYER = MediaPlayer__new_0()
+    return 0
+    return 0
+}
+function NullAndroidCanvas__initFields(this) {
+    return 0
+    return 0
+}
+function NullAndroidCanvas__init_0(this) {
+    Object__init_0(this)
+    if ((jexc != 0)) {
+        return 0
+    }
+    return NullAndroidCanvas__initFields(this)
+    return 0
+}
+function NullAndroidCanvas__new_0(    this) {
+    NullAndroidCanvas__clinit()
+    this = jnew(jcid_NullAndroidCanvas, jsize_NullAndroidCanvas)
+    NullAndroidCanvas__init_0(this)
+    if ((jexc != 0)) {
+        return 0
+    }
+    return this
+    return 0
+}
+# The globals and String literals (UTF-16 code units) of this file
+BEGIN {
+    NullAndroidCanvas__sinit = 0
+    NullAndroidCanvas__sv_NULL_CANVAS = 0
+    NullAndroidCanvas__sv_NULL_MEDIA_PLAYER = 0
+}
+

@@ -1,0 +1,65 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.collision
+# jclass SourceCollisionHelper extends CollisionHelper
+# jglobal SourceCollisionHelper__sinit
+function SourceCollisionHelper__clinit() {
+    if ((SourceCollisionHelper__sinit != 0)) {
+        return 0
+    }
+    SourceCollisionHelper__sinit = 1
+    CollisionHelper__clinit()
+    return 0
+    return 0
+}
+function SourceCollisionHelper__initFields(this) {
+    return 0
+    return 0
+}
+function SourceCollisionHelper__init_1(this, p_layerInterface,    l_layerInterface) {
+    l_layerInterface = p_layerInterface
+    CollisionHelper__init_1(this, l_layerInterface)
+    if ((jexc != 0)) {
+        return 0
+    }
+    SourceCollisionHelper__initFields(this)
+    return 0
+    return 0
+}
+function SourceCollisionHelper__new_1(p_layerInterface,    this) {
+    SourceCollisionHelper__clinit()
+    this = jnew(jcid_SourceCollisionHelper, jsize_SourceCollisionHelper)
+    SourceCollisionHelper__init_1(this, p_layerInterface)
+    if ((jexc != 0)) {
+        return 0
+    }
+    return this
+    return 0
+}
+function SourceCollisionHelper__m_isCollidable_1__pO(this, p_layerInterface,    l_layerInterface) {
+    l_layerInterface = p_layerInterface
+    if (jt(jb((SourceCollisionHelper__uget_sourceLayerInterface(this) != l_layerInterface)))) {
+        return 1
+    }
+    return 0
+    return 0
+    return 0
+}
+# The globals and String literals (UTF-16 code units) of this file
+BEGIN {
+    SourceCollisionHelper__sinit = 0
+}
+

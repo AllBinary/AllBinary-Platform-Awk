@@ -1,0 +1,32 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.data.generator
+# jinterface IdGeneratorInterface
+# jabstract IdGeneratorInterface getNext_0
+# jglobal IdGeneratorInterface__sinit
+function IdGeneratorInterface__clinit() {
+    if ((IdGeneratorInterface__sinit != 0)) {
+        return 0
+    }
+    IdGeneratorInterface__sinit = 1
+    return 0
+    return 0
+}
+# The globals and String literals (UTF-16 code units) of this file
+BEGIN {
+    IdGeneratorInterface__sinit = 0
+}
+

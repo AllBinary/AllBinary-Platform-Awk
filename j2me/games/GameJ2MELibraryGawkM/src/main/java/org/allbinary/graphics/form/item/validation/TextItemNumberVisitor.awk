@@ -1,0 +1,102 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics.form.item.validation
+# jclass TextItemNumberVisitor extends Visitor
+# jfield TextItemNumberVisitor logUtil
+# jglobal TextItemNumberVisitor__sinit
+function TextItemNumberVisitor__clinit() {
+    if ((TextItemNumberVisitor__sinit != 0)) {
+        return 0
+    }
+    TextItemNumberVisitor__sinit = 1
+    Visitor__clinit()
+    return 0
+    return 0
+}
+function TextItemNumberVisitor__initFields(this) {
+    TextItemNumberVisitor__uset_logUtil(this, LogUtil__s_getInstance_0())
+    if ((jexc != 0)) {
+        return 0
+    }
+    return 0
+    return 0
+}
+function TextItemNumberVisitor__init_0(this) {
+    Visitor__init_0(this)
+    if ((jexc != 0)) {
+        return 0
+    }
+    TextItemNumberVisitor__initFields(this)
+    return 0
+    return 0
+}
+function TextItemNumberVisitor__new_0(    this) {
+    TextItemNumberVisitor__clinit()
+    this = jnew(jcid_TextItemNumberVisitor, jsize_TextItemNumberVisitor)
+    TextItemNumberVisitor__init_0(this)
+    if ((jexc != 0)) {
+        return 0
+    }
+    return this
+    return 0
+}
+function TextItemNumberVisitor__m_visit_1__pO(this, p_anyType,    l_anyType, l_value, l_stringValidationUtil, l_e, l_commonStrings) {
+    l_anyType = p_anyType
+    l_value = l_anyType
+    if (jt(jb((jm_length_0(l_value) < 2)))) {
+        l_stringValidationUtil = StringValidationUtil__s_getInstance_0()
+        if ((jexc != 0)) {
+            return 0
+        }
+        if (jt(jm_isNumber_1__hS(l_stringValidationUtil, l_value))) {
+            return jgetf_TRUE(BooleanFactory__s_getInstance_0())
+        } else {
+            while (1) {
+                jm_fireError_1__hS(TextNotificationUtil__s_getInstance_0(), jr_str(jr_lit("jls_bb8bfbb4e84b5904")))
+                if ((jexc != 0)) {
+                    break
+                }
+                break
+            }
+            if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+                l_e = jexc
+                jexc = 0
+                l_commonStrings = CommonStrings__s_getInstance_0()
+                if ((jexc != 0)) {
+                    return 0
+                }
+                jm_put_4__hSOSU(TextItemNumberVisitor__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_VISIT(l_commonStrings), l_e)
+                if ((jexc != 0)) {
+                    return 0
+                }
+            }
+            if ((jexc != 0)) {
+                return 0
+            }
+            return jgetf_FALSE(BooleanFactory__s_getInstance_0())
+        }
+    } else {
+        return jgetf_FALSE(BooleanFactory__s_getInstance_0())
+    }
+    return 0
+    return 0
+}
+# The globals and String literals (UTF-16 code units) of this file
+BEGIN {
+    TextItemNumberVisitor__sinit = 0
+    jlsc["jls_bb8bfbb4e84b5904"] = "78 117 109 98 101 114 115 32 79 110 108 121"
+}
+

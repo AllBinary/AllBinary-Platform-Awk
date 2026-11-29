@@ -1,0 +1,87 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>OtherGraphicsMediaLibraryPGawk</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>OtherGraphicsMediaLibraryPGawk</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+
+        <!--
+        -->
+        <module>../../graphics/animation/vector/VectorAnimationBaseJavaLibraryGawkM</module>
+
+        <module>../../graphics/animation/vector/VectorAnimationJ2MEJavaLibraryGawkM</module>
+        <module>../../graphics/animation/vector/VectorAnimationJavaLibraryGawkM</module>
+
+        <module>../../graphics/VectorJavaLibraryGawkM</module>
+
+        <module>../../graphics/BoundsJavaLibraryGawkM</module>
+
+        <module>../../../../graphics/opengl/OpenGLESNullImageJavaLibraryGawkM</module>
+        <module>../../../../graphics/opengl/OpenGLESNullImageJ2MEJavaLibraryGawkM</module>
+
+        <module>../../graphics/animation/image/AllBinaryImageAnimationJavaLibraryGawkM</module>
+        <module>../../graphics/animation/sprite/AllBinarySpriteAnimationJavaLibraryGawkM</module>
+
+        <!--
+        ../../
+        <module>../../../../../workgawk/j2me/media/graphics/animation/sprite/AllBinaryQuarterSpriteAnimationJavaLibraryGawkM</module>
+        -->
+        <!--
+        ../../
+        <module>../../../../../workgawk/j2me/media/graphics/animation/sprite/AllBinaryQuarterSpriteAnimation2JavaLibraryGawkM</module>
+        -->
+
+        <module>../../graphics/animation/image/ImageJ2MEJavaLibraryGawkM</module>
+        <!--
+        <module>../../graphics/animation/image/ImageHTMLJavaLibraryGawkM</module>
+        -->
+        <!--<module>../../graphics/animation/image/ImageJ2SEJavaLibraryGawkM</module>-->
+        <!--
+        <module>../../graphics/animation/image/ImageAndroidJavaLibraryGawkM</module>
+        -->
+        <!--
+        <module>../../graphics/animation/image/ImageSwtJ2SEJavaLibraryGawkM</module>
+        -->
+        
+        <!--
+        ../../
+        <module>../../../../../workgawk/j2me/media/graphics/layer/AllBinaryTiledLayerJavaLibraryGawkM</module>
+        <module>../../graphics/layer/AllBinaryTiledLayerJavaLibraryGawkM</module>
+        -->
+
+        <!-- Not used in Platform Libraries -->
+        <module>../../graphics/GraphicsBasicImageJavaLibraryGawkM</module>
+        <!--
+        -->
+        <module>../../graphics/animation/image/AllBinaryImageAnimationRotationJavaLibraryGawkM</module>
+
+    </modules>
+
+</project>
+

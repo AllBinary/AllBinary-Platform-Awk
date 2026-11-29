@@ -1,0 +1,76 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>GameJ2MEOptionalLibraryPOMGawk</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>GameJ2MEOptionalLibraryPOMGawk</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+
+    <modules>
+        
+        <!--<module>../../ProgressLazyJ2MEJavaLibraryGawkM</module>-->
+        <!--
+                <module>../../games/GameScoresBaseHTMLLibraryGawkM</module>
+                <module>../../games/GameScoresJ2MEJavaLibraryGawkM</module>
+                <module>../../../allbinary_src/licensing/RemoteXmlRpcJavaLibraryGawkM</module>
+                <module>../../games/GameScoresLocalLibraryGawkM</module>
+                <module>../../games/GameScoresRemoteAndLocalLibraryGawkM</module>
+        -->
+<!-- in GameJ2MELibraryPOM <module>../../media/graphics/ImageCacheJ2MEJavaLibraryGawkM</module>-->
+        <!--<module>../../media/graphics/ImageCacheLazyJ2MEJavaLibraryGawkM</module>-->
+        <!--        <module>../../media/graphics/ImageCacheOpenGLESJavaLibraryGawkM</module>-->
+        <module>../../media/graphics/LazyGameResourceNoneJavaLibraryGawkM</module>
+
+<!-- in GameJ2MELibraryPOM <module>../../../graphics/opengl/OpenGLNoneJavaLibraryGawkM</module>-->
+
+        <!--
+                <module>../../../graphics/opengl/OpenGLESJavaLibraryGawkM</module>
+        -->
+
+<!-- in GameJ2MELibraryPOM <module>../../input/JSEGyroSensorJavaLibraryGawkM</module>-->
+        <!--        
+                <module>../../ProgressJ2MEJavaLibraryGawkM</module>
+        -->
+        <!--        
+                //At some point the GameInput libraries were here
+        -->
+        
+        <!--
+        ../../
+        <module>../../../../workgawk/j2me/media/graphics/FormJMEJavaLibraryGawkM</module>
+        -->
+        <!--
+        ../../
+        <module>../../../../workgawk/j2me/media/graphics/FormJSEJavaLibraryGawkM</module>
+        -->
+
+        <!--<module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryGawkM</module>-->
+<!--        <module>../../media/sound/NotDeviceSpecificMIDP2JavaLibraryGawkM</module>-->
+        <!--<module>../../media/sound/MediaMIDP2ForHTMLJavaLibraryGawkM</module>-->
+
+        <!--
+                <module>../../../../workgawk/j2me/ScreenCaptureAndroidJavaLibraryGawkM</module>
+        -->
+    </modules>
+
+</project>
+

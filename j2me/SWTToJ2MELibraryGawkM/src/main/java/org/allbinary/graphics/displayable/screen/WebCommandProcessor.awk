@@ -1,0 +1,119 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2022 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# * 
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics.displayable.screen
+# jclass WebCommandProcessor extends Object
+# jfield WebCommandProcessor logUtil aboutCommandProcessor list
+# jglobal WebCommandProcessor__sinit
+# jglobal WebCommandProcessor__sv_instance
+function WebCommandProcessor__sget_instance() {
+    WebCommandProcessor__clinit()
+    return WebCommandProcessor__sv_instance
+    return 0
+}
+function WebCommandProcessor__sset_instance(v) {
+    WebCommandProcessor__clinit()
+    WebCommandProcessor__sv_instance = v
+    return v
+    return 0
+}
+function WebCommandProcessor__clinit() {
+    if ((WebCommandProcessor__sinit != 0)) {
+        return 0
+    }
+    WebCommandProcessor__sinit = 1
+    Object__clinit()
+    WebCommandProcessor__sv_instance = WebCommandProcessor__new_0()
+    return 0
+    return 0
+}
+function WebCommandProcessor__initFields(this) {
+    WebCommandProcessor__uset_logUtil(this, LogUtil__s_getInstance_0())
+    if ((jexc != 0)) {
+        return 0
+    }
+    WebCommandProcessor__uset_aboutCommandProcessor(this, AboutCommandProcessor__s_getInstance_0())
+    if ((jexc != 0)) {
+        return 0
+    }
+    WebCommandProcessor__uset_list(this, BasicArrayListD__new_0())
+    if ((jexc != 0)) {
+        return 0
+    }
+    return 0
+    return 0
+}
+function WebCommandProcessor__init_0(this) {
+    Object__init_0(this)
+    if ((jexc != 0)) {
+        return 0
+    }
+    return WebCommandProcessor__initFields(this)
+    return 0
+}
+function WebCommandProcessor__new_0(    this) {
+    WebCommandProcessor__clinit()
+    this = jnew(jcid_WebCommandProcessor, jsize_WebCommandProcessor)
+    WebCommandProcessor__init_0(this)
+    if ((jexc != 0)) {
+        return 0
+    }
+    return this
+    return 0
+}
+function WebCommandProcessor__s_getInstance_0() {
+    WebCommandProcessor__clinit()
+    return WebCommandProcessor__sget_instance()
+    return 0
+    return 0
+}
+function WebCommandProcessor__m_process_3__pOOO(this, p_midletCommandListener, p_command, p_canvas,    l_midletCommandListener, l_command, l_canvas, l_e, l_commonStrings) {
+    l_midletCommandListener = p_midletCommandListener
+    l_command = p_command
+    l_canvas = p_canvas
+    while (1) {
+        if (jt(jb((jt(Desktop__s_isDesktopSupported_0()) && jt(jm_isSupported_1__hU(Desktop__s_getDesktop_0(), jgetf_BROWSE(Desktop__sget_Action()))))))) {
+            jm_browse_1__hO(Desktop__s_getDesktop_0(), URI__new_1(jm_removeAt_1__hI(WebCommandProcessor__uget_list(this), 0)))
+            if ((jexc != 0)) {
+                break
+            }
+        }
+        break
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc
+        jexc = 0
+        l_commonStrings = CommonStrings__s_getInstance_0()
+        if ((jexc != 0)) {
+            return 0
+        }
+        jm_put_4__hSOSU(WebCommandProcessor__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit("jls_2f87bba8eb4a1e52")), l_e)
+        if ((jexc != 0)) {
+            return 0
+        }
+    }
+    if ((jexc != 0)) {
+        return 0
+    }
+    return 0
+    return 0
+}
+# The globals and String literals (UTF-16 code units) of this file
+BEGIN {
+    WebCommandProcessor__sinit = 0
+    WebCommandProcessor__sv_instance = 0
+    jlsc["jls_2f87bba8eb4a1e52"] = "112 114 111 99 101 115 115"
+}
+

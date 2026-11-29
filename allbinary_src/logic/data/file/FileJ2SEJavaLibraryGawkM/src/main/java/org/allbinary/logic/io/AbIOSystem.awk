@@ -1,0 +1,95 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.io
+# jclass AbIOSystem extends Object
+# jfield AbIOSystem type
+# jglobal AbIOSystem__sinit
+# jglobal AbIOSystem__sv_instance
+function AbIOSystem__sget_instance() {
+    AbIOSystem__clinit()
+    return AbIOSystem__sv_instance
+    return 0
+}
+function AbIOSystem__sset_instance(v) {
+    AbIOSystem__clinit()
+    AbIOSystem__sv_instance = v
+    return v
+    return 0
+}
+function AbIOSystem__clinit() {
+    if ((AbIOSystem__sinit != 0)) {
+        return 0
+    }
+    AbIOSystem__sinit = 1
+    Object__clinit()
+    AbIOSystem__sv_instance = AbIOSystem__new_0()
+    return 0
+    return 0
+}
+function AbIOSystem__initFields(this) {
+    AbIOSystem__uset_type(this, jr_str(jr_lit("jls_975b0f48c7ec74f5")))
+    if ((jexc != 0)) {
+        return 0
+    }
+    return 0
+    return 0
+}
+function AbIOSystem__init_0(this) {
+    Object__init_0(this)
+    if ((jexc != 0)) {
+        return 0
+    }
+    return AbIOSystem__initFields(this)
+    return 0
+}
+function AbIOSystem__new_0(    this) {
+    AbIOSystem__clinit()
+    this = jnew(jcid_AbIOSystem, jsize_AbIOSystem)
+    AbIOSystem__init_0(this)
+    if ((jexc != 0)) {
+        return 0
+    }
+    return this
+    return 0
+}
+function AbIOSystem__s_getInstance_0() {
+    AbIOSystem__clinit()
+    return AbIOSystem__sget_instance()
+    return 0
+    return 0
+}
+function AbIOSystem__m_getType_0(this) {
+    return AbIOSystem__uget_type(this)
+    return 0
+    return 0
+}
+function AbIOSystem__m_isType_1__pS(this, p_type,    l_type) {
+    l_type = p_type
+    if (jt(jb((jm_compareTo_1__hS(AbIOSystem__uget_type(this), l_type) == 0)))) {
+        return 1
+    } else {
+        return 0
+    }
+    return 0
+    return 0
+}
+# The globals and String literals (UTF-16 code units) of this file
+BEGIN {
+    AbIOSystem__sinit = 0
+    AbIOSystem__sv_instance = 0
+    jlsc["jls_975b0f48c7ec74f5"] = "106 97 118 97 46 105 111"
+}
+

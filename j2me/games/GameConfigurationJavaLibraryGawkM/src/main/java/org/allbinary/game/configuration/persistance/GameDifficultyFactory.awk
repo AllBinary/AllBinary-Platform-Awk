@@ -1,0 +1,90 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.configuration.persistance
+# jclass GameDifficultyFactory extends Object
+# jfield GameDifficultyFactory level
+# jglobal GameDifficultyFactory__sinit
+# jglobal GameDifficultyFactory__sv_instance
+function GameDifficultyFactory__sget_instance() {
+    GameDifficultyFactory__clinit()
+    return GameDifficultyFactory__sv_instance
+    return 0
+}
+function GameDifficultyFactory__sset_instance(v) {
+    GameDifficultyFactory__clinit()
+    GameDifficultyFactory__sv_instance = v
+    return v
+    return 0
+}
+function GameDifficultyFactory__clinit() {
+    if ((GameDifficultyFactory__sinit != 0)) {
+        return 0
+    }
+    GameDifficultyFactory__sinit = 1
+    Object__clinit()
+    GameDifficultyFactory__sv_instance = GameDifficultyFactory__new_0()
+    return 0
+    return 0
+}
+function GameDifficultyFactory__initFields(this) {
+    GameDifficultyFactory__uset_level(this, 0)
+    if ((jexc != 0)) {
+        return 0
+    }
+    return 0
+    return 0
+}
+function GameDifficultyFactory__init_0(this) {
+    Object__init_0(this)
+    if ((jexc != 0)) {
+        return 0
+    }
+    return GameDifficultyFactory__initFields(this)
+    return 0
+}
+function GameDifficultyFactory__new_0(    this) {
+    GameDifficultyFactory__clinit()
+    this = jnew(jcid_GameDifficultyFactory, jsize_GameDifficultyFactory)
+    GameDifficultyFactory__init_0(this)
+    if ((jexc != 0)) {
+        return 0
+    }
+    return this
+    return 0
+}
+function GameDifficultyFactory__s_getInstance_0() {
+    GameDifficultyFactory__clinit()
+    return GameDifficultyFactory__sget_instance()
+    return 0
+    return 0
+}
+function GameDifficultyFactory__m_setLevel_1__pI(this, p_level,    l_level) {
+    l_level = p_level
+    GameDifficultyFactory__uset_level(this, l_level)
+    return 0
+    return 0
+}
+function GameDifficultyFactory__m_getLevel_0(this) {
+    return GameDifficultyFactory__uget_level(this)
+    return 0
+    return 0
+}
+# The globals and String literals (UTF-16 code units) of this file
+BEGIN {
+    GameDifficultyFactory__sinit = 0
+    GameDifficultyFactory__sv_instance = 0
+}
+

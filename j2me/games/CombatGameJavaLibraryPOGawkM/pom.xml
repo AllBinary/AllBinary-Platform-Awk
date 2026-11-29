@@ -1,0 +1,142 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.allbinary</groupId>
+  <artifactId>CombatGameJavaLibraryPOMGawk</artifactId>
+  <packaging>pom</packaging>
+  <!-- AllBinary Platform Version Start -->
+  <version>1.0.0-SNAPSHOT</version>
+  <!-- AllBinary Platform Version End -->
+
+  <name>CombatGameJavaLibraryPOMGawk</name>
+  <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+
+        <!--
+
+        -->
+
+        <module>../../games/TickableJavaLibraryGawkM</module>
+
+        <module>../../games/CommonHeadsUpDisplayLibraryGawkM</module>
+
+        <module>../../../physics/MovementJavaLibraryGawkM</module>
+        <!--        -->
+        <module>../../games/PartsJavaLibraryGawkM</module>
+        <module>../../games/PickupGameJavaLibraryGawkM</module>
+
+        <module>../../../allbinary_src/licensing/HardCodedLicenseInitInfoJavaLibraryGawkM</module>
+        <module>../../../allbinary_src/licensing/FileLicenseInitInfoJavaLibraryGawkM</module>
+        <module>../../../allbinary_src/licensing/ClientInfoLicensingJavaLibraryGawkM</module>
+
+        <module>../../games/licensing/PartnerJ2MEJavaLibraryGawkM</module>
+        <!--<module>../../games/licensing/PartnerHTMLJavaLibraryGawkM</module>-->
+        <!--<module>../../games/licensing/PartnerAndroidJavaLibraryGawkM</module>-->
+        <module>../../games/licensing/NoGameLicensingJavaLibraryGawkM</module>
+        <module>../../games/licensing/GameLicensingOnlyDemoJavaLibraryGawkM</module>
+        <!--<module>../../games/licensing/GameLicensingOnlyNormalJavaLibraryGawkM</module>-->
+        <module>../../games/licensing/GameLicensingBaseJavaLibraryGawkM</module>
+
+        <!--
+        <module>../../games/GameScoresBaseLibraryGawkM</module>
+        <module>../../games/GameScoresBaseHTMLLibraryGawkM</module>
+        <module>../../games/GameScoresBaseJ2MELibraryGawkM</module>
+        -->
+        <module>../../games/GameScoresLocalJavaLibraryGawkM</module>
+        <!--<module>../../games/GameScoresRemoteAndLocalJavaLibraryGawkM</module>-->
+
+        <module>../../../store/ThirdPartyStoreJavaLibraryGawkM</module>
+        <module>../../../store/NoThirdPartyStoreJavaLibraryGawkM</module>
+
+        <module>../../media/graphics/layer/CollisionLayerJavaLibraryGawkM</module>
+        <module>../../games/CollisionLibraryGawkM</module>
+
+        <module>../../games/multiplayer/AllBinaryGameClientBaseNullJavaLibraryGawkM</module>
+
+        <module>../../games/PickupLayerJavaLibraryGawkM</module>
+
+        <module>../../games/DamageGameJavaLibraryGawkM</module>
+        <module>../../games/DropJavaLibraryGawkM</module>
+        <module>../../games/WeaponLayerJavaLibraryGawkM</module>
+
+        <module>../../games/CombatGameJavaLibraryGawkM</module>
+        <module>../../games/LifeJavaLibraryGawkM</module>
+
+        <module>../../games/CommonHeadsUpDisplayCombatGameLibraryGawkM</module>
+        <module>../../games/LifeOrDeathDataJavaLibraryGawkM</module>
+
+        <module>../../games/BasicWeaponPartsJavaLibraryGawkM</module>
+        <module>../../games/weapon/WeaponPropertiesJavaLibraryGawkM</module>
+
+        <module>../../games/weapon/WeaponMineJavaLibraryGawkM</module>
+
+        <!--
+        <module>../../media/graphics/effects/fireworks/FireworksJavaLibraryGawkM</module>
+        -->
+
+        <module>../../media/graphics/geography/map/TerrainEventJavaLibraryGawkM</module>
+
+<!--
+        <module>../../media/graphics/geography/map/BasicPlatformGeographicMapJavaLibraryGawkM</module>
+        -->
+
+        <!--
+        <module>../../media/graphics/geography/map/RaceTrackGawkP</module>
+        -->
+
+        <!--
+        XmlRpcJavaLibrary
+        RemoteXmlRpcJavaLibrary
+
+        Since POMs are built before the other libs is it best to handle this differently
+        ../../
+        <module>../../../../workgawk/j2me/games/strategy/rts/RTSGameJavaLibraryGawkP</module>
+        -->
+
+        <module>../../media/graphics/OtherGraphicsMediaLibraryGawkP</module>
+
+        <module>../../input/NoTouchButtonResourceAnimationJavaLibraryGawkM</module>
+        <module>../../input/TouchButtonResourceAnimationJavaLibraryGawkM</module>
+        <module>../../input/TouchButtonResourceOpenGLESAnimationJavaLibraryGawkM</module>
+
+        <module>../../input/TrackingEventJavaLibraryGawkM</module>
+        <module>../../../game/behavior/BehaviorLibraryGawkP</module>
+
+        <module>../../media/sound/OtherSoundMediaLibraryGawkP</module>
+
+        <module>../../../allbinary_src/licensing/ApplicationConfigurationJavaLibraryGawkM</module>
+        <module>../../../allbinary_src/licensing/ApplicationConfigurationNoFSJavaLibraryGawkM</module>
+        <!--<module>../../input/AllBinaryMagneticFieldSensorJavaLibraryGawkM</module>-->
+        <!--<module>../../android/VirtualKeyboardJavaLibraryGawkM</module>-->
+
+    </modules>
+
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+
+</project>
+

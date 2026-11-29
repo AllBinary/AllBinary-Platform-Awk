@@ -1,0 +1,91 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2006 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.input.form
+# jclass AdvancedRTSGameLayerPositionFinder extends Object implements LayerPositionFinderInterface
+# jglobal AdvancedRTSGameLayerPositionFinder__sinit
+# jglobal AdvancedRTSGameLayerPositionFinder__sv_instance
+function AdvancedRTSGameLayerPositionFinder__sget_instance() {
+    AdvancedRTSGameLayerPositionFinder__clinit()
+    return AdvancedRTSGameLayerPositionFinder__sv_instance
+    return 0
+}
+function AdvancedRTSGameLayerPositionFinder__sset_instance(v) {
+    AdvancedRTSGameLayerPositionFinder__clinit()
+    AdvancedRTSGameLayerPositionFinder__sv_instance = v
+    return v
+    return 0
+}
+function AdvancedRTSGameLayerPositionFinder__clinit() {
+    if ((AdvancedRTSGameLayerPositionFinder__sinit != 0)) {
+        return 0
+    }
+    AdvancedRTSGameLayerPositionFinder__sinit = 1
+    Object__clinit()
+    AdvancedRTSGameLayerPositionFinder__sv_instance = AdvancedRTSGameLayerPositionFinder__new_0()
+    return 0
+    return 0
+}
+function AdvancedRTSGameLayerPositionFinder__initFields(this) {
+    return 0
+    return 0
+}
+function AdvancedRTSGameLayerPositionFinder__s_getInstance_0() {
+    AdvancedRTSGameLayerPositionFinder__clinit()
+    return AdvancedRTSGameLayerPositionFinder__sget_instance()
+    return 0
+    return 0
+}
+function AdvancedRTSGameLayerPositionFinder__init_0(this) {
+    Object__init_0(this)
+    if ((jexc != 0)) {
+        return 0
+    }
+    AdvancedRTSGameLayerPositionFinder__initFields(this)
+    return 0
+    return 0
+}
+function AdvancedRTSGameLayerPositionFinder__new_0(    this) {
+    AdvancedRTSGameLayerPositionFinder__clinit()
+    this = jnew(jcid_AdvancedRTSGameLayerPositionFinder, jsize_AdvancedRTSGameLayerPositionFinder)
+    AdvancedRTSGameLayerPositionFinder__init_0(this)
+    if ((jexc != 0)) {
+        return 0
+    }
+    return this
+    return 0
+}
+function AdvancedRTSGameLayerPositionFinder__m_getLayerInterface_1__pO(this, p_geographicMapCellPosition,    l_geographicMapCellPosition, l_layerInterface) {
+    l_geographicMapCellPosition = p_geographicMapCellPosition
+    l_layerInterface = jm_getLayerInterface_1__hO(DropCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition)
+    if ((jexc != 0)) {
+        return 0
+    }
+    if (jt(jb((l_layerInterface == AllBinaryLayer__sget_NULL_ALLBINARY_LAYER())))) {
+        l_layerInterface = jm_getLayerInterface_1__hO(WaypointCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition)
+        if ((jexc != 0)) {
+            return 0
+        }
+    }
+    return l_layerInterface
+    return 0
+    return 0
+}
+# The globals and String literals (UTF-16 code units) of this file
+BEGIN {
+    AdvancedRTSGameLayerPositionFinder__sinit = 0
+    AdvancedRTSGameLayerPositionFinder__sv_instance = 0
+}
+

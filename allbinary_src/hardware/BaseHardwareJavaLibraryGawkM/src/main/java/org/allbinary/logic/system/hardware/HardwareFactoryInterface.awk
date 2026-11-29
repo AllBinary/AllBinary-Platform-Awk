@@ -1,0 +1,31 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.system.hardware
+# jinterface HardwareFactoryInterface
+# jglobal HardwareFactoryInterface__sinit
+function HardwareFactoryInterface__clinit() {
+    if ((HardwareFactoryInterface__sinit != 0)) {
+        return 0
+    }
+    HardwareFactoryInterface__sinit = 1
+    return 0
+    return 0
+}
+# The globals and String literals (UTF-16 code units) of this file
+BEGIN {
+    HardwareFactoryInterface__sinit = 0
+}
+

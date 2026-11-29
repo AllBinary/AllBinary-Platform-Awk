@@ -1,0 +1,83 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary
+# jclass AllBinaryAndroidGameInitializationUtil extends Object
+# jglobal AllBinaryAndroidGameInitializationUtil__sinit
+function AllBinaryAndroidGameInitializationUtil__clinit() {
+    if ((AllBinaryAndroidGameInitializationUtil__sinit != 0)) {
+        return 0
+    }
+    AllBinaryAndroidGameInitializationUtil__sinit = 1
+    Object__clinit()
+    return 0
+    return 0
+}
+function AllBinaryAndroidGameInitializationUtil__initFields(this) {
+    return 0
+    return 0
+}
+function AllBinaryAndroidGameInitializationUtil__init_0(this) {
+    Object__init_0(this)
+    if ((jexc != 0)) {
+        return 0
+    }
+    return AllBinaryAndroidGameInitializationUtil__initFields(this)
+    return 0
+}
+function AllBinaryAndroidGameInitializationUtil__new_0(    this) {
+    AllBinaryAndroidGameInitializationUtil__clinit()
+    this = jnew(jcid_AllBinaryAndroidGameInitializationUtil, jsize_AllBinaryAndroidGameInitializationUtil)
+    AllBinaryAndroidGameInitializationUtil__init_0(this)
+    if ((jexc != 0)) {
+        return 0
+    }
+    return this
+    return 0
+}
+function AllBinaryAndroidGameInitializationUtil__s_init_0(    l_resourceUtil, l_androidResources, l_licenseInitInfoUtil) {
+    AllBinaryAndroidGameInitializationUtil__clinit()
+    l_resourceUtil = ResourceUtil__s_getInstance_0()
+    if ((jexc != 0)) {
+        return 0
+    }
+    l_androidResources = AndroidResources__s_getInstance_0()
+    if ((jexc != 0)) {
+        return 0
+    }
+    l_licenseInitInfoUtil = LicenseInitInfoUtil__s_getInstance_0()
+    if ((jexc != 0)) {
+        return 0
+    }
+    jm_addResource_2__hSU(l_resourceUtil, jgetf_INITFILENAME(l_licenseInitInfoUtil), Integer__s_valueOf_1__hI(jgetf_licenseinitdata(jgetf_raw(l_androidResources))))
+    if ((jexc != 0)) {
+        return 0
+    }
+    jm_addResource_2__hSU(l_resourceUtil, jgetf_FILE_NAME(PartnerIdentifierFileUtil__s_getInstance_0()), Integer__s_valueOf_1__hI(jgetf_partner(jgetf_raw(l_androidResources))))
+    if ((jexc != 0)) {
+        return 0
+    }
+    jm_addResource_2__hSU(l_resourceUtil, jgetf_ABOUT(l_licenseInitInfoUtil), Integer__s_valueOf_1__hI(jgetf_about(jgetf_raw(l_androidResources))))
+    if ((jexc != 0)) {
+        return 0
+    }
+    return 0
+    return 0
+}
+# The globals and String literals (UTF-16 code units) of this file
+BEGIN {
+    AllBinaryAndroidGameInitializationUtil__sinit = 0
+}
+

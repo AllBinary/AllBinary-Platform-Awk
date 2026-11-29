@@ -1,0 +1,147 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary.business</groupId>
+    <artifactId>BlisketJavaLibraryPGawk</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>BlisketJavaLibraryPGawk</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+    
+    <modules>
+
+        <!--
+        <module>../../j2me/AllBinaryJ2MELibraryGawkP</module>
+        -->
+        <!--
+        <module>../data/DataJavaLibraryGawkM</module>
+        -->
+
+        <module>../licensing/TestServiceClientInfoJavaLibraryGawkM</module>        
+
+        <module>../data/DataTableInterfacesGawkM</module>
+        
+        <module>../QueueJavaLibraryGawkM</module>
+        
+        <!--
+        <module>../TokenizerJavaLibraryGawkM</module>
+        -->
+
+        <module>../logging/LogConfigTypeFreeblisketJavaLibraryGawkM</module>
+
+        <module>../JavaUtilLibraryGawkM</module>
+        <module>../NullInitInfoJavaLibraryGawkM</module>        
+        <module>../InitInfoJavaLibraryGawkM</module>
+        <module>../PreLoaderHttpJavaLibraryGawkM</module>
+        
+        <module>../TagsBaseJavaLibraryGawkM</module>
+        <module>../CustomLoaderJavaLibraryGawkM</module>
+        
+        <!--
+        <module>../logic/data/file/FileJ2SEJavaLibraryGawkM</module>
+        <module>../logic/data/file/FileJavaLibraryGawkM</module>
+        -->
+
+        <module>../data/SQLAllBinaryJavaLibraryGawkM</module>
+
+        <!--
+        <module>../licensing/FileLicenseInitInfoJavaLibraryGawkM</module>
+        -->
+
+        <module>../DocumentObjectModelJavaLibraryGawkM</module>
+
+        <module>../VisualStyleJavaLibraryGawkM</module>
+
+        <module>../ConfigurationJavaLibraryGawkM</module>
+
+        <module>../VisualTransformBaseJavaLibraryGawkM</module>
+
+        <module>../CategoryBaseJavaLibraryGawkM</module>
+        <module>../CategoryJavaLibraryGawkM</module>
+
+        <module>../UserJavaLibraryGawkM</module>
+
+        <module>../PaymentGatewayBaseJavaLibraryGawkM</module>
+
+        <module>../data/vo/EntitiesBlisketVOJavaLibraryGawkM</module>
+        <module>../PaymentGatewayJavaLibraryGawkM</module>
+        <module>../data/vo/EntitiesOrderHistoryVOJavaLibraryGawkM</module>
+        <module>../data/vo/EntityPaymentGatewayVOJavaLibraryGawkM</module>
+        <module>../data/vo/EntityStoreFrontVOJavaLibraryGawkM</module>
+
+        <module>../data/EntitiesBlisketBaseInterfacesJavaLibraryGawkM</module>
+        <module>../data/EntitiesBlisketBaseJavaLibraryGawkM</module>
+        
+        <module>../data/EntitiesAdvertisementBaseJavaLibraryGawkM</module>
+        <module>../data/EntityOrderHistoryJavaLibraryGawkM</module>
+        <module>../data/EntityPaymentGatewayJavaLibraryGawkM</module>
+        <module>../data/EntityVisualTransformJavaLibraryGawkM</module>
+        <module>../data/EntityUserJavaLibraryGawkM</module>
+        <module>../data/EntityWorkflowJavaLibraryGawkM</module>
+
+        <module>../SMTPConfigurationJavaLibraryGawkM</module>
+        <module>../SMTPBaseJavaLibraryGawkM</module>
+
+        <module>../VisualTransformJavaLibraryGawkM</module>
+
+        <module>../../replace_these_stub_projects/allbinary_src/YourRuntimeEnvironmentJavaLibraryGawkM</module>
+        <module>../GatewayJavaLibraryGawkM</module>
+        
+        <module>../WorkflowBaseJavaLibraryGawkM</module>
+        <module>../WorkflowJavaLibraryGawkM</module>
+
+        <module>../IdGeneratorUsingFilesJavaLibraryGawkM</module>
+        <module>../BlisketPreVOJavaLibraryGawkM</module>
+
+        <!-- 
+        EntitiesOrderHistoryVOJavaLibrary
+        UserJavaLibrary
+        -->
+        
+        <module>../BlisketVOJavaLibraryGawkM</module>
+
+        <module>../UserCommerceJavaLibraryGawkM</module>
+
+        <module>../CustomizerValidatorsJavaLibraryGawkM</module>
+
+        <!-- 
+        AllBinaryCacheForShiftOneJavaLibrary
+        AllBinaryJSECacheJavaLibrary
+        ColorJavaLibrary
+        ImageJavaLibrary
+        -->
+        
+        <module>../logic/data/file/FileMediaJ2SEJavaLibraryGawkM</module>
+        <module>../BlisketBaseJavaLibraryGawkM</module>
+
+        <module>../logging/LoggingGAEAllGawkM</module>
+        <module>../BlisketJavaLibraryGawkM</module>
+        
+    </modules>
+
+</project>
+

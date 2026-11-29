@@ -1,0 +1,64 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.control.sort
+# jclass StringComparator extends Object implements Comparator
+# jglobal StringComparator__sinit
+function StringComparator__clinit() {
+    if ((StringComparator__sinit != 0)) {
+        return 0
+    }
+    StringComparator__sinit = 1
+    Object__clinit()
+    return 0
+    return 0
+}
+function StringComparator__initFields(this) {
+    return 0
+    return 0
+}
+function StringComparator__init_0(this) {
+    Object__init_0(this)
+    if ((jexc != 0)) {
+        return 0
+    }
+    StringComparator__initFields(this)
+    return 0
+    return 0
+}
+function StringComparator__new_0(    this) {
+    StringComparator__clinit()
+    this = jnew(jcid_StringComparator, jsize_StringComparator)
+    StringComparator__init_0(this)
+    if ((jexc != 0)) {
+        return 0
+    }
+    return this
+    return 0
+}
+function StringComparator__m_compare_2__pOO(this, p_anyType, p_object2,    l_anyType, l_object2, l_string, l_string2) {
+    l_anyType = p_anyType
+    l_object2 = p_object2
+    l_string = l_anyType
+    l_string2 = l_object2
+    return jm_compareTo_1__hS(l_string, l_string2)
+    return 0
+    return 0
+}
+# The globals and String literals (UTF-16 code units) of this file
+BEGIN {
+    StringComparator__sinit = 0
+}
+

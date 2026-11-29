@@ -1,0 +1,101 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.io.file
+# jclass FileFactory extends Object
+# jglobal FileFactory__sinit
+# jglobal FileFactory__sv_instance
+function FileFactory__sget_instance() {
+    FileFactory__clinit()
+    return FileFactory__sv_instance
+    return 0
+}
+function FileFactory__sset_instance(v) {
+    FileFactory__clinit()
+    FileFactory__sv_instance = v
+    return v
+    return 0
+}
+function FileFactory__clinit() {
+    if ((FileFactory__sinit != 0)) {
+        return 0
+    }
+    FileFactory__sinit = 1
+    Object__clinit()
+    FileFactory__sv_instance = FileFactory__new_0()
+    return 0
+    return 0
+}
+function FileFactory__initFields(this) {
+    return 0
+    return 0
+}
+function FileFactory__init_0(this) {
+    Object__init_0(this)
+    if ((jexc != 0)) {
+        return 0
+    }
+    return FileFactory__initFields(this)
+    return 0
+}
+function FileFactory__new_0(    this) {
+    FileFactory__clinit()
+    this = jnew(jcid_FileFactory, jsize_FileFactory)
+    FileFactory__init_0(this)
+    if ((jexc != 0)) {
+        return 0
+    }
+    return this
+    return 0
+}
+function FileFactory__s_getInstance_0() {
+    FileFactory__clinit()
+    return FileFactory__sget_instance()
+    return 0
+    return 0
+}
+function FileFactory__m_getInstance_1__pS(this, p_filePath,    l_filePath) {
+    l_filePath = p_filePath
+    return AbFile__s_createAbFileFromRawPath_1__hS(l_filePath)
+    return 0
+    return 0
+}
+function FileFactory__m_getInstance_2__pOS(this, p_file, p_childFilePath,    l_file, l_childFilePath) {
+    l_file = p_file
+    l_childFilePath = p_childFilePath
+    return AbFile__s_createAbFileWithChild_2__hOS(l_file, l_childFilePath)
+    return 0
+    return 0
+}
+function FileFactory__m_isFile_1__pS(this, p_path,    l_path, l_file) {
+    l_path = p_path
+    l_file = AbFile__s_createAbFile_1__hS(l_path)
+    if ((jexc != 0)) {
+        return 0
+    }
+    if (jt(jm_exists_0(l_file))) {
+        return 1
+    } else {
+        return 0
+    }
+    return 0
+    return 0
+}
+# The globals and String literals (UTF-16 code units) of this file
+BEGIN {
+    FileFactory__sinit = 0
+    FileFactory__sv_instance = 0
+}
+

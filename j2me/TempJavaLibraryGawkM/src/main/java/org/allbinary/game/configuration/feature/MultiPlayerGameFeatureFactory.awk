@@ -1,0 +1,66 @@
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.configuration.feature
+# jclass MultiPlayerGameFeatureFactory extends Object
+# jglobal MultiPlayerGameFeatureFactory__sinit
+# jglobal MultiPlayerGameFeatureFactory__sv_instance
+function MultiPlayerGameFeatureFactory__sget_instance() {
+    MultiPlayerGameFeatureFactory__clinit()
+    return MultiPlayerGameFeatureFactory__sv_instance
+    return 0
+}
+function MultiPlayerGameFeatureFactory__sset_instance(v) {
+    MultiPlayerGameFeatureFactory__clinit()
+    MultiPlayerGameFeatureFactory__sv_instance = v
+    return v
+    return 0
+}
+function MultiPlayerGameFeatureFactory__clinit() {
+    if ((MultiPlayerGameFeatureFactory__sinit != 0)) {
+        return 0
+    }
+    MultiPlayerGameFeatureFactory__sinit = 1
+    Object__clinit()
+    MultiPlayerGameFeatureFactory__sv_instance = MultiPlayerGameFeatureFactory__new_0()
+    return 0
+    return 0
+}
+function MultiPlayerGameFeatureFactory__initFields(this) {
+    return 0
+    return 0
+}
+function MultiPlayerGameFeatureFactory__s_getInstance_0() {
+    MultiPlayerGameFeatureFactory__clinit()
+    return MultiPlayerGameFeatureFactory__sget_instance()
+    return 0
+    return 0
+}
+function MultiPlayerGameFeatureFactory__init_0(this) {
+    Object__init_0(this)
+    if ((jexc != 0)) {
+        return 0
+    }
+    MultiPlayerGameFeatureFactory__initFields(this)
+    return 0
+    return 0
+}
+function MultiPlayerGameFeatureFactory__new_0(    this) {
+    MultiPlayerGameFeatureFactory__clinit()
+    this = jnew(jcid_MultiPlayerGameFeatureFactory, jsize_MultiPlayerGameFeatureFactory)
+    MultiPlayerGameFeatureFactory__init_0(this)
+    if ((jexc != 0)) {
+        return 0
+    }
+    return this
+    return 0
+}
+function MultiPlayerGameFeatureFactory__m_addCommands_1__pO(this, p_anyType,    l_anyType) {
+    l_anyType = p_anyType
+    return 0
+    return 0
+}
+# The globals and String literals (UTF-16 code units) of this file
+BEGIN {
+    MultiPlayerGameFeatureFactory__sinit = 0
+    MultiPlayerGameFeatureFactory__sv_instance = 0
+}
+

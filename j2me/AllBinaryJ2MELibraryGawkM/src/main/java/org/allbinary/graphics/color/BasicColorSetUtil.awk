@@ -1,0 +1,96 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics.color
+# jclass BasicColorSetUtil extends Object
+# jglobal BasicColorSetUtil__sinit
+# jglobal BasicColorSetUtil__sv_instance
+function BasicColorSetUtil__sget_instance() {
+    BasicColorSetUtil__clinit()
+    return BasicColorSetUtil__sv_instance
+    return 0
+}
+function BasicColorSetUtil__sset_instance(v) {
+    BasicColorSetUtil__clinit()
+    BasicColorSetUtil__sv_instance = v
+    return v
+    return 0
+}
+function BasicColorSetUtil__clinit() {
+    if ((BasicColorSetUtil__sinit != 0)) {
+        return 0
+    }
+    BasicColorSetUtil__sinit = 1
+    Object__clinit()
+    BasicColorSetUtil__sv_instance = BasicColorSetUtil__new_0()
+    return 0
+    return 0
+}
+function BasicColorSetUtil__initFields(this) {
+    return 0
+    return 0
+}
+function BasicColorSetUtil__s_getInstance_0() {
+    BasicColorSetUtil__clinit()
+    return BasicColorSetUtil__sget_instance()
+    return 0
+    return 0
+}
+function BasicColorSetUtil__init_0(this) {
+    Object__init_0(this)
+    if ((jexc != 0)) {
+        return 0
+    }
+    BasicColorSetUtil__initFields(this)
+    return 0
+    return 0
+}
+function BasicColorSetUtil__new_0(    this) {
+    BasicColorSetUtil__clinit()
+    this = jnew(jcid_BasicColorSetUtil, jsize_BasicColorSetUtil)
+    BasicColorSetUtil__init_0(this)
+    if ((jexc != 0)) {
+        return 0
+    }
+    return this
+    return 0
+}
+function BasicColorSetUtil__m_setBasicColorP_2__pOO(this, p_graphics, p_basicColor,    l_graphics, l_basicColor) {
+    l_graphics = p_graphics
+    l_basicColor = p_basicColor
+    jm_setColor_1__hI(l_graphics, jm_intValue_0(l_basicColor))
+    if ((jexc != 0)) {
+        return 0
+    }
+    return 0
+    return 0
+}
+function BasicColorSetUtil__m_setBasicColorP3_3__pOOI(this, p_graphics, p_basicColor, p_value,    l_graphics, l_basicColor, l_value) {
+    l_graphics = p_graphics
+    l_basicColor = p_basicColor
+    l_value = p_value
+    jm_setColor_1__hI(l_graphics, l_value)
+    if ((jexc != 0)) {
+        return 0
+    }
+    return 0
+    return 0
+}
+# The globals and String literals (UTF-16 code units) of this file
+BEGIN {
+    BasicColorSetUtil__sinit = 0
+    BasicColorSetUtil__sv_instance = 0
+}
+

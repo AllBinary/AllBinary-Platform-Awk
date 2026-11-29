@@ -1,0 +1,192 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.allbinary</groupId>
+  <artifactId>GameJ2MELibraryPOMGawk</artifactId>
+  <packaging>pom</packaging>
+  <!-- AllBinary Platform Version Start -->
+  <version>1.0.0-SNAPSHOT</version>
+  <!-- AllBinary Platform Version End -->
+
+  <name>GameJ2MELibraryPOMGawk</name>
+  <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+
+    <modules>
+
+        <!--
+        NoGyroSensorLibrary
+
+        -->
+        <!--<module>../../android/AndroidUtilJavaLibraryGawkM</module>-->
+
+        <module>../../../allbinary_src/security/SimpleCryptLibraryGawkM</module>
+        <!--
+        <module>../../../../working_thirdpartygawk/security/BouncyCastleDESJavaLibraryGawkM</module>
+        <module>../../../../working_thirdpartygawk/communication/XmlRpc/XmlRpcJavaLibraryGawkM</module>
+        -->
+        <module>../../../allbinary_src/TokenizerJavaLibraryGawkM</module>
+        <module>../../../allbinary_src/security/BasicSecurityJavaLibraryGawkM</module>
+        <!--<module>../../../replace_these_stub_projects/security/YourCryptFileJavaLibraryGawkM</module>-->
+        <module>../../../replace_these_stub_projects/security/YourSecurityJavaLibraryGawkM</module>
+        <module>../../../replace_these_stub_projects/communication/YourXmlRpcJavaLibraryGawkM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MEOnlyJavaLibraryGawkM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MECompatibilityJavaLibraryGawkM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MEJsInteropCompatibilityJavaLibraryGawkM</module>
+
+        <module>../../DebugJavaLibraryGawkM</module>             
+        <module>../../ResourceLibraryGawkM</module>
+        <module>../../ResourceJ2MEJavaLibraryGawkM</module>
+        <!--<module>../../AndroidResourceLibraryGawkM</module>-->
+        <!--<module>../../../allbinary_src/hardware/AndroidSystemJavaLibraryGawkM</module>-->
+
+        <module>../../../game/behavior/ArtificialIntelligenceLibraryGawkM</module>
+
+        <module>../../media/graphics/PlatformNullImageJavaLibraryGawkM</module>
+        <module>../../media/graphics/ImageCacheBaseJ2MEJavaLibraryGawkM</module>
+        <module>../../media/graphics/ImageCacheJ2MEJavaLibraryGawkM</module>
+        <module>../../../graphics/opengl/OpenGLJ2MENoneJavaLibraryGawkM</module>
+        <module>../../../graphics/opengl/OpenGLNoneJavaLibraryGawkM</module>
+        <module>../../../graphics/opengl/OpenGLNoneOtherJavaLibraryGawkM</module>
+        <module>../../../graphics/opengl/OpenGLNoneOther2JavaLibraryGawkM</module>
+        <module>../../../graphics/opengl/OpenGLESBaseJ2MEJavaLibraryGawkM</module>
+
+        <module>../../media/graphics/animation/AnimationLibraryGawkM</module>
+        <module>../../media/graphics/animation/RotationAnimationJavaLibraryGawkM</module>
+
+        <module>../../games/GameInputLibraryGawkM</module>
+
+        <module>../../games/GameScoresBaseJavaLibraryGawkM</module>
+        <module>../../games/GameScoresBaseJ2MELibraryGawkM</module>
+
+        <module>../../statistics/ApplicationStatisticsHTMLLibraryGawkM</module>
+        <!--
+        <module>../../games/GameConfigurationHTMLJavaLibraryGawkM</module>
+        -->
+        <module>../../games/GameConfigurationJ2MEJavaLibraryGawkM</module>   
+        <module>../../games/GameConfigurationJavaLibraryGawkM</module>
+
+        <module>../../games/GameIntermissionLibraryGawkM</module>
+
+        <module>../../GroupLibraryGawkM</module>
+
+        <module>../../input/NoSensorJavaLibraryGawkM</module>
+
+        <module>../../input/AllBinarySensorJavaLibraryGawkM</module>
+
+        <module>../../input/platform/me/GameInputMEJavaLibraryGawkM</module>
+        <module>../../input/platform/me/GameInputMEKeyOnlyJavaLibraryGawkM</module>
+        <module>../../input/platform/me/GameInputMEMotionJavaLibraryGawkM</module>
+        <module>../../input/platform/pc/GameInputPCBaseJavaLibraryGawkM</module>
+        <module>../../input/platform/pc/GameInputPCJavaLibraryGawkM</module>
+        <module>../../input/platform/pc/GameInputPCKeyOnlyJavaLibraryGawkM</module>
+        <module>../../input/platform/pc/GameInputPCMotionJavaLibraryGawkM</module>
+        <module>../../input/platform/pc/GameInputSwtJavaLibraryGawkM</module>
+
+        <module>../../input/AllBinaryGyroSensorJavaLibraryGawkM</module>
+        <module>../../input/MotionGestureJavaLibraryGawkM</module>
+        
+        <module>../../input/MotionGestureBaseJavaLibraryGawkM</module>
+
+        <module>../../games/GameInputPersistanceLibraryGawkM</module>
+        <module>../../games/GameInputNoPersistanceLibraryGawkM</module>
+        
+        <module>../../lib/VectorThreeDimensionalLibraryGawkM</module>
+        <module>../../input/AllBinaryAccelerometerSensorJavaLibraryGawkM</module>
+        <module>../../input/NoGyroSensorJavaLibraryGawkM</module>
+        <module>../../input/JSEGyroSensorJavaLibraryGawkM</module>
+        <!--
+        <module>../../input/android/</module>
+        <module>../../input/platform/android/GameInputAndroidBaseJavaLibraryGawkM</module>
+        -->
+
+        <module>../../media/sound/BasicPlayerJavaLibraryGawkM</module>
+        <module>../../media/sound/BasicPlayerMIDP2JavaLibraryGawkM</module>
+        <module>../../media/sound/NoPlayerJavaLibraryGawkM</module>
+        <module>../../media/sound/SoundJ2MELibraryGawkM</module>
+
+        <module>../../media/motion/AllBinaryVibrationJavaLibraryGawkM</module>
+        <module>../../media/motion/NoVibrateJavaLibraryGawkM</module>
+        <!--<module>../../media/motion/VibrateAndroidJavaLibraryGawkM</module>-->
+
+        <module>../../media/graphics/NullCustomUIJavaLibraryGawkM</module>
+        <module>../../media/graphics/NullCustomUIBaseJavaLibraryGawkM</module>
+
+        <module>../../media/graphics/FormValidationJavaLibraryGawkM</module>
+        
+        <module>../../media/graphics/FormJavaLibraryGawkM</module>
+        <module>../../media/graphics/FormBaseJavaLibraryGawkM</module>
+        <!--
+        <module>../../media/graphics/FormJMEJavaLibraryGawkM</module>
+        -->
+        <module>../../../j2me/media/graphics/FormJMEJavaLibraryGawkM</module>
+
+        <module>../../media/graphics/animation/AnimationResourceJavaLibraryGawkM</module>
+        <module>../../media/graphics/animation/TransitionAnimationJavaLibraryGawkM</module>
+        <module>../../media/graphics/animation/NoTransitionAnimationJavaLibraryGawkM</module>
+        <!--
+        AndroidTransitionAnimationJavaLibraryM
+        -->
+        <module>../../media/graphics/animation/GameAnimationJavaLibraryGawkM</module>
+        <module>../../games/GameResourceJavaLibraryGawkM</module>
+        <module>../../games/GameSoundsJavaLibraryGawkM</module>
+
+        <module>../../input/TouchInputLibraryGawkP</module>
+
+        <module>../../media/MediaDataGawkM</module>
+        <module>../../media/sound/NotDeviceSpecificNoMediaMIDP1LibraryGawkM</module>
+
+        <module>../../../allbinary_src/content/ContentNoneJavaLibraryGawkM</module>
+        <!--<module>../../../allbinary_src/content/ContentAndroidJavaLibraryGawkM</module>-->
+
+        <module>../../games/GameConfigurationFormJavaLibraryGawkM</module>
+
+        <module>../../FullScreenNoneJavaLibraryGawkM</module>
+        <!--
+        <module>../../FullScreenJavaLibraryGawkM</module>
+        -->
+
+        <module>../../../physics/VelocityLibraryGawkM</module>
+
+        <module>../../games/weapon/SoundsBasicWeaponsJavaLibraryGawkM</module>
+
+        <module>../../lib/TrigJ2MELibraryGawkM</module>
+
+        <module>../../media/graphics/geography/map/LayerPlacementLibraryGawkM</module>
+        <module>../../media/graphics/layer/AllBinaryLayerJavaLibraryGawkM</module>
+
+        <module>../../ScreenCaptureNoneJavaLibraryGawkM</module>
+        
+        <module>../licensing/GameLicensingNullJavaLibraryGawkM</module>
+        
+        <module>../../business/advertisement/AllBinaryAdvertisementClientJavaLibraryGawkM</module>
+        <module>../../business/advertisement/AdvertisementClientNoneJavaLibraryGawkM</module>
+
+        <module>../GameNotificationJavaLibraryGawkM</module>
+
+        <module>../../../graphics/opengl/NoSWTJavaLibraryGawkM</module>
+        <module>../../../graphics/opengl/SWTWithoutJOGLJavaLibraryGawkM</module>
+        <module>../SWTJavaLibraryGawkM</module>
+        <module>../GameJ2MELibraryGawkM</module>
+        
+        <!--
+        <module>../GameJ2MEOptionalLibraryPOGawkM</module>
+        -->
+    
+    </modules>
+
+</project>
+

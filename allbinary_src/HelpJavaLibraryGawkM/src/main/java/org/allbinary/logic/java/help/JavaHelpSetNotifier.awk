@@ -1,0 +1,120 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.java.help
+# jclass JavaHelpSetNotifier extends Object
+# jglobal JavaHelpSetNotifier__sinit
+# jglobal JavaHelpSetNotifier__sv_vector
+function JavaHelpSetNotifier__sget_vector() {
+    JavaHelpSetNotifier__clinit()
+    return JavaHelpSetNotifier__sv_vector
+    return 0
+}
+function JavaHelpSetNotifier__sset_vector(v) {
+    JavaHelpSetNotifier__clinit()
+    JavaHelpSetNotifier__sv_vector = v
+    return v
+    return 0
+}
+function JavaHelpSetNotifier__clinit() {
+    if ((JavaHelpSetNotifier__sinit != 0)) {
+        return 0
+    }
+    JavaHelpSetNotifier__sinit = 1
+    Object__clinit()
+    JavaHelpSetNotifier__sv_vector = BasicArrayListD__new_0()
+    return 0
+    return 0
+}
+function JavaHelpSetNotifier__initFields(this) {
+    return 0
+    return 0
+}
+function JavaHelpSetNotifier__init_0(this) {
+    Object__init_0(this)
+    if ((jexc != 0)) {
+        return 0
+    }
+    JavaHelpSetNotifier__initFields(this)
+    return 0
+    return 0
+}
+function JavaHelpSetNotifier__new_0(    this) {
+    JavaHelpSetNotifier__clinit()
+    this = jnew(jcid_JavaHelpSetNotifier, jsize_JavaHelpSetNotifier)
+    JavaHelpSetNotifier__init_0(this)
+    if ((jexc != 0)) {
+        return 0
+    }
+    return this
+    return 0
+}
+function JavaHelpSetNotifier__s_get_0() {
+    JavaHelpSetNotifier__clinit()
+    return JavaHelpSetNotifier__sget_vector()
+    return 0
+    return 0
+}
+function JavaHelpSetNotifier__s_isNotified_1__pO(p_helpSet,    l_helpSet, l_isNotified, l_url, l_size, l_urlArray, l_i, jfirst_N67186, l_nextURL) {
+    JavaHelpSetNotifier__clinit()
+    l_helpSet = p_helpSet
+    l_isNotified = 0
+    l_url = jm_getHelpSetURL_0(l_helpSet)
+    if ((jexc != 0)) {
+        return 0
+    }
+    l_size = jm_size_0(JavaHelpSetNotifier__sget_vector())
+    if ((jexc != 0)) {
+        return 0
+    }
+    l_urlArray = jm_toArray_0(JavaHelpSetNotifier__sget_vector())
+    if ((jexc != 0)) {
+        return 0
+    }
+    l_i = 0
+    jfirst_N67186 = 1
+    while (1) {
+        if ((!jfirst_N67186)) {
+            l_i = ji((l_i + 1))
+        }
+        jfirst_N67186 = 0
+        if ((!jt(jb((l_i < l_size))))) {
+            break
+        }
+        l_nextURL = jr_aget(l_urlArray, l_i)
+        if ((jexc != 0)) {
+            break
+        }
+        if (jt(jb((jm_compareTo_1__hS(jm_toString_0(l_url), jm_toString_0(l_nextURL)) == 0)))) {
+            l_isNotified = 1
+        }
+    }
+    if ((jexc != 0)) {
+        return 0
+    }
+    jm_add_1__hO(JavaHelpSetNotifier__sget_vector(), l_url)
+    if ((jexc != 0)) {
+        return 0
+    }
+    return l_isNotified
+    return 0
+    return 0
+}
+# The globals and String literals (UTF-16 code units) of this file
+BEGIN {
+    JavaHelpSetNotifier__sinit = 0
+    JavaHelpSetNotifier__sv_vector = 0
+}
+

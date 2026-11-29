@@ -1,0 +1,59 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.view
+# jclass ViewPositionFactory extends Object implements ViewPositionFactoryInterface
+# jglobal ViewPositionFactory__sinit
+function ViewPositionFactory__clinit() {
+    if ((ViewPositionFactory__sinit != 0)) {
+        return 0
+    }
+    ViewPositionFactory__sinit = 1
+    Object__clinit()
+    return 0
+    return 0
+}
+function ViewPositionFactory__initFields(this) {
+    return 0
+    return 0
+}
+function ViewPositionFactory__init_0(this) {
+    Object__init_0(this)
+    if ((jexc != 0)) {
+        return 0
+    }
+    return ViewPositionFactory__initFields(this)
+    return 0
+}
+function ViewPositionFactory__new_0(    this) {
+    ViewPositionFactory__clinit()
+    this = jnew(jcid_ViewPositionFactory, jsize_ViewPositionFactory)
+    ViewPositionFactory__init_0(this)
+    if ((jexc != 0)) {
+        return 0
+    }
+    return this
+    return 0
+}
+function ViewPositionFactory__m_getInstance_0(this) {
+    return ViewPosition__s_getInstanceD_0()
+    return 0
+    return 0
+}
+# The globals and String literals (UTF-16 code units) of this file
+BEGIN {
+    ViewPositionFactory__sinit = 0
+}
+

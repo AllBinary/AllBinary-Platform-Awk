@@ -1,0 +1,66 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.system.hardware.components.linux
+# jclass MachineAccessControlAddress extends Object implements HardwareComponentInterface MachineAccessControlAddressInterface
+# jglobal MachineAccessControlAddress__sinit
+function MachineAccessControlAddress__clinit() {
+    if ((MachineAccessControlAddress__sinit != 0)) {
+        return 0
+    }
+    MachineAccessControlAddress__sinit = 1
+    Object__clinit()
+    return 0
+    return 0
+}
+function MachineAccessControlAddress__initFields(this) {
+    return 0
+    return 0
+}
+function MachineAccessControlAddress__init_0(this) {
+    Object__init_0(this)
+    if ((jexc != 0)) {
+        return 0
+    }
+    MachineAccessControlAddress__initFields(this)
+    return 0
+    return 0
+}
+function MachineAccessControlAddress__new_0(    this) {
+    MachineAccessControlAddress__clinit()
+    this = jnew(jcid_MachineAccessControlAddress, jsize_MachineAccessControlAddress)
+    MachineAccessControlAddress__init_0(this)
+    if ((jexc != 0)) {
+        return 0
+    }
+    return this
+    return 0
+}
+function MachineAccessControlAddress__m_compareTo_1__pO(this, p_componentInterface,    l_componentInterface) {
+    l_componentInterface = p_componentInterface
+    return 1
+    return 0
+    return 0
+}
+function MachineAccessControlAddress__m_toString_0(this) {
+    return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
+    return 0
+    return 0
+}
+# The globals and String literals (UTF-16 code units) of this file
+BEGIN {
+    MachineAccessControlAddress__sinit = 0
+}
+

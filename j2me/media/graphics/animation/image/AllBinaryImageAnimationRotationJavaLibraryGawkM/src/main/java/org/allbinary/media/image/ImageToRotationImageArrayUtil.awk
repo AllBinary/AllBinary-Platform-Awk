@@ -1,0 +1,114 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.image
+# jclass ImageToRotationImageArrayUtil extends Object
+# jglobal ImageToRotationImageArrayUtil__sinit
+# jglobal ImageToRotationImageArrayUtil__sv_instance
+function ImageToRotationImageArrayUtil__sget_instance() {
+    ImageToRotationImageArrayUtil__clinit()
+    return ImageToRotationImageArrayUtil__sv_instance
+    return 0
+}
+function ImageToRotationImageArrayUtil__sset_instance(v) {
+    ImageToRotationImageArrayUtil__clinit()
+    ImageToRotationImageArrayUtil__sv_instance = v
+    return v
+    return 0
+}
+function ImageToRotationImageArrayUtil__clinit() {
+    if ((ImageToRotationImageArrayUtil__sinit != 0)) {
+        return 0
+    }
+    ImageToRotationImageArrayUtil__sinit = 1
+    Object__clinit()
+    ImageToRotationImageArrayUtil__sv_instance = ImageToRotationImageArrayUtil__new_0()
+    return 0
+    return 0
+}
+function ImageToRotationImageArrayUtil__initFields(this) {
+    return 0
+    return 0
+}
+function ImageToRotationImageArrayUtil__s_getInstance_0() {
+    ImageToRotationImageArrayUtil__clinit()
+    return ImageToRotationImageArrayUtil__sget_instance()
+    return 0
+    return 0
+}
+function ImageToRotationImageArrayUtil__init_0(this) {
+    Object__init_0(this)
+    if ((jexc != 0)) {
+        return 0
+    }
+    ImageToRotationImageArrayUtil__initFields(this)
+    return 0
+    return 0
+}
+function ImageToRotationImageArrayUtil__new_0(    this) {
+    ImageToRotationImageArrayUtil__clinit()
+    this = jnew(jcid_ImageToRotationImageArrayUtil, jsize_ImageToRotationImageArrayUtil)
+    ImageToRotationImageArrayUtil__init_0(this)
+    if ((jexc != 0)) {
+        return 0
+    }
+    return this
+    return 0
+}
+function ImageToRotationImageArrayUtil__m_generate_3__pOII(this, p_image, p_angleIncrement, p_totalAngle,    l_image, l_angleIncrement, l_totalAngle, l_imageRotationUtil, l_totalFrames, l_imageArray, l_index, jfirst_N70815) {
+    l_image = p_image
+    l_angleIncrement = p_angleIncrement
+    l_totalAngle = p_totalAngle
+    l_imageRotationUtil = ImageRotationUtil__s_getInstance_0()
+    if ((jexc != 0)) {
+        return 0
+    }
+    l_totalFrames = jidiv(l_totalAngle, l_angleIncrement)
+    l_imageArray = jr_newArray(l_totalFrames)
+    if ((jexc != 0)) {
+        return 0
+    }
+    jr_aset(l_imageArray, 0, l_image)
+    if ((jexc != 0)) {
+        return 0
+    }
+    l_index = 1
+    jfirst_N70815 = 1
+    while (1) {
+        if ((!jfirst_N70815)) {
+            l_index = ji((l_index + 1))
+        }
+        jfirst_N70815 = 0
+        if ((!jt(jb((l_index < l_totalFrames))))) {
+            break
+        }
+        jr_aset(l_imageArray, l_index, jm_createRotatedImage_2__hOI(l_imageRotationUtil, l_image, ji((l_index * l_angleIncrement))))
+        if ((jexc != 0)) {
+            break
+        }
+    }
+    if ((jexc != 0)) {
+        return 0
+    }
+    return l_imageArray
+    return 0
+    return 0
+}
+# The globals and String literals (UTF-16 code units) of this file
+BEGIN {
+    ImageToRotationImageArrayUtil__sinit = 0
+    ImageToRotationImageArrayUtil__sv_instance = 0
+}
+

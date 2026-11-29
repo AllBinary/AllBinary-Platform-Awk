@@ -1,0 +1,45 @@
+# Generated Code Do Not Modify
+# jpackage org.allbinary.device
+# jclass OpenGLESGraphicsFactory extends Object
+# jglobal OpenGLESGraphicsFactory__sinit
+function OpenGLESGraphicsFactory__clinit() {
+    if ((OpenGLESGraphicsFactory__sinit != 0)) {
+        return 0
+    }
+    OpenGLESGraphicsFactory__sinit = 1
+    Object__clinit()
+    return 0
+    return 0
+}
+function OpenGLESGraphicsFactory__initFields(this) {
+    return 0
+    return 0
+}
+function OpenGLESGraphicsFactory__init_0(this) {
+    Object__init_0(this)
+    if ((jexc != 0)) {
+        return 0
+    }
+    return OpenGLESGraphicsFactory__initFields(this)
+    return 0
+}
+function OpenGLESGraphicsFactory__new_0(    this) {
+    OpenGLESGraphicsFactory__clinit()
+    this = jnew(jcid_OpenGLESGraphicsFactory, jsize_OpenGLESGraphicsFactory)
+    OpenGLESGraphicsFactory__init_0(this)
+    if ((jexc != 0)) {
+        return 0
+    }
+    return this
+    return 0
+}
+function OpenGLESGraphicsFactory__m_getOpenGLESGraphicsInstance_0(this) {
+    return 0
+    return 0
+    return 0
+}
+# The globals and String literals (UTF-16 code units) of this file
+BEGIN {
+    OpenGLESGraphicsFactory__sinit = 0
+}
+

@@ -1,0 +1,73 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.communication.log
+# jclass LogFactory extends Object
+# jglobal LogFactory__sinit
+function LogFactory__clinit() {
+    if ((LogFactory__sinit != 0)) {
+        return 0
+    }
+    LogFactory__sinit = 1
+    Object__clinit()
+    return 0
+    return 0
+}
+function LogFactory__initFields(this) {
+    return 0
+    return 0
+}
+function LogFactory__init_0(this) {
+    Object__init_0(this)
+    if ((jexc != 0)) {
+        return 0
+    }
+    return LogFactory__initFields(this)
+    return 0
+}
+function LogFactory__new_0(    this) {
+    LogFactory__clinit()
+    this = jnew(jcid_LogFactory, jsize_LogFactory)
+    LogFactory__init_0(this)
+    if ((jexc != 0)) {
+        return 0
+    }
+    return this
+    return 0
+}
+function LogFactory__s_getInstance_4__pSOSO(p_specialMessage, p_anyType, p_functionName, p_exception,    l_specialMessage, l_anyType, l_functionName, l_exception) {
+    LogFactory__clinit()
+    l_specialMessage = p_specialMessage
+    l_anyType = p_anyType
+    l_functionName = p_functionName
+    l_exception = p_exception
+    return Log__new_4(l_specialMessage, l_anyType, l_functionName, l_exception)
+    return 0
+    return 0
+}
+function LogFactory__s_getInstanceF_3__pSOS(p_specialMessage, p_anyType, p_functionName,    l_specialMessage, l_anyType, l_functionName) {
+    LogFactory__clinit()
+    l_specialMessage = p_specialMessage
+    l_anyType = p_anyType
+    l_functionName = p_functionName
+    return 0
+    return 0
+    return 0
+}
+# The globals and String literals (UTF-16 code units) of this file
+BEGIN {
+    LogFactory__sinit = 0
+}
+

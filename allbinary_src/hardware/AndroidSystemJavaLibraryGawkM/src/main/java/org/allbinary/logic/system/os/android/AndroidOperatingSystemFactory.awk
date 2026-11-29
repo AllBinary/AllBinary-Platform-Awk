@@ -1,0 +1,137 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.system.os.android
+# jclass AndroidOperatingSystemFactory extends Object
+# jfield AndroidOperatingSystemFactory logUtil tsUtil
+# jglobal AndroidOperatingSystemFactory__sinit
+# jglobal AndroidOperatingSystemFactory__sv_instance
+function AndroidOperatingSystemFactory__sget_instance() {
+    AndroidOperatingSystemFactory__clinit()
+    return AndroidOperatingSystemFactory__sv_instance
+    return 0
+}
+function AndroidOperatingSystemFactory__sset_instance(v) {
+    AndroidOperatingSystemFactory__clinit()
+    AndroidOperatingSystemFactory__sv_instance = v
+    return v
+    return 0
+}
+function AndroidOperatingSystemFactory__clinit() {
+    if ((AndroidOperatingSystemFactory__sinit != 0)) {
+        return 0
+    }
+    AndroidOperatingSystemFactory__sinit = 1
+    Object__clinit()
+    AndroidOperatingSystemFactory__sv_instance = AndroidOperatingSystemFactory__new_0()
+    return 0
+    return 0
+}
+function AndroidOperatingSystemFactory__initFields(this) {
+    AndroidOperatingSystemFactory__uset_logUtil(this, LogUtil__s_getInstance_0())
+    if ((jexc != 0)) {
+        return 0
+    }
+    AndroidOperatingSystemFactory__uset_tsUtil(this, TsUtil__s_getInstance_0())
+    if ((jexc != 0)) {
+        return 0
+    }
+    return 0
+    return 0
+}
+function AndroidOperatingSystemFactory__s_getInstance_0() {
+    AndroidOperatingSystemFactory__clinit()
+    return AndroidOperatingSystemFactory__sget_instance()
+    return 0
+    return 0
+}
+function AndroidOperatingSystemFactory__init_0(this) {
+    Object__init_0(this)
+    if ((jexc != 0)) {
+        return 0
+    }
+    AndroidOperatingSystemFactory__initFields(this)
+    return 0
+    return 0
+}
+function AndroidOperatingSystemFactory__new_0(    this) {
+    AndroidOperatingSystemFactory__clinit()
+    this = jnew(jcid_AndroidOperatingSystemFactory, jsize_AndroidOperatingSystemFactory)
+    AndroidOperatingSystemFactory__init_0(this)
+    if ((jexc != 0)) {
+        return 0
+    }
+    return this
+    return 0
+}
+function AndroidOperatingSystemFactory__m_getOperatingSystemInstance_0(this,    l_GenericOperatingSystem, l_systemProperties, l_osName, l_e, l_commonStrings) {
+    while (1) {
+        l_GenericOperatingSystem = 0
+        l_systemProperties = SystemProperties__s_getInstance_0()
+        if ((jexc != 0)) {
+            break
+        }
+        l_osName = jm_getName_0(l_systemProperties)
+        if ((jexc != 0)) {
+            break
+        }
+        if (jt(jb((jm_compareTo_2__hSS(AndroidOperatingSystemFactory__uget_tsUtil(this), l_osName, jgetf_ANDROID(OperatingSystems__s_getInstance_0())) == 0)))) {
+            l_GenericOperatingSystem = AndroidOS__new_0()
+            if ((jexc != 0)) {
+                break
+            }
+        } else {
+            if (jt(jm_isUnknownSpecificOSAllowed_0(OperatingSystems__s_getInstance_0()))) {
+                l_GenericOperatingSystem = AndroidOS__new_0()
+                if ((jexc != 0)) {
+                    break
+                }
+            } else {
+                jthrow(Exception__new_1(jr_concat(jr_str(jr_lit("jls_98879ae2b1549e40")), l_osName)))
+                if ((jexc != 0)) {
+                    break
+                }
+            }
+        }
+        return l_GenericOperatingSystem
+        break
+    }
+    if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc
+        jexc = 0
+        l_commonStrings = CommonStrings__s_getInstance_0()
+        if ((jexc != 0)) {
+            return 0
+        }
+        jm_put_4__hSOSU(AndroidOperatingSystemFactory__uget_logUtil(this), jr_str(jr_lit("jls_9a20e9e785fcedb9")), this, jgetf_GET_INSTANCE(l_commonStrings), l_e)
+        if ((jexc != 0)) {
+            return 0
+        }
+        return NoOperatingSystem__sget_NO_OPERATING_SYSTEM()
+    }
+    if ((jexc != 0)) {
+        return 0
+    }
+    return 0
+    return 0
+}
+# The globals and String literals (UTF-16 code units) of this file
+BEGIN {
+    AndroidOperatingSystemFactory__sinit = 0
+    AndroidOperatingSystemFactory__sv_instance = 0
+    jlsc["jls_98879ae2b1549e40"] = "83 112 101 99 105 102 105 99 32 65 110 100 114 111 105 100 32 79 83 32 78 111 116 32 83 117 112 112 111 114 116 101 100 58 32"
+    jlsc["jls_9a20e9e785fcedb9"] = "70 97 105 108 101 100 32 116 111 32 103 101 116 32 79 112 101 114 97 116 105 110 103 83 121 115 116 101 109 32 114 101 116 117 114 110 105 110 103 32 78 111 79 112 101 114 97 116 105 110 103 83 121 115 116 101 109"
+}
+

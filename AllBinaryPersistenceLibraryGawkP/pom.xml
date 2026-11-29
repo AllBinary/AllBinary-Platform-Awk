@@ -1,0 +1,59 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>AllBinaryPersistenceLibraryPGawk</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>AllBinaryPersistenceLibraryPGawk</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+        
+        <!--
+        -->
+        <module>../allbinary_src/cache/AllBinaryCacheLibraryGawkM</module>
+        <module>../allbinary_src/PermutationsJavaLibraryGawkM</module>
+        <module>../allbinary_src/logic/BasePreloaderFileJavaLibraryGawkM</module>
+        <module>../allbinary_src/logic/data/file/FileJavaLibraryGawkM</module>
+        <module>../allbinary_src/logic/data/file/FileJ2SEJavaLibraryGawkM</module>
+        <!--<module>../allbinary_src/data/DataJavaLibraryGawkM</module>-->
+        <!--<module>../allbinary_src/logic/data/file/FileUnamedJavaLibraryGawkM</module>-->
+        <!--<module>../allbinary_src/logic/data/file/FileAdvancedJavaLibraryGawkM</module>-->
+        <!--<module>../allbinary_src/PreLoaderJavaLibraryGawkM</module>-->
+        <!--<module>../allbinary_src/FileInitInfoJavaLibraryGawkM</module>-->
+        <!--<module>../allbinary_src/PreLoaderFileJavaLibraryGawkM</module>-->
+        <!--<module>../allbinary_src/PreLoaderLicenseJavaLibraryGawkM</module>-->
+        <module>../j2me/PCResourceLibraryGawkM</module>
+        <module>../j2me/ProgressJ2MEJavaLibraryGawkM</module>
+        <module>../allbinary_src/licensing/ClientInfoBaseJavaLibraryGawkM</module>
+        <!--<module>../allbinary_src/licensing/RemoteXmlRpcJavaLibraryGawkM</module>-->
+        <!--<module>../allbinary_src/licensing/LicenseClientJavaLibraryGawkM</module>-->
+
+        <!--
+        <module>../allbinary_src/PreLoaderLicenseJavaLibraryGawkM</module>
+        -->
+    </modules>
+
+</project>
+
