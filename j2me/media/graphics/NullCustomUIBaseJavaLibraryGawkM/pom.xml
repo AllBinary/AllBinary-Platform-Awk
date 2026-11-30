@@ -113,6 +113,15 @@
         </dependency>
         -->
 
+        <!-- Gawk: PlayerGameInputCompositeInterface of GameInputLibraryGawk is used by FormPlayerGameInputProcessor (getPlayerGameInput is called on it; without the interface the strict program generator reports jm_getPlayerGameInput_0 unresolved) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>GameInputLibraryGawk</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
         <!-- Gawk: ABCustomForm of NullCustomUIJavaLibraryGawk is used by a dependency (an optional dependency of a dependency is not transitive, and the Gawk check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
@@ -225,6 +234,51 @@
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>TouchJ2MENoneJavaLibraryGawk</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Gawk: OpenGLFeatureUtil of OpenGLNoneOtherJavaLibraryGawk is used by a dependency (an optional dependency of a dependency is not transitive, and the Gawk check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>OpenGLNoneOtherJavaLibraryGawk</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Gawk: ImageCache of ImageCacheJ2MEJavaLibraryGawk is used by a dependency (an optional dependency of a dependency is not transitive, and the Gawk check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>ImageCacheJ2MEJavaLibraryGawk</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Gawk: GDResources of GameResourceNoneJavaLibraryGawk is used by a dependency (an optional dependency of a dependency is not transitive, and the Gawk check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary.game</groupId>
+            <artifactId>GameResourceNoneJavaLibraryGawk</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Gawk: MIDPUtil of J2MEOnlyJavaLibraryGawk is used by a dependency (an optional dependency of a dependency is not transitive, and the Gawk check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>J2MEOnlyJavaLibraryGawk</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Gawk: ResourceUtil of PCResourceLibraryGawk is used by a dependency (an optional dependency of a dependency is not transitive, and the Gawk check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>PCResourceLibraryGawk</artifactId>
             <!-- AllBinary Platform Version Start -->
             <version>1.0.0-SNAPSHOT</version>
             <!-- AllBinary Platform Version End -->
