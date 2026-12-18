@@ -49,7 +49,7 @@ function ScrollMapLeftGameInputProcessor__new_1(p_scrollMapPlayerGameInput,    t
     return this
     return 0
 }
-function ScrollMapLeftGameInputProcessor__m_processEvent_2__pOO(this, p_allbinaryLayerManager, p_gameKeyEvent,    l_allbinaryLayerManager, l_gameKeyEvent) {
+function ScrollMapLeftGameInputProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this, p_allbinaryLayerManager, p_gameKeyEvent,    l_allbinaryLayerManager, l_gameKeyEvent) {
     l_allbinaryLayerManager = p_allbinaryLayerManager
     l_gameKeyEvent = p_gameKeyEvent
     jm_left_0(ScrollMapLeftGameInputProcessor__uget_scrollMapPlayerGameInput(this))

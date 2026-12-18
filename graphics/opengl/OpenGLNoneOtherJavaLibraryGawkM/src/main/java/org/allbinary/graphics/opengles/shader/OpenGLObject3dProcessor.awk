@@ -38,13 +38,13 @@ function OpenGLObject3dProcessor__new_0(    this) {
     return this
     return 0
 }
-function OpenGLObject3dProcessor__m_process_2__pOO(this, p_gl, p_object3d,    l_gl, l_object3d) {
+function OpenGLObject3dProcessor__m_process_2__pOO__xGL10_Any(this, p_gl, p_object3d,    l_gl, l_object3d) {
     l_gl = p_gl
     l_object3d = p_object3d
     return 0
     return 0
 }
-function OpenGLObject3dProcessor__m_process_3__pOOI(this, p_gl, p_object3d, p_index,    l_gl, l_object3d, l_index) {
+function OpenGLObject3dProcessor__m_process_3__pOOI__xGL10_Any_int(this, p_gl, p_object3d, p_index,    l_gl, l_object3d, l_index) {
     l_gl = p_gl
     l_object3d = p_object3d
     l_index = p_index

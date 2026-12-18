@@ -68,7 +68,7 @@ function TileLayerPositionIntoViewPosition__m_getZ_0(this) {
     return 0
     return 0
 }
-function TileLayerPositionIntoViewPosition__m_setTiledLayer_1__pO(this, p_tiledLayer,    l_tiledLayer) {
+function TileLayerPositionIntoViewPosition__m_setTiledLayer_1__pO__xAllBinaryTiledLayer(this, p_tiledLayer,    l_tiledLayer) {
     l_tiledLayer = p_tiledLayer
     TileLayerPositionIntoViewPosition__uset_tiledLayer(this, l_tiledLayer)
     return 0

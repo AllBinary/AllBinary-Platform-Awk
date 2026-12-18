@@ -48,19 +48,19 @@ function OptimizedGameInputLayerProcessorForCollidableLayer__new_0(    this) {
     return this
     return 0
 }
-function OptimizedGameInputLayerProcessorForCollidableLayer__m_processAt_3__pOOI(this, p_allBinaryLayerManager, p_layerInterface, p_index,    l_allBinaryLayerManager, l_layerInterface, l_index, l_gameInputInterface) {
+function OptimizedGameInputLayerProcessorForCollidableLayer__m_processAt_3__pOOI__xAllBinaryLayerManager_AllBinaryLayer_int(this, p_allBinaryLayerManager, p_layerInterface, p_index,    l_allBinaryLayerManager, l_layerInterface, l_index, l_gameInputInterface) {
     l_allBinaryLayerManager = p_allBinaryLayerManager
     l_layerInterface = p_layerInterface
     l_index = p_index
     l_gameInputInterface = l_layerInterface
-    jm_processInput_1__hO(l_gameInputInterface, l_allBinaryLayerManager)
+    jm_processInput_1__hO__xAllBinaryLayerManager(l_gameInputInterface, l_allBinaryLayerManager)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function OptimizedGameInputLayerProcessorForCollidableLayer__m_isProcessorLayer_1__pO(this, p_layerInterface,    l_layerInterface) {
+function OptimizedGameInputLayerProcessorForCollidableLayer__m_isProcessorLayer_1__pO__xAllBinaryLayer(this, p_layerInterface,    l_layerInterface) {
     l_layerInterface = p_layerInterface
     if (jt(jm_implmentsGameInputInterface_0(l_layerInterface))) {
         return 1

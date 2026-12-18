@@ -66,7 +66,7 @@ function ItemIndexPaintable__s_getInstance_0() {
     return 0
     return 0
 }
-function ItemIndexPaintable__m_paint_5__pOIOII(this, p_graphics, p_index, p_item, p_dx, p_dy,    l_graphics, l_index, l_item, l_dx, l_dy) {
+function ItemIndexPaintable__m_paint_5__pOIOII__xGraphics_int_ABCustomItem_int_int(this, p_graphics, p_index, p_item, p_dx, p_dy,    l_graphics, l_index, l_item, l_dx, l_dy) {
     l_graphics = p_graphics
     l_index = p_index
     l_item = p_item

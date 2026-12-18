@@ -62,13 +62,13 @@ function BaseAnimationInterfaceFactoryInterfaceComposite__m_getBasicAnimationInt
     return 0
     return 0
 }
-function BaseAnimationInterfaceFactoryInterfaceComposite__m_setBasicAnimationInterfaceFactoryInterfaceArray_1__pA(this, p_basicAnimationInterfaceFactoryInterfaceArray,    l_basicAnimationInterfaceFactoryInterfaceArray) {
+function BaseAnimationInterfaceFactoryInterfaceComposite__m_setBasicAnimationInterfaceFactoryInterfaceArray_1__pA__xBasicAnimationInterfaceFactoryInterfaceA(this, p_basicAnimationInterfaceFactoryInterfaceArray,    l_basicAnimationInterfaceFactoryInterfaceArray) {
     l_basicAnimationInterfaceFactoryInterfaceArray = p_basicAnimationInterfaceFactoryInterfaceArray
     BaseAnimationInterfaceFactoryInterfaceComposite__uset_basicAnimationInterfaceFactoryInterfaceArray(this, l_basicAnimationInterfaceFactoryInterfaceArray)
     return 0
     return 0
 }
-function BaseAnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1__pO(this, p_scaleProperties,    l_scaleProperties) {
+function BaseAnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1__pO__xScaleProperties(this, p_scaleProperties,    l_scaleProperties) {
     l_scaleProperties = p_scaleProperties
     return 0
     return 0

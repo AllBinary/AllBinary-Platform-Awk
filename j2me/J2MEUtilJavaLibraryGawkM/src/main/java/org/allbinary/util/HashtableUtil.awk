@@ -71,7 +71,7 @@ function HashtableUtil__s_getInstance_0() {
     return 0
     return 0
 }
-function HashtableUtil__m_putAll_2__pOO(this, p_fromHashtable, p_hashtable,    l_fromHashtable, l_hashtable, l_enumeration, l_keyCanBeNull, l_valueCanBeNull) {
+function HashtableUtil__m_putAll_2__pOO__xABHashtable_ABHashtable(this, p_fromHashtable, p_hashtable,    l_fromHashtable, l_hashtable, l_enumeration, l_keyCanBeNull, l_valueCanBeNull) {
     l_fromHashtable = p_fromHashtable
     l_hashtable = p_hashtable
     l_enumeration = jm_keys_0(l_fromHashtable)
@@ -80,18 +80,18 @@ function HashtableUtil__m_putAll_2__pOO(this, p_fromHashtable, p_hashtable,    l
     }
     l_keyCanBeNull = 0
     l_valueCanBeNull = 0
-    while (jt(jm_hasMoreElements_1__hO(HashtableUtil__uget_enumerationUtil(this), l_enumeration))) {
-        l_keyCanBeNull = jm_nextElement_1__hO(HashtableUtil__uget_enumerationUtil(this), l_enumeration)
+    while (jt(jm_hasMoreElements_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this), l_enumeration))) {
+        l_keyCanBeNull = jm_nextElement_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this), l_enumeration)
         if ((jexc != 0)) {
             break
         }
-        l_valueCanBeNull = jm_get_1__hO(l_hashtable, l_keyCanBeNull)
+        l_valueCanBeNull = jm_get_1__hO__xAny(l_hashtable, l_keyCanBeNull)
         if ((jexc != 0)) {
             break
         }
         if (jt(jb((l_valueCanBeNull == 0)))) {
         } else {
-            jm_put_2__hOO(l_hashtable, l_keyCanBeNull, l_valueCanBeNull)
+            jm_put_2__hOO__xAny_Any(l_hashtable, l_keyCanBeNull, l_valueCanBeNull)
             if ((jexc != 0)) {
                 break
             }
@@ -103,7 +103,7 @@ function HashtableUtil__m_putAll_2__pOO(this, p_fromHashtable, p_hashtable,    l
     return 0
     return 0
 }
-function HashtableUtil__m_getKeysAsArray_1__pO(this, p_hashtable,    l_hashtable, l_objectArray, l_index, l_enumeration) {
+function HashtableUtil__m_getKeysAsArray_1__pO__xABHashtable(this, p_hashtable,    l_hashtable, l_objectArray, l_index, l_enumeration) {
     l_hashtable = p_hashtable
     l_objectArray = jr_newArray(jm_size_0(l_hashtable))
     if ((jexc != 0)) {
@@ -114,8 +114,8 @@ function HashtableUtil__m_getKeysAsArray_1__pO(this, p_hashtable,    l_hashtable
     if ((jexc != 0)) {
         return 0
     }
-    while (jt(jm_hasMoreElements_1__hO(HashtableUtil__uget_enumerationUtil(this), l_enumeration))) {
-        jr_aset(l_objectArray, ((l_index = ji(l_index + 1)) == -2147483648 ? 2147483647 : l_index - 1), jm_nextElement_1__hO(HashtableUtil__uget_enumerationUtil(this), l_enumeration))
+    while (jt(jm_hasMoreElements_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this), l_enumeration))) {
+        jr_aset(l_objectArray, ((l_index = ji(l_index + 1)) == -2147483648 ? 2147483647 : l_index - 1), jm_nextElement_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this), l_enumeration))
         if ((jexc != 0)) {
             break
         }
@@ -127,7 +127,7 @@ function HashtableUtil__m_getKeysAsArray_1__pO(this, p_hashtable,    l_hashtable
     return 0
     return 0
 }
-function HashtableUtil__m_getKeysAsList_1__pO(this, p_hashtable,    l_hashtable, l_list, l_enumeration) {
+function HashtableUtil__m_getKeysAsList_1__pO__xABHashtable(this, p_hashtable,    l_hashtable, l_list, l_enumeration) {
     l_hashtable = p_hashtable
     l_list = BasicArrayListS__new_1(jm_size_0(l_hashtable))
     if ((jexc != 0)) {
@@ -137,8 +137,8 @@ function HashtableUtil__m_getKeysAsList_1__pO(this, p_hashtable,    l_hashtable,
     if ((jexc != 0)) {
         return 0
     }
-    while (jt(jm_hasMoreElements_1__hO(HashtableUtil__uget_enumerationUtil(this), l_enumeration))) {
-        jm_add_1__hU(l_list, jm_nextElement_1__hO(HashtableUtil__uget_enumerationUtil(this), l_enumeration))
+    while (jt(jm_hasMoreElements_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this), l_enumeration))) {
+        jm_add_1__hU(l_list, jm_nextElement_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this), l_enumeration))
         if ((jexc != 0)) {
             break
         }

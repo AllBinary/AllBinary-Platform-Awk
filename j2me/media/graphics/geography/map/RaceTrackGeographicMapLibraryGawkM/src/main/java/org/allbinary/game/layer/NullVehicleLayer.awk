@@ -275,7 +275,7 @@ function NullVehicleLayer__m_getRotationAnimationInterface_0(this) {
     return 0
     return 0
 }
-function NullVehicleLayer__m_setRotationAnimationInterface_1__pO(this, p_animationInterface,    l_animationInterface) {
+function NullVehicleLayer__m_setRotationAnimationInterface_1__pO__xRotationAnimation(this, p_animationInterface,    l_animationInterface) {
     l_animationInterface = p_animationInterface
     jthrow(RuntimeException__new_0())
     if ((jexc != 0)) {
@@ -332,7 +332,7 @@ function NullVehicleLayer__m_getGeographicMapCellHistoryArray_0(this) {
     return 0
     return 0
 }
-function NullVehicleLayer__m_setGeographicMapCellHistoryArray_1__pA(this, p_geographicMapCellHistory,    l_geographicMapCellHistory) {
+function NullVehicleLayer__m_setGeographicMapCellHistoryArray_1__pA__xGeographicMapCellHistoryA(this, p_geographicMapCellHistory,    l_geographicMapCellHistory) {
     l_geographicMapCellHistory = p_geographicMapCellHistory
     jthrow(RuntimeException__new_0())
     if ((jexc != 0)) {
@@ -341,12 +341,12 @@ function NullVehicleLayer__m_setGeographicMapCellHistoryArray_1__pA(this, p_geog
     return 0
     return 0
 }
-function NullVehicleLayer__m_paint_1__pO(this, p_graphics,    l_graphics) {
+function NullVehicleLayer__m_paint_1__pO__xGraphics(this, p_graphics,    l_graphics) {
     l_graphics = p_graphics
     return 0
     return 0
 }
-function NullVehicleLayer__m_paintThreed_1__pO(this, p_graphics,    l_graphics) {
+function NullVehicleLayer__m_paintThreed_1__pO__xGraphics(this, p_graphics,    l_graphics) {
     l_graphics = p_graphics
     return 0
     return 0

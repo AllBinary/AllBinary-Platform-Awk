@@ -81,7 +81,7 @@ function TimeStampUtil__m_getAsString_0(this,    l_calendar, l_date) {
     if ((jexc != 0)) {
         return 0
     }
-    return jm_format_1__hO(TimeStampUtil__uget_simpleDataFormat(this), l_date)
+    return jm_format_1__hO__xDate(TimeStampUtil__uget_simpleDataFormat(this), l_date)
     return 0
     return 0
 }

@@ -61,21 +61,21 @@ function BasicMenuInputProcessor__new_3(p_gameKeyEventList, p_playerInputId, p_g
     return this
     return 0
 }
-function BasicMenuInputProcessor__m_onMotionGestureEvent_1__pO(this, p_motionGestureEvent,    l_motionGestureEvent) {
+function BasicMenuInputProcessor__m_onMotionGestureEvent_1__pO__xMotionGestureEvent(this, p_motionGestureEvent,    l_motionGestureEvent) {
     l_motionGestureEvent = p_motionGestureEvent
-    jm_add_1__hO(BasicMenuInputProcessor__uget_motionGestureEventList(this), l_motionGestureEvent)
+    jm_add_1__hO__xMotionGestureEvent(BasicMenuInputProcessor__uget_motionGestureEventList(this), l_motionGestureEvent)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function BasicMenuInputProcessor__m_onScrolledMotionGestureEvent_1__pO(this, p_motionGestureEvent,    l_motionGestureEvent) {
+function BasicMenuInputProcessor__m_onScrolledMotionGestureEvent_1__pO__xMotionGestureEvent(this, p_motionGestureEvent,    l_motionGestureEvent) {
     l_motionGestureEvent = p_motionGestureEvent
     return 0
     return 0
 }
-function BasicMenuInputProcessor__m_setCanvas_1__pO(this, p_canvas,    l_canvas) {
+function BasicMenuInputProcessor__m_setCanvas_1__pO__xMyCanvas(this, p_canvas,    l_canvas) {
     l_canvas = p_canvas
     BasicMenuInputProcessor__uset_canvas(this, l_canvas)
     return 0

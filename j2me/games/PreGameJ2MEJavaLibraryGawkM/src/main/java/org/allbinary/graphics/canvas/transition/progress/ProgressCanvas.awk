@@ -125,7 +125,7 @@ function ProgressCanvas__new_3(p_title, p_backgroundBasicColor, p_foregroundBasi
     return this
     return 0
 }
-function ProgressCanvas__m_updateMeasurement_1__pO(this, p_graphics,    l_graphics, l_font) {
+function ProgressCanvas__m_updateMeasurement_1__pO__xGraphics(this, p_graphics,    l_graphics, l_font) {
     l_graphics = p_graphics
     l_font = jm_getFont_0(l_graphics)
     if ((jexc != 0)) {
@@ -142,18 +142,18 @@ function ProgressCanvas__m_updateMeasurement_1__pO(this, p_graphics,    l_graphi
     return 0
     return 0
 }
-function ProgressCanvas__m_init_1__pO(this, p_gameMidlet,    l_gameMidlet) {
+function ProgressCanvas__m_init_1__pO__xAllBinaryMidlet(this, p_gameMidlet,    l_gameMidlet) {
     l_gameMidlet = p_gameMidlet
     ProgressCanvas__uset_allbinaryMidlet(this, l_gameMidlet)
     return 0
     return 0
 }
-function ProgressCanvas__m_update_1__pO(this, p_graphics,    l_graphics) {
+function ProgressCanvas__m_update_1__pO__xGraphics(this, p_graphics,    l_graphics) {
     l_graphics = p_graphics
     return 0
     return 0
 }
-function ProgressCanvas__m_initCommands_1__pO(this, p_cmdListener,    l_cmdListener) {
+function ProgressCanvas__m_initCommands_1__pO__xCommandListener(this, p_cmdListener,    l_cmdListener) {
     l_cmdListener = p_cmdListener
     return 0
     return 0
@@ -164,7 +164,7 @@ function ProgressCanvas__m_getMaxValue_0(this) {
     return 0
 }
 function ProgressCanvas__m_start_0(this) {
-    jm_putF_3__hSOS(ProgressCanvas__uget_logUtil(this), jgetf_START(ProgressCanvas__uget_commonStrings(this)), this, jgetf_START_METHOD_NAME(ProgressCanvas__uget_commonStrings(this)))
+    jm_putF_3__hSOS__xString_0_String(ProgressCanvas__uget_logUtil(this), jgetf_START(ProgressCanvas__uget_commonStrings(this)), this, jgetf_START_METHOD_NAME(ProgressCanvas__uget_commonStrings(this)))
     if ((jexc != 0)) {
         return 0
     }
@@ -199,7 +199,7 @@ function ProgressCanvas__m_start_0(this) {
 }
 function ProgressCanvas__m_startBackground_1__pZ(this, p_background,    l_background) {
     l_background = p_background
-    jm_putF_3__hSOS(ProgressCanvas__uget_logUtil(this), jgetf_START(ProgressCanvas__uget_commonStrings(this)), this, ProgressCanvas__uget_START_BACKGROUND(this))
+    jm_putF_3__hSOS__xString_0_String(ProgressCanvas__uget_logUtil(this), jgetf_START(ProgressCanvas__uget_commonStrings(this)), this, ProgressCanvas__uget_START_BACKGROUND(this))
     if ((jexc != 0)) {
         return 0
     }
@@ -251,7 +251,7 @@ function ProgressCanvas__m_inGame_0(this) {
     return 0
 }
 function ProgressCanvas__m_end_0(this) {
-    jm_putF_3__hSOS(ProgressCanvas__uget_logUtil(this), jgetf_START(ProgressCanvas__uget_commonStrings(this)), this, jgetf_END_METHOD_NAME(ProgressCanvas__uget_commonStrings(this)))
+    jm_putF_3__hSOS__xString_0_String(ProgressCanvas__uget_logUtil(this), jgetf_START(ProgressCanvas__uget_commonStrings(this)), this, jgetf_END_METHOD_NAME(ProgressCanvas__uget_commonStrings(this)))
     if ((jexc != 0)) {
         return 0
     }
@@ -318,7 +318,7 @@ function ProgressCanvas__m_addPortion_3__pISI(this, p_value, p_text, p_index,   
     if ((jexc != 0)) {
         return 0
     }
-    PreLogUtil__s_put_3__hSOS(ProgressCanvas__uget_text(this), this, ProgressCanvas__uget_ADD_PORTION(this))
+    PreLogUtil__s_put_3__hSOS__xString_0_String(ProgressCanvas__uget_text(this), this, ProgressCanvas__uget_ADD_PORTION(this))
     if ((jexc != 0)) {
         return 0
     }
@@ -333,7 +333,7 @@ function ProgressCanvas__m_addNormalPortion_2__pIS(this, p_value, p_text,    l_v
     l_value = p_value
     l_text = p_text
     if (jt(jb((ProgressCanvas__uget_text(this) != l_text)))) {
-        PreLogUtil__s_put_3__hSOS(l_text, this, ProgressCanvas__uget_ADD_PORTION(this))
+        PreLogUtil__s_put_3__hSOS__xString_0_String(l_text, this, ProgressCanvas__uget_ADD_PORTION(this))
         if ((jexc != 0)) {
             return 0
         }
@@ -359,18 +359,18 @@ function ProgressCanvas__m_setValue_1__pI(this, p_value,    l_value) {
     return 0
     return 0
 }
-function ProgressCanvas__m_paint_1__pO(this, p_graphics,    l_graphics) {
+function ProgressCanvas__m_paint_1__pO__xGraphics(this, p_graphics,    l_graphics) {
     l_graphics = p_graphics
-    jm_paint_1__hO(ProgressCanvas__uget_paintable(this), l_graphics)
+    jm_paint_1__hO__xGraphics(ProgressCanvas__uget_paintable(this), l_graphics)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function ProgressCanvas__m_paint2_1__pO(this, p_graphics,    l_graphics) {
+function ProgressCanvas__m_paint2_1__pO__xGraphics(this, p_graphics,    l_graphics) {
     l_graphics = p_graphics
-    jm_process_1__hO(ProgressCanvas__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(ProgressCanvas__uget_myFontProcessor(this), l_graphics)
     if ((jexc != 0)) {
         return 0
     }
@@ -382,7 +382,7 @@ function ProgressCanvas__m_paint2_1__pO(this, p_graphics,    l_graphics) {
     if ((jexc != 0)) {
         return 0
     }
-    jm_paintXY_3__hOII(ProgressCanvas__uget_gauge(this), l_graphics, 0, 0)
+    jm_paintXY_3__hOII__xGraphics_int_int(ProgressCanvas__uget_gauge(this), l_graphics, 0, 0)
     if ((jexc != 0)) {
         return 0
     }
@@ -390,7 +390,7 @@ function ProgressCanvas__m_paint2_1__pO(this, p_graphics,    l_graphics) {
     return 0
     return 0
 }
-function ProgressCanvas__m_paintThreed_1__pO(this, p_graphics,    l_graphics) {
+function ProgressCanvas__m_paintThreed_1__pO__xGraphics(this, p_graphics,    l_graphics) {
     l_graphics = p_graphics
     return 0
     return 0

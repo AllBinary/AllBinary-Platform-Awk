@@ -60,7 +60,7 @@ function FlockingAI__new_3(p_hashtable, p_ownerLayerInterface, p_gameInput,    t
     return this
     return 0
 }
-function FlockingAI__m_processAI_1__pO(this, p_allBinaryLayerManager,    l_allBinaryLayerManager, l_maxDistance, l_farAllbinaryLayer, l_groupLayerManagerListener, l_list, l_size, l_allBinaryLayer, l_ownerLayerInterface, l_index, jfirst_N80771, l_distance) {
+function FlockingAI__m_processAI_1__pO__xAllBinaryLayerManager(this, p_allBinaryLayerManager,    l_allBinaryLayerManager, l_maxDistance, l_farAllbinaryLayer, l_groupLayerManagerListener, l_list, l_size, l_allBinaryLayer, l_ownerLayerInterface, l_index, jfirst_N80907, l_distance) {
     l_allBinaryLayerManager = p_allBinaryLayerManager
     l_maxDistance = 0
     l_farAllbinaryLayer = AllBinaryLayer__sget_NULL_ALLBINARY_LAYER()
@@ -79,12 +79,12 @@ function FlockingAI__m_processAI_1__pO(this, p_allBinaryLayerManager,    l_allBi
     l_allBinaryLayer = 0
     l_ownerLayerInterface = 0
     l_index = 0
-    jfirst_N80771 = 1
+    jfirst_N80907 = 1
     while (1) {
-        if ((!jfirst_N80771)) {
+        if ((!jfirst_N80907)) {
             l_index = ji((l_index + 1))
         }
-        jfirst_N80771 = 0
+        jfirst_N80907 = 0
         if ((!jt(jb((l_index < l_size))))) {
             break
         }
@@ -93,7 +93,7 @@ function FlockingAI__m_processAI_1__pO(this, p_allBinaryLayerManager,    l_allBi
             break
         }
         if (jt(jb((jm_getType_0(l_allBinaryLayer) != WeaponLayer__s_getStaticType_0())))) {
-            l_distance = jm_getXYDistance_1__hO(this, l_allBinaryLayer)
+            l_distance = jm_getXYDistance_1__hO__xAllBinaryLayer(this, l_allBinaryLayer)
             if ((jexc != 0)) {
                 break
             }
@@ -141,7 +141,7 @@ function FlockingAI__m_processAI_1__pO(this, p_allBinaryLayerManager,    l_allBi
     return 0
     return 0
 }
-function FlockingAI__m_getXYDistance_1__pO(this, p_allBinaryLayer,    l_allBinaryLayer, l_ownerLayerInterface, l_xTotalDistance, l_yTotalDistance, l_mathUtil, l_totalDistance) {
+function FlockingAI__m_getXYDistance_1__pO__xAllBinaryLayer(this, p_allBinaryLayer,    l_allBinaryLayer, l_ownerLayerInterface, l_xTotalDistance, l_yTotalDistance, l_mathUtil, l_totalDistance) {
     l_allBinaryLayer = p_allBinaryLayer
     l_ownerLayerInterface = jm_getOwnerLayerInterface_0(this)
     if ((jexc != 0)) {

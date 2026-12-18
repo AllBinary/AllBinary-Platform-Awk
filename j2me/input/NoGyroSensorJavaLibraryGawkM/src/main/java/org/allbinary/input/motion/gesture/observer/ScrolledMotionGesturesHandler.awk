@@ -67,11 +67,11 @@ function ScrolledMotionGesturesHandler__new_0(    this) {
     return this
     return 0
 }
-function ScrolledMotionGesturesHandler__m_process_2__pOO(this, p_eventObject, p_eventListenerInterface,    l_eventObject, l_eventListenerInterface, l_baseMotionGestureEventListener) {
+function ScrolledMotionGesturesHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface(this, p_eventObject, p_eventListenerInterface,    l_eventObject, l_eventListenerInterface, l_baseMotionGestureEventListener) {
     l_eventObject = p_eventObject
     l_eventListenerInterface = p_eventListenerInterface
     l_baseMotionGestureEventListener = l_eventListenerInterface
-    jm_onScrolledMotionGestureEvent_1__hO(l_baseMotionGestureEventListener, l_eventObject)
+    jm_onScrolledMotionGestureEvent_1__hO__xMotionGestureEvent(l_baseMotionGestureEventListener, l_eventObject)
     if ((jexc != 0)) {
         return 0
     }

@@ -77,7 +77,7 @@ function ApplicationConfiguration__init_0(this,    l_e, l_commonStrings) {
         if ((jexc != 0)) {
             return 0
         }
-        jm_put_4__hSOSU(ApplicationConfiguration__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings), l_e)
+        jm_put_4__hSOSU__xString_0_String_0(ApplicationConfiguration__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings), l_e)
         if ((jexc != 0)) {
             return 0
         }
@@ -111,7 +111,7 @@ function ApplicationConfiguration__m_read_0(this) {
     if ((jexc != 0)) {
         return 0
     }
-    jm_putF_3__hSOS(ApplicationConfiguration__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_a2327e2f172ca7df")), jm_toString_0(this)), this, jr_str(jr_lit("jls_81f14637ab2ad676")))
+    jm_putF_3__hSOS__xString_0_String(ApplicationConfiguration__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_a2327e2f172ca7df")), jm_toString_0(this)), this, jr_str(jr_lit("jls_81f14637ab2ad676")))
     if ((jexc != 0)) {
         return 0
     }
@@ -122,14 +122,14 @@ function ApplicationConfiguration__m_write_0(this) {
     return 0
     return 0
 }
-function ApplicationConfiguration__m_update_1__pO(this, p_gameFeature,    l_gameFeature, l_features) {
+function ApplicationConfiguration__m_update_1__pO__xFeature(this, p_gameFeature,    l_gameFeature, l_features) {
     l_gameFeature = p_gameFeature
     if (jt(jb((l_gameFeature == jgetf_FULL_SCREEN(MainFeatureFactory__s_getInstance_0()))))) {
         l_features = Features__s_getInstance_0()
         if ((jexc != 0)) {
             return 0
         }
-        if (jt(jm_isFeature_1__hO(l_features, l_gameFeature))) {
+        if (jt(jm_isFeature_1__hO__xFeature(l_features, l_gameFeature))) {
             if (jt(jnot(jm_isFullscreen_0(this)))) {
                 jm_setFullscreen_1__hZ(this, 1)
                 if ((jexc != 0)) {

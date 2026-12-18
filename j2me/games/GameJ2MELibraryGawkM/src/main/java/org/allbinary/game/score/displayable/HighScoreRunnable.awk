@@ -83,11 +83,11 @@ function HighScoreRunnable__m_run_0(this,    l_commonStrings, l_logUtil, l_highS
         if ((jexc != 0)) {
             break
         }
-        jm_putF_3__hSOS(l_logUtil, jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(l_stringMaker, jr_str(jr_lit("jls_46e8dd1b201593cc"))), l_currentTimeMillis)), this, jgetf_RUN(l_commonStrings))
+        jm_putF_3__hSOS__xString_0_String(l_logUtil, jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(l_stringMaker, jr_str(jr_lit("jls_46e8dd1b201593cc"))), l_currentTimeMillis)), this, jgetf_RUN(l_commonStrings))
         if ((jexc != 0)) {
             break
         }
-        jm_onChangeRepaint_1__hO(jgetf_repaintBehavior(l_highScoresCanvas), l_highScoresCanvas)
+        jm_onChangeRepaint_1__hO__xHighScoresCanvas(jgetf_repaintBehavior(l_highScoresCanvas), l_highScoresCanvas)
         if ((jexc != 0)) {
             break
         }
@@ -99,7 +99,7 @@ function HighScoreRunnable__m_run_0(this,    l_commonStrings, l_logUtil, l_highS
         if ((jexc != 0)) {
             break
         }
-        jm_putF_3__hSOS(l_logUtil, jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(l_stringMaker, jr_str(jr_lit("jls_6e3bd667c95fcf33"))), l_currentTimeMillis)), this, jgetf_RUN(l_commonStrings))
+        jm_putF_3__hSOS__xString_0_String(l_logUtil, jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(l_stringMaker, jr_str(jr_lit("jls_6e3bd667c95fcf33"))), l_currentTimeMillis)), this, jgetf_RUN(l_commonStrings))
         if ((jexc != 0)) {
             break
         }
@@ -112,7 +112,7 @@ function HighScoreRunnable__m_run_0(this,    l_commonStrings, l_logUtil, l_highS
     if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
         l_e = jexc
         jexc = 0
-        jm_put_4__hSOSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e)
+        jm_put_4__hSOSU__xString_0_String_0(l_logUtil, jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e)
         if ((jexc != 0)) {
             return 0
         }

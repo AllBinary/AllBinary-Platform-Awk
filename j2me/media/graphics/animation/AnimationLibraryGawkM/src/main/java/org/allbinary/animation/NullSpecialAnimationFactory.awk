@@ -73,13 +73,13 @@ function NullSpecialAnimationFactory__m_getInstance_1__pI(this, p_instanceId,   
     return 0
     return 0
 }
-function NullSpecialAnimationFactory__m_getInstanceAnimation_1__pO(this, p_animationInterface,    l_animationInterface) {
+function NullSpecialAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation(this, p_animationInterface,    l_animationInterface) {
     l_animationInterface = p_animationInterface
     return SpecialAnimation__s_getInstance_0()
     return 0
     return 0
 }
-function NullSpecialAnimationFactory__m_setInitialScale_1__pO(this, p_scaleProperties,    l_scaleProperties) {
+function NullSpecialAnimationFactory__m_setInitialScale_1__pO__xScaleProperties(this, p_scaleProperties,    l_scaleProperties) {
     l_scaleProperties = p_scaleProperties
     return 0
     return 0

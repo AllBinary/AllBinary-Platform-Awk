@@ -48,7 +48,7 @@ function SimpleWeaponProperties__new_0(    this) {
     return this
     return 0
 }
-function SimpleWeaponProperties__m_set_1__pO(this, p_simpleWeaponProperties,    l_simpleWeaponProperties) {
+function SimpleWeaponProperties__m_set_1__pO__xSimpleWeaponProperties(this, p_simpleWeaponProperties,    l_simpleWeaponProperties) {
     l_simpleWeaponProperties = p_simpleWeaponProperties
     jm_setDamage_1__hI(this, jm_getDamage_0(l_simpleWeaponProperties))
     if ((jexc != 0)) {

@@ -75,7 +75,7 @@ function GravityUtil__s_getInstance_0() {
     return 0
     return 0
 }
-function GravityUtil__m_process_2__pOI(this, p_velocityProperties, p_customGravity,    l_velocityProperties, l_customGravity) {
+function GravityUtil__m_process_2__pOI__xBasicVelocityProperties_int(this, p_velocityProperties, p_customGravity,    l_velocityProperties, l_customGravity) {
     l_velocityProperties = p_velocityProperties
     l_customGravity = p_customGravity
     jm_addint_1__hI(jm_getVelocityYBasicDecimalP_0(l_velocityProperties), l_customGravity)

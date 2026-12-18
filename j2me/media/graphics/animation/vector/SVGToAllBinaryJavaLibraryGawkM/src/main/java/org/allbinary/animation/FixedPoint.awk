@@ -57,13 +57,13 @@ function FixedPoint__s_getInstance_0() {
     return 0
     return 0
 }
-function FixedPoint__m_toFixed_1__pD(this, p_val,    l_val) {
+function FixedPoint__m_toFixed_1__pD__xdouble(this, p_val,    l_val) {
     l_val = p_val
     return jr_d2i((jd((jf(l_val) * jf(jd(65536.0))))))
     return 0
     return 0
 }
-function FixedPoint__m_toFixed_1__pD(this, p_val,    l_val) {
+function FixedPoint__m_toFixed_1__pD__xfloat(this, p_val,    l_val) {
     l_val = p_val
     return jr_d2i((jd2f(jd((jf(l_val) * jf(jd(65536.0)))))))
     return 0

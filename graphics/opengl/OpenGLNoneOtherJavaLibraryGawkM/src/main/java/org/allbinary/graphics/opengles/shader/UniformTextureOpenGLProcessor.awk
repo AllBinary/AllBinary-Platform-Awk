@@ -50,7 +50,7 @@ function UniformTextureOpenGLProcessor__new_2(p_shaderComposite, p_handleIndex, 
     return this
     return 0
 }
-function UniformTextureOpenGLProcessor__m_process_3__pOOI(this, p_gl, p_unused, p_index,    l_gl, l_unused, l_index) {
+function UniformTextureOpenGLProcessor__m_process_3__pOOI__xGL10_Any_int(this, p_gl, p_unused, p_index,    l_gl, l_unused, l_index) {
     l_gl = p_gl
     l_unused = p_unused
     l_index = p_index

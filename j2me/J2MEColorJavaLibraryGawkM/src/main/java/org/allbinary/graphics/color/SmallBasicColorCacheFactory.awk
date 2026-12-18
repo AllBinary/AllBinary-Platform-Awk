@@ -84,7 +84,7 @@ function SmallBasicColorCacheFactory__new_0(    this) {
     return this
     return 0
 }
-function SmallBasicColorCacheFactory__m_add_1__pO(this, p_basicDefaultColor,    l_basicDefaultColor) {
+function SmallBasicColorCacheFactory__m_add_1__pO__xBasicColor(this, p_basicDefaultColor,    l_basicDefaultColor) {
     l_basicDefaultColor = p_basicDefaultColor
     jr_aset(SmallBasicColorCacheFactory__uget_BASIC_COLOR_ARRAY(this), SmallBasicColorCacheFactory__uget_colorIndex(this), l_basicDefaultColor)
     if ((jexc != 0)) {
@@ -123,7 +123,7 @@ function SmallBasicColorCacheFactory__m_getAndOrCreate_1__pI(this, p_colorAsInt,
     if ((jexc != 0)) {
         return 0
     }
-    jm_add_1__hO(this, l_basicColor)
+    jm_add_1__hO__xBasicColor(this, l_basicColor)
     if ((jexc != 0)) {
         return 0
     }

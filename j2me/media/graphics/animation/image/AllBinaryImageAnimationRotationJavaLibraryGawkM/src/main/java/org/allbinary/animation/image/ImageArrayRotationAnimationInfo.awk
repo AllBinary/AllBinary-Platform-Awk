@@ -59,7 +59,7 @@ function ImageArrayRotationAnimationInfo__new_5(p_imageArray, p_angleIncrement, 
     return this
     return 0
 }
-function ImageArrayRotationAnimationInfo__m_setImageArray_1__pA(this, p_imageArray,    l_imageArray) {
+function ImageArrayRotationAnimationInfo__m_setImageArray_1__pA__xImageA(this, p_imageArray,    l_imageArray) {
     l_imageArray = p_imageArray
     ImageArrayRotationAnimationInfo__uset_imageArray(this, l_imageArray)
     return 0

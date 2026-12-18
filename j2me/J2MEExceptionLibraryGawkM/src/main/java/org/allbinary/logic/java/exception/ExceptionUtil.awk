@@ -76,7 +76,7 @@ function ExceptionUtil__new_0(    this) {
     return this
     return 0
 }
-function ExceptionUtil__m_getStackTrace_1__pO(this, p_e,    l_e, l_bs, l_output) {
+function ExceptionUtil__m_getStackTrace_1__pO__xThrowable(this, p_e,    l_e, l_bs, l_output) {
     l_e = p_e
     l_bs = ByteArrayOutputStream__new_0()
     if ((jexc != 0)) {

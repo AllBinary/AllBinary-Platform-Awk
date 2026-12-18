@@ -60,7 +60,7 @@ function BouncyCastleProvider__new_0(    this) {
     return this
     return 0
 }
-function BouncyCastleProvider__m_setParameter_2__pSO(this, p_parameterName, p_parameter,    l_parameterName, l_parameter) {
+function BouncyCastleProvider__m_setParameter_2__pSO__xString_Any(this, p_parameterName, p_parameter,    l_parameterName, l_parameter) {
     l_parameterName = p_parameterName
     l_parameter = p_parameter
     return 0

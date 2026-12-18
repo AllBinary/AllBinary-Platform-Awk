@@ -75,7 +75,7 @@ function AssignWaypointsUtil__s_getInstance_0() {
     return 0
     return 0
 }
-function AssignWaypointsUtil__m_set_2__pOO(this, p_unitLayer, p_ownerAdvancedRTSGameLayer,    l_unitLayer, l_ownerAdvancedRTSGameLayer, l_list, l_unitWaypointBehavior, l_index, jfirst_N79143, l_ownedWaypointLayer, l_waypointLayer, l_e, l_commonStrings) {
+function AssignWaypointsUtil__m_set_2__pOO__xUnitLayer_AdvancedRTSGameLayer(this, p_unitLayer, p_ownerAdvancedRTSGameLayer,    l_unitLayer, l_ownerAdvancedRTSGameLayer, l_list, l_unitWaypointBehavior, l_index, jfirst_N79158, l_ownedWaypointLayer, l_waypointLayer, l_e, l_commonStrings) {
     l_unitLayer = p_unitLayer
     l_ownerAdvancedRTSGameLayer = p_ownerAdvancedRTSGameLayer
     while (1) {
@@ -88,12 +88,12 @@ function AssignWaypointsUtil__m_set_2__pOO(this, p_unitLayer, p_ownerAdvancedRTS
             break
         }
         l_index = ji((jm_size_0(l_list) - 1))
-        jfirst_N79143 = 1
+        jfirst_N79158 = 1
         while (1) {
-            if ((!jfirst_N79143)) {
+            if ((!jfirst_N79158)) {
                 l_index = ji((l_index - 1))
             }
-            jfirst_N79143 = 0
+            jfirst_N79158 = 0
             if ((!jt(jb((l_index >= 0))))) {
                 break
             }
@@ -101,7 +101,7 @@ function AssignWaypointsUtil__m_set_2__pOO(this, p_unitLayer, p_ownerAdvancedRTS
             if ((jexc != 0)) {
                 break
             }
-            jm_setRtsLayer_1__hO(AssignWaypointsUtil__uget_WAYPOINT_EVENT(this), l_ownedWaypointLayer)
+            jm_setRtsLayer_1__hO__xRTSLayer(AssignWaypointsUtil__uget_WAYPOINT_EVENT(this), l_ownedWaypointLayer)
             if ((jexc != 0)) {
                 break
             }
@@ -118,7 +118,7 @@ function AssignWaypointsUtil__m_set_2__pOO(this, p_unitLayer, p_ownerAdvancedRTS
             break
         }
         if (jt(jb((l_waypointLayer != NullPathFindingLayer__sget_NULL_PATH_FINDING_LAYER())))) {
-            jm_setRtsLayer_1__hO(AssignWaypointsUtil__uget_WAYPOINT_EVENT(this), l_waypointLayer)
+            jm_setRtsLayer_1__hO__xPathFindingLayerInterface(AssignWaypointsUtil__uget_WAYPOINT_EVENT(this), l_waypointLayer)
             if ((jexc != 0)) {
                 break
             }
@@ -136,7 +136,7 @@ function AssignWaypointsUtil__m_set_2__pOO(this, p_unitLayer, p_ownerAdvancedRTS
         if ((jexc != 0)) {
             return 0
         }
-        jm_put_4__hSOSU(AssignWaypointsUtil__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit("jls_88086a3f729e44aa")), l_e)
+        jm_put_4__hSOSU__xString_0_String_0(AssignWaypointsUtil__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit("jls_88086a3f729e44aa")), l_e)
         if ((jexc != 0)) {
             return 0
         }

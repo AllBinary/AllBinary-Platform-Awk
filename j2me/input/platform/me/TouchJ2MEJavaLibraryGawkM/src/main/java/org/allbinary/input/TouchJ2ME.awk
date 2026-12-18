@@ -52,7 +52,7 @@ function TouchJ2ME__init_0(this,    l_motionGesturesHandler) {
     if ((jexc != 0)) {
         return 0
     }
-    jm_addListenerInterface_1__hO(l_motionGesturesHandler, GameMotionGestureListener__new_1(MotionGestureReceiveInterfaceFactory__s_getInstance_0()))
+    jm_addListenerInterface_1__hO__xGameMotionGestureListener(l_motionGesturesHandler, GameMotionGestureListener__new_1(MotionGestureReceiveInterfaceFactory__s_getInstance_0()))
     if ((jexc != 0)) {
         return 0
     }
@@ -86,7 +86,7 @@ function TouchJ2ME__m_pointerDragged_2__pII(this, p_x, p_y,    l_x, l_y, l_e, l_
         if ((jexc != 0)) {
             return 0
         }
-        jm_put_4__hSOSU(TouchJ2ME__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit("jls_c87a6066f513920f")), l_e)
+        jm_put_4__hSOSU__xString_0_String_0(TouchJ2ME__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit("jls_c87a6066f513920f")), l_e)
         if ((jexc != 0)) {
             return 0
         }
@@ -114,7 +114,7 @@ function TouchJ2ME__m_pointerPressed_2__pII(this, p_x, p_y,    l_x, l_y, l_e, l_
         if ((jexc != 0)) {
             return 0
         }
-        jm_put_4__hSOSU(TouchJ2ME__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit("jls_31feb94df0d929ed")), l_e)
+        jm_put_4__hSOSU__xString_0_String_0(TouchJ2ME__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit("jls_31feb94df0d929ed")), l_e)
         if ((jexc != 0)) {
             return 0
         }
@@ -142,7 +142,7 @@ function TouchJ2ME__m_pointerReleased_2__pII(this, p_x, p_y,    l_x, l_y, l_e, l
         if ((jexc != 0)) {
             return 0
         }
-        jm_put_4__hSOSU(TouchJ2ME__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit("jls_1314ea8e07326562")), l_e)
+        jm_put_4__hSOSU__xString_0_String_0(TouchJ2ME__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit("jls_1314ea8e07326562")), l_e)
         if ((jexc != 0)) {
             return 0
         }

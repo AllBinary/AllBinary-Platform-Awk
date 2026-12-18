@@ -47,7 +47,7 @@ function IndexedAnimationToImageArrayUtil__new_0(    this) {
     return this
     return 0
 }
-function IndexedAnimationToImageArrayUtil__s_getInstance_3__pIIO(p_width, p_height, p_sequentialAnimationInterface,    l_width, l_height, l_sequentialAnimationInterface, l_size, l_imageArray, l_index, jfirst_N71234) {
+function IndexedAnimationToImageArrayUtil__s_getInstance_3__pIIO(p_width, p_height, p_sequentialAnimationInterface,    l_width, l_height, l_sequentialAnimationInterface, l_size, l_imageArray, l_index, jfirst_N71261) {
     IndexedAnimationToImageArrayUtil__clinit()
     l_width = p_width
     l_height = p_height
@@ -61,12 +61,12 @@ function IndexedAnimationToImageArrayUtil__s_getInstance_3__pIIO(p_width, p_heig
         return 0
     }
     l_index = 0
-    jfirst_N71234 = 1
+    jfirst_N71261 = 1
     while (1) {
-        if ((!jfirst_N71234)) {
+        if ((!jfirst_N71261)) {
             l_index = ji((l_index + 1))
         }
-        jfirst_N71234 = 0
+        jfirst_N71261 = 0
         if ((!jt(jb((l_index < l_size))))) {
             break
         }
@@ -74,7 +74,7 @@ function IndexedAnimationToImageArrayUtil__s_getInstance_3__pIIO(p_width, p_heig
         if ((jexc != 0)) {
             break
         }
-        jr_aset(l_imageArray, l_index, jm_getInstanceWH_3__hIIO(AnimationFrameToImageUtil__s_getInstance_0(), l_width, l_height, l_sequentialAnimationInterface))
+        jr_aset(l_imageArray, l_index, jm_getInstanceWH_3__hIIO__xint_int_IndexedAnimation(AnimationFrameToImageUtil__s_getInstance_0(), l_width, l_height, l_sequentialAnimationInterface))
         if ((jexc != 0)) {
             break
         }

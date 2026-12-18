@@ -49,7 +49,7 @@ function SpecialAnalogDownGameInputProcessor__new_1(p_collidableDestroyableDamag
     return this
     return 0
 }
-function SpecialAnalogDownGameInputProcessor__m_processAnalog_3__pOOI(this, p_allbinaryLayerManager, p_gameKeyEvent, p_yAnalogValue,    l_allbinaryLayerManager, l_gameKeyEvent, l_yAnalogValue) {
+function SpecialAnalogDownGameInputProcessor__m_processAnalog_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int(this, p_allbinaryLayerManager, p_gameKeyEvent, p_yAnalogValue,    l_allbinaryLayerManager, l_gameKeyEvent, l_yAnalogValue) {
     l_allbinaryLayerManager = p_allbinaryLayerManager
     l_gameKeyEvent = p_gameKeyEvent
     l_yAnalogValue = p_yAnalogValue

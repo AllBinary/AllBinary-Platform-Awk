@@ -119,7 +119,7 @@ function SpriteIndexedAnimationFactory__m_initHWH_0(this) {
 }
 function SpriteIndexedAnimationFactory__m_getInstance_1__pI(this, p_instanceId,    l_instanceId, l_sprite) {
     l_instanceId = p_instanceId
-    l_sprite = jm_createImage_5__hUIIII(SpriteIndexedAnimationFactory__uget_animationFactorySpriteScaleUtil(this), jm_getImage_0(this), jgetf_width(SpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_height(SpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_scaleWidth(SpriteIndexedAnimationFactory__uget_scaleProperties(this)), jgetf_scaleHeight(SpriteIndexedAnimationFactory__uget_scaleProperties(this)))
+    l_sprite = jm_createImage_5__hUIIII__x0_int_int_int_int(SpriteIndexedAnimationFactory__uget_animationFactorySpriteScaleUtil(this), jm_getImage_0(this), jgetf_width(SpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_height(SpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_scaleWidth(SpriteIndexedAnimationFactory__uget_scaleProperties(this)), jgetf_scaleHeight(SpriteIndexedAnimationFactory__uget_scaleProperties(this)))
     if ((jexc != 0)) {
         return 0
     }
@@ -131,7 +131,7 @@ function SpriteIndexedAnimationFactory__m_getInstance_1__pI(this, p_instanceId, 
     return 0
     return 0
 }
-function SpriteIndexedAnimationFactory__m_getInstanceAnimation_1__pO(this, p_animationInterface,    l_animationInterface) {
+function SpriteIndexedAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation(this, p_animationInterface,    l_animationInterface) {
     l_animationInterface = p_animationInterface
     return jm_getInstance_1__hI(this, 0)
     return 0

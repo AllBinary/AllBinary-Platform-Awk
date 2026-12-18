@@ -88,7 +88,7 @@ function TrueTypeFontUtil__new_0(    this) {
     return this
     return 0
 }
-function TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO(this, p_gl, p_filename, p_cellSize, p_basicColor,    l_gl, l_filename, l_cellSize, l_basicColor, l_canvasStrings, l_openGLCapabilities, l_FONT_ATLAS_1024, l_image, l_FONT_ATLAS_512, l_e, l_commonStrings) {
+function TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO__xGL10_String_int_BasicColor(this, p_gl, p_filename, p_cellSize, p_basicColor,    l_gl, l_filename, l_cellSize, l_basicColor, l_canvasStrings, l_openGLCapabilities, l_FONT_ATLAS_1024, l_image, l_FONT_ATLAS_512, l_e, l_commonStrings) {
     l_gl = p_gl
     l_filename = p_filename
     l_cellSize = p_cellSize
@@ -113,7 +113,7 @@ function TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO(this, p_gl, p_filename, p_
                 if ((jexc != 0)) {
                     break
                 }
-                TrueTypeFontUtil__uset_fontImage(this, jm_encapsulate_1__hO(TrueTypeFontUtil__uget_preResourceImageUtil(this), l_image))
+                TrueTypeFontUtil__uset_fontImage(this, jm_encapsulate_1__hO__xImage(TrueTypeFontUtil__uget_preResourceImageUtil(this), l_image))
                 if ((jexc != 0)) {
                     break
                 }
@@ -127,7 +127,7 @@ function TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO(this, p_gl, p_filename, p_
                 if ((jexc != 0)) {
                     break
                 }
-                TrueTypeFontUtil__uset_fontImage(this, jm_encapsulate_1__hO(TrueTypeFontUtil__uget_preResourceImageUtil(this), l_image))
+                TrueTypeFontUtil__uset_fontImage(this, jm_encapsulate_1__hO__xImage(TrueTypeFontUtil__uget_preResourceImageUtil(this), l_image))
                 if ((jexc != 0)) {
                     break
                 }
@@ -141,7 +141,7 @@ function TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO(this, p_gl, p_filename, p_
                 if ((jexc != 0)) {
                     break
                 }
-                TrueTypeFontUtil__uset_fontImage(this, jm_encapsulate_1__hO(TrueTypeFontUtil__uget_preResourceImageUtil(this), l_image))
+                TrueTypeFontUtil__uset_fontImage(this, jm_encapsulate_1__hO__xImage(TrueTypeFontUtil__uget_preResourceImageUtil(this), l_image))
                 if ((jexc != 0)) {
                     break
                 }
@@ -159,7 +159,7 @@ function TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO(this, p_gl, p_filename, p_
         if ((jexc != 0)) {
             return 0
         }
-        PreLogUtil__s_putOE_4__hSOSU(jgetf_EXCEPTION(l_commonStrings), this, jgetf_EXCEPTION(l_commonStrings), l_e)
+        PreLogUtil__s_putOE_4__hSOSU__xString_0_String_0(jgetf_EXCEPTION(l_commonStrings), this, jgetf_EXCEPTION(l_commonStrings), l_e)
         if ((jexc != 0)) {
             return 0
         }
@@ -174,8 +174,8 @@ function TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO(this, p_gl, p_filename, p_
     return 0
     return 0
 }
-function TrueTypeFontUtil__m_saveFontAtlasAsFile_0(this,    l_image, l_imageLoader, l_width, l_height, l_pixels, l_imageData, l_index, jfirst_N81788, l_row, jfirst_N81903) {
-    l_image = jm_getFontBitmap_3__hNUU(this, 0, TrueTypeFontUtil__uget_cellSize(this), jgetf_WHITE(BasicColorFactory__s_getInstance_0()))
+function TrueTypeFontUtil__m_saveFontAtlasAsFile_0(this,    l_image, l_imageLoader, l_width, l_height, l_pixels, l_imageData, l_index, jfirst_N81920, l_row, jfirst_N82035) {
+    l_image = jm_getFontBitmap_3__hNUU__x0_INT_0(this, 0, TrueTypeFontUtil__uget_cellSize(this), jgetf_WHITE(BasicColorFactory__s_getInstance_0()))
     if ((jexc != 0)) {
         return 0
     }
@@ -195,7 +195,7 @@ function TrueTypeFontUtil__m_saveFontAtlasAsFile_0(this,    l_image, l_imageLoad
     if ((jexc != 0)) {
         return 0
     }
-    jm_getRGB_7__hAIIIIII(l_image, l_pixels, 0, l_width, 0, 0, l_width, l_height)
+    jm_getRGB_7__hAIIIIII__xintA_int_int_int_int_int_int(l_image, l_pixels, 0, l_width, 0, 0, l_width, l_height)
     if ((jexc != 0)) {
         return 0
     }
@@ -204,12 +204,12 @@ function TrueTypeFontUtil__m_saveFontAtlasAsFile_0(this,    l_image, l_imageLoad
         return 0
     }
     l_index = 0
-    jfirst_N81788 = 1
+    jfirst_N81920 = 1
     while (1) {
-        if ((!jfirst_N81788)) {
+        if ((!jfirst_N81920)) {
             l_index = ji((l_index + 1))
         }
-        jfirst_N81788 = 0
+        jfirst_N81920 = 0
         if ((!jt(jb((l_index < jr_alen(l_pixels)))))) {
             break
         }
@@ -222,16 +222,16 @@ function TrueTypeFontUtil__m_saveFontAtlasAsFile_0(this,    l_image, l_imageLoad
         return 0
     }
     l_row = 0
-    jfirst_N81903 = 1
+    jfirst_N82035 = 1
     while (1) {
-        if ((!jfirst_N81903)) {
+        if ((!jfirst_N82035)) {
             l_row = ji((l_row + 1))
         }
-        jfirst_N81903 = 0
+        jfirst_N82035 = 0
         if ((!jt(jb((l_row < l_height))))) {
             break
         }
-        jm_setPixels_5__hIIIAI(l_imageData, 0, l_row, l_width, l_pixels, ji((l_row * l_width)))
+        jm_setPixels_5__hIIIAI__xint_int_int_intA_int(l_imageData, 0, l_row, l_width, l_pixels, ji((l_row * l_width)))
         if ((jexc != 0)) {
             break
         }
@@ -254,7 +254,7 @@ function TrueTypeFontUtil__m_saveFontAtlasAsFile_0(this,    l_image, l_imageLoad
     return 0
     return 0
 }
-function TrueTypeFontUtil__m_getFontBitmap_3__pSIO(this, p_filename, p_cellSize, p_basicColor,    l_filename, l_cellSize, l_basicColor, l_cellsPerRow2, l_cellsPerRow3, l_cellsPerRow4, l_cellsPerRow5, l_cellsPerRow6, l_cellsPerRow7, l_image, l_graphics, l_biggestHeight, l_bounds, l_x, l_y, l_index, jfirst_N82923) {
+function TrueTypeFontUtil__m_getFontBitmap_3__pSIO__xString_int_BasicColor(this, p_filename, p_cellSize, p_basicColor,    l_filename, l_cellSize, l_basicColor, l_cellsPerRow2, l_cellsPerRow3, l_cellsPerRow4, l_cellsPerRow5, l_cellsPerRow6, l_cellsPerRow7, l_image, l_graphics, l_biggestHeight, l_bounds, l_x, l_y, l_index, jfirst_N83055) {
     l_filename = p_filename
     l_cellSize = p_cellSize
     l_basicColor = p_basicColor
@@ -284,12 +284,12 @@ function TrueTypeFontUtil__m_getFontBitmap_3__pSIO(this, p_filename, p_cellSize,
     l_x = 0
     l_y = 0
     l_index = 0
-    jfirst_N82923 = 1
+    jfirst_N83055 = 1
     while (1) {
-        if ((!jfirst_N82923)) {
+        if ((!jfirst_N83055)) {
             l_index = ji((l_index + 1))
         }
-        jfirst_N82923 = 0
+        jfirst_N83055 = 0
         if ((!jt(jb((l_index < TrueTypeFontUtil__uget_size(this)))))) {
             break
         }
@@ -337,7 +337,7 @@ function TrueTypeFontUtil__m_getFontBitmap_3__pSIO(this, p_filename, p_cellSize,
         }
         l_y = ji((l_y + l_cellSize))
         l_y = ji((l_y - (jishr(l_cellSize, 2))))
-        jm_drawChar_4__hUIII(l_graphics, jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0), l_x, l_y, 0)
+        jm_drawChar_4__hUIII__x0_int_int_int(l_graphics, jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0), l_x, l_y, 0)
         if ((jexc != 0)) {
             break
         }
@@ -349,7 +349,7 @@ function TrueTypeFontUtil__m_getFontBitmap_3__pSIO(this, p_filename, p_cellSize,
     return 0
     return 0
 }
-function TrueTypeFontUtil__m_getFontWidths_2__pSI(this, p_filename, p_fontSize,    l_filename, l_fontSize, l_commonStrings, l_index, jfirst_N84071, l_shortPatternIndex, l_w) {
+function TrueTypeFontUtil__m_getFontWidths_2__pSI(this, p_filename, p_fontSize,    l_filename, l_fontSize, l_commonStrings, l_index, jfirst_N84203, l_shortPatternIndex, l_w) {
     l_filename = p_filename
     l_fontSize = p_fontSize
     l_commonStrings = CommonStrings__s_getInstance_0()
@@ -357,12 +357,12 @@ function TrueTypeFontUtil__m_getFontWidths_2__pSI(this, p_filename, p_fontSize, 
         return 0
     }
     l_index = 0
-    jfirst_N84071 = 1
+    jfirst_N84203 = 1
     while (1) {
-        if ((!jfirst_N84071)) {
+        if ((!jfirst_N84203)) {
             l_index = ji((l_index + 1))
         }
-        jfirst_N84071 = 0
+        jfirst_N84203 = 0
         if ((!jt(jb((l_index < TrueTypeFontUtil__uget_size(this)))))) {
             break
         }

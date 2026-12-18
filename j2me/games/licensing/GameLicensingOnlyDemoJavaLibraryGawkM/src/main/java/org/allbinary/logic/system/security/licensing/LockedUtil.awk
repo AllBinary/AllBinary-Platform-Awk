@@ -71,7 +71,7 @@ function LockedUtil__m_isLocked_0(this) {
     return 0
     return 0
 }
-function LockedUtil__m_isLockedFeature_1__pO(this, p_lockableFeatrue,    l_lockableFeatrue) {
+function LockedUtil__m_isLockedFeature_1__pO__xLockableFeature(this, p_lockableFeatrue,    l_lockableFeatrue) {
     l_lockableFeatrue = p_lockableFeatrue
     return 1
     return 0

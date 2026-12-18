@@ -78,7 +78,7 @@ function CompoundAnimationInterfaceFactory__m_getInstance_1__pI(this, p_instance
     if ((jexc != 0)) {
         return 0
     }
-    return jm_createAnimation_1__hA(this, l_animationInterfaceArray)
+    return jm_createAnimation_1__hA__xAnimationA(this, l_animationInterfaceArray)
     return 0
     return 0
 }
@@ -88,7 +88,7 @@ function CompoundAnimationInterfaceFactory__m_createArray_1__pI(this, p_size,   
     return 0
     return 0
 }
-function CompoundAnimationInterfaceFactory__m_createAnimation_1__pA(this, p_animationInterfaceArray,    l_animationInterfaceArray) {
+function CompoundAnimationInterfaceFactory__m_createAnimation_1__pA__xAnimationA(this, p_animationInterfaceArray,    l_animationInterfaceArray) {
     l_animationInterfaceArray = p_animationInterfaceArray
     return jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0)
     return 0
@@ -99,7 +99,7 @@ function CompoundAnimationInterfaceFactory__m_getBasicAnimationInterfaceFactoryI
     return 0
     return 0
 }
-function CompoundAnimationInterfaceFactory__m_setInitialScale_1__pO(this, p_scaleProperties,    l_scaleProperties, l_size, l_index, jfirst_N67688) {
+function CompoundAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties(this, p_scaleProperties,    l_scaleProperties, l_size, l_index, jfirst_N67688) {
     l_scaleProperties = p_scaleProperties
     l_size = jr_alen(CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP(this))
     l_index = 0
@@ -112,7 +112,7 @@ function CompoundAnimationInterfaceFactory__m_setInitialScale_1__pO(this, p_scal
         if ((!jt(jb((l_index < l_size))))) {
             break
         }
-        jm_setInitialScale_1__hO(jr_aget(CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP(this), l_index), l_scaleProperties)
+        jm_setInitialScale_1__hO__xScaleProperties(jr_aget(CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP(this), l_index), l_scaleProperties)
         if ((jexc != 0)) {
             break
         }

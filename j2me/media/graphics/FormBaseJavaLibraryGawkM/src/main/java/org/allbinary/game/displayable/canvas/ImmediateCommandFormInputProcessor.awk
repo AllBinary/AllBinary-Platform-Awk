@@ -58,10 +58,10 @@ function ImmediateCommandFormInputProcessor__new_4(p_gameKeyEventList, p_playerI
     return this
     return 0
 }
-function ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO(this, p_gameKeyEvent,    l_gameKeyEvent, l_e) {
+function ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO__xGameKeyEvent(this, p_gameKeyEvent,    l_gameKeyEvent, l_e) {
     l_gameKeyEvent = p_gameKeyEvent
     while (1) {
-        CommandFormInputProcessor__m_onPressGameKeyEvent_1__hO(this, l_gameKeyEvent)
+        CommandFormInputProcessor__m_onPressGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
         if ((jexc != 0)) {
             break
         }
@@ -80,7 +80,7 @@ function ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO(this, p
     if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
         l_e = jexc
         jexc = 0
-        jm_put_4__hSOSU(ImmediateCommandFormInputProcessor__uget_logUtil(this), jgetf_EXCEPTION(ImmediateCommandFormInputProcessor__uget_commonStrings(this)), this, jgetf_ON_PRESS_GAME_KEY(ImmediateCommandFormInputProcessor__uget_gameInputStrings(this)), l_e)
+        jm_put_4__hSOSU__xString_0_String_0(ImmediateCommandFormInputProcessor__uget_logUtil(this), jgetf_EXCEPTION(ImmediateCommandFormInputProcessor__uget_commonStrings(this)), this, jgetf_ON_PRESS_GAME_KEY(ImmediateCommandFormInputProcessor__uget_gameInputStrings(this)), l_e)
         if ((jexc != 0)) {
             return 0
         }
@@ -91,10 +91,10 @@ function ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO(this, p
     return 0
     return 0
 }
-function ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO(this, p_gameKeyEvent,    l_gameKeyEvent, l_e) {
+function ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO__xGameKeyEvent(this, p_gameKeyEvent,    l_gameKeyEvent, l_e) {
     l_gameKeyEvent = p_gameKeyEvent
     while (1) {
-        CommandFormInputProcessor__m_onDownGameKeyEvent_1__hO(this, l_gameKeyEvent)
+        CommandFormInputProcessor__m_onDownGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
         if ((jexc != 0)) {
             break
         }
@@ -113,7 +113,7 @@ function ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO(this, p_
     if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
         l_e = jexc
         jexc = 0
-        jm_put_4__hSOSU(ImmediateCommandFormInputProcessor__uget_logUtil(this), jgetf_EXCEPTION(ImmediateCommandFormInputProcessor__uget_commonStrings(this)), this, jgetf_ON_DOWN_GAME_KEY(ImmediateCommandFormInputProcessor__uget_gameInputStrings(this)), l_e)
+        jm_put_4__hSOSU__xString_0_String_0(ImmediateCommandFormInputProcessor__uget_logUtil(this), jgetf_EXCEPTION(ImmediateCommandFormInputProcessor__uget_commonStrings(this)), this, jgetf_ON_DOWN_GAME_KEY(ImmediateCommandFormInputProcessor__uget_gameInputStrings(this)), l_e)
         if ((jexc != 0)) {
             return 0
         }
@@ -124,10 +124,10 @@ function ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO(this, p_
     return 0
     return 0
 }
-function ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO(this, p_gameKeyEvent,    l_gameKeyEvent, l_e) {
+function ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO__xGameKeyEvent(this, p_gameKeyEvent,    l_gameKeyEvent, l_e) {
     l_gameKeyEvent = p_gameKeyEvent
     while (1) {
-        CommandFormInputProcessor__m_onUpGameKeyEvent_1__hO(this, l_gameKeyEvent)
+        CommandFormInputProcessor__m_onUpGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
         if ((jexc != 0)) {
             break
         }
@@ -146,7 +146,7 @@ function ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO(this, p_ga
     if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
         l_e = jexc
         jexc = 0
-        jm_put_4__hSOSU(ImmediateCommandFormInputProcessor__uget_logUtil(this), jgetf_EXCEPTION(ImmediateCommandFormInputProcessor__uget_commonStrings(this)), this, jgetf_ON_UP_GAME_KEY(ImmediateCommandFormInputProcessor__uget_gameInputStrings(this)), l_e)
+        jm_put_4__hSOSU__xString_0_String_0(ImmediateCommandFormInputProcessor__uget_logUtil(this), jgetf_EXCEPTION(ImmediateCommandFormInputProcessor__uget_commonStrings(this)), this, jgetf_ON_UP_GAME_KEY(ImmediateCommandFormInputProcessor__uget_gameInputStrings(this)), l_e)
         if ((jexc != 0)) {
             return 0
         }
@@ -157,10 +157,10 @@ function ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO(this, p_ga
     return 0
     return 0
 }
-function ImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1__pO(this, p_motionGestureEvent,    l_motionGestureEvent, l_e) {
+function ImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1__pO__xMotionGestureEvent(this, p_motionGestureEvent,    l_motionGestureEvent, l_e) {
     l_motionGestureEvent = p_motionGestureEvent
     while (1) {
-        CommandFormInputProcessor__m_onMotionGestureEvent_1__hO(this, l_motionGestureEvent)
+        CommandFormInputProcessor__m_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_motionGestureEvent)
         if ((jexc != 0)) {
             break
         }
@@ -179,7 +179,7 @@ function ImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1__pO(this, 
     if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
         l_e = jexc
         jexc = 0
-        jm_put_4__hSOSU(ImmediateCommandFormInputProcessor__uget_logUtil(this), jgetf_EXCEPTION(ImmediateCommandFormInputProcessor__uget_commonStrings(this)), this, jr_str(jr_lit("jls_954246a088ceb8b6")), l_e)
+        jm_put_4__hSOSU__xString_0_String_0(ImmediateCommandFormInputProcessor__uget_logUtil(this), jgetf_EXCEPTION(ImmediateCommandFormInputProcessor__uget_commonStrings(this)), this, jr_str(jr_lit("jls_954246a088ceb8b6")), l_e)
         if ((jexc != 0)) {
             return 0
         }

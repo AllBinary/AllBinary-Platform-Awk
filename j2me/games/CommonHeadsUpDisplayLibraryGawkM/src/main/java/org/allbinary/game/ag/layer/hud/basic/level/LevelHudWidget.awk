@@ -81,7 +81,7 @@ function LevelHudWidget__new_3(p_maxlevel, p_location, p_direction,    this) {
     return this
     return 0
 }
-function LevelHudWidget__m_updateMeasurement_1__pO(this, p_graphics,    l_graphics, l_font) {
+function LevelHudWidget__m_updateMeasurement_1__pO__xGraphics(this, p_graphics,    l_graphics, l_font) {
     l_graphics = p_graphics
     l_font = jm_getFont_0(l_graphics)
     if ((jexc != 0)) {
@@ -91,11 +91,11 @@ function LevelHudWidget__m_updateMeasurement_1__pO(this, p_graphics,    l_graphi
     if ((jexc != 0)) {
         return 0
     }
-    LevelHudWidget__uset_offset(this, ji((jm_charsWidth_3__hAII(l_font, LevelHudWidget__uget_levelString(this), 0, jr_alen(LevelHudWidget__uget_levelString(this))) + jm_getSize_0(l_font))))
+    LevelHudWidget__uset_offset(this, ji((jm_charsWidth_3__hAII__x0_int_int(l_font, LevelHudWidget__uget_levelString(this), 0, jr_alen(LevelHudWidget__uget_levelString(this))) + jm_getSize_0(l_font))))
     if ((jexc != 0)) {
         return 0
     }
-    BasicHud__m_updateMeasurement_1__hO(this, l_graphics)
+    BasicHud__m_updateMeasurement_1__hO__xGraphics(this, l_graphics)
     if ((jexc != 0)) {
         return 0
     }
@@ -154,16 +154,16 @@ function LevelHudWidget__m_isComplete_0(this) {
     return 0
     return 0
 }
-function LevelHudWidget__m_paint_1__pO(this, p_graphics,    l_graphics) {
+function LevelHudWidget__m_paint_1__pO__xGraphics(this, p_graphics,    l_graphics) {
     l_graphics = p_graphics
-    BasicHud__m_paintDX_8__hOAIIAIII(this, l_graphics, LevelHudWidget__uget_levelString(this), 0, jr_alen(LevelHudWidget__uget_levelString(this)), LevelHudWidget__uget_levelNumberCharArray(this), 0, LevelHudWidget__uget_levelNumberTotalDigits(this), LevelHudWidget__uget_offset(this))
+    BasicHud__m_paintDX_8__hOAIIAIII__xGraphics_0_int_int_0_int_int_int(this, l_graphics, LevelHudWidget__uget_levelString(this), 0, jr_alen(LevelHudWidget__uget_levelString(this)), LevelHudWidget__uget_levelNumberCharArray(this), 0, LevelHudWidget__uget_levelNumberTotalDigits(this), LevelHudWidget__uget_offset(this))
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function LevelHudWidget__m_paintThreed_1__pO(this, p_graphics,    l_graphics) {
+function LevelHudWidget__m_paintThreed_1__pO__xGraphics(this, p_graphics,    l_graphics) {
     l_graphics = p_graphics
     return 0
     return 0

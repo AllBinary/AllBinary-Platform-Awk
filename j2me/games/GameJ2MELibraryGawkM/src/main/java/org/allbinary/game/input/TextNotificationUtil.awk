@@ -124,7 +124,7 @@ function TextNotificationUtil__m_fire_1__pS(this, p_message,    l_message, l_gam
     if ((jexc != 0)) {
         return 0
     }
-    jm_fireEvent_1__hO(TextNotificationUtil__uget_gameNotificationEventHandler(this), l_gameNotificationEvent)
+    jm_fireEvent_1__hO__xGameNotificationEvent(TextNotificationUtil__uget_gameNotificationEventHandler(this), l_gameNotificationEvent)
     if ((jexc != 0)) {
         return 0
     }

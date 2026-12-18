@@ -66,7 +66,7 @@ function AllBinaryRenderer__s_getInstance_0() {
     return 0
     return 0
 }
-function AllBinaryRenderer__m_setRunnable_1__pO(this, p_runnable,    l_runnable) {
+function AllBinaryRenderer__m_setRunnable_1__pO__xRunnable(this, p_runnable,    l_runnable) {
     l_runnable = p_runnable
     return 0
     return 0

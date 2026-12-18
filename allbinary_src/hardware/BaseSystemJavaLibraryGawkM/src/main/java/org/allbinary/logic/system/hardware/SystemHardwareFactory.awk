@@ -80,16 +80,16 @@ function SystemHardwareFactory__new_0(    this) {
     return this
     return 0
 }
-function SystemHardwareFactory__m_getInstance_1__pO(this, p_operatingSystemInterface,    l_operatingSystemInterface, l_e) {
+function SystemHardwareFactory__m_getInstance_1__pO__xGenericOperatingSystem(this, p_operatingSystemInterface,    l_operatingSystemInterface, l_e) {
     l_operatingSystemInterface = p_operatingSystemInterface
     while (1) {
         if (jt(jb((SystemHardwareFactory__uget_hardwareInterface(this) == NoHardware__s_getInstance_0())))) {
-            SystemHardwareFactory__uset_hardwareInterface(this, jm_getInstance_1__hO(HardwareFactory__s_getInstance_0(), l_operatingSystemInterface))
+            SystemHardwareFactory__uset_hardwareInterface(this, jm_getInstance_1__hO__xGenericOperatingSystem(HardwareFactory__s_getInstance_0(), l_operatingSystemInterface))
             if ((jexc != 0)) {
                 break
             }
         }
-        jm_putF_3__hSOS(SystemHardwareFactory__uget_logUtil(this), jr_str(jr_lit("jls_fb46311bf1eba9f7")), this, jgetf_CONSTRUCTOR(SystemHardwareFactory__uget_commonStrings(this)))
+        jm_putF_3__hSOS__xString_0_String(SystemHardwareFactory__uget_logUtil(this), jr_str(jr_lit("jls_fb46311bf1eba9f7")), this, jgetf_CONSTRUCTOR(SystemHardwareFactory__uget_commonStrings(this)))
         if ((jexc != 0)) {
             break
         }
@@ -98,7 +98,7 @@ function SystemHardwareFactory__m_getInstance_1__pO(this, p_operatingSystemInter
     if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
         l_e = jexc
         jexc = 0
-        jm_put_4__hSOSU(SystemHardwareFactory__uget_logUtil(this), jgetf_EXCEPTION(SystemHardwareFactory__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(SystemHardwareFactory__uget_commonStrings(this)), l_e)
+        jm_put_4__hSOSU__xString_0_String_0(SystemHardwareFactory__uget_logUtil(this), jgetf_EXCEPTION(SystemHardwareFactory__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(SystemHardwareFactory__uget_commonStrings(this)), l_e)
         if ((jexc != 0)) {
             return 0
         }

@@ -65,17 +65,17 @@ function RotationAnimationFactory__new_2(p_totalAngle, p_angleIncrement,    this
 }
 function RotationAnimationFactory__m_getInstance_1__pI(this, p_instanceId,    l_instanceId) {
     l_instanceId = p_instanceId
-    return NullRotationAnimation__s_createTotalAngle_3__hUIU(AngleInfo__s_getInstance_1__hI(RotationAnimationFactory__uget_angleIncrement(this)), RotationAnimationFactory__uget_totalAngle(this), AnimationBehavior__s_getInstance_0())
+    return NullRotationAnimation__s_createTotalAngle_3__hUIU__x0_short_0(AngleInfo__s_getInstance_1__hI(RotationAnimationFactory__uget_angleIncrement(this)), RotationAnimationFactory__uget_totalAngle(this), AnimationBehavior__s_getInstance_0())
     return 0
     return 0
 }
-function RotationAnimationFactory__m_getInstanceAnimation_1__pO(this, p_animationInterface,    l_animationInterface) {
+function RotationAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation(this, p_animationInterface,    l_animationInterface) {
     l_animationInterface = p_animationInterface
-    return NullRotationAnimation__s_createTotalAngle_3__hUIU(AngleInfo__s_getInstance_1__hI(RotationAnimationFactory__uget_angleIncrement(this)), RotationAnimationFactory__uget_totalAngle(this), AnimationBehavior__s_getInstance_0())
+    return NullRotationAnimation__s_createTotalAngle_3__hUIU__x0_short_0(AngleInfo__s_getInstance_1__hI(RotationAnimationFactory__uget_angleIncrement(this)), RotationAnimationFactory__uget_totalAngle(this), AnimationBehavior__s_getInstance_0())
     return 0
     return 0
 }
-function RotationAnimationFactory__m_setInitialScale_1__pO(this, p_scaleProperties,    l_scaleProperties) {
+function RotationAnimationFactory__m_setInitialScale_1__pO__xScaleProperties(this, p_scaleProperties,    l_scaleProperties) {
     l_scaleProperties = p_scaleProperties
     return 0
     return 0

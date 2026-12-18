@@ -94,10 +94,10 @@ function BasicPlayer__m_close_0(this) {
     return 0
     return 0
 }
-function BasicPlayer__m_addPlayerListener_1__pO(this, p_playerListener,    l_playerListener) {
+function BasicPlayer__m_addPlayerListener_1__pO__xPlayerListener(this, p_playerListener,    l_playerListener) {
     l_playerListener = p_playerListener
-    if (jt(jnot(jm_contains_1__hO(BasicPlayer__uget_listenersList(this), l_playerListener)))) {
-        jm_add_1__hO(BasicPlayer__uget_listenersList(this), l_playerListener)
+    if (jt(jnot(jm_contains_1__hO__xPlayerListener(BasicPlayer__uget_listenersList(this), l_playerListener)))) {
+        jm_add_1__hO__xPlayerListener(BasicPlayer__uget_listenersList(this), l_playerListener)
         if ((jexc != 0)) {
             return 0
         }
@@ -105,9 +105,9 @@ function BasicPlayer__m_addPlayerListener_1__pO(this, p_playerListener,    l_pla
     return 0
     return 0
 }
-function BasicPlayer__m_removePlayerListener_1__pO(this, p_playerListener,    l_playerListener) {
+function BasicPlayer__m_removePlayerListener_1__pO__xPlayerListener(this, p_playerListener,    l_playerListener) {
     l_playerListener = p_playerListener
-    jm_remove_1__hO(BasicPlayer__uget_listenersList(this), l_playerListener)
+    jm_remove_1__hO__xPlayerListener(BasicPlayer__uget_listenersList(this), l_playerListener)
     if ((jexc != 0)) {
         return 0
     }
@@ -140,7 +140,7 @@ function BasicPlayer__m_getTimeBase_0(this) {
     return 0
     return 0
 }
-function BasicPlayer__m_setTimeBase_1__pO(this, p_timeBase,    l_timeBase) {
+function BasicPlayer__m_setTimeBase_1__pO__xTimeBase(this, p_timeBase,    l_timeBase) {
     l_timeBase = p_timeBase
     BasicPlayer__uset_timeBase(this, l_timeBase)
     return 0

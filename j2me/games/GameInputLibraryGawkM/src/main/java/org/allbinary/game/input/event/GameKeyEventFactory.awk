@@ -117,7 +117,7 @@ function GameKeyEventFactory__m_init_0(this,    l_nullUtil, l_size, l_index, jfi
             if ((!jt(jb(((l_index2 = ji(l_index2 - 1)) >= 0))))) {
                 break
             }
-            jr_aset(jr_aget(GameKeyEventFactory__uget_ARRAY(this), l_index), l_index2, GameKeyEvent__s_createEvent_3__hUII(jgetf_NULL_OBJECT(l_nullUtil), l_index, l_index2))
+            jr_aset(jr_aget(GameKeyEventFactory__uget_ARRAY(this), l_index), l_index2, GameKeyEvent__s_createEvent_3__hUII__x0_int_int(jgetf_NULL_OBJECT(l_nullUtil), l_index, l_index2))
             if ((jexc != 0)) {
                 break
             }
@@ -132,7 +132,7 @@ function GameKeyEventFactory__m_init_0(this,    l_nullUtil, l_size, l_index, jfi
     return 0
     return 0
 }
-function GameKeyEventFactory__m_getInstanceForKey_2__pOI(this, p_anyType, p_key,    l_anyType, l_key, l_gameKeyEvent) {
+function GameKeyEventFactory__m_getInstanceForKey_2__pOI__xGameKeyEventSourceInterface_int(this, p_anyType, p_key,    l_anyType, l_key, l_gameKeyEvent) {
     l_anyType = p_anyType
     l_key = p_key
     l_gameKeyEvent = jr_aget(jr_aget(GameKeyEventFactory__uget_ARRAY(this), jm_getSourceId_0(l_anyType)), l_key)
@@ -143,7 +143,7 @@ function GameKeyEventFactory__m_getInstanceForKey_2__pOI(this, p_anyType, p_key,
     return 0
     return 0
 }
-function GameKeyEventFactory__m_getInstanceForInput_2__pOO(this, p_anyType, p_input,    l_anyType, l_input, l_gameKeyEvent) {
+function GameKeyEventFactory__m_getInstanceForInput_2__pOO__xGameKeyEventSourceInterface_Input(this, p_anyType, p_input,    l_anyType, l_input, l_gameKeyEvent) {
     l_anyType = p_anyType
     l_input = p_input
     l_gameKeyEvent = jr_aget(jr_aget(GameKeyEventFactory__uget_ARRAY(this), jm_getSourceId_0(l_anyType)), jm_getId_0(l_input))

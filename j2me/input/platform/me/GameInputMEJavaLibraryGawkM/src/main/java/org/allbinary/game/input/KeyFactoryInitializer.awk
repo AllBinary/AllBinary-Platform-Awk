@@ -53,7 +53,7 @@ function KeyFactoryInitializer__new_0(    this) {
     return 0
 }
 function KeyFactoryInitializer__m_init_0(this) {
-    jm_putF_3__hSOS(KeyFactoryInitializer__uget_logUtil(this), jgetf_START(KeyFactoryInitializer__uget_commonStrings(this)), this, jgetf_INIT(KeyFactoryInitializer__uget_commonStrings(this)))
+    jm_putF_3__hSOS__xString_0_String(KeyFactoryInitializer__uget_logUtil(this), jgetf_START(KeyFactoryInitializer__uget_commonStrings(this)), this, jgetf_INIT(KeyFactoryInitializer__uget_commonStrings(this)))
     if ((jexc != 0)) {
         return 0
     }

@@ -69,7 +69,7 @@ function HighScoresPaintable__new_0(    this) {
     return this
     return 0
 }
-function HighScoresPaintable__m_updateMeasurement_1__pO(this, p_graphics,    l_graphics, l_font) {
+function HighScoresPaintable__m_updateMeasurement_1__pO__xGraphics(this, p_graphics,    l_graphics, l_font) {
     l_graphics = p_graphics
     l_font = jm_getFont_0(l_graphics)
     if ((jexc != 0)) {
@@ -86,7 +86,7 @@ function HighScoresPaintable__m_updateMeasurement_1__pO(this, p_graphics,    l_g
     return 0
     return 0
 }
-function HighScoresPaintable__m_onEvent_1__pO(this, p_eventObject,    l_eventObject, l_colorChangeEvent) {
+function HighScoresPaintable__m_onEvent_1__pO__xAllBinaryEventObject(this, p_eventObject,    l_eventObject, l_colorChangeEvent) {
     l_eventObject = p_eventObject
     l_colorChangeEvent = l_eventObject
     HighScoresPaintable__uset_basicColor(this, jm_getBasicColorP_0(l_colorChangeEvent))
@@ -96,9 +96,9 @@ function HighScoresPaintable__m_onEvent_1__pO(this, p_eventObject,    l_eventObj
     return 0
     return 0
 }
-function HighScoresPaintable__m_paint_1__pO(this, p_graphics,    l_graphics, l_width, l_height, l_heading, l_topScoresWidth, l_charHeight, l_columnTwoHeading, l_columnTwoHeadingWidth, l_index, l_largestSecondColumnWidth, l_list, l_size, l_vectorIndex, l_highScore, l_nextScoreWidth) {
+function HighScoresPaintable__m_paint_1__pO__xGraphics(this, p_graphics,    l_graphics, l_width, l_height, l_heading, l_topScoresWidth, l_charHeight, l_columnTwoHeading, l_columnTwoHeadingWidth, l_index, l_largestSecondColumnWidth, l_list, l_size, l_vectorIndex, l_highScore, l_nextScoreWidth) {
     l_graphics = p_graphics
-    jm_process_1__hO(HighScoresPaintable__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(HighScoresPaintable__uget_myFontProcessor(this), l_graphics)
     if ((jexc != 0)) {
         return 0
     }
@@ -195,7 +195,7 @@ function HighScoresPaintable__m_paint_1__pO(this, p_graphics,    l_graphics, l_w
     return 0
     return 0
 }
-function HighScoresPaintable__m_setBasicColorP_1__pO(this, p_basicColor,    l_basicColor) {
+function HighScoresPaintable__m_setBasicColorP_1__pO__xBasicColor(this, p_basicColor,    l_basicColor) {
     l_basicColor = p_basicColor
     HighScoresPaintable__uset_basicColor(this, l_basicColor)
     return 0
@@ -206,7 +206,7 @@ function HighScoresPaintable__m_getBasicColorP_0(this) {
     return 0
     return 0
 }
-function HighScoresPaintable__m_setHighScores_1__pO(this, p_highScores,    l_highScores) {
+function HighScoresPaintable__m_setHighScores_1__pO__xHighScores(this, p_highScores,    l_highScores) {
     l_highScores = p_highScores
     HighScoresPaintable__uset_highScores(this, l_highScores)
     return 0

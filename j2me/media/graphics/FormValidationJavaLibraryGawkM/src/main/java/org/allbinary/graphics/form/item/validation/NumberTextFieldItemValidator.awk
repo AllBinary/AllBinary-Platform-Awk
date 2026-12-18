@@ -57,13 +57,13 @@ function NumberTextFieldItemValidator__new_4(p_textFieldItem, p_maxChars, p_min,
     return this
     return 0
 }
-function NumberTextFieldItemValidator__m_isNumberValid_1__pO(this, p_value,    l_value) {
+function NumberTextFieldItemValidator__m_isNumberValid_1__pO__xInteger(this, p_value,    l_value) {
     l_value = p_value
     return jgetf_TRUE(BooleanFactory__s_getInstance_0())
     return 0
     return 0
 }
-function NumberTextFieldItemValidator__m_toNumberVector_1__pO(this, p_value,    l_value) {
+function NumberTextFieldItemValidator__m_toNumberVector_1__pO__xInteger(this, p_value,    l_value) {
     l_value = p_value
     return BasicArrayListD__new_0()
     return 0

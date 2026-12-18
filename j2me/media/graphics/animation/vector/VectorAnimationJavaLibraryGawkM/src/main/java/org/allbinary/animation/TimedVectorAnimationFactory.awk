@@ -47,7 +47,7 @@ function TimedVectorAnimationFactory__new_0(    this) {
     return this
     return 0
 }
-function TimedVectorAnimationFactory__m_getInstance_2__pAO(this, p_points, p_basicColor,    l_points, l_basicColor) {
+function TimedVectorAnimationFactory__m_getInstance_2__pAO__xintAAA_BasicColor(this, p_points, p_basicColor,    l_points, l_basicColor) {
     l_points = p_points
     l_basicColor = p_basicColor
     return TimedVectorAnimation__new_3(l_points, l_basicColor, AnimationBehavior__s_getInstance_0())

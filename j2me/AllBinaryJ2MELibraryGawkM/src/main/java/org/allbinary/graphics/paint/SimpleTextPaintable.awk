@@ -77,7 +77,7 @@ function SimpleTextPaintable__new_2(p_text, p_basicColor,    this) {
     return this
     return 0
 }
-function SimpleTextPaintable__m_updateMeasurement_1__pO(this, p_graphics,    l_graphics, l_font) {
+function SimpleTextPaintable__m_updateMeasurement_1__pO__xGraphics(this, p_graphics,    l_graphics, l_font) {
     l_graphics = p_graphics
     l_font = jm_getFont_0(l_graphics)
     if ((jexc != 0)) {
@@ -98,9 +98,9 @@ function SimpleTextPaintable__m_updateMeasurement_1__pO(this, p_graphics,    l_g
     return 0
     return 0
 }
-function SimpleTextPaintable__m_paint_1__pO(this, p_graphics,    l_graphics, l_width) {
+function SimpleTextPaintable__m_paint_1__pO__xGraphics(this, p_graphics,    l_graphics, l_width) {
     l_graphics = p_graphics
-    jm_process_1__hO(SimpleTextPaintable__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(SimpleTextPaintable__uget_myFontProcessor(this), l_graphics)
     if ((jexc != 0)) {
         return 0
     }
@@ -119,7 +119,7 @@ function SimpleTextPaintable__m_paint_1__pO(this, p_graphics,    l_graphics, l_w
     return 0
     return 0
 }
-function SimpleTextPaintable__m_setBasicColorP_1__pO(this, p_basicColor,    l_basicColor) {
+function SimpleTextPaintable__m_setBasicColorP_1__pO__xBasicColor(this, p_basicColor,    l_basicColor) {
     l_basicColor = p_basicColor
     SimpleTextPaintable__uset_basicColor(this, l_basicColor)
     return 0

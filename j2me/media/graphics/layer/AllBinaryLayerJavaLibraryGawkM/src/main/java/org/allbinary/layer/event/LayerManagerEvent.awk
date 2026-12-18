@@ -61,7 +61,7 @@ function LayerManagerEvent__m_getLayerInterface_0(this) {
     return 0
     return 0
 }
-function LayerManagerEvent__m_setLayerInterface_1__pO(this, p_layerInterface,    l_layerInterface) {
+function LayerManagerEvent__m_setLayerInterface_1__pO__xAllBinaryLayer(this, p_layerInterface,    l_layerInterface) {
     l_layerInterface = p_layerInterface
     LayerManagerEvent__uset_layerInterface(this, l_layerInterface)
     return 0

@@ -33,12 +33,12 @@ function CompleteMotionGestureInputEventListener__new_0(    this) {
     return this
     return 0
 }
-function CompleteMotionGestureInputEventListener__m_onEvent_1__pO(this, p_eventObject,    l_eventObject) {
+function CompleteMotionGestureInputEventListener__m_onEvent_1__pO__xAllBinaryEventObject(this, p_eventObject,    l_eventObject) {
     l_eventObject = p_eventObject
     return 0
     return 0
 }
-function CompleteMotionGestureInputEventListener__m_onCompleteMotionGestureInputEvent_1__pO(this, p_completeMotionGestureInputEvent,    l_completeMotionGestureInputEvent) {
+function CompleteMotionGestureInputEventListener__m_onCompleteMotionGestureInputEvent_1__pO__xCompleteMotionGestureInputEvent(this, p_completeMotionGestureInputEvent,    l_completeMotionGestureInputEvent) {
     l_completeMotionGestureInputEvent = p_completeMotionGestureInputEvent
     return 0
     return 0

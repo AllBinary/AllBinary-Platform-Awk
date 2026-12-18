@@ -59,9 +59,9 @@ function PopupCommandFormInputProcessor__m_processInput_1__pI(this, p_key,    l_
     return 0
     return 0
 }
-function PopupCommandFormInputProcessor__m_processMotionInput_1__pO(this, p_motionGestureEvent,    l_motionGestureEvent) {
+function PopupCommandFormInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent(this, p_motionGestureEvent,    l_motionGestureEvent) {
     l_motionGestureEvent = p_motionGestureEvent
-    CommandFormInputProcessor__m_processMotionInput_1__hO(this, l_motionGestureEvent)
+    CommandFormInputProcessor__m_processMotionInput_1__hO__xMotionGestureEvent(this, l_motionGestureEvent)
     if ((jexc != 0)) {
         return 0
     }

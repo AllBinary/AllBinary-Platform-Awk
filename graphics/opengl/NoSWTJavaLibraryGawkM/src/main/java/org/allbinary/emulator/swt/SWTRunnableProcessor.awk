@@ -66,7 +66,7 @@ function SWTRunnableProcessor__s_getInstance_0() {
     return 0
     return 0
 }
-function SWTRunnableProcessor__m_process_1__pO(this, p_display,    l_display) {
+function SWTRunnableProcessor__m_process_1__pO__xEclipseDisplay(this, p_display,    l_display) {
     l_display = p_display
     return 0
     return 0

@@ -53,7 +53,7 @@ function SpinnerAI__new_3(p_direction, p_ownerLayerInterface, p_gameInput,    th
     return this
     return 0
 }
-function SpinnerAI__m_processAI_1__pO(this, p_allBinaryLayerManager,    l_allBinaryLayerManager) {
+function SpinnerAI__m_processAI_1__pO__xAllBinaryLayerManager(this, p_allBinaryLayerManager,    l_allBinaryLayerManager) {
     l_allBinaryLayerManager = p_allBinaryLayerManager
     if (jt(SpinnerAI__uget_isEven(this))) {
         BasicAI__m_processKeyAI_1__hI(this, jr_aget(SpinnerAI__uget_direction(this), 0))

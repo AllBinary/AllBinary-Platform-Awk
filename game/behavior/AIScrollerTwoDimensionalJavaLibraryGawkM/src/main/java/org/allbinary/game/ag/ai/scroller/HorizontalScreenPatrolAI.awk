@@ -103,7 +103,7 @@ function HorizontalScreenPatrolAI__new_3(p_hashtable, p_ownerLayerInterface, p_g
     return this
     return 0
 }
-function HorizontalScreenPatrolAI__m_processAI_1__pO(this, p_allBinaryLayerManager,    l_allBinaryLayerManager, l_layerInterface, l_currentOwnerLayerX, l_y, l_gameLayerManager, l_FIRE) {
+function HorizontalScreenPatrolAI__m_processAI_1__pO__xAllBinaryLayerManager(this, p_allBinaryLayerManager,    l_allBinaryLayerManager, l_layerInterface, l_currentOwnerLayerX, l_y, l_gameLayerManager, l_FIRE) {
     l_allBinaryLayerManager = p_allBinaryLayerManager
     BasicAI__m_processKeyAI_1__hI(this, HorizontalScreenPatrolAI__uget_keyDirection(this))
     if ((jexc != 0)) {

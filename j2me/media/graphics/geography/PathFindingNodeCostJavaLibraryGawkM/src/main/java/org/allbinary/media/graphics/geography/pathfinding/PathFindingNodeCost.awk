@@ -87,13 +87,13 @@ function PathFindingNodeCost__m_getPathFindingNodeCostInfo_0(this) {
     return 0
     return 0
 }
-function PathFindingNodeCost__m_setPathFindingNodeCostInfo_1__pO(this, p_pathFindingNodeCostInfo,    l_pathFindingNodeCostInfo) {
+function PathFindingNodeCost__m_setPathFindingNodeCostInfo_1__pO__xPathFindingNodeCostInfo(this, p_pathFindingNodeCostInfo,    l_pathFindingNodeCostInfo) {
     l_pathFindingNodeCostInfo = p_pathFindingNodeCostInfo
     PathFindingNodeCost__uset_pathFindingNodeCostInfoP(this, l_pathFindingNodeCostInfo)
     return 0
     return 0
 }
-function PathFindingNodeCost__m_compareTo_1__pO(this, p_pathFindingNodeCost,    l_pathFindingNodeCost) {
+function PathFindingNodeCost__m_compareTo_1__pO__xPathFindingNodeCost(this, p_pathFindingNodeCost,    l_pathFindingNodeCost) {
     l_pathFindingNodeCost = p_pathFindingNodeCost
     return jm_compareTo_1__hU(PathFindingNodeCost__uget_pathFindingNodeCostInfoP(this), jgetf_pathFindingNodeCostInfoP(l_pathFindingNodeCost))
     return 0

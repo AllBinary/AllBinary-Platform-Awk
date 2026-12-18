@@ -66,7 +66,7 @@ function OpenGLESImageTranslate__s_getInstance_0() {
     return 0
     return 0
 }
-function OpenGLESImageTranslate__m_translate_4__pOODD(this, p_gl, p_openGLESImage, p_x, p_y,    l_gl, l_openGLESImage, l_x, l_y) {
+function OpenGLESImageTranslate__m_translate_4__pOODD__xGL10_OpenGLESImage_float_float(this, p_gl, p_openGLESImage, p_x, p_y,    l_gl, l_openGLESImage, l_x, l_y) {
     l_gl = p_gl
     l_openGLESImage = p_openGLESImage
     l_x = p_x
@@ -74,7 +74,7 @@ function OpenGLESImageTranslate__m_translate_4__pOODD(this, p_gl, p_openGLESImag
     return 0
     return 0
 }
-function OpenGLESImageTranslate__m_translate2_2__pOO(this, p_gl, p_openGLESImage,    l_gl, l_openGLESImage) {
+function OpenGLESImageTranslate__m_translate2_2__pOO__xGL10_OpenGLESImage(this, p_gl, p_openGLESImage,    l_gl, l_openGLESImage) {
     l_gl = p_gl
     l_openGLESImage = p_openGLESImage
     return 0

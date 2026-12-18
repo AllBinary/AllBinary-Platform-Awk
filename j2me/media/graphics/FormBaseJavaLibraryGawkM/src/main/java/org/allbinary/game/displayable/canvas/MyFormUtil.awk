@@ -79,7 +79,7 @@ function MyFormUtil__s_getInstance_0() {
     return 0
     return 0
 }
-function MyFormUtil__m_updateMeasurement_1__pO(this, p_graphics,    l_graphics, l_font, l_displayInfo, l_features, l_isOpenGL, l_TOTAL_CHAR_WIDTH, l_width, l_pointFactory) {
+function MyFormUtil__m_updateMeasurement_1__pO__xGraphics(this, p_graphics,    l_graphics, l_font, l_displayInfo, l_features, l_isOpenGL, l_TOTAL_CHAR_WIDTH, l_width, l_pointFactory) {
     l_graphics = p_graphics
     l_font = jm_getFont_0(l_graphics)
     if ((jexc != 0)) {
@@ -101,7 +101,7 @@ function MyFormUtil__m_updateMeasurement_1__pO(this, p_graphics,    l_graphics, 
     if ((jexc != 0)) {
         return 0
     }
-    l_width = MyFontProcessor__s_defaultStringWidth_2__hOI(l_font, l_TOTAL_CHAR_WIDTH)
+    l_width = MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(l_font, l_TOTAL_CHAR_WIDTH)
     if ((jexc != 0)) {
         return 0
     }

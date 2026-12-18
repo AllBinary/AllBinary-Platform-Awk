@@ -51,7 +51,7 @@ function AdvancedRTSLayerFormFactory__init_2(this, p_label, p_itemArrayFactoryIn
         if ((jexc != 0)) {
             break
         }
-        l_scrollSelectionForm = RTSScrollSelectionFormFactory__s_getInstance_2__hSA(l_label, l_items)
+        l_scrollSelectionForm = RTSScrollSelectionFormFactory__s_getInstance_2__hSA__xString_ABCustomItemA(l_label, l_items)
         if ((jexc != 0)) {
             break
         }
@@ -64,7 +64,7 @@ function AdvancedRTSLayerFormFactory__init_2(this, p_label, p_itemArrayFactoryIn
         if ((jexc != 0)) {
             return 0
         }
-        jm_put_4__hSOSU(AdvancedRTSLayerFormFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings), l_e)
+        jm_put_4__hSOSU__xString_0_String_0(AdvancedRTSLayerFormFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings), l_e)
         if ((jexc != 0)) {
             return 0
         }
@@ -86,7 +86,7 @@ function AdvancedRTSLayerFormFactory__new_2(p_label, p_itemArrayFactoryInterface
     return this
     return 0
 }
-function AdvancedRTSLayerFormFactory__m_getInstance_1__pO(this, p_rtsLayer,    l_rtsLayer) {
+function AdvancedRTSLayerFormFactory__m_getInstance_1__pO__xRTSLayer(this, p_rtsLayer,    l_rtsLayer) {
     l_rtsLayer = p_rtsLayer
     return AdvancedRTSLayerFormFactory__uget_scrollSelectionForm(this)
     return 0

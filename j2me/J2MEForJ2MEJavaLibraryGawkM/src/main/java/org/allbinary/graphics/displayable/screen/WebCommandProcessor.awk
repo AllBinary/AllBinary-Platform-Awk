@@ -79,7 +79,7 @@ function WebCommandProcessor__s_getInstance_0() {
     return 0
     return 0
 }
-function WebCommandProcessor__m_process_3__pOOO(this, p_midletCommandListener, p_command, p_canvas,    l_midletCommandListener, l_command, l_canvas, l_e, l_commonStrings) {
+function WebCommandProcessor__m_process_3__pOOO__xCommandListener_Command_Canvas(this, p_midletCommandListener, p_command, p_canvas,    l_midletCommandListener, l_command, l_canvas, l_e, l_commonStrings) {
     l_midletCommandListener = p_midletCommandListener
     l_command = p_command
     l_canvas = p_canvas
@@ -97,7 +97,7 @@ function WebCommandProcessor__m_process_3__pOOO(this, p_midletCommandListener, p
         if ((jexc != 0)) {
             return 0
         }
-        jm_put_4__hSOSU(WebCommandProcessor__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_PROCESS(l_commonStrings), l_e)
+        jm_put_4__hSOSU__xString_0_String_0(WebCommandProcessor__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_PROCESS(l_commonStrings), l_e)
         if ((jexc != 0)) {
             return 0
         }

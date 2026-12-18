@@ -62,9 +62,9 @@ function TechRTSFormInput__new_1(p_groupInterface,    this) {
     return this
     return 0
 }
-function TechRTSFormInput__m_setAllBinaryGameLayerManager_1__pO(this, p_allBinaryGameLayerManager,    l_allBinaryGameLayerManager, l_geographicMapCompositeInterface, l_geographicMapInterface) {
+function TechRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager(this, p_allBinaryGameLayerManager,    l_allBinaryGameLayerManager, l_geographicMapCompositeInterface, l_geographicMapInterface) {
     l_allBinaryGameLayerManager = p_allBinaryGameLayerManager
-    RTSFormInput__m_setAllBinaryGameLayerManager_1__hO(this, l_allBinaryGameLayerManager)
+    RTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this, l_allBinaryGameLayerManager)
     if ((jexc != 0)) {
         return 0
     }
@@ -80,13 +80,13 @@ function TechRTSFormInput__m_setAllBinaryGameLayerManager_1__pO(this, p_allBinar
     return 0
     return 0
 }
-function TechRTSFormInput__m_processGameSpecific_5__pOOOOI(this, p_associatedRtsLayer, p_rtsPlayerLayerInterface, p_layerManager, p_item, p_itemIndex,    l_associatedRtsLayer, l_rtsPlayerLayerInterface, l_layerManager, l_item, l_itemIndex, l_commonStrings, l_stringMaker, l_technologyRTSInterfaceImageItem, l_rtsInterface, l_cost, l_capital) {
+function TechRTSFormInput__m_processGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int(this, p_associatedRtsLayer, p_rtsPlayerLayerInterface, p_layerManager, p_item, p_itemIndex,    l_associatedRtsLayer, l_rtsPlayerLayerInterface, l_layerManager, l_item, l_itemIndex, l_commonStrings, l_stringMaker, l_technologyRTSInterfaceImageItem, l_rtsInterface, l_cost, l_capital) {
     l_associatedRtsLayer = p_associatedRtsLayer
     l_rtsPlayerLayerInterface = p_rtsPlayerLayerInterface
     l_layerManager = p_layerManager
     l_item = p_item
     l_itemIndex = p_itemIndex
-    RTSFormInput__m_process_1__hO(this, l_layerManager)
+    RTSFormInput__m_process_1__hO__xAllBinaryLayerManager(this, l_layerManager)
     if ((jexc != 0)) {
         return 0
     }
@@ -103,7 +103,7 @@ function TechRTSFormInput__m_processGameSpecific_5__pOOOOI(this, p_associatedRts
     if ((jexc != 0)) {
         return 0
     }
-    jm_putF_3__hSOS(TechRTSFormInput__uget_logUtil(this), jm_toString_0(jm_appendboolean_1__hZ(jm_append_1__hS(l_stringMaker, jr_str(jr_lit("jls_b334ad0eebfd9d3d"))), jm_isUpgradeable_0(l_rtsInterface))), this, jgetf_PROCESS(l_commonStrings))
+    jm_putF_3__hSOS__xString_0_String(TechRTSFormInput__uget_logUtil(this), jm_toString_0(jm_appendboolean_1__hZ(jm_append_1__hS(l_stringMaker, jr_str(jr_lit("jls_b334ad0eebfd9d3d"))), jm_isUpgradeable_0(l_rtsInterface))), this, jgetf_PROCESS(l_commonStrings))
     if ((jexc != 0)) {
         return 0
     }
@@ -120,7 +120,7 @@ function TechRTSFormInput__m_processGameSpecific_5__pOOOOI(this, p_associatedRts
         if ((jexc != 0)) {
             return 0
         }
-        jm_putF_3__hSOS(TechRTSFormInput__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(l_stringMaker, l_cost), jr_str(jr_lit("jls_652b9d9a570db8bf"))), jm_getTotalMoney_0(l_capital))), this, jgetf_PROCESS(l_commonStrings))
+        jm_putF_3__hSOS__xString_0_String(TechRTSFormInput__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(l_stringMaker, l_cost), jr_str(jr_lit("jls_652b9d9a570db8bf"))), jm_getTotalMoney_0(l_capital))), this, jgetf_PROCESS(l_commonStrings))
         if ((jexc != 0)) {
             return 0
         }

@@ -68,20 +68,20 @@ function ImageMiniMapLayer__m_init_0(this,    l_aWidth, l_aHeight) {
     if ((jexc != 0)) {
         return 0
     }
-    ImageMiniMapLayer__uset_image(this, PaintableToImageUtil__s_getImage_3__hUII(ImageMiniMapLayer__uget_allBinaryTiledLayer(this), l_aWidth, l_aHeight))
+    ImageMiniMapLayer__uset_image(this, PaintableToImageUtil__s_getImage_3__hUII__x0_int_int(ImageMiniMapLayer__uget_allBinaryTiledLayer(this), l_aWidth, l_aHeight))
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function ImageMiniMapLayer__m_paint_1__pO(this, p_graphics,    l_graphics) {
+function ImageMiniMapLayer__m_paint_1__pO__xGraphics(this, p_graphics,    l_graphics) {
     l_graphics = p_graphics
-    jm_drawImage_4__hOUUI(l_graphics, ImageMiniMapLayer__uget_image(this), ImageMiniMapLayer__uget_x(this), ImageMiniMapLayer__uget_y(this), ImageMiniMapLayer__uget_anchor(this))
+    jm_drawImage_4__hOUUI__x0_0_0_int(l_graphics, ImageMiniMapLayer__uget_image(this), ImageMiniMapLayer__uget_x(this), ImageMiniMapLayer__uget_y(this), ImageMiniMapLayer__uget_anchor(this))
     if ((jexc != 0)) {
         return 0
     }
-    jm_paintDots_1__hO(this, l_graphics)
+    jm_paintDots_1__hO__xGraphics(this, l_graphics)
     if ((jexc != 0)) {
         return 0
     }

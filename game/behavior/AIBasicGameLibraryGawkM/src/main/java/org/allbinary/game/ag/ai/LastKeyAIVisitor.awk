@@ -57,7 +57,7 @@ function LastKeyAIVisitor__new_0(    this) {
     return this
     return 0
 }
-function LastKeyAIVisitor__m_visit_1__pO(this, p_anyType,    l_anyType, l_basicAI, l_key, l_e, l_commonStrings) {
+function LastKeyAIVisitor__m_visit_1__pO__xAny(this, p_anyType,    l_anyType, l_basicAI, l_key, l_e, l_commonStrings) {
     l_anyType = p_anyType
     while (1) {
         l_basicAI = l_anyType
@@ -80,7 +80,7 @@ function LastKeyAIVisitor__m_visit_1__pO(this, p_anyType,    l_anyType, l_basicA
         if ((jexc != 0)) {
             return 0
         }
-        jm_put_4__hSOSU(LastKeyAIVisitor__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_VISIT(l_commonStrings), l_e)
+        jm_put_4__hSOSU__xString_0_String_0(LastKeyAIVisitor__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_VISIT(l_commonStrings), l_e)
         if ((jexc != 0)) {
             return 0
         }

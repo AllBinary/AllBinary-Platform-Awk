@@ -391,7 +391,7 @@ function PCKeyFactory__s_getInstance_0() {
     return 0
     return 0
 }
-function PCKeyFactory__m_isSubmission_1__pO(this, p_input,    l_input) {
+function PCKeyFactory__m_isSubmission_1__pO__xInput(this, p_input,    l_input) {
     l_input = p_input
     if (jt(jb((l_input == PCKeyFactory__uget_ENTER(this))))) {
         return 1
@@ -400,7 +400,7 @@ function PCKeyFactory__m_isSubmission_1__pO(this, p_input,    l_input) {
     return 0
     return 0
 }
-function PCKeyFactory__m_isDelete_1__pO(this, p_input,    l_input) {
+function PCKeyFactory__m_isDelete_1__pO__xInput(this, p_input,    l_input) {
     l_input = p_input
     if (jt(jb((l_input == PCKeyFactory__uget_DEL(this))))) {
         return 1
@@ -409,7 +409,7 @@ function PCKeyFactory__m_isDelete_1__pO(this, p_input,    l_input) {
     return 0
     return 0
 }
-function PCKeyFactory__m_isBackSpace_1__pO(this, p_input,    l_input) {
+function PCKeyFactory__m_isBackSpace_1__pO__xInput(this, p_input,    l_input) {
     l_input = p_input
     if (jt(jb((l_input == PCKeyFactory__uget_BACK_SPACE(this))))) {
         return 1
@@ -418,7 +418,7 @@ function PCKeyFactory__m_isBackSpace_1__pO(this, p_input,    l_input) {
     return 0
     return 0
 }
-function PCKeyFactory__m_isUp_1__pO(this, p_input,    l_input) {
+function PCKeyFactory__m_isUp_1__pO__xInput(this, p_input,    l_input) {
     l_input = p_input
     if (jt(jb((jt(jb((l_input == PCKeyFactory__uget_DPAD_UP(this)))) || jt(jb((l_input == PCKeyFactory__uget_DPAD_UP2(this)))))))) {
         return 1
@@ -427,7 +427,7 @@ function PCKeyFactory__m_isUp_1__pO(this, p_input,    l_input) {
     return 0
     return 0
 }
-function PCKeyFactory__m_isDown_1__pO(this, p_input,    l_input) {
+function PCKeyFactory__m_isDown_1__pO__xInput(this, p_input,    l_input) {
     l_input = p_input
     if (jt(jb((jt(jb((l_input == PCKeyFactory__uget_DPAD_DOWN(this)))) || jt(jb((l_input == PCKeyFactory__uget_DPAD_DOWN2(this)))))))) {
         return 1
@@ -436,7 +436,7 @@ function PCKeyFactory__m_isDown_1__pO(this, p_input,    l_input) {
     return 0
     return 0
 }
-function PCKeyFactory__m_isLeft_1__pO(this, p_input,    l_input) {
+function PCKeyFactory__m_isLeft_1__pO__xInput(this, p_input,    l_input) {
     l_input = p_input
     if (jt(jb((jt(jb((l_input == PCKeyFactory__uget_DPAD_LEFT(this)))) || jt(jb((l_input == PCKeyFactory__uget_DPAD_LEFT2(this)))))))) {
         return 1
@@ -445,7 +445,7 @@ function PCKeyFactory__m_isLeft_1__pO(this, p_input,    l_input) {
     return 0
     return 0
 }
-function PCKeyFactory__m_isRight_1__pO(this, p_input,    l_input) {
+function PCKeyFactory__m_isRight_1__pO__xInput(this, p_input,    l_input) {
     l_input = p_input
     if (jt(jb((jt(jb((l_input == PCKeyFactory__uget_DPAD_RIGHT(this)))) || jt(jb((l_input == PCKeyFactory__uget_DPAD_RIGHT2(this)))))))) {
         return 1
@@ -454,7 +454,7 @@ function PCKeyFactory__m_isRight_1__pO(this, p_input,    l_input) {
     return 0
     return 0
 }
-function PCKeyFactory__m_isEnter_1__pO(this, p_input,    l_input) {
+function PCKeyFactory__m_isEnter_1__pO__xInput(this, p_input,    l_input) {
     l_input = p_input
     if (jt(jb((l_input == PCKeyFactory__uget_ENTER(this))))) {
         return 1

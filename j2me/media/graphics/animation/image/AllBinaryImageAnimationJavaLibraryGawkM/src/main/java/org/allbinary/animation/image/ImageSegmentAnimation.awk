@@ -102,7 +102,7 @@ function ImageSegmentAnimation__m_getSize_0(this) {
     return 0
     return 0
 }
-function ImageSegmentAnimation__m_setSequence_1__pA(this, p_sequenceArray,    l_sequenceArray) {
+function ImageSegmentAnimation__m_setSequence_1__pA__xintA(this, p_sequenceArray,    l_sequenceArray) {
     l_sequenceArray = p_sequenceArray
     ImageSegmentAnimation__uset_sequenceArray(this, l_sequenceArray)
     return 0
@@ -113,7 +113,7 @@ function ImageSegmentAnimation__m_getSequence_0(this) {
     return 0
     return 0
 }
-function ImageSegmentAnimation__m_paintXY_3__pOII(this, p_graphics, p_x, p_y,    l_graphics, l_x, l_y) {
+function ImageSegmentAnimation__m_paintXY_3__pOII__xGraphics_int_int(this, p_graphics, p_x, p_y,    l_graphics, l_x, l_y) {
     l_graphics = p_graphics
     l_x = p_x
     l_y = p_y

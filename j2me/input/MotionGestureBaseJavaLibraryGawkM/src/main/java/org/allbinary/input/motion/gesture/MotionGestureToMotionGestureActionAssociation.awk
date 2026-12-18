@@ -58,7 +58,7 @@ function MotionGestureToMotionGestureActionAssociation__m_getMotionGesture_0(thi
     return 0
     return 0
 }
-function MotionGestureToMotionGestureActionAssociation__m_setMotionGestures_1__pO(this, p_list,    l_list) {
+function MotionGestureToMotionGestureActionAssociation__m_setMotionGestures_1__pO__xBasicArrayList(this, p_list,    l_list) {
     l_list = p_list
     MotionGestureToMotionGestureActionAssociation__uset_list(this, l_list)
     return 0
@@ -69,13 +69,13 @@ function MotionGestureToMotionGestureActionAssociation__m_getCommandAction_0(thi
     return 0
     return 0
 }
-function MotionGestureToMotionGestureActionAssociation__m_setMotionGestureAction_1__pO(this, p_commandAction,    l_commandAction) {
+function MotionGestureToMotionGestureActionAssociation__m_setMotionGestureAction_1__pO__xCompleteMotionGestureInputEvent(this, p_commandAction,    l_commandAction) {
     l_commandAction = p_commandAction
     MotionGestureToMotionGestureActionAssociation__uset_motionGestureAction(this, l_commandAction)
     return 0
     return 0
 }
-function MotionGestureToMotionGestureActionAssociation__m_isMotionGestureArrayEquals_1__pO(this, p_aList,    l_aList, l_size, l_i, jfirst_N67100) {
+function MotionGestureToMotionGestureActionAssociation__m_isMotionGestureArrayEquals_1__pO__xBasicArrayList(this, p_aList,    l_aList, l_size, l_i, jfirst_N67100) {
     l_aList = p_aList
     l_size = jm_size_0(l_aList)
     if ((jexc != 0)) {

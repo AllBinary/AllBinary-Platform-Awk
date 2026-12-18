@@ -74,7 +74,7 @@ function OnDemandResources__m_init_0(this) {
     return 0
     return 0
 }
-function OnDemandResources__m_initAt_5__pOOISI(this, p_imageCache, p_resourceAnimationInterfaceFactoryInterfaceFactory, p_portion, p_loadingString, p_index,    l_imageCache, l_resourceAnimationInterfaceFactoryInterfaceFactory, l_portion, l_loadingString, l_index) {
+function OnDemandResources__m_initAt_5__pOOISI__xImageCache_BaseResourceAnimationInterfaceFactoryInterfaceFactory_int_String_int(this, p_imageCache, p_resourceAnimationInterfaceFactoryInterfaceFactory, p_portion, p_loadingString, p_index,    l_imageCache, l_resourceAnimationInterfaceFactoryInterfaceFactory, l_portion, l_loadingString, l_index) {
     l_imageCache = p_imageCache
     l_resourceAnimationInterfaceFactoryInterfaceFactory = p_resourceAnimationInterfaceFactoryInterfaceFactory
     l_portion = p_portion

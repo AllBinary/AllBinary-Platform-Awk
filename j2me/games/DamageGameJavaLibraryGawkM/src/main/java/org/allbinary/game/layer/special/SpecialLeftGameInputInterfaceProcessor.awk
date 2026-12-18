@@ -49,7 +49,7 @@ function SpecialLeftGameInputInterfaceProcessor__new_1(p_collidableDestroyableDa
     return this
     return 0
 }
-function SpecialLeftGameInputInterfaceProcessor__m_processEvent_2__pOO(this, p_allbinaryLayerManager, p_gameKeyEvent,    l_allbinaryLayerManager, l_gameKeyEvent) {
+function SpecialLeftGameInputInterfaceProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this, p_allbinaryLayerManager, p_gameKeyEvent,    l_allbinaryLayerManager, l_gameKeyEvent) {
     l_allbinaryLayerManager = p_allbinaryLayerManager
     l_gameKeyEvent = p_gameKeyEvent
     jm_left_0(SpecialLeftGameInputInterfaceProcessor__uget_specialGameInputInterface(this))

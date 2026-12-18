@@ -50,7 +50,7 @@ function ScrollOverAllowOutsideAtEndAI__new_2(p_ownerLayerInterface, p_gameInput
     return this
     return 0
 }
-function ScrollOverAllowOutsideAtEndAI__m_processAI_1__pO(this, p_allBinaryLayerManager,    l_allBinaryLayerManager, l_ownerLayerInterface, l_x, l_y, l_width, l_height, l_displayInfo) {
+function ScrollOverAllowOutsideAtEndAI__m_processAI_1__pO__xAllBinaryLayerManager(this, p_allBinaryLayerManager,    l_allBinaryLayerManager, l_ownerLayerInterface, l_x, l_y, l_width, l_height, l_displayInfo) {
     l_allBinaryLayerManager = p_allBinaryLayerManager
     l_ownerLayerInterface = jm_getOwnerLayerInterface_0(this)
     if ((jexc != 0)) {

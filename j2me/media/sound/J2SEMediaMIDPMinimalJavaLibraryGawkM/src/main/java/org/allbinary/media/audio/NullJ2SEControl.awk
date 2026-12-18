@@ -14,14 +14,14 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.media.audio
-# jclass NullJ2SEControl extends Control
+# jclass NullJ2SEControl extends SampledControl
 # jglobal NullJ2SEControl__sinit
 function NullJ2SEControl__clinit() {
     if ((NullJ2SEControl__sinit != 0)) {
         return 0
     }
     NullJ2SEControl__sinit = 1
-    Control__clinit()
+    SampledControl__clinit()
     return 0
     return 0
 }
@@ -31,7 +31,7 @@ function NullJ2SEControl__initFields(this) {
 }
 function NullJ2SEControl__init_1(this, p_type,    l_type) {
     l_type = p_type
-    Control__init_1(this, l_type)
+    SampledControl__init_1(this, l_type)
     if ((jexc != 0)) {
         return 0
     }

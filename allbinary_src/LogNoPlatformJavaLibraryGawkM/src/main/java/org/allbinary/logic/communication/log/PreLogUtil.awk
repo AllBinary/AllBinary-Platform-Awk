@@ -53,7 +53,7 @@ function PreLogUtil__s_put_3__pSOS(p_specialMessage, p_anyType, p_functionName, 
     l_specialMessage = p_specialMessage
     l_anyType = p_anyType
     l_functionName = p_functionName
-    PreLogUtil__s_putOE_4__hSOSU(l_specialMessage, l_anyType, l_functionName, jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))
+    PreLogUtil__s_putOE_4__hSOSU__xString_Any_String_0(l_specialMessage, l_anyType, l_functionName, jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))
     if ((jexc != 0)) {
         return 0
     }

@@ -119,7 +119,7 @@ function BooleanUtil__m_isStringBoolean_1__pS(this, p_booleanString,    l_boolea
     return 0
     return 0
 }
-function BooleanUtil__m_toStringFromBooleanArray_1__pA(this, p_booleanArray,    l_booleanArray, l_stringMaker, l_size, l_index, jfirst_N67537) {
+function BooleanUtil__m_toStringFromBooleanArray_1__pA__xbooleanA(this, p_booleanArray,    l_booleanArray, l_stringMaker, l_size, l_index, jfirst_N67537) {
     l_booleanArray = p_booleanArray
     l_stringMaker = StringMaker__new_0()
     if ((jexc != 0)) {

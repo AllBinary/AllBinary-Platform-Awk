@@ -67,7 +67,7 @@ function NullLayer__new_0(    this) {
     return this
     return 0
 }
-function NullLayer__m_paint_1__pO(this, p_graphics,    l_graphics) {
+function NullLayer__m_paint_1__pO__xGraphics(this, p_graphics,    l_graphics) {
     l_graphics = p_graphics
     return 0
     return 0

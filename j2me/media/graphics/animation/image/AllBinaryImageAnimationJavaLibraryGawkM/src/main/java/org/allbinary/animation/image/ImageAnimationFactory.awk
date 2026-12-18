@@ -63,7 +63,7 @@ function ImageAnimationFactory__new_6(p_image, p_width, p_height, p_dx, p_dy, p_
 }
 function ImageAnimationFactory__m_getInstance_1__pI(this, p_instanceId,    l_instanceId, l_scaledImage, l_openGLUtil) {
     l_instanceId = p_instanceId
-    l_scaledImage = jm_createImage_5__hUIIII(ImageAnimationFactory__uget_animationFactoryImageScaleUtil(this), jm_getImage_0(this), jgetf_width(ImageAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_height(ImageAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_scaleWidth(ImageAnimationFactory__uget_scaleProperties(this)), jgetf_scaleHeight(ImageAnimationFactory__uget_scaleProperties(this)))
+    l_scaledImage = jm_createImage_5__hUIIII__x0_int_int_int_int(ImageAnimationFactory__uget_animationFactoryImageScaleUtil(this), jm_getImage_0(this), jgetf_width(ImageAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_height(ImageAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_scaleWidth(ImageAnimationFactory__uget_scaleProperties(this)), jgetf_scaleHeight(ImageAnimationFactory__uget_scaleProperties(this)))
     if ((jexc != 0)) {
         return 0
     }
@@ -71,7 +71,7 @@ function ImageAnimationFactory__m_getInstance_1__pI(this, p_instanceId,    l_ins
     if ((jexc != 0)) {
         return 0
     }
-    l_scaledImage = jm_addImage_1__hO(l_openGLUtil, l_scaledImage)
+    l_scaledImage = jm_addImage_1__hO__xImage(l_openGLUtil, l_scaledImage)
     if ((jexc != 0)) {
         return 0
     }

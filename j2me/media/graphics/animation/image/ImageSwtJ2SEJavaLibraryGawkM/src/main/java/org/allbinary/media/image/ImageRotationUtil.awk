@@ -76,21 +76,21 @@ function ImageRotationUtil__new_0(    this) {
     return this
     return 0
 }
-function ImageRotationUtil__m_rotateImage_3__pOOI(this, p_originalImage, p_image, p_totalAngle,    l_originalImage, l_image, l_totalAngle, l_originalImage2, l_openGLESImage, l_originalSwtImage, l_gc, l_copySwtImage, l_swtImage) {
+function ImageRotationUtil__m_rotateImage_3__pOOI__xImage_Image_int(this, p_originalImage, p_image, p_totalAngle,    l_originalImage, l_image, l_totalAngle, l_originalImage2, l_openGLESImage, l_originalSwtImage, l_gc, l_copySwtImage, l_swtImage) {
     l_originalImage = p_originalImage
     l_image = p_image
     l_totalAngle = p_totalAngle
     l_originalImage2 = l_originalImage
     if (jt(jm_isFeature_1__hU(ImageRotationUtil__uget_features(this), jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0())))) {
         if (jt(jb((jm_getType_0(l_image) >= OpenGLESImage__sget_TYPE())))) {
-            l_openGLESImage = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(l_image)
+            l_openGLESImage = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(l_image)
             if ((jexc != 0)) {
                 return 0
             }
             jsetf_angle(jgetf_openGLESImageProperties(l_openGLESImage), l_totalAngle)
             return 0
         } else {
-            PreLogUtil__s_put_3__hSOS(jr_concat(jr_concat(jr_concat(jr_str(jr_lit("jls_4832bb2fe9bcde73")), jr_strOf(l_image)), jr_str(jr_lit("jls_ca6451ae0fd4fbb2"))), jr_strOfLong(jm_getType_0(l_image))), this, jr_str(jr_lit("jls_6f8419cba30b520d")))
+            PreLogUtil__s_put_3__hSOS__xString_0_String(jr_concat(jr_concat(jr_concat(jr_str(jr_lit("jls_4832bb2fe9bcde73")), jr_strOf(l_image)), jr_str(jr_lit("jls_ca6451ae0fd4fbb2"))), jr_strOfLong(jm_getType_0(l_image))), this, jr_str(jr_lit("jls_6f8419cba30b520d")))
             if ((jexc != 0)) {
                 return 0
             }
@@ -112,12 +112,12 @@ function ImageRotationUtil__m_rotateImage_3__pOOI(this, p_originalImage, p_image
         if ((jexc != 0)) {
             return 0
         }
-        jm_rotateImage_4__hOOOI(ImageRotationUtil__uget_imageSwtRotationUtil(this), l_originalSwtImage, l_copySwtImage, l_gc, l_totalAngle)
+        jm_rotateImage_4__hOOOI__xImage_Image_GC_int(ImageRotationUtil__uget_imageSwtRotationUtil(this), l_originalSwtImage, l_copySwtImage, l_gc, l_totalAngle)
         if ((jexc != 0)) {
             return 0
         }
     } else {
-        PreLogUtil__s_put_3__hSOS(jr_concat(jr_str(jr_lit("jls_d7e2dea8601c1bb7")), jm_toString_0(l_image)), this, jr_str(jr_lit("jls_6f8419cba30b520d")))
+        PreLogUtil__s_put_3__hSOS__xString_0_String(jr_concat(jr_str(jr_lit("jls_d7e2dea8601c1bb7")), jm_toString_0(l_image)), this, jr_str(jr_lit("jls_6f8419cba30b520d")))
         if ((jexc != 0)) {
             return 0
         }
@@ -125,7 +125,7 @@ function ImageRotationUtil__m_rotateImage_3__pOOI(this, p_originalImage, p_image
     return 0
     return 0
 }
-function ImageRotationUtil__m_createRotatedImage_2__pOI(this, p_originalImage, p_rotationInDegrees,    l_originalImage, l_rotationInDegrees) {
+function ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int(this, p_originalImage, p_rotationInDegrees,    l_originalImage, l_rotationInDegrees) {
     l_originalImage = p_originalImage
     l_rotationInDegrees = p_rotationInDegrees
     return l_originalImage

@@ -60,7 +60,7 @@ function NullAIFactory__new_0(    this) {
     return this
     return 0
 }
-function NullAIFactory__m_getInstance_3__pOOO(this, p_hashtable, p_ownerLayerInterface, p_gameInput,    l_hashtable, l_ownerLayerInterface, l_gameInput) {
+function NullAIFactory__m_getInstance_3__pOOO__xABHashtable_AllBinaryLayer_GameInput(this, p_hashtable, p_ownerLayerInterface, p_gameInput,    l_hashtable, l_ownerLayerInterface, l_gameInput) {
     l_hashtable = p_hashtable
     l_ownerLayerInterface = p_ownerLayerInterface
     l_gameInput = p_gameInput

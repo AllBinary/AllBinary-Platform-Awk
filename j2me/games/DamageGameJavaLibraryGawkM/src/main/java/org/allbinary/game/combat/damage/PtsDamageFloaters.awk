@@ -67,7 +67,7 @@ function PtsDamageFloaters__initFields(this) {
     return 0
     return 0
 }
-function PtsDamageFloaters__init_1(this, p_layerInterface,    l_layerInterface, l_CHAR_ARRAY, l_index, jfirst_N70656) {
+function PtsDamageFloaters__init_1(this, p_layerInterface,    l_layerInterface, l_CHAR_ARRAY, l_index, jfirst_N70671) {
     l_layerInterface = p_layerInterface
     DamageFloaters__init_0(this)
     if ((jexc != 0)) {
@@ -84,12 +84,12 @@ function PtsDamageFloaters__init_1(this, p_layerInterface,    l_layerInterface, 
         return 0
     }
     l_index = ji((jr_alen(PtsDamageFloaters__uget_lastDamageString(this)) - 1))
-    jfirst_N70656 = 1
+    jfirst_N70671 = 1
     while (1) {
-        if ((!jfirst_N70656)) {
+        if ((!jfirst_N70671)) {
             l_index = ji((l_index - 1))
         }
-        jfirst_N70656 = 0
+        jfirst_N70671 = 0
         if ((!jt(jb((l_index >= 0))))) {
             break
         }
@@ -139,7 +139,7 @@ function PtsDamageFloaters__m_add_1__pI(this, p_damage,    l_damage, l_index) {
     return 0
     return 0
 }
-function PtsDamageFloaters__m_paint_1__pO(this, p_graphics,    l_graphics, l_viewPosition, l_x, l_y, l_index, jfirst_N71316, l_delta) {
+function PtsDamageFloaters__m_paint_1__pO__xGraphics(this, p_graphics,    l_graphics, l_viewPosition, l_x, l_y, l_index, jfirst_N71331, l_delta) {
     l_graphics = p_graphics
     l_viewPosition = jm_getViewPosition_0(PtsDamageFloaters__uget_layerInterface(this))
     if ((jexc != 0)) {
@@ -154,22 +154,22 @@ function PtsDamageFloaters__m_paint_1__pO(this, p_graphics,    l_graphics, l_vie
         return 0
     }
     l_index = ji((jr_alen(PtsDamageFloaters__uget_lastDamage(this)) - 1))
-    jfirst_N71316 = 1
+    jfirst_N71331 = 1
     while (1) {
-        if ((!jfirst_N71316)) {
+        if ((!jfirst_N71331)) {
             l_index = ji((l_index - 1))
         }
-        jfirst_N71316 = 0
+        jfirst_N71331 = 0
         if ((!jt(jb((l_index >= 0))))) {
             break
         }
         if (jt(jb((jr_aget(PtsDamageFloaters__uget_lastDamage(this), l_index) != 0)))) {
             l_delta = ji((10 * (ji((l_index + 2)))))
-            jm_setBasicColorP_2__hOU(PtsDamageFloaters__uget_basicSetColorUtil(this), l_graphics, jm_get_0(PtsDamageFloaters__sget_basicColorArrayIndexer()))
+            jm_setBasicColorP_2__hOU__xGraphics_0(PtsDamageFloaters__uget_basicSetColorUtil(this), l_graphics, jm_get_0(PtsDamageFloaters__sget_basicColorArrayIndexer()))
             if ((jexc != 0)) {
                 break
             }
-            jm_drawChars_6__hAIIIII(l_graphics, jr_aget(PtsDamageFloaters__uget_lastDamageString(this), l_index), 0, jr_aget(PtsDamageFloaters__uget_lastDamageStringSizeArray(this), l_index), ji((l_x - jm_getNextInt_1__hI(PtsDamageFloaters__uget_myRandomFactory(this), l_delta))), ji((l_y - l_delta)), 0)
+            jm_drawChars_6__hAIIIII__x0_int_int_int_int_int(l_graphics, jr_aget(PtsDamageFloaters__uget_lastDamageString(this), l_index), 0, jr_aget(PtsDamageFloaters__uget_lastDamageStringSizeArray(this), l_index), ji((l_x - jm_getNextInt_1__hI(PtsDamageFloaters__uget_myRandomFactory(this), l_delta))), ji((l_y - l_delta)), 0)
             if ((jexc != 0)) {
                 break
             }

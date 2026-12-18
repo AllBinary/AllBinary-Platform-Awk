@@ -121,7 +121,7 @@ function InputFactory__new_0(    this) {
     return this
     return 0
 }
-function InputFactory__m_add_2__pIO(this, p_id, p_input,    l_id, l_input) {
+function InputFactory__m_add_2__pIO__xint_Input(this, p_id, p_input,    l_id, l_input) {
     l_id = p_id
     l_input = p_input
     jr_aset(InputFactory__uget_inputIntegerArray(this), l_id, l_input)
@@ -137,7 +137,7 @@ function InputFactory__m_getInstanceById_1__pI(this, p_id,    l_id) {
         l_id = ji((0 - l_id))
     }
     if (jt(jb((l_id > jr_alen(InputFactory__uget_inputIntegerArray(this)))))) {
-        jm_putF_3__hSOS(InputFactory__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_40bf372778d346e5"))), l_id)), this, jgetf_GET_INSTANCE(InputFactory__uget_commonStrings(this)))
+        jm_putF_3__hSOS__xString_0_String(InputFactory__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_40bf372778d346e5"))), l_id)), this, jgetf_GET_INSTANCE(InputFactory__uget_commonStrings(this)))
         if ((jexc != 0)) {
             return 0
         }

@@ -69,7 +69,7 @@ function WeaponLayer__init_8(this, p_name, p_remoteInfo, p_multiPlayerType, p_mo
     }
     WeaponLayer__initFields(this)
     WeaponLayer__uset_initAnimationInterface(this, l_animationInterface)
-    jm_setAnimationInterface_1__hO(this, l_animationInterface)
+    jm_setAnimationInterface_1__hO__xAnimation(this, l_animationInterface)
     if ((jexc != 0)) {
         return 0
     }
@@ -89,9 +89,9 @@ function WeaponLayer__new_8(p_name, p_remoteInfo, p_multiPlayerType, p_movement,
     return this
     return 0
 }
-function WeaponLayer__m_setCollidableInferface_1__pO(this, p_collidableInferface,    l_collidableInferface) {
+function WeaponLayer__m_setCollidableInferface_1__pO__xCollidableBaseBehavior(this, p_collidableInferface,    l_collidableInferface) {
     l_collidableInferface = p_collidableInferface
-    MultiPlayerGameLayer__m_setCollidableInferface_1__hO(this, l_collidableInferface)
+    MultiPlayerGameLayer__m_setCollidableInferface_1__hO__xCollidableBaseBehavior(this, l_collidableInferface)
     if ((jexc != 0)) {
         return 0
     }
@@ -112,13 +112,13 @@ function WeaponLayer__m_initXYZ_3__pIII(this, p_x, p_y, p_z,    l_x, l_y, l_z) {
     return 0
     return 0
 }
-function WeaponLayer__m_init_5__pOIIOO(this, p_sourceLayerInterface, p_angle, p_otherAngle, p_weaponProperties, p_scoreable,    l_sourceLayerInterface, l_angle, l_otherAngle, l_weaponProperties, l_scoreable) {
+function WeaponLayer__m_init_5__pOIIOO__xAllBinaryLayer_int_int_WeaponProperties_ScoreableInterface(this, p_sourceLayerInterface, p_angle, p_otherAngle, p_weaponProperties, p_scoreable,    l_sourceLayerInterface, l_angle, l_otherAngle, l_weaponProperties, l_scoreable) {
     l_sourceLayerInterface = p_sourceLayerInterface
     l_angle = p_angle
     l_otherAngle = p_otherAngle
     l_weaponProperties = p_weaponProperties
     l_scoreable = p_scoreable
-    jm_setWeaponPropertiesP_1__hO(this, l_weaponProperties)
+    jm_setWeaponPropertiesP_1__hO__xWeaponProperties(this, l_weaponProperties)
     if ((jexc != 0)) {
         return 0
     }
@@ -130,11 +130,11 @@ function WeaponLayer__m_init_5__pOIIOO(this, p_sourceLayerInterface, p_angle, p_
     if ((jexc != 0)) {
         return 0
     }
-    jm_setOwnerLayerInterface_1__hO(this, l_sourceLayerInterface)
+    jm_setOwnerLayerInterface_1__hO__xAllBinaryLayer(this, l_sourceLayerInterface)
     if ((jexc != 0)) {
         return 0
     }
-    jm_init_1__hO(WeaponLayer__uget_collidableWeaponBehavior(this), l_sourceLayerInterface)
+    jm_init_1__hO__xAllBinaryLayer(WeaponLayer__uget_collidableWeaponBehavior(this), l_sourceLayerInterface)
     if ((jexc != 0)) {
         return 0
     }
@@ -154,7 +154,7 @@ function WeaponLayer__m_init_5__pOIIOO(this, p_sourceLayerInterface, p_angle, p_
     if ((jexc != 0)) {
         return 0
     }
-    jm_init_3__hUII(WeaponLayer__uget_movement(this), jm_getSpeed_0(l_weaponProperties), l_angle, l_otherAngle)
+    jm_init_3__hUII__x0_int_int(WeaponLayer__uget_movement(this), jm_getSpeed_0(l_weaponProperties), l_angle, l_otherAngle)
     if ((jexc != 0)) {
         return 0
     }
@@ -180,7 +180,7 @@ function WeaponLayer__m_setGroupInterfaces_0(this,    l_basicGroupFactory) {
     return 0
     return 0
 }
-function WeaponLayer__m_processTick_1__pO(this, p_allBinaryLayerManager,    l_allBinaryLayerManager, l_indexedAnimationInterface, l_currentFrame, l_collidableWeaponBehavior) {
+function WeaponLayer__m_processTick_1__pO__xAllBinaryLayerManager(this, p_allBinaryLayerManager,    l_allBinaryLayerManager, l_indexedAnimationInterface, l_currentFrame, l_collidableWeaponBehavior) {
     l_allBinaryLayerManager = p_allBinaryLayerManager
     if (jt(jb((jt(jm_isExhausted_0(this)) && jt(jnot(jm_isDestroyed_0(this))))))) {
         if (jt(jm_isReadyForExplosion_0(this))) {
@@ -308,7 +308,7 @@ function WeaponLayer__m_getInitDamage_0(this) {
     return 0
     return 0
 }
-function WeaponLayer__m_setAnimationInterface_1__pO(this, p_animationInterface,    l_animationInterface) {
+function WeaponLayer__m_setAnimationInterface_1__pO__xAnimation(this, p_animationInterface,    l_animationInterface) {
     l_animationInterface = p_animationInterface
     WeaponLayer__uset_animationInterface(this, l_animationInterface)
     return 0
@@ -324,7 +324,7 @@ function WeaponLayer__m_getInitAnimationInterfaceP_0(this) {
     return 0
     return 0
 }
-function WeaponLayer__m_setInitAnimationInterfaceP_1__pO(this, p_initAnimationInterface,    l_initAnimationInterface) {
+function WeaponLayer__m_setInitAnimationInterfaceP_1__pO__xAnimation(this, p_initAnimationInterface,    l_initAnimationInterface) {
     l_initAnimationInterface = p_initAnimationInterface
     WeaponLayer__uset_initAnimationInterface(this, l_initAnimationInterface)
     return 0
@@ -340,32 +340,32 @@ function WeaponLayer__m_getOwnerLayerInterface_0(this) {
     return 0
     return 0
 }
-function WeaponLayer__m_setOwnerLayerInterface_1__pO(this, p_sourceLayerInterface,    l_sourceLayerInterface) {
+function WeaponLayer__m_setOwnerLayerInterface_1__pO__xAllBinaryLayer(this, p_sourceLayerInterface,    l_sourceLayerInterface) {
     l_sourceLayerInterface = p_sourceLayerInterface
     WeaponLayer__uset_sourceLayerInterface(this, l_sourceLayerInterface)
     return 0
     return 0
 }
-function WeaponLayer__m_paint_1__pO(this, p_graphics,    l_graphics, l_viewPosition) {
+function WeaponLayer__m_paint_1__pO__xGraphics(this, p_graphics,    l_graphics, l_viewPosition) {
     l_graphics = p_graphics
     l_viewPosition = jm_getViewPosition_0(this)
     if ((jexc != 0)) {
         return 0
     }
-    jm_paintXY_3__hOII(WeaponLayer__uget_animationInterface(this), l_graphics, ji((jm_getX_0(l_viewPosition) - jm_getHalfWidth_0(this))), ji((jm_getY_0(l_viewPosition) - jm_getHalfHeight_0(this))))
+    jm_paintXY_3__hOII__xGraphics_int_int(WeaponLayer__uget_animationInterface(this), l_graphics, ji((jm_getX_0(l_viewPosition) - jm_getHalfWidth_0(this))), ji((jm_getY_0(l_viewPosition) - jm_getHalfHeight_0(this))))
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function WeaponLayer__m_paintThreed_1__pO(this, p_graphics,    l_graphics, l_viewPosition) {
+function WeaponLayer__m_paintThreed_1__pO__xGraphics(this, p_graphics,    l_graphics, l_viewPosition) {
     l_graphics = p_graphics
     l_viewPosition = jm_getViewPosition_0(this)
     if ((jexc != 0)) {
         return 0
     }
-    jm_paintThreedXYZ_4__hOIII(WeaponLayer__uget_animationInterface(this), l_graphics, ji((jm_getX_0(l_viewPosition) - jm_getHalfWidth_0(this))), ji((jm_getY_0(l_viewPosition) - jm_getHalfHeight_0(this))), ji((jm_getZ_0(l_viewPosition) - jm_getHalfDepth_0(this))))
+    jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(WeaponLayer__uget_animationInterface(this), l_graphics, ji((jm_getX_0(l_viewPosition) - jm_getHalfWidth_0(this))), ji((jm_getY_0(l_viewPosition) - jm_getHalfHeight_0(this))), ji((jm_getZ_0(l_viewPosition) - jm_getHalfDepth_0(this))))
     if ((jexc != 0)) {
         return 0
     }
@@ -377,7 +377,7 @@ function WeaponLayer__m_getMovement_0(this) {
     return 0
     return 0
 }
-function WeaponLayer__m_setMovement_1__pO(this, p_movement,    l_movement) {
+function WeaponLayer__m_setMovement_1__pO__xMovement(this, p_movement,    l_movement) {
     l_movement = p_movement
     WeaponLayer__uset_movement(this, l_movement)
     return 0
@@ -399,7 +399,7 @@ function WeaponLayer__m_getMultiPlayerType_0(this) {
     return 0
     return 0
 }
-function WeaponLayer__m_setWeaponPropertiesP_1__pO(this, p_weaponProperties,    l_weaponProperties) {
+function WeaponLayer__m_setWeaponPropertiesP_1__pO__xWeaponProperties(this, p_weaponProperties,    l_weaponProperties) {
     l_weaponProperties = p_weaponProperties
     WeaponLayer__uset_weaponProperties(this, l_weaponProperties)
     return 0
@@ -415,9 +415,9 @@ function WeaponLayer__m_implmentsTickableInterface_0(this) {
     return 0
     return 0
 }
-function WeaponLayer__m_set_1__pO(this, p_gl,    l_gl) {
+function WeaponLayer__m_set_1__pO__xGL(this, p_gl,    l_gl) {
     l_gl = p_gl
-    jm_set_1__hO(WeaponLayer__uget_initAnimationInterface(this), l_gl)
+    jm_set_1__hO__xGL(WeaponLayer__uget_initAnimationInterface(this), l_gl)
     if ((jexc != 0)) {
         return 0
     }

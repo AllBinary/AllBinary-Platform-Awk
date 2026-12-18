@@ -67,12 +67,12 @@ function NoPlayerGameInput__new_0(    this) {
     return this
     return 0
 }
-function NoPlayerGameInput__m_onDownGameKeyEvent_1__pO(this, p_gameKeyEvent,    l_gameKeyEvent) {
+function NoPlayerGameInput__m_onDownGameKeyEvent_1__pO__xGameKeyEvent(this, p_gameKeyEvent,    l_gameKeyEvent) {
     l_gameKeyEvent = p_gameKeyEvent
     return 0
     return 0
 }
-function NoPlayerGameInput__m_onUpGameKeyEvent_1__pO(this, p_gameKeyEvent,    l_gameKeyEvent) {
+function NoPlayerGameInput__m_onUpGameKeyEvent_1__pO__xGameKeyEvent(this, p_gameKeyEvent,    l_gameKeyEvent) {
     l_gameKeyEvent = p_gameKeyEvent
     return 0
     return 0

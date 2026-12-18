@@ -92,7 +92,7 @@ function NullRaceTrackGeographicMap__m_getAllBinaryTiledLayer_0(this) {
     return 0
     return 0
 }
-function NullRaceTrackGeographicMap__m_getCellPositionsAt_3__pOAA(this, p_layer, p_currentCellPositionArray, p_cellPositionArray,    l_layer, l_currentCellPositionArray, l_cellPositionArray) {
+function NullRaceTrackGeographicMap__m_getCellPositionsAt_3__pOAA__xLayer_GeographicMapCellPositionAA_GeographicMapCellPositionAA(this, p_layer, p_currentCellPositionArray, p_cellPositionArray,    l_layer, l_currentCellPositionArray, l_cellPositionArray) {
     l_layer = p_layer
     l_currentCellPositionArray = p_currentCellPositionArray
     l_cellPositionArray = p_cellPositionArray
@@ -142,7 +142,7 @@ function NullRaceTrackGeographicMap__m_getCellTypeAtXY_2__pII(this, p_x, p_y,   
     return 0
     return 0
 }
-function NullRaceTrackGeographicMap__m_getCellTypeAt_1__pO(this, p_geographicMapCellPosition,    l_geographicMapCellPosition) {
+function NullRaceTrackGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition(this, p_geographicMapCellPosition,    l_geographicMapCellPosition) {
     l_geographicMapCellPosition = p_geographicMapCellPosition
     jthrow(RuntimeException__new_0())
     if ((jexc != 0)) {
@@ -191,7 +191,7 @@ function NullRaceTrackGeographicMap__m_getRaceTrackInfo_0(this) {
     return 0
     return 0
 }
-function NullRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO(this, p_aRaceTrackInfo,    l_aRaceTrackInfo) {
+function NullRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO__xRaceTrackInfo(this, p_aRaceTrackInfo,    l_aRaceTrackInfo) {
     l_aRaceTrackInfo = p_aRaceTrackInfo
     jthrow(RuntimeException__new_0())
     if ((jexc != 0)) {
@@ -208,7 +208,7 @@ function NullRaceTrackGeographicMap__m_getRaceTrackData_0(this) {
     return 0
     return 0
 }
-function NullRaceTrackGeographicMap__m_setRaceTrackData_1__pO(this, p_raceTrackData,    l_raceTrackData) {
+function NullRaceTrackGeographicMap__m_setRaceTrackData_1__pO__xRaceTrackData(this, p_raceTrackData,    l_raceTrackData) {
     l_raceTrackData = p_raceTrackData
     jthrow(RuntimeException__new_0())
     if ((jexc != 0)) {

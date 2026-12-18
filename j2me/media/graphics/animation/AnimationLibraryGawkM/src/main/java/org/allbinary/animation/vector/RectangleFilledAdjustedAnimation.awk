@@ -43,7 +43,7 @@ function RectangleFilledAdjustedAnimation__init_5(this, p_width, p_height, p_off
     RectangleFilledAdjustedAnimation__initFields(this)
     RectangleFilledAdjustedAnimation__uset_offsetX(this, l_offsetX)
     RectangleFilledAdjustedAnimation__uset_offsetY(this, l_offsetY)
-    jm_setBasicColorP_1__hO(this, l_basicColor)
+    jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
     if ((jexc != 0)) {
         return 0
     }
@@ -64,15 +64,15 @@ function RectangleFilledAdjustedAnimation__m_nextFrame_0(this) {
     return 0
     return 0
 }
-function RectangleFilledAdjustedAnimation__m_paintXY_3__pOII(this, p_graphics, p_x, p_y,    l_graphics, l_x, l_y) {
+function RectangleFilledAdjustedAnimation__m_paintXY_3__pOII__xGraphics_int_int(this, p_graphics, p_x, p_y,    l_graphics, l_x, l_y) {
     l_graphics = p_graphics
     l_x = p_x
     l_y = p_y
-    jm_setBasicColorP3_3__hOOI(RectangleFilledAdjustedAnimation__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this), jm_getColor_0(this))
+    jm_setBasicColorP3_3__hOOI__xGraphics_0_int(RectangleFilledAdjustedAnimation__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this), jm_getColor_0(this))
     if ((jexc != 0)) {
         return 0
     }
-    RectangleFilledAnimation__m_paintXY_3__hOII(this, l_graphics, ji((l_x + RectangleFilledAdjustedAnimation__uget_offsetX(this))), ji((l_y + RectangleFilledAdjustedAnimation__uget_offsetY(this))))
+    RectangleFilledAnimation__m_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, ji((l_x + RectangleFilledAdjustedAnimation__uget_offsetX(this))), ji((l_y + RectangleFilledAdjustedAnimation__uget_offsetY(this))))
     if ((jexc != 0)) {
         return 0
     }
@@ -96,9 +96,9 @@ function RectangleFilledAdjustedAnimation__m_getBasicColorP_0(this) {
     return 0
     return 0
 }
-function RectangleFilledAdjustedAnimation__m_setBasicColorP_1__pO(this, p_basicColor,    l_basicColor) {
+function RectangleFilledAdjustedAnimation__m_setBasicColorP_1__pO__xBasicColor(this, p_basicColor,    l_basicColor) {
     l_basicColor = p_basicColor
-    RectangleFilledAnimation__m_setBasicColorP_1__hO(this, l_basicColor)
+    RectangleFilledAnimation__m_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
     if ((jexc != 0)) {
         return 0
     }

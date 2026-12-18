@@ -50,7 +50,7 @@ function GameInputMapping__init_2(this, p_name, p_gameKey,    l_name, l_gameKey)
     if ((jexc != 0)) {
         return 0
     }
-    jm_setGameKey_1__hO(this, l_gameKey)
+    jm_setGameKey_1__hO__xGameKey(this, l_gameKey)
     if ((jexc != 0)) {
         return 0
     }
@@ -67,7 +67,7 @@ function GameInputMapping__new_2(p_name, p_gameKey,    this) {
     return this
     return 0
 }
-function GameInputMapping__m_setGameKey_1__pO(this, p_gameKey,    l_gameKey) {
+function GameInputMapping__m_setGameKey_1__pO__xGameKey(this, p_gameKey,    l_gameKey) {
     l_gameKey = p_gameKey
     GameInputMapping__uset_gameKey(this, l_gameKey)
     return 0

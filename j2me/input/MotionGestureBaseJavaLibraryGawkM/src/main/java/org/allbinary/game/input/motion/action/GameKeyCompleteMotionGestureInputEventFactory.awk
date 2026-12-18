@@ -75,9 +75,9 @@ function GameKeyCompleteMotionGestureInputEventFactory__s_getInstance_0() {
     return 0
     return 0
 }
-function GameKeyCompleteMotionGestureInputEventFactory__m_add_1__pO(this, p_gameKeyCompleteMotionGestureInputEvent,    l_gameKeyCompleteMotionGestureInputEvent) {
+function GameKeyCompleteMotionGestureInputEventFactory__m_add_1__pO__xGameKeyCompleteMotionGestureInputEvent(this, p_gameKeyCompleteMotionGestureInputEvent,    l_gameKeyCompleteMotionGestureInputEvent) {
     l_gameKeyCompleteMotionGestureInputEvent = p_gameKeyCompleteMotionGestureInputEvent
-    jm_add_1__hO(GameKeyCompleteMotionGestureInputEventFactory__uget_eventList(this), l_gameKeyCompleteMotionGestureInputEvent)
+    jm_add_1__hO__xGameKeyCompleteMotionGestureInputEvent(GameKeyCompleteMotionGestureInputEventFactory__uget_eventList(this), l_gameKeyCompleteMotionGestureInputEvent)
     if ((jexc != 0)) {
         return 0
     }
@@ -85,7 +85,7 @@ function GameKeyCompleteMotionGestureInputEventFactory__m_add_1__pO(this, p_game
     return 0
 }
 function GameKeyCompleteMotionGestureInputEventFactory__m_updateAll_0(this,    l_index, jfirst_N68532, l_gameKeyCompleteMotionGestureInputEvent) {
-    jm_putF_3__hSOS(GameKeyCompleteMotionGestureInputEventFactory__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_size_0(GameKeyCompleteMotionGestureInputEventFactory__uget_eventList(this)))), this, jr_str(jr_lit("jls_98f37eb3e7d8f3f1")))
+    jm_putF_3__hSOS__xString_0_String(GameKeyCompleteMotionGestureInputEventFactory__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_size_0(GameKeyCompleteMotionGestureInputEventFactory__uget_eventList(this)))), this, jr_str(jr_lit("jls_98f37eb3e7d8f3f1")))
     if ((jexc != 0)) {
         return 0
     }

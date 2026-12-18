@@ -60,7 +60,7 @@ function OpenGLImageFactory__new_0(    this) {
     return this
     return 0
 }
-function OpenGLImageFactory__m_getInstance_3__pOOO(this, p_image, p_bitmapFactory, p_textureFactory,    l_image, l_bitmapFactory, l_textureFactory) {
+function OpenGLImageFactory__m_getInstance_3__pOOO__xImage_PlatformBitmapBaseFactory_PlatformTextureBaseFactory(this, p_image, p_bitmapFactory, p_textureFactory,    l_image, l_bitmapFactory, l_textureFactory) {
     l_image = p_image
     l_bitmapFactory = p_bitmapFactory
     l_textureFactory = p_textureFactory

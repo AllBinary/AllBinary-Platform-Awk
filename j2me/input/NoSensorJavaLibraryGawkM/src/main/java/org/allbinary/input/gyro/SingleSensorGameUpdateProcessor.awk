@@ -47,12 +47,12 @@ function SingleSensorGameUpdateProcessor__new_0(    this) {
     return this
     return 0
 }
-function SingleSensorGameUpdateProcessor__m_process_1__pO(this, p_anyType,    l_anyType) {
+function SingleSensorGameUpdateProcessor__m_process_1__pO__xAny(this, p_anyType,    l_anyType) {
     l_anyType = p_anyType
     return 0
     return 0
 }
-function SingleSensorGameUpdateProcessor__m_sendNotifications_1__pO(this, p_anyType,    l_anyType) {
+function SingleSensorGameUpdateProcessor__m_sendNotifications_1__pO__xAny(this, p_anyType,    l_anyType) {
     l_anyType = p_anyType
     return 0
     return 0

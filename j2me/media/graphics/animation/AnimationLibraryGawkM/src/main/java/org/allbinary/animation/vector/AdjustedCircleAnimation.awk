@@ -110,15 +110,15 @@ function AdjustedCircleAnimation__m_init_1__pI(this, p_innerWidth,    l_innerWid
     return 0
     return 0
 }
-function AdjustedCircleAnimation__m_paintXY_3__pOII(this, p_graphics, p_x, p_y,    l_graphics, l_x, l_y) {
+function AdjustedCircleAnimation__m_paintXY_3__pOII__xGraphics_int_int(this, p_graphics, p_x, p_y,    l_graphics, l_x, l_y) {
     l_graphics = p_graphics
     l_x = p_x
     l_y = p_y
-    jm_setBasicColorP3_3__hOUI(AdjustedCircleAnimation__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this), jm_getColor_0(this))
+    jm_setBasicColorP3_3__hOUI__xGraphics_0_int(AdjustedCircleAnimation__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this), jm_getColor_0(this))
     if ((jexc != 0)) {
         return 0
     }
-    jm_drawArc_6__hIIUUIU(l_graphics, ji((l_x + AdjustedCircleAnimation__uget_xAdjustment(this))), ji((l_y + AdjustedCircleAnimation__uget_yAdjustment(this))), AdjustedCircleAnimation__uget_width(this), AdjustedCircleAnimation__uget_height(this), 0, AdjustedCircleAnimation__uget_TOTAL_ANGLE(this))
+    jm_drawArc_6__hIIUUIU__xint_int_0_0_int_0(l_graphics, ji((l_x + AdjustedCircleAnimation__uget_xAdjustment(this))), ji((l_y + AdjustedCircleAnimation__uget_yAdjustment(this))), AdjustedCircleAnimation__uget_width(this), AdjustedCircleAnimation__uget_height(this), 0, AdjustedCircleAnimation__uget_TOTAL_ANGLE(this))
     if ((jexc != 0)) {
         return 0
     }

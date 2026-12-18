@@ -95,7 +95,7 @@ function BasicAI__new_2(p_ownerLayerInterface, p_gameInput,    this) {
     return this
     return 0
 }
-function BasicAI__m_processAI_1__pO(this, p_allBinaryLayerManager,    l_allBinaryLayerManager) {
+function BasicAI__m_processAI_1__pO__xAllBinaryLayerManager(this, p_allBinaryLayerManager,    l_allBinaryLayerManager) {
     l_allBinaryLayerManager = p_allBinaryLayerManager
     jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(BasicAI__uget_commonStrings(this))))
     if ((jexc != 0)) {
@@ -107,7 +107,7 @@ function BasicAI__m_processAI_1__pO(this, p_allBinaryLayerManager,    l_allBinar
 function BasicAI__m_processKeyAI_1__pI(this, p_key,    l_key) {
     l_key = p_key
     if (jt(jb((l_key != ((-1)))))) {
-        jm_add_1__hU(BasicAI__uget_gameInput(this), jm_getInstanceForKey_2__hOI(BasicAI__uget_gameKeyEventFactory(this), this, l_key))
+        jm_add_1__hU(BasicAI__uget_gameInput(this), jm_getInstanceForKey_2__hOI__x0_int(BasicAI__uget_gameKeyEventFactory(this), this, l_key))
         if ((jexc != 0)) {
             return 0
         }

@@ -44,11 +44,11 @@ function VectorBaseRotationAnimation__init_4(this, p_angleInfo, p_currentPoints,
         return 0
     }
     VectorBaseRotationAnimation__initFields(this)
-    jm_setPoints_1__hA(this, l_currentPoints)
+    jm_setPoints_1__hA__xintAAA(this, l_currentPoints)
     if ((jexc != 0)) {
         return 0
     }
-    jm_setBasicColorP_1__hO(this, l_basicColor)
+    jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
     if ((jexc != 0)) {
         return 0
     }
@@ -105,7 +105,7 @@ function VectorBaseRotationAnimation__m_getSize_0(this) {
     return 0
     return 0
 }
-function VectorBaseRotationAnimation__m_setSequence_1__pA(this, p_sequence,    l_sequence) {
+function VectorBaseRotationAnimation__m_setSequence_1__pA__xintA(this, p_sequence,    l_sequence) {
     l_sequence = p_sequence
     return 0
     return 0
@@ -115,11 +115,11 @@ function VectorBaseRotationAnimation__m_getSequence_0(this) {
     return 0
     return 0
 }
-function VectorBaseRotationAnimation__m_paintXY_3__pOII(this, p_graphics, p_x, p_y,    l_graphics, l_x, l_y, l_nextPointX, l_nextPointY, l_nextPoint, l_point, l_currentPointsFrame, l_size, l_index, l_e) {
+function VectorBaseRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int(this, p_graphics, p_x, p_y,    l_graphics, l_x, l_y, l_nextPointX, l_nextPointY, l_nextPoint, l_point, l_currentPointsFrame, l_size, l_index, l_e) {
     l_graphics = p_graphics
     l_x = p_x
     l_y = p_y
-    jm_setBasicColorP_2__hOU(VectorBaseRotationAnimation__uget_basicSetColorUtil(this), l_graphics, VectorBaseRotationAnimation__uget_basicColor(this))
+    jm_setBasicColorP_2__hOU__xGraphics_0(VectorBaseRotationAnimation__uget_basicSetColorUtil(this), l_graphics, VectorBaseRotationAnimation__uget_basicColor(this))
     if ((jexc != 0)) {
         return 0
     }
@@ -168,7 +168,7 @@ function VectorBaseRotationAnimation__m_paintXY_3__pOII(this, p_graphics, p_x, p
     if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
         l_e = jexc
         jexc = 0
-        jm_put_4__hSOSU(VectorBaseRotationAnimation__uget_logUtil(this), jgetf_EXCEPTION(VectorBaseRotationAnimation__uget_commonStrings(this)), this, jr_str(jr_lit("jls_1364e55f4f22e7a5")), l_e)
+        jm_put_4__hSOSU__xString_0_String_0(VectorBaseRotationAnimation__uget_logUtil(this), jgetf_EXCEPTION(VectorBaseRotationAnimation__uget_commonStrings(this)), this, jr_str(jr_lit("jls_1364e55f4f22e7a5")), l_e)
         if ((jexc != 0)) {
             return 0
         }
@@ -185,7 +185,7 @@ function VectorBaseRotationAnimation__m_getPoints_1__pI(this, p_frame,    l_fram
     return 0
     return 0
 }
-function VectorBaseRotationAnimation__m_setPoints_1__pA(this, p_currentPoints,    l_currentPoints) {
+function VectorBaseRotationAnimation__m_setPoints_1__pA__xintAAA(this, p_currentPoints,    l_currentPoints) {
     l_currentPoints = p_currentPoints
     VectorBaseRotationAnimation__uset_currentPoints(this, l_currentPoints)
     VectorBaseRotationAnimation__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstance_1__hI(jr_alen(VectorBaseRotationAnimation__uget_currentPoints(this))))
@@ -200,9 +200,9 @@ function VectorBaseRotationAnimation__m_getBasicColorP_0(this) {
     return 0
     return 0
 }
-function VectorBaseRotationAnimation__m_setBasicColorP_1__pO(this, p_basicColor,    l_basicColor) {
+function VectorBaseRotationAnimation__m_setBasicColorP_1__pO__xBasicColor(this, p_basicColor,    l_basicColor) {
     l_basicColor = p_basicColor
-    RotationAnimation__m_setBasicColorP_1__hO(this, l_basicColor)
+    RotationAnimation__m_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
     if ((jexc != 0)) {
         return 0
     }

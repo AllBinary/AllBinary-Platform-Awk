@@ -84,7 +84,7 @@ function ImageAnimation__m_getSize_0(this) {
     return 0
     return 0
 }
-function ImageAnimation__m_setSequence_1__pA(this, p_sequence,    l_sequence) {
+function ImageAnimation__m_setSequence_1__pA__xintA(this, p_sequence,    l_sequence) {
     l_sequence = p_sequence
     return 0
     return 0
@@ -94,11 +94,11 @@ function ImageAnimation__m_getSequence_0(this) {
     return 0
     return 0
 }
-function ImageAnimation__m_paintXY_3__pOII(this, p_graphics, p_x, p_y,    l_graphics, l_x, l_y) {
+function ImageAnimation__m_paintXY_3__pOII__xGraphics_int_int(this, p_graphics, p_x, p_y,    l_graphics, l_x, l_y) {
     l_graphics = p_graphics
     l_x = p_x
     l_y = p_y
-    jm_drawImage_4__hOIII(l_graphics, ImageAnimation__uget_image(this), l_x, l_y, ImageAnimation__uget_anchor(this))
+    jm_drawImage_4__hOIII__x0_int_int_int(l_graphics, ImageAnimation__uget_image(this), l_x, l_y, ImageAnimation__uget_anchor(this))
     if ((jexc != 0)) {
         return 0
     }

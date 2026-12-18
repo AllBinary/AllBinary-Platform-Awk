@@ -84,7 +84,7 @@ function GeographicMapCellPositionAreaBase__m_getSurroundingGeographicMapCellPos
     return 0
     return 0
 }
-function GeographicMapCellPositionAreaBase__m_update_1__pO(this, p_geographicMapInterface,    l_geographicMapInterface) {
+function GeographicMapCellPositionAreaBase__m_update_1__pO__xBasicGeographicMap(this, p_geographicMapInterface,    l_geographicMapInterface) {
     l_geographicMapInterface = p_geographicMapInterface
     jthrow(RuntimeException__new_0())
     if ((jexc != 0)) {

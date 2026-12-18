@@ -60,11 +60,11 @@ function Driver__init_3(this, p_turnSpeed, p_trackPathSelectionSkill, p_aggressi
         return 0
     }
     Driver__initFields(this)
-    jm_setTurnSpeed_1__hO(this, l_turnSpeed)
+    jm_setTurnSpeed_1__hO__xInteger(this, l_turnSpeed)
     if ((jexc != 0)) {
         return 0
     }
-    jm_setTrackPathSelectionSkill_1__hO(this, l_trackPathSelectionSkill)
+    jm_setTrackPathSelectionSkill_1__hO__xInteger(this, l_trackPathSelectionSkill)
     if ((jexc != 0)) {
         return 0
     }
@@ -87,7 +87,7 @@ function Driver__m_getTurnSpeed_0(this) {
     return 0
     return 0
 }
-function Driver__m_setTurnSpeed_1__pO(this, p_turnSpeed,    l_turnSpeed) {
+function Driver__m_setTurnSpeed_1__pO__xInteger(this, p_turnSpeed,    l_turnSpeed) {
     l_turnSpeed = p_turnSpeed
     Driver__uset_turnSpeed(this, l_turnSpeed)
     return 0
@@ -98,7 +98,7 @@ function Driver__m_getTrackPathSelectionSkill_0(this) {
     return 0
     return 0
 }
-function Driver__m_setTrackPathSelectionSkill_1__pO(this, p_trackPathSelectionSkill,    l_trackPathSelectionSkill) {
+function Driver__m_setTrackPathSelectionSkill_1__pO__xInteger(this, p_trackPathSelectionSkill,    l_trackPathSelectionSkill) {
     l_trackPathSelectionSkill = p_trackPathSelectionSkill
     Driver__uset_trackPathSelectionSkill(this, l_trackPathSelectionSkill)
     return 0
@@ -109,7 +109,7 @@ function Driver__m_getAggression_0(this) {
     return 0
     return 0
 }
-function Driver__m_setAggression_1__pO(this, p_aggression,    l_aggression) {
+function Driver__m_setAggression_1__pO__xAggression(this, p_aggression,    l_aggression) {
     l_aggression = p_aggression
     Driver__uset_aggression(this, l_aggression)
     return 0

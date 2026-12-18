@@ -60,7 +60,7 @@ function ScoreComparator__m_getBestScore_0(this) {
     return 0
     return 0
 }
-function ScoreComparator__m_compare_2__pAA(this, p_recordOne, p_recordTwo,    l_recordOne, l_recordTwo, l_byteArrayInputStreamOne, l_inputStreamOne, l_byteArrayInputStreamTwo, l_inputStreamTwo, l_scoreOne, l_scoreTwo, l_e, l_commonStrings) {
+function ScoreComparator__m_compare_2__pAA__xbyteA_byteA(this, p_recordOne, p_recordTwo,    l_recordOne, l_recordTwo, l_byteArrayInputStreamOne, l_inputStreamOne, l_byteArrayInputStreamTwo, l_inputStreamTwo, l_scoreOne, l_scoreTwo, l_e, l_commonStrings) {
     l_recordOne = p_recordOne
     l_recordTwo = p_recordTwo
     l_byteArrayInputStreamOne = ByteArrayInputStream__new_1(l_recordOne)
@@ -107,7 +107,7 @@ function ScoreComparator__m_compare_2__pAA(this, p_recordOne, p_recordTwo,    l_
         if ((jexc != 0)) {
             return 0
         }
-        jm_put_4__hSOSU(ScoreComparator__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit("jls_9d95c2d7b3a21700")), l_e)
+        jm_put_4__hSOSU__xString_0_String_0(ScoreComparator__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit("jls_9d95c2d7b3a21700")), l_e)
         if ((jexc != 0)) {
             return 0
         }
@@ -118,7 +118,7 @@ function ScoreComparator__m_compare_2__pAA(this, p_recordOne, p_recordTwo,    l_
         if ((jexc != 0)) {
             return 0
         }
-        jm_put_4__hSOSU(ScoreComparator__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit("jls_9d95c2d7b3a21700")), l_e)
+        jm_put_4__hSOSU__xString_0_String_0(ScoreComparator__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit("jls_9d95c2d7b3a21700")), l_e)
         if ((jexc != 0)) {
             return 0
         }
@@ -129,7 +129,7 @@ function ScoreComparator__m_compare_2__pAA(this, p_recordOne, p_recordTwo,    l_
         if ((jexc != 0)) {
             return 0
         }
-        jm_put_4__hSOSU(ScoreComparator__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit("jls_9d95c2d7b3a21700")), l_e)
+        jm_put_4__hSOSU__xString_0_String_0(ScoreComparator__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit("jls_9d95c2d7b3a21700")), l_e)
         if ((jexc != 0)) {
             return 0
         }

@@ -48,12 +48,12 @@ function LifeLayer__new_0(    this) {
     return this
     return 0
 }
-function LifeLayer__m_paint_1__pO(this, p_graphics,    l_graphics) {
+function LifeLayer__m_paint_1__pO__xGraphics(this, p_graphics,    l_graphics) {
     l_graphics = p_graphics
     return 0
     return 0
 }
-function LifeLayer__m_visit_1__pO(this, p_lifeInterface,    l_lifeInterface) {
+function LifeLayer__m_visit_1__pO__xLife(this, p_lifeInterface,    l_lifeInterface) {
     l_lifeInterface = p_lifeInterface
     jm_add_1__hI(l_lifeInterface, jr_i16(1))
     if ((jexc != 0)) {

@@ -75,7 +75,7 @@ function CellPositionsUtil__s_getInstance_0() {
     return 0
     return 0
 }
-function CellPositionsUtil__m_getAll_5__pOOIIO(this, p_geographicMapInterface, p_topRightGeographicMapCellPosition, p_columns, p_rows, p_reusableList,    l_geographicMapInterface, l_topRightGeographicMapCellPosition, l_columns, l_rows, l_reusableList, l_geographicMapCellPositionFactory, l_lastColumn, l_lastRow, l_rowIndex, jfirst_N69417, l_columnIndex, jfirst_N69425, l_geographicMapCellPosition) {
+function CellPositionsUtil__m_getAll_5__pOOIIO__xBasicGeographicMap_GeographicMapCellPosition_int_int_BasicArrayList(this, p_geographicMapInterface, p_topRightGeographicMapCellPosition, p_columns, p_rows, p_reusableList,    l_geographicMapInterface, l_topRightGeographicMapCellPosition, l_columns, l_rows, l_reusableList, l_geographicMapCellPositionFactory, l_lastColumn, l_lastRow, l_rowIndex, jfirst_N69417, l_columnIndex, jfirst_N69425, l_geographicMapCellPosition) {
     l_geographicMapInterface = p_geographicMapInterface
     l_topRightGeographicMapCellPosition = p_topRightGeographicMapCellPosition
     l_columns = p_columns
@@ -124,7 +124,7 @@ function CellPositionsUtil__m_getAll_5__pOOIIO(this, p_geographicMapInterface, p
             if ((jexc != 0)) {
                 break
             }
-            jm_add_1__hO(l_reusableList, l_geographicMapCellPosition)
+            jm_add_1__hO__xGeographicMapCellPosition(l_reusableList, l_geographicMapCellPosition)
             if ((jexc != 0)) {
                 break
             }
@@ -140,7 +140,7 @@ function CellPositionsUtil__m_getAll_5__pOOIIO(this, p_geographicMapInterface, p
     return 0
     return 0
 }
-function CellPositionsUtil__m_getAllSurrounding_3__pOOO(this, p_geographicMapInterface, p_occupyList, p_reusableList,    l_geographicMapInterface, l_occupyList, l_reusableList, l_index, jfirst_N69957, l_layerGeographicMapCellPosition, l_surroundingGeographicMapCellPositionList, l_index2, jfirst_N70113, l_geographicMapCellPosition) {
+function CellPositionsUtil__m_getAllSurrounding_3__pOOO__xBasicGeographicMap_BasicArrayList_BasicArrayList(this, p_geographicMapInterface, p_occupyList, p_reusableList,    l_geographicMapInterface, l_occupyList, l_reusableList, l_index, jfirst_N69957, l_layerGeographicMapCellPosition, l_surroundingGeographicMapCellPositionList, l_index2, jfirst_N70113, l_geographicMapCellPosition) {
     l_geographicMapInterface = p_geographicMapInterface
     l_occupyList = p_occupyList
     l_reusableList = p_reusableList
@@ -162,7 +162,7 @@ function CellPositionsUtil__m_getAllSurrounding_3__pOOO(this, p_geographicMapInt
         if ((jexc != 0)) {
             break
         }
-        l_surroundingGeographicMapCellPositionList = jm_getAllSurroundingAt_3__hOOO(this, l_geographicMapInterface, l_layerGeographicMapCellPosition, CellPositionsUtil__uget_reusableSingleThreadedSurroundingList(this))
+        l_surroundingGeographicMapCellPositionList = jm_getAllSurroundingAt_3__hOOO__xBasicGeographicMap_GeographicMapCellPosition_0(this, l_geographicMapInterface, l_layerGeographicMapCellPosition, CellPositionsUtil__uget_reusableSingleThreadedSurroundingList(this))
         if ((jexc != 0)) {
             break
         }
@@ -180,8 +180,8 @@ function CellPositionsUtil__m_getAllSurrounding_3__pOOO(this, p_geographicMapInt
             if ((jexc != 0)) {
                 break
             }
-            if (jt(jb((jt(jnot(jm_contains_1__hO(l_reusableList, l_geographicMapCellPosition))) && jt(jnot(jm_contains_1__hO(l_occupyList, l_geographicMapCellPosition))))))) {
-                jm_add_1__hO(l_reusableList, l_geographicMapCellPosition)
+            if (jt(jb((jt(jnot(jm_contains_1__hO__xGeographicMapCellPosition(l_reusableList, l_geographicMapCellPosition))) && jt(jnot(jm_contains_1__hO__xGeographicMapCellPosition(l_occupyList, l_geographicMapCellPosition))))))) {
+                jm_add_1__hO__xGeographicMapCellPosition(l_reusableList, l_geographicMapCellPosition)
                 if ((jexc != 0)) {
                     break
                 }
@@ -198,7 +198,7 @@ function CellPositionsUtil__m_getAllSurrounding_3__pOOO(this, p_geographicMapInt
     return 0
     return 0
 }
-function CellPositionsUtil__m_getAllSurroundingAt_3__pOOO(this, p_geographicMapInterface, p_layerGeographicMapCellPosition, p_reusableSurroundingList,    l_geographicMapInterface, l_layerGeographicMapCellPosition, l_reusableSurroundingList, l_geographicMapCellPositionFactory, l_tiledLayer, l_row, l_column, l_index, jfirst_N70967, l_geographicMapCellPosition) {
+function CellPositionsUtil__m_getAllSurroundingAt_3__pOOO__xBasicGeographicMap_GeographicMapCellPosition_BasicArrayList(this, p_geographicMapInterface, p_layerGeographicMapCellPosition, p_reusableSurroundingList,    l_geographicMapInterface, l_layerGeographicMapCellPosition, l_reusableSurroundingList, l_geographicMapCellPositionFactory, l_tiledLayer, l_row, l_column, l_index, jfirst_N70967, l_geographicMapCellPosition) {
     l_geographicMapInterface = p_geographicMapInterface
     l_layerGeographicMapCellPosition = p_layerGeographicMapCellPosition
     l_reusableSurroundingList = p_reusableSurroundingList
@@ -239,7 +239,7 @@ function CellPositionsUtil__m_getAllSurroundingAt_3__pOOO(this, p_geographicMapI
             if ((jexc != 0)) {
                 break
             }
-            jm_add_1__hO(l_reusableSurroundingList, l_geographicMapCellPosition)
+            jm_add_1__hO__xGeographicMapCellPosition(l_reusableSurroundingList, l_geographicMapCellPosition)
             if ((jexc != 0)) {
                 break
             }

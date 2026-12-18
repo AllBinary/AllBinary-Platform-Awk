@@ -63,7 +63,7 @@ function CommandRunnable__new_2(p_commandFormInputProcessor, p_command,    this)
 }
 function CommandRunnable__m_run_0(this,    l_canvas, l_commandListener, l_e) {
     while (1) {
-        jm_putF_3__hSOS(CommandRunnable__uget_logUtil(this), jgetf_START_RUNNABLE(CommandRunnable__uget_commonStrings(this)), this, jgetf_RUN(CommandRunnable__uget_commonStrings(this)))
+        jm_putF_3__hSOS__xString_0_String(CommandRunnable__uget_logUtil(this), jgetf_START_RUNNABLE(CommandRunnable__uget_commonStrings(this)), this, jgetf_RUN(CommandRunnable__uget_commonStrings(this)))
         if ((jexc != 0)) {
             break
         }
@@ -75,11 +75,11 @@ function CommandRunnable__m_run_0(this,    l_canvas, l_commandListener, l_e) {
         if ((jexc != 0)) {
             break
         }
-        jm_commandAction_2__hOO(l_commandListener, CommandRunnable__uget_command(this), l_canvas)
+        jm_commandAction_2__hOO__x0_MyCanvas(l_commandListener, CommandRunnable__uget_command(this), l_canvas)
         if ((jexc != 0)) {
             break
         }
-        jm_putF_3__hSOS(CommandRunnable__uget_logUtil(this), jgetf_END_RUNNABLE(CommandRunnable__uget_commonStrings(this)), this, jgetf_RUN(CommandRunnable__uget_commonStrings(this)))
+        jm_putF_3__hSOS__xString_0_String(CommandRunnable__uget_logUtil(this), jgetf_END_RUNNABLE(CommandRunnable__uget_commonStrings(this)), this, jgetf_RUN(CommandRunnable__uget_commonStrings(this)))
         if ((jexc != 0)) {
             break
         }
@@ -88,7 +88,7 @@ function CommandRunnable__m_run_0(this,    l_canvas, l_commandListener, l_e) {
     if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
         l_e = jexc
         jexc = 0
-        jm_put_4__hSOSU(CommandRunnable__uget_logUtil(this), jgetf_EXCEPTION(CommandRunnable__uget_commonStrings(this)), this, jgetf_RUN(CommandRunnable__uget_commonStrings(this)), l_e)
+        jm_put_4__hSOSU__xString_0_String_0(CommandRunnable__uget_logUtil(this), jgetf_EXCEPTION(CommandRunnable__uget_commonStrings(this)), this, jgetf_RUN(CommandRunnable__uget_commonStrings(this)), l_e)
         if ((jexc != 0)) {
             return 0
         }

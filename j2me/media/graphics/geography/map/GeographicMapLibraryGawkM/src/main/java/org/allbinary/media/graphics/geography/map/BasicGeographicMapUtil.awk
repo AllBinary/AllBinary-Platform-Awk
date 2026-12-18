@@ -71,7 +71,7 @@ function BasicGeographicMapUtil__s_getInstance_0() {
     return 0
     return 0
 }
-function BasicGeographicMapUtil__m_getBorderingRow_2__pIO(this, p_direction, p_oldGeographicMapCellPosition,    l_direction, l_oldGeographicMapCellPosition, l_LOCATION_CHANGE, jcont_N69721, jswitch_N69721) {
+function BasicGeographicMapUtil__m_getBorderingRow_2__pIO__xint_GeographicMapCellPosition(this, p_direction, p_oldGeographicMapCellPosition,    l_direction, l_oldGeographicMapCellPosition, l_LOCATION_CHANGE, jcont_N69721, jswitch_N69721) {
     l_direction = p_direction
     l_oldGeographicMapCellPosition = p_oldGeographicMapCellPosition
     l_LOCATION_CHANGE = 1
@@ -100,7 +100,7 @@ function BasicGeographicMapUtil__m_getBorderingRow_2__pIO(this, p_direction, p_o
     return 0
     return 0
 }
-function BasicGeographicMapUtil__m_getBorderingColumn_2__pIO(this, p_direction, p_oldGeographicMapCellPosition,    l_direction, l_oldGeographicMapCellPosition, l_LOCATION_CHANGE, jcont_N70056, jswitch_N70056) {
+function BasicGeographicMapUtil__m_getBorderingColumn_2__pIO__xint_GeographicMapCellPosition(this, p_direction, p_oldGeographicMapCellPosition,    l_direction, l_oldGeographicMapCellPosition, l_LOCATION_CHANGE, jcont_N70056, jswitch_N70056) {
     l_direction = p_direction
     l_oldGeographicMapCellPosition = p_oldGeographicMapCellPosition
     l_LOCATION_CHANGE = 1
@@ -129,7 +129,7 @@ function BasicGeographicMapUtil__m_getBorderingColumn_2__pIO(this, p_direction, 
     return 0
     return 0
 }
-function BasicGeographicMapUtil__m_isSameCellPosition_2__pOO(this, p_fromGeographicMapCellPosition, p_toGeographicMapCellPosition,    l_fromGeographicMapCellPosition, l_toGeographicMapCellPosition, l_fromColumn, l_fromRow, l_goColumn, l_goRow) {
+function BasicGeographicMapUtil__m_isSameCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition(this, p_fromGeographicMapCellPosition, p_toGeographicMapCellPosition,    l_fromGeographicMapCellPosition, l_toGeographicMapCellPosition, l_fromColumn, l_fromRow, l_goColumn, l_goRow) {
     l_fromGeographicMapCellPosition = p_fromGeographicMapCellPosition
     l_toGeographicMapCellPosition = p_toGeographicMapCellPosition
     l_fromColumn = jm_getColumn_0(l_fromGeographicMapCellPosition)
@@ -156,17 +156,17 @@ function BasicGeographicMapUtil__m_isSameCellPosition_2__pOO(this, p_fromGeograp
     return 0
     return 0
 }
-function BasicGeographicMapUtil__m_createAllBinaryTiledLayerArray_1__pA(this, p_geographicMapInterfaceArray,    l_geographicMapInterfaceArray, l_tiledLayerArray) {
+function BasicGeographicMapUtil__m_createAllBinaryTiledLayerArray_1__pA__xBasicGeographicMapA(this, p_geographicMapInterfaceArray,    l_geographicMapInterfaceArray, l_tiledLayerArray) {
     l_geographicMapInterfaceArray = p_geographicMapInterfaceArray
     l_tiledLayerArray = jr_newArray(jr_alen(l_geographicMapInterfaceArray))
     if ((jexc != 0)) {
         return 0
     }
-    return jm_getAllBinaryTiledLayerArray_3__hAAI(this, l_geographicMapInterfaceArray, l_tiledLayerArray, 0)
+    return jm_getAllBinaryTiledLayerArray_3__hAAI__xBasicGeographicMapA_LayerA_int(this, l_geographicMapInterfaceArray, l_tiledLayerArray, 0)
     return 0
     return 0
 }
-function BasicGeographicMapUtil__m_getAllBinaryTiledLayerArray_3__pAAI(this, p_geographicMapInterfaceArray, p_tiledLayerArray, p_startIndex,    l_geographicMapInterfaceArray, l_tiledLayerArray, l_startIndex, l_geographicMapInterface, l_size, l_count, l_index, jfirst_N70989) {
+function BasicGeographicMapUtil__m_getAllBinaryTiledLayerArray_3__pAAI__xBasicGeographicMapA_LayerA_int(this, p_geographicMapInterfaceArray, p_tiledLayerArray, p_startIndex,    l_geographicMapInterfaceArray, l_tiledLayerArray, l_startIndex, l_geographicMapInterface, l_size, l_count, l_index, jfirst_N70989) {
     l_geographicMapInterfaceArray = p_geographicMapInterfaceArray
     l_tiledLayerArray = p_tiledLayerArray
     l_startIndex = p_startIndex
@@ -196,7 +196,7 @@ function BasicGeographicMapUtil__m_getAllBinaryTiledLayerArray_3__pAAI(this, p_g
     return 0
     return 0
 }
-function BasicGeographicMapUtil__m_move_3__pAII(this, p_geographicMapInterfaceArray, p_dx, p_dy,    l_geographicMapInterfaceArray, l_dx, l_dy, l_geographicMapInterface, l_size, l_index, jfirst_N71357) {
+function BasicGeographicMapUtil__m_move_3__pAII__xBasicGeographicMapA_int_int(this, p_geographicMapInterfaceArray, p_dx, p_dy,    l_geographicMapInterfaceArray, l_dx, l_dy, l_geographicMapInterface, l_size, l_index, jfirst_N71357) {
     l_geographicMapInterfaceArray = p_geographicMapInterfaceArray
     l_dx = p_dx
     l_dy = p_dy
@@ -224,7 +224,7 @@ function BasicGeographicMapUtil__m_move_3__pAII(this, p_geographicMapInterfaceAr
     return 0
     return 0
 }
-function BasicGeographicMapUtil__m_setPosition_3__pAII(this, p_geographicMapInterfaceArray, p_x, p_y,    l_geographicMapInterfaceArray, l_x, l_y, l_geographicMapInterface, l_size, l_index, jfirst_N71678) {
+function BasicGeographicMapUtil__m_setPosition_3__pAII__xBasicGeographicMapA_int_int(this, p_geographicMapInterfaceArray, p_x, p_y,    l_geographicMapInterfaceArray, l_x, l_y, l_geographicMapInterface, l_size, l_index, jfirst_N71678) {
     l_geographicMapInterfaceArray = p_geographicMapInterfaceArray
     l_x = p_x
     l_y = p_y

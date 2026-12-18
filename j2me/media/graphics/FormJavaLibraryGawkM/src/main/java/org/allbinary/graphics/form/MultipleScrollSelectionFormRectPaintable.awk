@@ -51,9 +51,9 @@ function MultipleScrollSelectionFormRectPaintable__new_1(p_multipleScrollSelecti
     return this
     return 0
 }
-function MultipleScrollSelectionFormRectPaintable__m_paint_1__pO(this, p_graphics,    l_graphics) {
+function MultipleScrollSelectionFormRectPaintable__m_paint_1__pO__xGraphics(this, p_graphics,    l_graphics) {
     l_graphics = p_graphics
-    jm_fillRect_1__hO(MultipleScrollSelectionFormRectPaintable__uget_multipleScrollSelectionForm(this), l_graphics)
+    jm_fillRect_1__hO__xGraphics(MultipleScrollSelectionFormRectPaintable__uget_multipleScrollSelectionForm(this), l_graphics)
     if ((jexc != 0)) {
         return 0
     }

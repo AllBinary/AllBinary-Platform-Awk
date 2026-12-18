@@ -75,7 +75,7 @@ function TopViewGameLayerBehavior__m_gravity_0(this) {
     return 0
     return 0
 }
-function TopViewGameLayerBehavior__m_land_1__pO(this, p_velocityProperties,    l_velocityProperties) {
+function TopViewGameLayerBehavior__m_land_1__pO__xVelocityProperties(this, p_velocityProperties,    l_velocityProperties) {
     l_velocityProperties = p_velocityProperties
     jm_setint_1__hI(jm_getVelocityYBasicDecimalP_0(l_velocityProperties), 0)
     if ((jexc != 0)) {
@@ -96,7 +96,7 @@ function TopViewGameLayerBehavior__m_landReset_0(this) {
     return 0
     return 0
 }
-function TopViewGameLayerBehavior__m_up_4__pOOOI(this, p_velocityProperties, p_acceleration, p_jumpBehavior, p_accelerationMultiplier,    l_velocityProperties, l_acceleration, l_jumpBehavior, l_accelerationMultiplier, l_acceleration2) {
+function TopViewGameLayerBehavior__m_up_4__pOOOI__xVelocityProperties_BasicAccelerationProperties_InitialJumpBehavior_int(this, p_velocityProperties, p_acceleration, p_jumpBehavior, p_accelerationMultiplier,    l_velocityProperties, l_acceleration, l_jumpBehavior, l_accelerationMultiplier, l_acceleration2) {
     l_velocityProperties = p_velocityProperties
     l_acceleration = p_acceleration
     l_jumpBehavior = p_jumpBehavior
@@ -130,7 +130,7 @@ function TopViewGameLayerBehavior__m_up_4__pOOOI(this, p_velocityProperties, p_a
     return 0
     return 0
 }
-function TopViewGameLayerBehavior__m_inputFrames_1__pO(this, p_velocityProperties,    l_velocityProperties) {
+function TopViewGameLayerBehavior__m_inputFrames_1__pO__xVelocityProperties(this, p_velocityProperties,    l_velocityProperties) {
     l_velocityProperties = p_velocityProperties
     if (jt(jb((jt(jb((TopViewGameLayerBehavior__uget_gravityActionIndex(this) > 0))) && jt(jb((jm_getUnscaled_0(jm_getVelocityYBasicDecimalP_0(l_velocityProperties)) > 0))))))) {
         TopViewGameLayerBehavior__uset_isJumpOver(this, 1)

@@ -72,7 +72,7 @@ function CompleteMotionGestureInputToGameMotionGestureInput__s_getInstance_0() {
     return 0
 }
 function CompleteMotionGestureInputToGameMotionGestureInput__m_init_0(this) {
-    PreLogUtil__s_put_3__hSOS(jr_str(jr_lit("jls_366d5909d86472fa")), this, jgetf_INIT(CompleteMotionGestureInputToGameMotionGestureInput__uget_commonStrings(this)))
+    PreLogUtil__s_put_3__hSOS__xString_0_String(jr_str(jr_lit("jls_366d5909d86472fa")), this, jgetf_INIT(CompleteMotionGestureInputToGameMotionGestureInput__uget_commonStrings(this)))
     if ((jexc != 0)) {
         return 0
     }

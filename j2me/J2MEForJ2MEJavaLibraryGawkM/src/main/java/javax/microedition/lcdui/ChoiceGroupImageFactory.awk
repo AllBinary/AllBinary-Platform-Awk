@@ -60,19 +60,19 @@ function ChoiceGroupImageFactory__initFields(this) {
     if ((jexc != 0)) {
         return 0
     }
-    ChoiceGroupImageFactory__uset_imgMultiOffO(this, jm_createImageFromByteArray_3__hAII(ChoiceGroupImageFactory__uget_midpUtil(this), ChoiceGroupImageFactory__uget_multiOff(this), 0, jr_alen(ChoiceGroupImageFactory__uget_multiOff(this))))
+    ChoiceGroupImageFactory__uset_imgMultiOffO(this, jm_createImageFromByteArray_3__hAII__x0_int_int(ChoiceGroupImageFactory__uget_midpUtil(this), ChoiceGroupImageFactory__uget_multiOff(this), 0, jr_alen(ChoiceGroupImageFactory__uget_multiOff(this))))
     if ((jexc != 0)) {
         return 0
     }
-    ChoiceGroupImageFactory__uset_imgMultiOnO(this, jm_createImageFromByteArray_3__hAII(ChoiceGroupImageFactory__uget_midpUtil(this), ChoiceGroupImageFactory__uget_multiOn(this), 0, jr_alen(ChoiceGroupImageFactory__uget_multiOn(this))))
+    ChoiceGroupImageFactory__uset_imgMultiOnO(this, jm_createImageFromByteArray_3__hAII__x0_int_int(ChoiceGroupImageFactory__uget_midpUtil(this), ChoiceGroupImageFactory__uget_multiOn(this), 0, jr_alen(ChoiceGroupImageFactory__uget_multiOn(this))))
     if ((jexc != 0)) {
         return 0
     }
-    ChoiceGroupImageFactory__uset_imgRadioOffO(this, jm_createImageFromByteArray_3__hAII(ChoiceGroupImageFactory__uget_midpUtil(this), ChoiceGroupImageFactory__uget_radioOff(this), 0, jr_alen(ChoiceGroupImageFactory__uget_radioOff(this))))
+    ChoiceGroupImageFactory__uset_imgRadioOffO(this, jm_createImageFromByteArray_3__hAII__x0_int_int(ChoiceGroupImageFactory__uget_midpUtil(this), ChoiceGroupImageFactory__uget_radioOff(this), 0, jr_alen(ChoiceGroupImageFactory__uget_radioOff(this))))
     if ((jexc != 0)) {
         return 0
     }
-    ChoiceGroupImageFactory__uset_imgRadioOnO(this, jm_createImageFromByteArray_3__hAII(ChoiceGroupImageFactory__uget_midpUtil(this), ChoiceGroupImageFactory__uget_radioOn(this), 0, jr_alen(ChoiceGroupImageFactory__uget_radioOn(this))))
+    ChoiceGroupImageFactory__uset_imgRadioOnO(this, jm_createImageFromByteArray_3__hAII__x0_int_int(ChoiceGroupImageFactory__uget_midpUtil(this), ChoiceGroupImageFactory__uget_radioOn(this), 0, jr_alen(ChoiceGroupImageFactory__uget_radioOn(this))))
     if ((jexc != 0)) {
         return 0
     }
@@ -128,7 +128,7 @@ function ChoiceGroupImageFactory__m_getImageArray_0(this) {
     return 0
     return 0
 }
-function ChoiceGroupImageFactory__m_init_1__pA(this, p_imageArray,    l_imageArray) {
+function ChoiceGroupImageFactory__m_init_1__pA__xImageA(this, p_imageArray,    l_imageArray) {
     l_imageArray = p_imageArray
     ChoiceGroupImageFactory__uset_imgMultiOff(this, jr_aget(l_imageArray, 0))
     if ((jexc != 0)) {

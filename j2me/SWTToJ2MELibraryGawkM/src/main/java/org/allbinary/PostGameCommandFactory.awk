@@ -66,9 +66,9 @@ function PostGameCommandFactory__s_getInstance_0() {
     return 0
     return 0
 }
-function PostGameCommandFactory__m_addCommands_1__pO(this, p_canvas,    l_canvas) {
+function PostGameCommandFactory__m_addCommands_1__pO__xMyCanvas(this, p_canvas,    l_canvas) {
     l_canvas = p_canvas
-    jm_addCommands_1__hO(MultiPlayerGameFeatureFactory__s_getInstance_0(), l_canvas)
+    jm_addCommands_1__hO__xMyCanvas(MultiPlayerGameFeatureFactory__s_getInstance_0(), l_canvas)
     if ((jexc != 0)) {
         return 0
     }

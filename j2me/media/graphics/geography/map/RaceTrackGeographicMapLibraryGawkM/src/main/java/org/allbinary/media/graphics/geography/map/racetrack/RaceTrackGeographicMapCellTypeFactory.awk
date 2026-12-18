@@ -107,7 +107,7 @@ function RaceTrackGeographicMapCellTypeFactory__m_getEmptyType_0(this) {
     return 0
     return 0
 }
-function RaceTrackGeographicMapCellTypeFactory__m_isPath_1__pO(this, p_cellType,    l_cellType) {
+function RaceTrackGeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType(this, p_cellType,    l_cellType) {
     l_cellType = p_cellType
     if (jt(jb((jt(jb((l_cellType != RaceTrackGeographicMapCellTypeFactory__uget_EMPTY_CELL_TYPE(this)))) && jt(jb((l_cellType != RaceTrackGeographicMapCellTypeFactory__uget_EASY_CELL_TYPE(this)))))))) {
         return 1

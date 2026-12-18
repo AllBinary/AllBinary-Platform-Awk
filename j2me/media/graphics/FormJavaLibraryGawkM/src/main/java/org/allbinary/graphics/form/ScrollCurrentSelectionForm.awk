@@ -78,10 +78,10 @@ function ScrollCurrentSelectionForm__new_8(p_title, p_items, p_formPaintableFact
     return this
     return 0
 }
-function ScrollCurrentSelectionForm__m_init_2__pOO(this, p_rectangle, p_formType,    l_rectangle, l_formType, l_formTypeFactory) {
+function ScrollCurrentSelectionForm__m_init_2__pOO__xRectangle_FormType(this, p_rectangle, p_formType,    l_rectangle, l_formType, l_formTypeFactory) {
     l_rectangle = p_rectangle
     l_formType = p_formType
-    ScrollSelectionForm__m_init_2__hOO(this, l_rectangle, l_formType)
+    ScrollSelectionForm__m_init_2__hOO__xRectangle_FormType(this, l_rectangle, l_formType)
     if ((jexc != 0)) {
         return 0
     }
@@ -118,7 +118,7 @@ function ScrollCurrentSelectionForm__m_init_2__pOO(this, p_rectangle, p_formType
         }
     } else if (jt(jb((l_formType == jgetf_NULL_FORM_TYPE(l_formTypeFactory))))) {
     } else {
-        jm_putF_3__hSOS(ScrollCurrentSelectionForm__uget_logUtil(this), jgetf_UNK(l_formTypeFactory), this, jgetf_INIT(ScrollCurrentSelectionForm__uget_commonStrings(this)))
+        jm_putF_3__hSOS__xString_0_String(ScrollCurrentSelectionForm__uget_logUtil(this), jgetf_UNK(l_formTypeFactory), this, jgetf_INIT(ScrollCurrentSelectionForm__uget_commonStrings(this)))
         if ((jexc != 0)) {
             return 0
         }
@@ -127,7 +127,7 @@ function ScrollCurrentSelectionForm__m_init_2__pOO(this, p_rectangle, p_formType
     return 0
     return 0
 }
-function ScrollCurrentSelectionForm__m_updateMeasurement_1__pO(this, p_graphics,    l_graphics) {
+function ScrollCurrentSelectionForm__m_updateMeasurement_1__pO__xGraphics(this, p_graphics,    l_graphics) {
     l_graphics = p_graphics
     ScrollCurrentSelectionForm__uset_myFontProcessor(this, MyFontProcessor__s_getInstance_0())
     if ((jexc != 0)) {
@@ -145,7 +145,7 @@ function ScrollCurrentSelectionForm__m_processTempHorizontalForm_0(this) {
     return 0
     return 0
 }
-function ScrollCurrentSelectionForm__m_processHorizontalForm_0(this,    l_size, l_totalWidth, l_item, l_index, jfirst_N75084, l_maxTitleHeight) {
+function ScrollCurrentSelectionForm__m_processHorizontalForm_0(this,    l_size, l_totalWidth, l_item, l_index, jfirst_N75104, l_maxTitleHeight) {
     l_size = jm_size_0(this)
     if ((jexc != 0)) {
         return 0
@@ -153,12 +153,12 @@ function ScrollCurrentSelectionForm__m_processHorizontalForm_0(this,    l_size, 
     l_totalWidth = 0
     l_item = 0
     l_index = 0
-    jfirst_N75084 = 1
+    jfirst_N75104 = 1
     while (1) {
-        if ((!jfirst_N75084)) {
+        if ((!jfirst_N75104)) {
             l_index = ji((l_index + 1))
         }
-        jfirst_N75084 = 0
+        jfirst_N75104 = 0
         if ((!jt(jb((l_index < l_size))))) {
             break
         }
@@ -191,7 +191,7 @@ function ScrollCurrentSelectionForm__m_processHorizontalForm_0(this,    l_size, 
     return 0
     return 0
 }
-function ScrollCurrentSelectionForm__m_processVerticalForm_0(this,    l_totalHeight, l_size, l_item2, l_index, jfirst_N75641, l_maxTitleHeight) {
+function ScrollCurrentSelectionForm__m_processVerticalForm_0(this,    l_totalHeight, l_size, l_item2, l_index, jfirst_N75661, l_maxTitleHeight) {
     l_totalHeight = 0
     l_size = jm_size_0(this)
     if ((jexc != 0)) {
@@ -199,12 +199,12 @@ function ScrollCurrentSelectionForm__m_processVerticalForm_0(this,    l_totalHei
     }
     l_item2 = 0
     l_index = 0
-    jfirst_N75641 = 1
+    jfirst_N75661 = 1
     while (1) {
-        if ((!jfirst_N75641)) {
+        if ((!jfirst_N75661)) {
             l_index = ji((l_index + 1))
         }
-        jfirst_N75641 = 0
+        jfirst_N75661 = 0
         if ((!jt(jb((l_index < l_size))))) {
             break
         }
@@ -247,16 +247,16 @@ function ScrollCurrentSelectionForm__m_processVerticalForm_0(this,    l_totalHei
     return 0
     return 0
 }
-function ScrollCurrentSelectionForm__m_getXTempHorizontalForm_4__pIOII(this, p_index, p_item, p_dx, p_dy,    l_index, l_item, l_dx, l_dy) {
+function ScrollCurrentSelectionForm__m_getXTempHorizontalForm_4__pIOII__xint_ABCustomItem_int_int(this, p_index, p_item, p_dx, p_dy,    l_index, l_item, l_dx, l_dy) {
     l_index = p_index
     l_item = p_item
     l_dx = p_dx
     l_dy = p_dy
-    return jm_getDiffX_1__hO(this, l_item)
+    return jm_getDiffX_1__hO__xABCustomItem(this, l_item)
     return 0
     return 0
 }
-function ScrollCurrentSelectionForm__m_getXHorizontalForm_4__pIOII(this, p_index, p_item, p_dx, p_dy,    l_index, l_item, l_dx, l_dy) {
+function ScrollCurrentSelectionForm__m_getXHorizontalForm_4__pIOII__xint_ABCustomItem_int_int(this, p_index, p_item, p_dx, p_dy,    l_index, l_item, l_dx, l_dy) {
     l_index = p_index
     l_item = p_item
     l_dx = p_dx
@@ -265,16 +265,16 @@ function ScrollCurrentSelectionForm__m_getXHorizontalForm_4__pIOII(this, p_index
     return 0
     return 0
 }
-function ScrollCurrentSelectionForm__m_getXVerticalForm_4__pIOII(this, p_index, p_item, p_dx, p_dy,    l_index, l_item, l_dx, l_dy) {
+function ScrollCurrentSelectionForm__m_getXVerticalForm_4__pIOII__xint_ABCustomItem_int_int(this, p_index, p_item, p_dx, p_dy,    l_index, l_item, l_dx, l_dy) {
     l_index = p_index
     l_item = p_item
     l_dx = p_dx
     l_dy = p_dy
-    return ji((jm_getDiffX_1__hO(this, l_item) + ScrollCurrentSelectionForm__uget_halfBorder(this)))
+    return ji((jm_getDiffX_1__hO__xABCustomItem(this, l_item) + ScrollCurrentSelectionForm__uget_halfBorder(this)))
     return 0
     return 0
 }
-function ScrollCurrentSelectionForm__m_getDiffX_1__pO(this, p_item,    l_item) {
+function ScrollCurrentSelectionForm__m_getDiffX_1__pO__xABCustomItem(this, p_item,    l_item) {
     l_item = p_item
     return (jishr((ji((ScrollCurrentSelectionForm__uget_maxWidth(this) - jm_getMinimumWidth_0(l_item)))), 1))
     return 0
@@ -290,7 +290,7 @@ function ScrollCurrentSelectionForm__m_getDy_0(this) {
     return 0
     return 0
 }
-function ScrollCurrentSelectionForm__m_paint_1__pO(this, p_graphics,    l_graphics, l_delta, l_deltaX, l_deltaY, l_size, l_formTypeFactory, l_item, l_index, jfirst_N77097, l_diffX, l_e) {
+function ScrollCurrentSelectionForm__m_paint_1__pO__xGraphics(this, p_graphics,    l_graphics, l_delta, l_deltaX, l_deltaY, l_size, l_formTypeFactory, l_item, l_index, jfirst_N77117, l_diffX, l_e) {
     l_graphics = p_graphics
     while (1) {
         jm_process_0(ScrollCurrentSelectionForm__uget_processor(this))
@@ -316,12 +316,12 @@ function ScrollCurrentSelectionForm__m_paint_1__pO(this, p_graphics,    l_graphi
         }
         l_item = 0
         l_index = 0
-        jfirst_N77097 = 1
+        jfirst_N77117 = 1
         while (1) {
-            if ((!jfirst_N77097)) {
+            if ((!jfirst_N77117)) {
                 l_index = ji((l_index + 1))
             }
-            jfirst_N77097 = 0
+            jfirst_N77117 = 0
             if ((!jt(jb((l_index < l_size))))) {
                 break
             }
@@ -329,25 +329,25 @@ function ScrollCurrentSelectionForm__m_paint_1__pO(this, p_graphics,    l_graphi
             if ((jexc != 0)) {
                 break
             }
-            l_diffX = jm_getDx_4__hIOII(ScrollCurrentSelectionForm__uget_preItemIndexDx(this), l_index, l_item, ScrollCurrentSelectionForm__uget_dx(this), ScrollCurrentSelectionForm__uget_dy(this))
+            l_diffX = jm_getDx_4__hIOII__xint_ABCustomItem_int_int(ScrollCurrentSelectionForm__uget_preItemIndexDx(this), l_index, l_item, ScrollCurrentSelectionForm__uget_dx(this), ScrollCurrentSelectionForm__uget_dy(this))
             if ((jexc != 0)) {
                 break
             }
             if (jt(jb((l_index == jm_getSelectedIndex_0(this))))) {
-                l_delta = jm_paintItem_5__hOIOII(this, l_graphics, l_index, l_item, ji((l_deltaX + l_diffX)), l_deltaY)
+                l_delta = jm_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int(this, l_graphics, l_index, l_item, ji((l_deltaX + l_diffX)), l_deltaY)
                 if ((jexc != 0)) {
                     break
                 }
-                jm_paint_4__hOIII(ScrollCurrentSelectionForm__uget_paintable(this), l_graphics, l_index, ji((l_deltaX + l_diffX)), l_deltaY)
+                jm_paint_4__hOIII__xGraphics_int_int_int(ScrollCurrentSelectionForm__uget_paintable(this), l_graphics, l_index, ji((l_deltaX + l_diffX)), l_deltaY)
                 if ((jexc != 0)) {
                     break
                 }
             } else {
-                l_delta = jm_paintUnselectedItem_5__hOIOII(this, l_graphics, l_index, l_item, ji((l_deltaX + l_diffX)), l_deltaY)
+                l_delta = jm_paintUnselectedItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int(this, l_graphics, l_index, l_item, ji((l_deltaX + l_diffX)), l_deltaY)
                 if ((jexc != 0)) {
                     break
                 }
-                jm_paint_4__hOIII(ScrollCurrentSelectionForm__uget_paintable(this), l_graphics, l_index, ji((l_deltaX + l_diffX)), l_deltaY)
+                jm_paint_4__hOIII__xGraphics_int_int_int(ScrollCurrentSelectionForm__uget_paintable(this), l_graphics, l_index, ji((l_deltaX + l_diffX)), l_deltaY)
                 if ((jexc != 0)) {
                     break
                 }
@@ -372,7 +372,7 @@ function ScrollCurrentSelectionForm__m_paint_1__pO(this, p_graphics,    l_graphi
     if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
         l_e = jexc
         jexc = 0
-        jm_put_4__hSOSU(ScrollCurrentSelectionForm__uget_logUtil(this), jgetf_EXCEPTION(ScrollCurrentSelectionForm__uget_commonStrings(this)), this, jgetf_PAINT(ScrollCurrentSelectionForm__uget_canvasStrings(this)), l_e)
+        jm_put_4__hSOSU__xString_0_String_0(ScrollCurrentSelectionForm__uget_logUtil(this), jgetf_EXCEPTION(ScrollCurrentSelectionForm__uget_commonStrings(this)), this, jgetf_PAINT(ScrollCurrentSelectionForm__uget_canvasStrings(this)), l_e)
         if ((jexc != 0)) {
             return 0
         }

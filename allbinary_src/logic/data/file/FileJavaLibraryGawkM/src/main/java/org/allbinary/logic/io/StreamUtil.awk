@@ -72,13 +72,13 @@ function StreamUtil__new_0(    this) {
     return this
     return 0
 }
-function StreamUtil__m_get_3__pOOA(this, p_inputStream, p_outputStream, p_buffer,    l_inputStream, l_outputStream, l_buffer, l_len) {
+function StreamUtil__m_get_3__pOOA__xInputStream_OutputStream_byteA(this, p_inputStream, p_outputStream, p_buffer,    l_inputStream, l_outputStream, l_buffer, l_len) {
     l_inputStream = p_inputStream
     l_outputStream = p_outputStream
     l_buffer = p_buffer
     l_len = 0
     while (jt(1)) {
-        l_len = jm_read_3__hAII(l_inputStream, l_buffer, 0, jr_alen(l_buffer))
+        l_len = jm_read_3__hAII__xbyteA_int_int(l_inputStream, l_buffer, 0, jr_alen(l_buffer))
         if ((jexc != 0)) {
             break
         }
@@ -86,7 +86,7 @@ function StreamUtil__m_get_3__pOOA(this, p_inputStream, p_outputStream, p_buffer
         } else {
             break
         }
-        jm_write_3__hAII(l_outputStream, l_buffer, 0, l_len)
+        jm_write_3__hAII__xbyteA_int_int(l_outputStream, l_buffer, 0, l_len)
         if ((jexc != 0)) {
             break
         }
@@ -98,13 +98,13 @@ function StreamUtil__m_get_3__pOOA(this, p_inputStream, p_outputStream, p_buffer
     return 0
     return 0
 }
-function StreamUtil__m_getByteArray_3__pOOA(this, p_inputStream, p_outputStream2, p_byteArray,    l_inputStream, l_outputStream2, l_byteArray, l_outputStream, l_e, jsave_N69233) {
+function StreamUtil__m_getByteArray_3__pOOA__xInputStream_ByteArrayOutputStream_byteA(this, p_inputStream, p_outputStream2, p_byteArray,    l_inputStream, l_outputStream2, l_byteArray, l_outputStream, l_e, jsave_N69233) {
     l_inputStream = p_inputStream
     l_outputStream2 = p_outputStream2
     l_byteArray = p_byteArray
     l_outputStream = l_outputStream2
     while (1) {
-        jm_get_3__hOOA(this, l_inputStream, l_outputStream, l_byteArray)
+        jm_get_3__hOOA__xInputStream_ByteArrayOutputStream_byteA(this, l_inputStream, l_outputStream, l_byteArray)
         if ((jexc != 0)) {
             break
         }
@@ -121,7 +121,7 @@ function StreamUtil__m_getByteArray_3__pOOA(this, p_inputStream, p_outputStream2
     }
     jsave_N69233 = jexc
     jexc = 0
-    jm_close_1__hO(this, l_outputStream)
+    jm_close_1__hO__xByteArrayOutputStream(this, l_outputStream)
     if ((jexc != 0)) {
         return 0
     }
@@ -134,7 +134,7 @@ function StreamUtil__m_getByteArray_3__pOOA(this, p_inputStream, p_outputStream2
     return 0
     return 0
 }
-function StreamUtil__m_close_1__pO(this, p_closeable,    l_closeable, l_e, l_commonStrings) {
+function StreamUtil__m_close_1__pO__xCloseable(this, p_closeable,    l_closeable, l_e, l_commonStrings) {
     l_closeable = p_closeable
     while (1) {
         if (jt(jb((l_closeable != 0)))) {
@@ -153,7 +153,7 @@ function StreamUtil__m_close_1__pO(this, p_closeable,    l_closeable, l_e, l_com
         if ((jexc != 0)) {
             return 0
         }
-        jm_put_4__hSOSU(StreamUtil__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_CLOSE(l_commonStrings), l_e)
+        jm_put_4__hSOSU__xString_0_String_0(StreamUtil__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_CLOSE(l_commonStrings), l_e)
         if ((jexc != 0)) {
             return 0
         }

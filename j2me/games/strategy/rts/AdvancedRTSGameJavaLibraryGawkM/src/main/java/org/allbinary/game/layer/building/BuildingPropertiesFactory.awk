@@ -71,13 +71,13 @@ function BuildingPropertiesFactory__s_getInstance_0() {
     return 0
     return 0
 }
-function BuildingPropertiesFactory__m_getEfficiencyPerLevel_1__pO(this, p_buildingLayer,    l_buildingLayer) {
+function BuildingPropertiesFactory__m_getEfficiencyPerLevel_1__pO__xBuildingLayer(this, p_buildingLayer,    l_buildingLayer) {
     l_buildingLayer = p_buildingLayer
     return ji((jidiv(10000, jm_getMaxLevel_0(l_buildingLayer)) + jirem(10000, jm_getMaxLevel_0(l_buildingLayer))))
     return 0
     return 0
 }
-function BuildingPropertiesFactory__m_getDamageFloaters_1__pO(this, p_buildingLayer,    l_buildingLayer, l_damageFloaters) {
+function BuildingPropertiesFactory__m_getDamageFloaters_1__pO__xBuildingLayer(this, p_buildingLayer,    l_buildingLayer, l_damageFloaters) {
     l_buildingLayer = p_buildingLayer
     l_damageFloaters = DamageFloaters__s_getInstance_0()
     if ((jexc != 0)) {
@@ -99,7 +99,7 @@ function BuildingPropertiesFactory__m_getDamageFloaters_1__pO(this, p_buildingLa
     return 0
     return 0
 }
-function BuildingPropertiesFactory__m_getHealthBar_1__pO(this, p_buildingLayer,    l_buildingLayer, l_healthBar) {
+function BuildingPropertiesFactory__m_getHealthBar_1__pO__xBuildingLayer(this, p_buildingLayer,    l_buildingLayer, l_healthBar) {
     l_buildingLayer = p_buildingLayer
     l_healthBar = NullPaintable__s_getInstance_0()
     if ((jexc != 0)) {
@@ -120,7 +120,7 @@ function BuildingPropertiesFactory__m_getHashtable_0(this) {
     return 0
     return 0
 }
-function BuildingPropertiesFactory__m_getTrackingEvent_1__pO(this, p_buildingLayer,    l_buildingLayer) {
+function BuildingPropertiesFactory__m_getTrackingEvent_1__pO__xBuildingLayer(this, p_buildingLayer,    l_buildingLayer) {
     l_buildingLayer = p_buildingLayer
     return TrackingEvent__new_1(l_buildingLayer)
     return 0

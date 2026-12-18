@@ -64,10 +64,10 @@ function OpenGLESGL11ExtImage__new_3(p_image, p_bitmapFactory, p_textureFactory,
     return this
     return 0
 }
-function OpenGLESGL11ExtImage__m_onDisplayChangeEvent_1__pO(this, p_displayChangeEvent,    l_displayChangeEvent, l_e) {
+function OpenGLESGL11ExtImage__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent(this, p_displayChangeEvent,    l_displayChangeEvent, l_e) {
     l_displayChangeEvent = p_displayChangeEvent
     while (1) {
-        jm_putF_3__hSOS(OpenGLESGL11ExtImage__uget_logUtil(this), jgetf_START(OpenGLESGL11ExtImage__uget_commonStrings(this)), this, jr_str(jr_lit("jls_6f0d074cc9ee7961")))
+        jm_putF_3__hSOS__xString_0_String(OpenGLESGL11ExtImage__uget_logUtil(this), jgetf_START(OpenGLESGL11ExtImage__uget_commonStrings(this)), this, jr_str(jr_lit("jls_6f0d074cc9ee7961")))
         if ((jexc != 0)) {
             break
         }
@@ -80,7 +80,7 @@ function OpenGLESGL11ExtImage__m_onDisplayChangeEvent_1__pO(this, p_displayChang
     if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
         l_e = jexc
         jexc = 0
-        jm_put_4__hSOSU(OpenGLESGL11ExtImage__uget_logUtil(this), jgetf_EXCEPTION(OpenGLESGL11ExtImage__uget_commonStrings(this)), this, jr_str(jr_lit("jls_6f0d074cc9ee7961")), l_e)
+        jm_put_4__hSOSU__xString_0_String_0(OpenGLESGL11ExtImage__uget_logUtil(this), jgetf_EXCEPTION(OpenGLESGL11ExtImage__uget_commonStrings(this)), this, jr_str(jr_lit("jls_6f0d074cc9ee7961")), l_e)
         if ((jexc != 0)) {
             return 0
         }
@@ -91,19 +91,19 @@ function OpenGLESGL11ExtImage__m_onDisplayChangeEvent_1__pO(this, p_displayChang
     return 0
     return 0
 }
-function OpenGLESGL11ExtImage__m_set_1__pO(this, p_gl,    l_gl, l_gl11) {
+function OpenGLESGL11ExtImage__m_set_1__pO__xGL(this, p_gl,    l_gl, l_gl11) {
     l_gl = p_gl
     jm_onDisplayChangeEvent_1__hU(this, jgetf_displayChangeEvent(DisplayInfoSingleton__s_getInstance_0()))
     if ((jexc != 0)) {
         return 0
     }
     l_gl11 = l_gl
-    if (jt(OpenGLESImage__m_initTexture_1__hO(this, l_gl11))) {
-        jm_load_6__hOIIOIZ(OpenGLESGL11ExtImage__uget_textureFactory(this), l_gl11, GL10__sget_GL_TEXTURE_2D(), 0, this, 0, 1)
+    if (jt(OpenGLESImage__m_initTexture_1__hO__xGL11(this, l_gl11))) {
+        jm_load_6__hOIIOIZ__xGL11_int_int_0_int_boolean(OpenGLESGL11ExtImage__uget_textureFactory(this), l_gl11, GL10__sget_GL_TEXTURE_2D(), 0, this, 0, 1)
         if ((jexc != 0)) {
             return 0
         }
-        jm_glTexParameteriv_4__hIIAI(l_gl11, GL10__sget_GL_TEXTURE_2D(), GL11Ext__sget_GL_TEXTURE_CROP_RECT_OES(), OpenGLESGL11ExtImage__uget_rectangle(this), 0)
+        jm_glTexParameteriv_4__hIIAI__xint_int_0_int(l_gl11, GL10__sget_GL_TEXTURE_2D(), GL11Ext__sget_GL_TEXTURE_CROP_RECT_OES(), OpenGLESGL11ExtImage__uget_rectangle(this), 0)
         if ((jexc != 0)) {
             return 0
         }
@@ -111,7 +111,7 @@ function OpenGLESGL11ExtImage__m_set_1__pO(this, p_gl,    l_gl, l_gl11) {
         if ((jexc != 0)) {
             return 0
         }
-        jm_logError_2__hOO(OpenGLLogUtil__s_getInstance_0(), l_gl11, this)
+        jm_logError_2__hOO__xGL11_0(OpenGLLogUtil__s_getInstance_0(), l_gl11, this)
         if ((jexc != 0)) {
             return 0
         }
@@ -119,7 +119,7 @@ function OpenGLESGL11ExtImage__m_set_1__pO(this, p_gl,    l_gl, l_gl11) {
     return 0
     return 0
 }
-function OpenGLESGL11ExtImage__m_draw_4__pOIII(this, p_gl, p_x, p_y, p_z,    l_gl, l_x, l_y, l_z, l_gl11Ext) {
+function OpenGLESGL11ExtImage__m_draw_4__pOIII__xGL10_int_int_int(this, p_gl, p_x, p_y, p_z,    l_gl, l_x, l_y, l_z, l_gl11Ext) {
     l_gl = p_gl
     l_x = p_x
     l_y = p_y

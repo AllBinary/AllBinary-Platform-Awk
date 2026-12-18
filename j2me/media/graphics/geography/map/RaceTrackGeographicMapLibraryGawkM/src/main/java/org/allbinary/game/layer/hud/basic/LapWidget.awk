@@ -66,7 +66,7 @@ function LapWidget__new_3(p_location, p_direction, p_basicColor,    this) {
     return this
     return 0
 }
-function LapWidget__m_update_1__pO(this, p_lapInfo,    l_lapInfo, l_stringBuffer) {
+function LapWidget__m_update_1__pO__xLapInfo(this, p_lapInfo,    l_lapInfo, l_stringBuffer) {
     l_lapInfo = p_lapInfo
     l_stringBuffer = StringMaker__new_0()
     if ((jexc != 0)) {
@@ -99,9 +99,9 @@ function LapWidget__m_update_1__pO(this, p_lapInfo,    l_lapInfo, l_stringBuffer
     return 0
     return 0
 }
-function LapWidget__m_paint_1__pO(this, p_graphics,    l_graphics) {
+function LapWidget__m_paint_1__pO__xGraphics(this, p_graphics,    l_graphics) {
     l_graphics = p_graphics
-    BasicHud__m_paintString_2__hOS(this, l_graphics, LapWidget__uget_string(this))
+    BasicHud__m_paintString_2__hOS__xGraphics_String(this, l_graphics, LapWidget__uget_string(this))
     if ((jexc != 0)) {
         return 0
     }

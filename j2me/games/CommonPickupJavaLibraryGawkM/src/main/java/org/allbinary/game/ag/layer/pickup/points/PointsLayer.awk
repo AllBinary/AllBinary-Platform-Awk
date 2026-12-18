@@ -51,12 +51,12 @@ function PointsLayer__new_1(p_points,    this) {
     return this
     return 0
 }
-function PointsLayer__m_paint_1__pO(this, p_graphics,    l_graphics) {
+function PointsLayer__m_paint_1__pO__xGraphics(this, p_graphics,    l_graphics) {
     l_graphics = p_graphics
     return 0
     return 0
 }
-function PointsLayer__m_visit_1__pO(this, p_scoreableInterface,    l_scoreableInterface) {
+function PointsLayer__m_visit_1__pO__xScoreableInterface(this, p_scoreableInterface,    l_scoreableInterface) {
     l_scoreableInterface = p_scoreableInterface
     jm_addPoints_1__hI(l_scoreableInterface, PointsLayer__uget_points(this))
     if ((jexc != 0)) {

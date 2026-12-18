@@ -67,11 +67,11 @@ function DemoGameMidletEventHandler__s_getInstance_0() {
     return 0
     return 0
 }
-function DemoGameMidletEventHandler__m_process_2__pOO(this, p_eventObject, p_eventListenerInterface,    l_eventObject, l_eventListenerInterface, l_demoGameMidletEventListener) {
+function DemoGameMidletEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface(this, p_eventObject, p_eventListenerInterface,    l_eventObject, l_eventListenerInterface, l_demoGameMidletEventListener) {
     l_eventObject = p_eventObject
     l_eventListenerInterface = p_eventListenerInterface
     l_demoGameMidletEventListener = l_eventListenerInterface
-    jm_onDemoGameMidletEvent_1__hO(l_demoGameMidletEventListener, l_eventObject)
+    jm_onDemoGameMidletEvent_1__hO__xDemoGameMidletEvent(l_demoGameMidletEventListener, l_eventObject)
     if ((jexc != 0)) {
         return 0
     }

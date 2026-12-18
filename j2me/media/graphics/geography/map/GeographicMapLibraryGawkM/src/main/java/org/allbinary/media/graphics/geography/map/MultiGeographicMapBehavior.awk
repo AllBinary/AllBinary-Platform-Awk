@@ -47,7 +47,7 @@ function MultiGeographicMapBehavior__new_0(    this) {
     return this
     return 0
 }
-function MultiGeographicMapBehavior__m_getCellTypeAt_3__pAAO(this, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray, p_geographicMapCellPosition,    l_geographicMapInterfaceArray, l_geographicMapCellTypeArray, l_geographicMapCellPosition, l_size, l_cellType, l_index, jfirst_N68073) {
+function MultiGeographicMapBehavior__m_getCellTypeAt_3__pAAO__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition(this, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray, p_geographicMapCellPosition,    l_geographicMapInterfaceArray, l_geographicMapCellTypeArray, l_geographicMapCellPosition, l_size, l_cellType, l_index, jfirst_N68073) {
     l_geographicMapInterfaceArray = p_geographicMapInterfaceArray
     l_geographicMapCellTypeArray = p_geographicMapCellTypeArray
     l_geographicMapCellPosition = p_geographicMapCellPosition
@@ -60,7 +60,7 @@ function MultiGeographicMapBehavior__m_getCellTypeAt_3__pAAO(this, p_geographicM
         if ((!jt(jb(((l_index = ji(l_index - 1)) >= 0))))) {
             break
         }
-        l_cellType = jm_getCellTypeAt_1__hO(jr_aget(l_geographicMapInterfaceArray, l_index), l_geographicMapCellPosition)
+        l_cellType = jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(jr_aget(l_geographicMapInterfaceArray, l_index), l_geographicMapCellPosition)
         if ((jexc != 0)) {
             break
         }

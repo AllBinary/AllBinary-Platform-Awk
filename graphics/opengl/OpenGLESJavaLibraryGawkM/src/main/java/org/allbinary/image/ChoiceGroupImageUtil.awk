@@ -66,7 +66,7 @@ function ChoiceGroupImageUtil__s_getInstance_0() {
     return 0
     return 0
 }
-function ChoiceGroupImageUtil__m_init_0(this,    l_features, l_choiceGroupFactory, l_imageArray, l_preResourceImageUtil, l_size, l_index, jfirst_N71876) {
+function ChoiceGroupImageUtil__m_init_0(this,    l_features, l_choiceGroupFactory, l_imageArray, l_preResourceImageUtil, l_size, l_index, jfirst_N71903) {
     l_features = Features__s_getInstance_0()
     if ((jexc != 0)) {
         return 0
@@ -86,12 +86,12 @@ function ChoiceGroupImageUtil__m_init_0(this,    l_features, l_choiceGroupFactor
         }
         l_size = jr_alen(l_imageArray)
         l_index = 0
-        jfirst_N71876 = 1
+        jfirst_N71903 = 1
         while (1) {
-            if ((!jfirst_N71876)) {
+            if ((!jfirst_N71903)) {
                 l_index = ji((l_index + 1))
             }
-            jfirst_N71876 = 0
+            jfirst_N71903 = 0
             if ((!jt(jb((l_index < l_size))))) {
                 break
             }
@@ -103,7 +103,7 @@ function ChoiceGroupImageUtil__m_init_0(this,    l_features, l_choiceGroupFactor
         if ((jexc != 0)) {
             return 0
         }
-        jm_init_1__hA(l_choiceGroupFactory, l_imageArray)
+        jm_init_1__hA__xImageA(l_choiceGroupFactory, l_imageArray)
         if ((jexc != 0)) {
             return 0
         }
@@ -111,7 +111,7 @@ function ChoiceGroupImageUtil__m_init_0(this,    l_features, l_choiceGroupFactor
     return 0
     return 0
 }
-function ChoiceGroupImageUtil__m_update_1__pO(this, p_gl,    l_gl, l_features, l_choiceGroupFactory, l_imageArray, l_preResourceImageUtil, l_size, l_index, jfirst_N72379) {
+function ChoiceGroupImageUtil__m_update_1__pO__xGL(this, p_gl,    l_gl, l_features, l_choiceGroupFactory, l_imageArray, l_preResourceImageUtil, l_size, l_index, jfirst_N72406) {
     l_gl = p_gl
     l_features = Features__s_getInstance_0()
     if ((jexc != 0)) {
@@ -132,16 +132,16 @@ function ChoiceGroupImageUtil__m_update_1__pO(this, p_gl,    l_gl, l_features, l
         }
         l_size = jr_alen(l_imageArray)
         l_index = 0
-        jfirst_N72379 = 1
+        jfirst_N72406 = 1
         while (1) {
-            if ((!jfirst_N72379)) {
+            if ((!jfirst_N72406)) {
                 l_index = ji((l_index + 1))
             }
-            jfirst_N72379 = 0
+            jfirst_N72406 = 0
             if ((!jt(jb((l_index < l_size))))) {
                 break
             }
-            jm_updateGL_2__hOO(l_preResourceImageUtil, l_gl, jr_aget(l_imageArray, l_index))
+            jm_updateGL_2__hOO__xGL_0(l_preResourceImageUtil, l_gl, jr_aget(l_imageArray, l_index))
             if ((jexc != 0)) {
                 break
             }
@@ -150,14 +150,14 @@ function ChoiceGroupImageUtil__m_update_1__pO(this, p_gl,    l_gl, l_features, l
             return 0
         }
     }
-    jm_init_1__hA(l_choiceGroupFactory, l_imageArray)
+    jm_init_1__hA__xImageA(l_choiceGroupFactory, l_imageArray)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function ChoiceGroupImageUtil__m_update_1__pO(this, p_graphics,    l_graphics, l_features, l_choiceGroupFactory, l_imageArray, l_preResourceImageUtil, l_size, l_index, jfirst_N72885) {
+function ChoiceGroupImageUtil__m_update_1__pO__xGraphics(this, p_graphics,    l_graphics, l_features, l_choiceGroupFactory, l_imageArray, l_preResourceImageUtil, l_size, l_index, jfirst_N72912) {
     l_graphics = p_graphics
     l_features = Features__s_getInstance_0()
     if ((jexc != 0)) {
@@ -178,16 +178,16 @@ function ChoiceGroupImageUtil__m_update_1__pO(this, p_graphics,    l_graphics, l
         }
         l_size = jr_alen(l_imageArray)
         l_index = 0
-        jfirst_N72885 = 1
+        jfirst_N72912 = 1
         while (1) {
-            if ((!jfirst_N72885)) {
+            if ((!jfirst_N72912)) {
                 l_index = ji((l_index + 1))
             }
-            jfirst_N72885 = 0
+            jfirst_N72912 = 0
             if ((!jt(jb((l_index < l_size))))) {
                 break
             }
-            jm_update_2__hOO(l_preResourceImageUtil, l_graphics, jr_aget(l_imageArray, l_index))
+            jm_update_2__hOO__xGraphics_0(l_preResourceImageUtil, l_graphics, jr_aget(l_imageArray, l_index))
             if ((jexc != 0)) {
                 break
             }
@@ -196,7 +196,7 @@ function ChoiceGroupImageUtil__m_update_1__pO(this, p_graphics,    l_graphics, l
             return 0
         }
     }
-    jm_init_1__hA(l_choiceGroupFactory, l_imageArray)
+    jm_init_1__hA__xImageA(l_choiceGroupFactory, l_imageArray)
     if ((jexc != 0)) {
         return 0
     }

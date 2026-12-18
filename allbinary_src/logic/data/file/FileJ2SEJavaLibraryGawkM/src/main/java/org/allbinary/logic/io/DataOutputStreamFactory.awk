@@ -66,9 +66,9 @@ function DataOutputStreamFactory__s_getInstance_0() {
     return 0
     return 0
 }
-function DataOutputStreamFactory__m_getInstanceForAbFile_1__pO(this, p_file,    l_file, l_idFileOutputStream, l_idOutData) {
+function DataOutputStreamFactory__m_getInstanceForAbFile_1__pO__xAbFile(this, p_file,    l_file, l_idFileOutputStream, l_idOutData) {
     l_file = p_file
-    l_idFileOutputStream = AbFileOutputStream__s_createFromAbFile_1__hO(l_file)
+    l_idFileOutputStream = AbFileOutputStream__s_createFromAbFile_1__hO__xAbFile(l_file)
     if ((jexc != 0)) {
         return 0
     }

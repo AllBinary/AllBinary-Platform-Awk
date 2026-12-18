@@ -71,7 +71,7 @@ function ShaderInitializer__s_getInstance_0() {
     return 0
     return 0
 }
-function ShaderInitializer__m_init_3__pOAA(this, p_gl, p_shader, p_attributeArray,    l_gl, l_shader, l_attributeArray) {
+function ShaderInitializer__m_init_3__pOAA__xGL10_ShaderA_StringA(this, p_gl, p_shader, p_attributeArray,    l_gl, l_shader, l_attributeArray) {
     l_gl = p_gl
     l_shader = p_shader
     l_attributeArray = p_attributeArray

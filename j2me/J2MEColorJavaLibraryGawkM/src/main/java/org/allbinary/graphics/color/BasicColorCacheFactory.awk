@@ -72,18 +72,18 @@ function BasicColorCacheFactory__new_0(    this) {
     return this
     return 0
 }
-function BasicColorCacheFactory__m_add_1__pO(this, p_basicDefaultColor,    l_basicDefaultColor) {
+function BasicColorCacheFactory__m_add_1__pO__xBasicColor(this, p_basicDefaultColor,    l_basicDefaultColor) {
     l_basicDefaultColor = p_basicDefaultColor
-    jm_put_2__hOO(BasicColorCacheFactory__uget_hashtable(this), Integer__new_1(jm_intValue_0(l_basicDefaultColor)), l_basicDefaultColor)
+    jm_put_2__hOO__xInteger_BasicColor(BasicColorCacheFactory__uget_hashtable(this), Integer__new_1(jm_intValue_0(l_basicDefaultColor)), l_basicDefaultColor)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function BasicColorCacheFactory__m_getAndOrCreate_1__pO(this, p_integer,    l_integer, l_basicColor) {
+function BasicColorCacheFactory__m_getAndOrCreate_1__pO__xInteger(this, p_integer,    l_integer, l_basicColor) {
     l_integer = p_integer
-    l_basicColor = jm_get_1__hO(BasicColorCacheFactory__uget_hashtable(this), l_integer)
+    l_basicColor = jm_get_1__hO__xInteger(BasicColorCacheFactory__uget_hashtable(this), l_integer)
     if ((jexc != 0)) {
         return 0
     }
@@ -92,7 +92,7 @@ function BasicColorCacheFactory__m_getAndOrCreate_1__pO(this, p_integer,    l_in
         if ((jexc != 0)) {
             return 0
         }
-        jm_put_2__hOO(BasicColorCacheFactory__uget_hashtable(this), l_integer, l_basicColor)
+        jm_put_2__hOO__xInteger_BasicColor(BasicColorCacheFactory__uget_hashtable(this), l_integer, l_basicColor)
         if ((jexc != 0)) {
             return 0
         }

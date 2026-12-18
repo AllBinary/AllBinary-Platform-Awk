@@ -75,7 +75,7 @@ function ColorFromEventUtil__s_getInstance_0() {
     return 0
     return 0
 }
-function ColorFromEventUtil__m_getForegroundColor_1__pO(this, p_gameCanvasInterface,    l_gameCanvasInterface, l_color, l_geographicMapCompositeInterface, l_geographicMapInterface, l_foregroundBasicColor) {
+function ColorFromEventUtil__m_getForegroundColor_1__pO__xAllBinaryGameCanvas(this, p_gameCanvasInterface,    l_gameCanvasInterface, l_color, l_geographicMapCompositeInterface, l_geographicMapInterface, l_foregroundBasicColor) {
     l_gameCanvasInterface = p_gameCanvasInterface
     l_color = ColorFromEventUtil__uget_YELLOW(this)
     l_geographicMapCompositeInterface = jm_getLayerManager_0(l_gameCanvasInterface)

@@ -42,7 +42,7 @@ function PCGameKey__init_2(this, p_keyCode, p_name,    l_keyCode, l_name, l_id) 
         return 0
     }
     if (jt(jb((l_id >= 0)))) {
-        jm_add_2__hIO(InputFactory__s_getInstance_0(), l_id, this)
+        jm_add_2__hIO__xint_0(InputFactory__s_getInstance_0(), l_id, this)
         if ((jexc != 0)) {
             return 0
         }

@@ -63,7 +63,7 @@ function ScoreHudWidget__new_5(p_maxscore, p_location, p_direction, p_bufferZone
     return this
     return 0
 }
-function ScoreHudWidget__m_updateMeasurement_1__pO(this, p_graphics,    l_graphics, l_font) {
+function ScoreHudWidget__m_updateMeasurement_1__pO__xGraphics(this, p_graphics,    l_graphics, l_font) {
     l_graphics = p_graphics
     l_font = jm_getFont_0(l_graphics)
     if ((jexc != 0)) {
@@ -73,7 +73,7 @@ function ScoreHudWidget__m_updateMeasurement_1__pO(this, p_graphics,    l_graphi
     if ((jexc != 0)) {
         return 0
     }
-    NumberStringHud__m_updateMeasurement_1__hO(this, l_graphics)
+    NumberStringHud__m_updateMeasurement_1__hO__xGraphics(this, l_graphics)
     if ((jexc != 0)) {
         return 0
     }

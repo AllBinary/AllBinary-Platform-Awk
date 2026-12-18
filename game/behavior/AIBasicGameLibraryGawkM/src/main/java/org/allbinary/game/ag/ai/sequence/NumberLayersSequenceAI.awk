@@ -54,7 +54,7 @@ function NumberLayersSequenceAI__new_4(p_numberOfEnemiesLeft, p_artificialIntell
     return this
     return 0
 }
-function NumberLayersSequenceAI__m_processAI_1__pO(this, p_allBinaryLayerManager,    l_allBinaryLayerManager) {
+function NumberLayersSequenceAI__m_processAI_1__pO__xAllBinaryLayerManager(this, p_allBinaryLayerManager,    l_allBinaryLayerManager) {
     l_allBinaryLayerManager = p_allBinaryLayerManager
     if (jt(jb((jm_getIndex_0(this) == 0)))) {
         if (jt(jb((jm_getSize_0(l_allBinaryLayerManager) < NumberLayersSequenceAI__uget_numberOfLayersLeft(this))))) {
@@ -64,7 +64,7 @@ function NumberLayersSequenceAI__m_processAI_1__pO(this, p_allBinaryLayerManager
             }
         }
     }
-    SequenceAI__m_processAI_1__hO(this, l_allBinaryLayerManager)
+    SequenceAI__m_processAI_1__hO__xAllBinaryLayerManager(this, l_allBinaryLayerManager)
     if ((jexc != 0)) {
         return 0
     }

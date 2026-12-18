@@ -67,7 +67,7 @@ function AdConfiguration__m_getValidAdSpots_0(this) {
     return 0
     return 0
 }
-function AdConfiguration__m_process_1__pO(this, p_gameState,    l_gameState) {
+function AdConfiguration__m_process_1__pO__xGameState(this, p_gameState,    l_gameState) {
     l_gameState = p_gameState
     return 0
     return 0

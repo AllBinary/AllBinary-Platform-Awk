@@ -47,7 +47,7 @@ function GeographicMapCellPositionBaseFactory__new_0(    this) {
     return this
     return 0
 }
-function GeographicMapCellPositionBaseFactory__m_getInstance_1__pO(this, p_geographicMapInterface,    l_geographicMapInterface) {
+function GeographicMapCellPositionBaseFactory__m_getInstance_1__pO__xBasicGeographicMap(this, p_geographicMapInterface,    l_geographicMapInterface) {
     l_geographicMapInterface = p_geographicMapInterface
     return BasicGeographicMapCellPositionFactory__new_1(l_geographicMapInterface)
     return 0

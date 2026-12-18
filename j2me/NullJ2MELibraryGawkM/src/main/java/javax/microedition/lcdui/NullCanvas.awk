@@ -66,7 +66,7 @@ function NullCanvas__m_getCommandStack_0(this) {
     return 0
     return 0
 }
-function NullCanvas__m_isCommand_1__pO(this, p_command,    l_command) {
+function NullCanvas__m_isCommand_1__pO__xCommand(this, p_command,    l_command) {
     l_command = p_command
     jthrow(RuntimeException__new_0())
     if ((jexc != 0)) {
@@ -75,12 +75,12 @@ function NullCanvas__m_isCommand_1__pO(this, p_command,    l_command) {
     return 0
     return 0
 }
-function NullCanvas__m_addCommand_1__pO(this, p_command,    l_command) {
+function NullCanvas__m_addCommand_1__pO__xCommand(this, p_command,    l_command) {
     l_command = p_command
     return 0
     return 0
 }
-function NullCanvas__m_removeCommand_1__pO(this, p_command,    l_command) {
+function NullCanvas__m_removeCommand_1__pO__xCommand(this, p_command,    l_command) {
     l_command = p_command
     return 0
     return 0
@@ -89,7 +89,7 @@ function NullCanvas__m_removeAllCommands_0(this) {
     return 0
     return 0
 }
-function NullCanvas__m_setCommandListener_1__pO(this, p_l,    l_l) {
+function NullCanvas__m_setCommandListener_1__pO__xCommandListener(this, p_l,    l_l) {
     l_l = p_l
     return 0
     return 0
@@ -126,7 +126,7 @@ function NullCanvas__m_process_0(this) {
     return 0
     return 0
 }
-function NullCanvas__m_paint_1__pO(this, p_graphics,    l_graphics) {
+function NullCanvas__m_paint_1__pO__xGraphics(this, p_graphics,    l_graphics) {
     l_graphics = p_graphics
     return 0
     return 0

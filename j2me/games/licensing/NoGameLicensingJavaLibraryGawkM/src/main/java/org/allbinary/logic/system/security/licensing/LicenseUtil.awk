@@ -80,7 +80,7 @@ function LicenseUtil__m_setRunning_1__pZ(this, p_running,    l_running) {
     return 0
     return 0
 }
-function LicenseUtil__m_shouldWait_1__pO(this, p_commandListener,    l_commandListener) {
+function LicenseUtil__m_shouldWait_1__pO__xCommandListener(this, p_commandListener,    l_commandListener) {
     l_commandListener = p_commandListener
     return jm_isRunning_0(this)
     return 0

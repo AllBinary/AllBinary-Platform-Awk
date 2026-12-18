@@ -59,7 +59,7 @@ function ABStringComponent__m_getForegroundBasicColor_0(this) {
     return 0
     return 0
 }
-function ABStringComponent__m_setForegroundBasicColor_1__pO(this, p_foregroundBasicColor,    l_foregroundBasicColor) {
+function ABStringComponent__m_setForegroundBasicColor_1__pO__xBasicColor(this, p_foregroundBasicColor,    l_foregroundBasicColor) {
     l_foregroundBasicColor = p_foregroundBasicColor
     return 0
     return 0

@@ -94,14 +94,14 @@ function Features__new_0(    this) {
     return this
     return 0
 }
-function Features__m_addDefault_1__pO(this, p_gameFeature,    l_gameFeature) {
+function Features__m_addDefault_1__pO__xFeature(this, p_gameFeature,    l_gameFeature) {
     l_gameFeature = p_gameFeature
-    jm_add_1__hO(this, l_gameFeature)
+    jm_add_1__hO__xFeature(this, l_gameFeature)
     if ((jexc != 0)) {
         return 0
     }
-    if (jt(jnot(jm_contains_1__hO(Features__uget_defaultList(this), l_gameFeature)))) {
-        jm_add_1__hO(Features__uget_defaultList(this), l_gameFeature)
+    if (jt(jnot(jm_contains_1__hO__xFeature(Features__uget_defaultList(this), l_gameFeature)))) {
+        jm_add_1__hO__xFeature(Features__uget_defaultList(this), l_gameFeature)
         if ((jexc != 0)) {
             return 0
         }
@@ -109,18 +109,18 @@ function Features__m_addDefault_1__pO(this, p_gameFeature,    l_gameFeature) {
     return 0
     return 0
 }
-function Features__m_add_1__pO(this, p_gameFeature,    l_gameFeature) {
+function Features__m_add_1__pO__xFeature(this, p_gameFeature,    l_gameFeature) {
     l_gameFeature = p_gameFeature
-    if (jt(jnot(jm_contains_1__hO(Features__uget_list(this), l_gameFeature)))) {
-        jm_putF_3__hSOS(Features__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_0(l_gameFeature))), this, jgetf_ADD(Features__uget_commonStrings(this)))
+    if (jt(jnot(jm_contains_1__hO__xFeature(Features__uget_list(this), l_gameFeature)))) {
+        jm_putF_3__hSOS__xString_0_String(Features__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_0(l_gameFeature))), this, jgetf_ADD(Features__uget_commonStrings(this)))
         if ((jexc != 0)) {
             return 0
         }
-        jm_add_1__hO(Features__uget_list(this), l_gameFeature)
+        jm_add_1__hO__xFeature(Features__uget_list(this), l_gameFeature)
         if ((jexc != 0)) {
             return 0
         }
-        jm_fireEvent_1__hO(GameFeatureEventHandler__s_getInstance_0(), GameFeatureEvent__new_2(l_gameFeature, jm_toString_0(l_gameFeature)))
+        jm_fireEvent_1__hO__xGameFeatureEvent(GameFeatureEventHandler__s_getInstance_0(), GameFeatureEvent__new_2(l_gameFeature, jm_toString_0(l_gameFeature)))
         if ((jexc != 0)) {
             return 0
         }
@@ -128,35 +128,35 @@ function Features__m_add_1__pO(this, p_gameFeature,    l_gameFeature) {
     return 0
     return 0
 }
-function Features__m_removeDefault_1__pO(this, p_gameFeature,    l_gameFeature) {
+function Features__m_removeDefault_1__pO__xFeature(this, p_gameFeature,    l_gameFeature) {
     l_gameFeature = p_gameFeature
-    jm_putF_3__hSOS(Features__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_0(l_gameFeature))), this, jr_str(jr_lit("jls_de10b8502e63f822")))
+    jm_putF_3__hSOS__xString_0_String(Features__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_0(l_gameFeature))), this, jr_str(jr_lit("jls_de10b8502e63f822")))
     if ((jexc != 0)) {
         return 0
     }
-    jm_remove_1__hO(this, l_gameFeature)
+    jm_remove_1__hO__xFeature(this, l_gameFeature)
     if ((jexc != 0)) {
         return 0
     }
-    jm_remove_1__hO(Features__uget_defaultList(this), l_gameFeature)
+    jm_remove_1__hO__xFeature(Features__uget_defaultList(this), l_gameFeature)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function Features__m_remove_1__pO(this, p_gameFeature,    l_gameFeature) {
+function Features__m_remove_1__pO__xFeature(this, p_gameFeature,    l_gameFeature) {
     l_gameFeature = p_gameFeature
-    if (jt(jm_contains_1__hO(Features__uget_list(this), l_gameFeature))) {
-        jm_putF_3__hSOS(Features__uget_logUtil(this), jgetf_START(Features__uget_commonStrings(this)), this, jgetf_REMOVE(Features__uget_commonStrings(this)))
+    if (jt(jm_contains_1__hO__xFeature(Features__uget_list(this), l_gameFeature))) {
+        jm_putF_3__hSOS__xString_0_String(Features__uget_logUtil(this), jgetf_START(Features__uget_commonStrings(this)), this, jgetf_REMOVE(Features__uget_commonStrings(this)))
         if ((jexc != 0)) {
             return 0
         }
-        jm_remove_1__hO(Features__uget_list(this), l_gameFeature)
+        jm_remove_1__hO__xFeature(Features__uget_list(this), l_gameFeature)
         if ((jexc != 0)) {
             return 0
         }
-        jm_fireEvent_1__hO(GameFeatureEventHandler__s_getInstance_0(), GameFeatureEvent__new_2(l_gameFeature, jm_toString_0(l_gameFeature)))
+        jm_fireEvent_1__hO__xGameFeatureEvent(GameFeatureEventHandler__s_getInstance_0(), GameFeatureEvent__new_2(l_gameFeature, jm_toString_0(l_gameFeature)))
         if ((jexc != 0)) {
             return 0
         }
@@ -254,7 +254,7 @@ function Features__m_init_0(this,    l_gameFeatureFactory, l_inputFeatureFactory
     if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
         l_e = jexc
         jexc = 0
-        PreLogUtil__s_putOE_4__hSOSU(jgetf_EXCEPTION(Features__uget_commonStrings(this)), this, jgetf_INIT(Features__uget_commonStrings(this)), l_e)
+        PreLogUtil__s_putOE_4__hSOSU__xString_0_String_0(jgetf_EXCEPTION(Features__uget_commonStrings(this)), this, jgetf_INIT(Features__uget_commonStrings(this)), l_e)
         if ((jexc != 0)) {
             return 0
         }
@@ -265,27 +265,27 @@ function Features__m_init_0(this,    l_gameFeatureFactory, l_inputFeatureFactory
     return 0
     return 0
 }
-function Features__m_isDefault_1__pO(this, p_gameFeature,    l_gameFeature) {
+function Features__m_isDefault_1__pO__xFeature(this, p_gameFeature,    l_gameFeature) {
     l_gameFeature = p_gameFeature
-    return jm_contains_1__hO(Features__uget_defaultList(this), l_gameFeature)
+    return jm_contains_1__hO__xFeature(Features__uget_defaultList(this), l_gameFeature)
     return 0
     return 0
 }
-function Features__m_isFeature_1__pO(this, p_gameFeature,    l_gameFeature) {
+function Features__m_isFeature_1__pO__xFeature(this, p_gameFeature,    l_gameFeature) {
     l_gameFeature = p_gameFeature
-    return jm_contains_1__hO(Features__uget_list(this), l_gameFeature)
+    return jm_contains_1__hO__xFeature(Features__uget_list(this), l_gameFeature)
     return 0
     return 0
 }
-function Features__m_toggle_1__pO(this, p_gameFeature,    l_gameFeature) {
+function Features__m_toggle_1__pO__xFeature(this, p_gameFeature,    l_gameFeature) {
     l_gameFeature = p_gameFeature
-    if (jt(jm_isFeature_1__hO(this, l_gameFeature))) {
-        jm_remove_1__hO(this, l_gameFeature)
+    if (jt(jm_isFeature_1__hO__xFeature(this, l_gameFeature))) {
+        jm_remove_1__hO__xFeature(this, l_gameFeature)
         if ((jexc != 0)) {
             return 0
         }
     } else {
-        jm_add_1__hO(this, l_gameFeature)
+        jm_add_1__hO__xFeature(this, l_gameFeature)
         if ((jexc != 0)) {
             return 0
         }

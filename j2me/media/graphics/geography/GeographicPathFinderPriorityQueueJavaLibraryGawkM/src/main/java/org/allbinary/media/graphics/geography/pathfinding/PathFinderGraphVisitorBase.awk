@@ -47,7 +47,7 @@ function PathFinderGraphVisitorBase__new_0(    this) {
     return this
     return 0
 }
-function PathFinderGraphVisitorBase__m_visit_3__pOOO(this, p_graph, p_startPathFindingNodeList, p_endPathFindingNodeList,    l_graph, l_startPathFindingNodeList, l_endPathFindingNodeList) {
+function PathFinderGraphVisitorBase__m_visit_3__pOOO__xAny_BasicArrayList_BasicArrayList(this, p_graph, p_startPathFindingNodeList, p_endPathFindingNodeList,    l_graph, l_startPathFindingNodeList, l_endPathFindingNodeList) {
     l_graph = p_graph
     l_startPathFindingNodeList = p_startPathFindingNodeList
     l_endPathFindingNodeList = p_endPathFindingNodeList
@@ -58,7 +58,7 @@ function PathFinderGraphVisitorBase__m_visit_3__pOOO(this, p_graph, p_startPathF
     return 0
     return 0
 }
-function PathFinderGraphVisitorBase__m_fixPath_3__pOOO(this, p_startPathFindingNodeList, p_endPathFindingNodeList, p_pathList,    l_startPathFindingNodeList, l_endPathFindingNodeList, l_pathList) {
+function PathFinderGraphVisitorBase__m_fixPath_3__pOOO__xBasicArrayList_BasicArrayList_BasicArrayList(this, p_startPathFindingNodeList, p_endPathFindingNodeList, p_pathList,    l_startPathFindingNodeList, l_endPathFindingNodeList, l_pathList) {
     l_startPathFindingNodeList = p_startPathFindingNodeList
     l_endPathFindingNodeList = p_endPathFindingNodeList
     l_pathList = p_pathList
@@ -69,7 +69,7 @@ function PathFinderGraphVisitorBase__m_fixPath_3__pOOO(this, p_startPathFindingN
     return 0
     return 0
 }
-function PathFinderGraphVisitorBase__m_isValid_1__pO(this, p_graphPath,    l_graphPath) {
+function PathFinderGraphVisitorBase__m_isValid_1__pO__xAny(this, p_graphPath,    l_graphPath) {
     l_graphPath = p_graphPath
     jthrow(RuntimeException__new_0())
     if ((jexc != 0)) {
@@ -78,7 +78,7 @@ function PathFinderGraphVisitorBase__m_isValid_1__pO(this, p_graphPath,    l_gra
     return 0
     return 0
 }
-function PathFinderGraphVisitorBase__m_getInvalidReason_1__pO(this, p_graphPath,    l_graphPath) {
+function PathFinderGraphVisitorBase__m_getInvalidReason_1__pO__xAny(this, p_graphPath,    l_graphPath) {
     l_graphPath = p_graphPath
     jthrow(RuntimeException__new_0())
     if ((jexc != 0)) {

@@ -81,7 +81,7 @@ function RTSLayerCostAnimation__new_2(p_image, p_layerInterfaceFactoryInterface,
     return this
     return 0
 }
-function RTSLayerCostAnimation__m_updateMeasurement_1__pO(this, p_graphics,    l_graphics, l_font) {
+function RTSLayerCostAnimation__m_updateMeasurement_1__pO__xGraphics(this, p_graphics,    l_graphics, l_font) {
     l_graphics = p_graphics
     l_font = jm_getFont_0(l_graphics)
     if ((jexc != 0)) {
@@ -102,16 +102,16 @@ function RTSLayerCostAnimation__m_updateMeasurement_1__pO(this, p_graphics,    l
     return 0
     return 0
 }
-function RTSLayerCostAnimation__m_onEvent_1__pO(this, p_event,    l_event) {
+function RTSLayerCostAnimation__m_onEvent_1__pO__xAllBinaryEventObject(this, p_event,    l_event) {
     l_event = p_event
-    ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
+    ForcedLogUtil__s_log_2__hSO__xString_0(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function RTSLayerCostAnimation__m_onTechEvent_1__pO(this, p_event,    l_event, l_e, l_commonStrings) {
+function RTSLayerCostAnimation__m_onTechEvent_1__pO__xAllBinaryEventObject(this, p_event,    l_event, l_e, l_commonStrings) {
     l_event = p_event
     while (1) {
         jm_update_0(this)
@@ -127,7 +127,7 @@ function RTSLayerCostAnimation__m_onTechEvent_1__pO(this, p_event,    l_event, l
         if ((jexc != 0)) {
             return 0
         }
-        jm_put_4__hSOSU(RTSLayerCostAnimation__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit("jls_591db2311f70106c")), l_e)
+        jm_put_4__hSOSU__xString_0_String_0(RTSLayerCostAnimation__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit("jls_591db2311f70106c")), l_e)
         if ((jexc != 0)) {
             return 0
         }
@@ -151,15 +151,15 @@ function RTSLayerCostAnimation__m_update_0(this) {
     return 0
     return 0
 }
-function RTSLayerCostAnimation__m_paintXY_3__pOII(this, p_graphics, p_x, p_y,    l_graphics, l_x, l_y, l_adjustedCostY, l_xa) {
+function RTSLayerCostAnimation__m_paintXY_3__pOII__xGraphics_int_int(this, p_graphics, p_x, p_y,    l_graphics, l_x, l_y, l_adjustedCostY, l_xa) {
     l_graphics = p_graphics
     l_x = p_x
     l_y = p_y
-    jm_process_1__hO(RTSLayerCostAnimation__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(RTSLayerCostAnimation__uget_myFontProcessor(this), l_graphics)
     if ((jexc != 0)) {
         return 0
     }
-    Animation__m_paintXY_3__hOII(this, l_graphics, l_x, l_y)
+    Animation__m_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, l_x, l_y)
     if ((jexc != 0)) {
         return 0
     }
@@ -172,7 +172,7 @@ function RTSLayerCostAnimation__m_paintXY_3__pOII(this, p_graphics, p_x, p_y,   
     if ((jexc != 0)) {
         return 0
     }
-    jm_drawChars_6__hAIIIII(l_graphics, RTSLayerCostAnimation__uget_costString(this), 0, RTSLayerCostAnimation__uget_len(this), ji((l_x + RTSLayerCostAnimation__uget_adjustedCostX(this))), ji((l_y + l_adjustedCostY)), 0)
+    jm_drawChars_6__hAIIIII__x0_int_int_int_int_int(l_graphics, RTSLayerCostAnimation__uget_costString(this), 0, RTSLayerCostAnimation__uget_len(this), ji((l_x + RTSLayerCostAnimation__uget_adjustedCostX(this))), ji((l_y + l_adjustedCostY)), 0)
     if ((jexc != 0)) {
         return 0
     }

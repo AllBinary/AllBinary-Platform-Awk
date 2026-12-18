@@ -75,7 +75,7 @@ function ResourceUtil__new_0(    this) {
 function ResourceUtil__m_setLoadingPaths_2__pSS(this, p_path, p_ext,    l_path, l_ext) {
     l_path = p_path
     l_ext = p_ext
-    jm_putF_3__hSOS(ResourceUtil__uget_logUtil(this), jgetf_NOT_IMPLEMENTED(CommonStrings__s_getInstance_0()), this, jr_str(jr_lit("jls_482edfa5d397afc1")))
+    jm_putF_3__hSOS__xString_0_String(ResourceUtil__uget_logUtil(this), jgetf_NOT_IMPLEMENTED(CommonStrings__s_getInstance_0()), this, jr_str(jr_lit("jls_482edfa5d397afc1")))
     if ((jexc != 0)) {
         return 0
     }
@@ -254,7 +254,7 @@ function ResourceUtil__m_getResourceAsStreamAtStart_2__pSI(this, p_resource, p_s
     return 0
     return 0
 }
-function ResourceUtil__m_addResource_2__pSO(this, p_resource, p_value,    l_resource, l_value) {
+function ResourceUtil__m_addResource_2__pSO__xString_Integer(this, p_resource, p_value,    l_resource, l_value) {
     l_resource = p_resource
     l_value = p_value
     return 0

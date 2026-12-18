@@ -47,7 +47,7 @@ function TileMapPlacementVisitor__new_0(    this) {
     return this
     return 0
 }
-function TileMapPlacementVisitor__m_visit_2__pOA(this, p_lastMap, p_mapData,    l_lastMap, l_mapData) {
+function TileMapPlacementVisitor__m_visit_2__pOA__xTiledMap_intAA(this, p_lastMap, p_mapData,    l_lastMap, l_mapData) {
     l_lastMap = p_lastMap
     l_mapData = p_mapData
     return 0

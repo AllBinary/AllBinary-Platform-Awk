@@ -55,7 +55,7 @@ function BasicGraphicsPipeline__new_1(p_points,    this) {
     return this
     return 0
 }
-function BasicGraphicsPipeline__m_setInitMatrix_1__pO(this, p_points,    l_points) {
+function BasicGraphicsPipeline__m_setInitMatrix_1__pO__xBasicArrayList(this, p_points,    l_points) {
     l_points = p_points
     BasicGraphicsPipeline__uset_pointBasicArrayList(this, l_points)
     return 0
@@ -101,7 +101,7 @@ function BasicGraphicsPipeline__m_translate_2__pII(this, p_x, p_y,    l_x, l_y, 
                 break
             }
         } else {
-            jm_add_1__hO(l_newBasicArrayList, l_secondPoint)
+            jm_add_1__hO__xGPoint(l_newBasicArrayList, l_secondPoint)
             if ((jexc != 0)) {
                 break
             }
@@ -114,7 +114,7 @@ function BasicGraphicsPipeline__m_translate_2__pII(this, p_x, p_y,    l_x, l_y, 
     return 0
     return 0
 }
-function BasicGraphicsPipeline__m_rotateToAngle_1__pO(this, p_angle,    l_angle) {
+function BasicGraphicsPipeline__m_rotateToAngle_1__pO__xAngle(this, p_angle,    l_angle) {
     l_angle = p_angle
     jm_rotate_1__hI(this, jm_getValue_0(l_angle))
     if ((jexc != 0)) {
@@ -183,12 +183,12 @@ function BasicGraphicsPipeline__m_rotate_1__pI(this, p_angle,    l_angle, l_newB
             if ((jexc != 0)) {
                 break
             }
-            jm_add_1__hO(l_newBasicArrayList, l_point)
+            jm_add_1__hO__xGPoint(l_newBasicArrayList, l_point)
             if ((jexc != 0)) {
                 break
             }
         } else {
-            jm_add_1__hO(l_newBasicArrayList, l_secondPoint)
+            jm_add_1__hO__xGPoint(l_newBasicArrayList, l_secondPoint)
             if ((jexc != 0)) {
                 break
             }
@@ -250,12 +250,12 @@ function BasicGraphicsPipeline__m_mirror_1__pI(this, p_width,    l_width, l_poin
             if ((jexc != 0)) {
                 break
             }
-            jm_add_1__hO(l_newBasicArrayList, l_point)
+            jm_add_1__hO__xGPoint(l_newBasicArrayList, l_point)
             if ((jexc != 0)) {
                 break
             }
         } else {
-            jm_add_1__hO(l_newBasicArrayList, l_secondPoint)
+            jm_add_1__hO__xGPoint(l_newBasicArrayList, l_secondPoint)
             if ((jexc != 0)) {
                 break
             }

@@ -66,7 +66,7 @@ function ResizableListenerHandler__s_getInstance_0() {
     return 0
     return 0
 }
-function ResizableListenerHandler__m_setListener_1__pO(this, p_resizableListenerInterface,    l_resizableListenerInterface) {
+function ResizableListenerHandler__m_setListener_1__pO__xResizableListenerInterface(this, p_resizableListenerInterface,    l_resizableListenerInterface) {
     l_resizableListenerInterface = p_resizableListenerInterface
     return 0
     return 0

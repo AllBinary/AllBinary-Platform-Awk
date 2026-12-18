@@ -121,9 +121,9 @@ function ShaderComposite__new_8(p_requiresOpenGLVersion, p_shaderArray, p_compos
     return this
     return 0
 }
-function ShaderComposite__m_init_1__pO(this, p_gl,    l_gl) {
+function ShaderComposite__m_init_1__pO__xGL10(this, p_gl,    l_gl) {
     l_gl = p_gl
-    ShaderComposite__uset_programHandle(this, jm_init_3__hOAU(ShaderComposite__uget_shaderInitializer(this), l_gl, ShaderComposite__uget_shaderArray(this), jm_getArrayInstance_0(StringUtil__s_getInstance_0())))
+    ShaderComposite__uset_programHandle(this, jm_init_3__hOAU__xGL10_0_0(ShaderComposite__uget_shaderInitializer(this), l_gl, ShaderComposite__uget_shaderArray(this), jm_getArrayInstance_0(StringUtil__s_getInstance_0())))
     if ((jexc != 0)) {
         return 0
     }

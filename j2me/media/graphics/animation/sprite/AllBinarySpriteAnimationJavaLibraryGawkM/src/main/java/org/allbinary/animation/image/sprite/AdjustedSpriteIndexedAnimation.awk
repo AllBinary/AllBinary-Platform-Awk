@@ -57,7 +57,7 @@ function AdjustedSpriteIndexedAnimation__new_6(p_sprite, p_image, p_basicColorAr
     return this
     return 0
 }
-function AdjustedSpriteIndexedAnimation__m_paintFrame_4__pOIII(this, p_graphics, p_frame, p_x, p_y,    l_graphics, l_frame, l_x, l_y) {
+function AdjustedSpriteIndexedAnimation__m_paintFrame_4__pOIII__xGraphics_int_int_int(this, p_graphics, p_frame, p_x, p_y,    l_graphics, l_frame, l_x, l_y) {
     l_graphics = p_graphics
     l_frame = p_frame
     l_x = p_x
@@ -70,14 +70,14 @@ function AdjustedSpriteIndexedAnimation__m_paintFrame_4__pOIII(this, p_graphics,
     if ((jexc != 0)) {
         return 0
     }
-    SpriteIndexedAnimation__m_paint_1__hO(this, l_graphics)
+    SpriteIndexedAnimation__m_paint_1__hO__xGraphics(this, l_graphics)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function AdjustedSpriteIndexedAnimation__m_paintXY_3__pOII(this, p_g, p_x, p_y,    l_g, l_x, l_y) {
+function AdjustedSpriteIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int(this, p_g, p_x, p_y,    l_g, l_x, l_y) {
     l_g = p_g
     l_x = p_x
     l_y = p_y
@@ -85,20 +85,20 @@ function AdjustedSpriteIndexedAnimation__m_paintXY_3__pOII(this, p_g, p_x, p_y, 
     if ((jexc != 0)) {
         return 0
     }
-    SpriteIndexedAnimation__m_paint_1__hO(this, l_g)
+    SpriteIndexedAnimation__m_paint_1__hO__xGraphics(this, l_g)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function AdjustedSpriteIndexedAnimation__m_paint_1__pO(this, p_g,    l_g) {
+function AdjustedSpriteIndexedAnimation__m_paint_1__pO__xGraphics(this, p_g,    l_g) {
     l_g = p_g
     jm_setPosition_2__hII(AdjustedSpriteIndexedAnimation__uget_sprite(this), AdjustedSpriteIndexedAnimation__uget_dx(this), AdjustedSpriteIndexedAnimation__uget_dy(this))
     if ((jexc != 0)) {
         return 0
     }
-    SpriteIndexedAnimation__m_paint_1__hO(this, l_g)
+    SpriteIndexedAnimation__m_paint_1__hO__xGraphics(this, l_g)
     if ((jexc != 0)) {
         return 0
     }

@@ -132,7 +132,7 @@ function BasicGeographicMapCellPositionFactory__m_init_0(this,    l_tiledLayer, 
     return 0
     return 0
 }
-function BasicGeographicMapCellPositionFactory__m_visit_1__pO(this, p_geographicMapCelPositionFactoryInitVisitorInterface,    l_geographicMapCelPositionFactoryInitVisitorInterface, l_tiledLayer, l_columns, l_rows, l_cellPosition, l_column, jfirst_N70970, l_row, jfirst_N70978, l_e, l_commonSeps) {
+function BasicGeographicMapCellPositionFactory__m_visit_1__pO__xGeographicMapCellPositionFactoryInitVisitorInterface(this, p_geographicMapCelPositionFactoryInitVisitorInterface,    l_geographicMapCelPositionFactoryInitVisitorInterface, l_tiledLayer, l_columns, l_rows, l_cellPosition, l_column, jfirst_N70970, l_row, jfirst_N70978, l_e, l_commonSeps) {
     l_geographicMapCelPositionFactoryInitVisitorInterface = p_geographicMapCelPositionFactoryInitVisitorInterface
     l_tiledLayer = BasicGeographicMapCellPositionFactory__uget_tiledLayer(this)
     l_columns = jm_getColumns_0(this)
@@ -169,7 +169,7 @@ function BasicGeographicMapCellPositionFactory__m_visit_1__pO(this, p_geographic
                 if ((jexc != 0)) {
                     break
                 }
-                jm_visit_2__hOO(l_geographicMapCelPositionFactoryInitVisitorInterface, l_tiledLayer, l_cellPosition)
+                jm_visit_2__hOO__xAllBinaryTiledLayer_GeographicMapCellPosition(l_geographicMapCelPositionFactoryInitVisitorInterface, l_tiledLayer, l_cellPosition)
                 if ((jexc != 0)) {
                     break
                 }
@@ -190,7 +190,7 @@ function BasicGeographicMapCellPositionFactory__m_visit_1__pO(this, p_geographic
         if ((jexc != 0)) {
             return 0
         }
-        jm_put_4__hSOSU(BasicGeographicMapCellPositionFactory__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_BRACKET_OPEN(l_commonSeps)), l_rows), jgetf_BRACKET_CLOSE(l_commonSeps)), jgetf_BRACKET_OPEN(l_commonSeps)), l_columns), jgetf_BRACKET_CLOSE(l_commonSeps))), this, jr_str(jr_lit("jls_e246c779473efd5b")), l_e)
+        jm_put_4__hSOSU__xString_0_String_0(BasicGeographicMapCellPositionFactory__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_BRACKET_OPEN(l_commonSeps)), l_rows), jgetf_BRACKET_CLOSE(l_commonSeps)), jgetf_BRACKET_OPEN(l_commonSeps)), l_columns), jgetf_BRACKET_CLOSE(l_commonSeps))), this, jr_str(jr_lit("jls_e246c779473efd5b")), l_e)
         if ((jexc != 0)) {
             return 0
         }
@@ -212,7 +212,7 @@ function BasicGeographicMapCellPositionFactory__m_getAt_2__pII(this, p_i_column,
     return 0
     return 0
 }
-function BasicGeographicMapCellPositionFactory__m_getInstance_1__pO(this, p_anotherMapGeographicMapCellPosition,    l_anotherMapGeographicMapCellPosition) {
+function BasicGeographicMapCellPositionFactory__m_getInstance_1__pO__xGeographicMapCellPosition(this, p_anotherMapGeographicMapCellPosition,    l_anotherMapGeographicMapCellPosition) {
     l_anotherMapGeographicMapCellPosition = p_anotherMapGeographicMapCellPosition
     return jm_getAt_2__hII(this, jm_getColumn_0(l_anotherMapGeographicMapCellPosition), jm_getRow_0(l_anotherMapGeographicMapCellPosition))
     return 0
@@ -228,7 +228,7 @@ function BasicGeographicMapCellPositionFactory__m_createInstance_4__pIIII(this, 
         return 0
     }
     if (jt(jb((l_cellPositionCanBeNull == 0)))) {
-        l_cellPositionCanBeNull = jm_getInstance_7__hOIIIIII(BasicGeographicMapCellPositionFactory__uget_geographicMapCellPositionFactoryInterface(this), BasicGeographicMapCellPositionFactory__uget_geographicMapInterface(this), l_i_column, l_i_row, BasicGeographicMapCellPositionFactory__uget_columns(this), BasicGeographicMapCellPositionFactory__uget_rows(this), l_width, l_height)
+        l_cellPositionCanBeNull = jm_getInstance_7__hOIIIIII__x0_int_int_int_int_int_int(BasicGeographicMapCellPositionFactory__uget_geographicMapCellPositionFactoryInterface(this), BasicGeographicMapCellPositionFactory__uget_geographicMapInterface(this), l_i_column, l_i_row, BasicGeographicMapCellPositionFactory__uget_columns(this), BasicGeographicMapCellPositionFactory__uget_rows(this), l_width, l_height)
         if ((jexc != 0)) {
             return 0
         }

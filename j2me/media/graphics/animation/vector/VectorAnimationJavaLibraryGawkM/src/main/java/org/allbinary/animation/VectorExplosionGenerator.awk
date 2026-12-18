@@ -84,7 +84,7 @@ function VectorExplosionGenerator__new_0(    this) {
     return this
     return 0
 }
-function VectorExplosionGenerator__m_createList_3__pOIO(this, p_list, p_howMuch, p_type,    l_list, l_howMuch, l_type, l_point, l_size, l_points, l_index, jfirst_N67412) {
+function VectorExplosionGenerator__m_createList_3__pOIO__xBasicArrayList_int_VectorExplosionType(this, p_list, p_howMuch, p_type,    l_list, l_howMuch, l_type, l_point, l_size, l_points, l_index, jfirst_N67412) {
     l_list = p_list
     l_howMuch = p_howMuch
     l_type = p_type
@@ -123,15 +123,15 @@ function VectorExplosionGenerator__m_createList_3__pOIO(this, p_list, p_howMuch,
     if ((jexc != 0)) {
         return 0
     }
-    return jm_createListFromPoints_4__hOAIO(this, l_list, l_points, l_howMuch, l_type)
+    return jm_createListFromPoints_4__hOAIO__xBasicArrayList_intAA_int_VectorExplosionType(this, l_list, l_points, l_howMuch, l_type)
     return 0
     return 0
 }
-function VectorExplosionGenerator__m_getInstance_3__pAIO(this, p_points, p_howMuch, p_type,    l_points, l_howMuch, l_type, l_pointsBasicArrayList, l_tempBasicArrayList, l_newPoints) {
+function VectorExplosionGenerator__m_getInstance_3__pAIO__xintAA_int_VectorExplosionType(this, p_points, p_howMuch, p_type,    l_points, l_howMuch, l_type, l_pointsBasicArrayList, l_tempBasicArrayList, l_newPoints) {
     l_points = p_points
     l_howMuch = p_howMuch
     l_type = p_type
-    l_pointsBasicArrayList = jm_getInstanceStartFrame_4__hAIOZ(this, l_points, l_howMuch, l_type, 1)
+    l_pointsBasicArrayList = jm_getInstanceStartFrame_4__hAIOZ__xintAA_int_VectorExplosionType_boolean(this, l_points, l_howMuch, l_type, 1)
     if ((jexc != 0)) {
         return 0
     }
@@ -139,7 +139,7 @@ function VectorExplosionGenerator__m_getInstance_3__pAIO(this, p_points, p_howMu
     if ((jexc != 0)) {
         return 0
     }
-    l_newPoints = jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI(VectorExplosionGenerator__uget_vectorAnimationUtil(this), l_pointsBasicArrayList, jm_size_0(l_tempBasicArrayList))
+    l_newPoints = jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI__xBasicArrayList_int(VectorExplosionGenerator__uget_vectorAnimationUtil(this), l_pointsBasicArrayList, jm_size_0(l_tempBasicArrayList))
     if ((jexc != 0)) {
         return 0
     }
@@ -147,7 +147,7 @@ function VectorExplosionGenerator__m_getInstance_3__pAIO(this, p_points, p_howMu
     return 0
     return 0
 }
-function VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ(this, p_points, p_howMuch, p_type, p_startFrame,    l_points, l_howMuch, l_type, l_startFrame, l_pointsBasicArrayList, l_frameIndex, l_tempBasicArrayList, l_pointBasicArrayList, l_e) {
+function VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ__xintAA_int_VectorExplosionType_boolean(this, p_points, p_howMuch, p_type, p_startFrame,    l_points, l_howMuch, l_type, l_startFrame, l_pointsBasicArrayList, l_frameIndex, l_tempBasicArrayList, l_pointBasicArrayList, l_e) {
     l_points = p_points
     l_howMuch = p_howMuch
     l_type = p_type
@@ -157,7 +157,7 @@ function VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ(this, p_poin
         if ((jexc != 0)) {
             break
         }
-        jm_add_1__hO(l_pointsBasicArrayList, jm_createPointsBasicArrayList_1__hA(this, l_points))
+        jm_add_1__hO(l_pointsBasicArrayList, jm_createPointsBasicArrayList_1__hA__xintAA(this, l_points))
         if ((jexc != 0)) {
             break
         }
@@ -169,11 +169,11 @@ function VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ(this, p_poin
             if ((jexc != 0)) {
                 break
             }
-            l_pointBasicArrayList = jm_createListFromPoints_4__hOAIO(this, l_tempBasicArrayList, l_points, l_howMuch, l_type)
+            l_pointBasicArrayList = jm_createListFromPoints_4__hOAIO__xBasicArrayList_intAA_int_VectorExplosionType(this, l_tempBasicArrayList, l_points, l_howMuch, l_type)
             if ((jexc != 0)) {
                 break
             }
-            jm_add_1__hO(l_pointsBasicArrayList, l_pointBasicArrayList)
+            jm_add_1__hO__xBasicArrayList(l_pointsBasicArrayList, l_pointBasicArrayList)
             if ((jexc != 0)) {
                 break
             }
@@ -205,7 +205,7 @@ function VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ(this, p_poin
     return 0
     return 0
 }
-function VectorExplosionGenerator__m_createListFromPoints_4__pOAIO(this, p_tempBasicArrayList, p_points, p_howMuch, p_type,    l_tempBasicArrayList, l_points, l_howMuch, l_type, l_index, l_pointBasicArrayList, l_sectionBasicArrayList, l_size, l_index2, jfirst_N69374) {
+function VectorExplosionGenerator__m_createListFromPoints_4__pOAIO__xBasicArrayList_intAA_int_VectorExplosionType(this, p_tempBasicArrayList, p_points, p_howMuch, p_type,    l_tempBasicArrayList, l_points, l_howMuch, l_type, l_index, l_pointBasicArrayList, l_sectionBasicArrayList, l_size, l_index2, jfirst_N69374) {
     l_tempBasicArrayList = p_tempBasicArrayList
     l_points = p_points
     l_howMuch = p_howMuch
@@ -234,12 +234,12 @@ function VectorExplosionGenerator__m_createListFromPoints_4__pOAIO(this, p_tempB
         if ((jexc != 0)) {
             break
         }
-        l_sectionBasicArrayList = RandomTranslation__s_getInstance_2__hOI(l_sectionBasicArrayList, l_howMuch)
+        l_sectionBasicArrayList = RandomTranslation__s_getInstance_2__hOI__xBasicArrayList_int(l_sectionBasicArrayList, l_howMuch)
         if ((jexc != 0)) {
             break
         }
         if (jt(jb((l_type == VectorExplosionGenerator__uget_ROTATION(this))))) {
-            l_sectionBasicArrayList = jm_getInstanceList_2__hOI(VectorExplosionGenerator__uget_randomRotationFactory(this), l_sectionBasicArrayList, l_howMuch)
+            l_sectionBasicArrayList = jm_getInstanceList_2__hOI__xBasicArrayList_int(VectorExplosionGenerator__uget_randomRotationFactory(this), l_sectionBasicArrayList, l_howMuch)
             if ((jexc != 0)) {
                 break
             }
@@ -283,7 +283,7 @@ function VectorExplosionGenerator__m_createListFromPoints_4__pOAIO(this, p_tempB
     return 0
     return 0
 }
-function VectorExplosionGenerator__m_createPointsBasicArrayList_1__pA(this, p_points,    l_points, l_firstPointBasicArrayList, l_pointFactory, l_index, jfirst_N70022) {
+function VectorExplosionGenerator__m_createPointsBasicArrayList_1__pA__xintAA(this, p_points,    l_points, l_firstPointBasicArrayList, l_pointFactory, l_index, jfirst_N70022) {
     l_points = p_points
     if (jt(jb((jr_alen(l_points) == 0)))) {
         jthrow(Exception__new_1(jr_str(jr_lit("jls_58a03327d6d5f1c8"))))

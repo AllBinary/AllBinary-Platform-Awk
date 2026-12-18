@@ -54,9 +54,9 @@ function OscillateVelocityMovement__new_3(p_speedBasicDecimal, p_oscillateMin, p
     return this
     return 0
 }
-function OscillateVelocityMovement__m_process_1__pO(this, p_layer,    l_layer) {
+function OscillateVelocityMovement__m_process_1__pO__xAllBinaryGameLayer(this, p_layer,    l_layer) {
     l_layer = p_layer
-    BasicConstantVelocityMovement__m_process_1__hO(this, l_layer)
+    BasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer(this, l_layer)
     if ((jexc != 0)) {
         return 0
     }

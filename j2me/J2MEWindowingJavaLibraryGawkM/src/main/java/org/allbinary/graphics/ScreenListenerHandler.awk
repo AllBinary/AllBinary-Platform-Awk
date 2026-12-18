@@ -71,7 +71,7 @@ function ScreenListenerHandler__s_getInstance_0() {
     return 0
     return 0
 }
-function ScreenListenerHandler__m_setListener_1__pO(this, p_screenListenerInterface,    l_screenListenerInterface) {
+function ScreenListenerHandler__m_setListener_1__pO__xScreenListenerInterface(this, p_screenListenerInterface,    l_screenListenerInterface) {
     l_screenListenerInterface = p_screenListenerInterface
     ScreenListenerHandler__uset_screenListenerInterface(this, l_screenListenerInterface)
     return 0

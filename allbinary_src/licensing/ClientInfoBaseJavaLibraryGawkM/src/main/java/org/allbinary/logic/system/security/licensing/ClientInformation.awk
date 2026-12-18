@@ -154,7 +154,7 @@ function ClientInformation__m_toHashtable_0(this,    l_abeClientInformationData,
     if ((jexc != 0)) {
         return 0
     }
-    jm_put_2__hSO(l_clientInfoHashtable, jgetf_LICENSEID(l_abeClientInformationData), jm_getLicenseId_0(this))
+    jm_put_2__hSO__xString_0(l_clientInfoHashtable, jgetf_LICENSEID(l_abeClientInformationData), jm_getLicenseId_0(this))
     if ((jexc != 0)) {
         return 0
     }
@@ -166,7 +166,7 @@ function ClientInformation__m_toHashtable_0(this,    l_abeClientInformationData,
     if ((jexc != 0)) {
         return 0
     }
-    jm_put_2__hSU(l_clientInfoHashtable, jgetf_OSVERSION(l_abeClientInformationData), jm_getVersion_0(l_genericOperatingSystem))
+    jm_put_2__hSU__xString_0(l_clientInfoHashtable, jgetf_OSVERSION(l_abeClientInformationData), jm_getVersion_0(l_genericOperatingSystem))
     if ((jexc != 0)) {
         return 0
     }
@@ -174,7 +174,7 @@ function ClientInformation__m_toHashtable_0(this,    l_abeClientInformationData,
     if ((jexc != 0)) {
         return 0
     }
-    l_hardwareInterface = jm_getInstance_1__hO(SystemHardwareFactory__s_getInstance_0(), l_genericOperatingSystem)
+    l_hardwareInterface = jm_getInstance_1__hO__xGenericOperatingSystem(SystemHardwareFactory__s_getInstance_0(), l_genericOperatingSystem)
     if ((jexc != 0)) {
         return 0
     }
@@ -192,7 +192,7 @@ function ClientInformation__m_toHashtable_0(this,    l_abeClientInformationData,
 }
 function ClientInformation__m_isSameId_1__pS(this, p_alicenseId,    l_alicenseId) {
     l_alicenseId = p_alicenseId
-    if (jt(jb((jm_compareTo_2__hOS(ClientInformation__uget_tsUtil(this), jm_getLicenseId_0(this), l_alicenseId) == 0)))) {
+    if (jt(jb((jm_compareTo_2__hOS__x0_String(ClientInformation__uget_tsUtil(this), jm_getLicenseId_0(this), l_alicenseId) == 0)))) {
         return 1
     } else {
         return 0
@@ -200,7 +200,7 @@ function ClientInformation__m_isSameId_1__pS(this, p_alicenseId,    l_alicenseId
     return 0
     return 0
 }
-function ClientInformation__m_isLargerOrDifferentServerList_1__pO(this, p_list,    l_list, l_size, l_currentSize, l_index, jfirst_N89900, l_newServerName, l_index2, jfirst_N89982, l_nextOldServerName) {
+function ClientInformation__m_isLargerOrDifferentServerList_1__pO__xBasicArrayList(this, p_list,    l_list, l_size, l_currentSize, l_index, jfirst_N89949, l_newServerName, l_index2, jfirst_N90031, l_nextOldServerName) {
     l_list = p_list
     l_size = ji((jm_size_0(l_list) - 1))
     if ((jexc != 0)) {
@@ -214,12 +214,12 @@ function ClientInformation__m_isLargerOrDifferentServerList_1__pO(this, p_list, 
         return 1
     }
     l_index = l_size
-    jfirst_N89900 = 1
+    jfirst_N89949 = 1
     while (1) {
-        if ((!jfirst_N89900)) {
+        if ((!jfirst_N89949)) {
             l_index = ji((l_index - 1))
         }
-        jfirst_N89900 = 0
+        jfirst_N89949 = 0
         if ((!jt(jb((l_index >= 0))))) {
             break
         }
@@ -228,12 +228,12 @@ function ClientInformation__m_isLargerOrDifferentServerList_1__pO(this, p_list, 
             break
         }
         l_index2 = l_currentSize
-        jfirst_N89982 = 1
+        jfirst_N90031 = 1
         while (1) {
-            if ((!jfirst_N89982)) {
+            if ((!jfirst_N90031)) {
                 l_index2 = ji((l_index2 - 1))
             }
-            jfirst_N89982 = 0
+            jfirst_N90031 = 0
             if ((!jt(jb((l_index2 >= 0))))) {
                 break
             }
@@ -267,7 +267,7 @@ function ClientInformation__m_isHardSale_0(this) {
     return 0
     return 0
 }
-function ClientInformation__m_setOperatingSystemInterface_1__pO(this, p_operatingSystemInterface,    l_operatingSystemInterface) {
+function ClientInformation__m_setOperatingSystemInterface_1__pO__xGenericOperatingSystem(this, p_operatingSystemInterface,    l_operatingSystemInterface) {
     l_operatingSystemInterface = p_operatingSystemInterface
     ClientInformation__uset_operatingSystemInterface(this, l_operatingSystemInterface)
     return 0
@@ -279,7 +279,7 @@ function ClientInformation__m_setLicenseId_1__pS(this, p_licenseId,    l_license
     return 0
     return 0
 }
-function ClientInformation__m_setLicenseServers_1__pO(this, p_licenseServers,    l_licenseServers) {
+function ClientInformation__m_setLicenseServers_1__pO__xBasicArrayList(this, p_licenseServers,    l_licenseServers) {
     l_licenseServers = p_licenseServers
     ClientInformation__uset_licenseServers(this, l_licenseServers)
     return 0

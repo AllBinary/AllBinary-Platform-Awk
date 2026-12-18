@@ -125,7 +125,7 @@ function SimultaneousCompoundIndexAnimation__m_nextFrame_0(this,    l_index, jfi
     return 0
     return 0
 }
-function SimultaneousCompoundIndexAnimation__m_setSequence_1__pA(this, p_sequence,    l_sequence) {
+function SimultaneousCompoundIndexAnimation__m_setSequence_1__pA__xintA(this, p_sequence,    l_sequence) {
     l_sequence = p_sequence
     return 0
     return 0
@@ -135,7 +135,7 @@ function SimultaneousCompoundIndexAnimation__m_getSequence_0(this) {
     return 0
     return 0
 }
-function SimultaneousCompoundIndexAnimation__m_paintXY_3__pOII(this, p_graphics, p_x, p_y,    l_graphics, l_x, l_y, l_index, jfirst_N68965) {
+function SimultaneousCompoundIndexAnimation__m_paintXY_3__pOII__xGraphics_int_int(this, p_graphics, p_x, p_y,    l_graphics, l_x, l_y, l_index, jfirst_N68965) {
     l_graphics = p_graphics
     l_x = p_x
     l_y = p_y
@@ -146,7 +146,7 @@ function SimultaneousCompoundIndexAnimation__m_paintXY_3__pOII(this, p_graphics,
         if ((!jt(jb(((l_index = ji(l_index - 1)) >= 0))))) {
             break
         }
-        jm_paintXY_3__hOII(jr_aget(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_x, l_y)
+        jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_x, l_y)
         if ((jexc != 0)) {
             break
         }
@@ -157,7 +157,7 @@ function SimultaneousCompoundIndexAnimation__m_paintXY_3__pOII(this, p_graphics,
     return 0
     return 0
 }
-function SimultaneousCompoundIndexAnimation__m_paintThreedXYZ_4__pOIII(this, p_graphics, p_x, p_y, p_z,    l_graphics, l_x, l_y, l_z, l_index, jfirst_N69204) {
+function SimultaneousCompoundIndexAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int(this, p_graphics, p_x, p_y, p_z,    l_graphics, l_x, l_y, l_z, l_index, jfirst_N69204) {
     l_graphics = p_graphics
     l_x = p_x
     l_y = p_y
@@ -169,7 +169,7 @@ function SimultaneousCompoundIndexAnimation__m_paintThreedXYZ_4__pOIII(this, p_g
         if ((!jt(jb(((l_index = ji(l_index - 1)) >= 0))))) {
             break
         }
-        jm_paintThreedXYZ_4__hOIII(jr_aget(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_x, l_y, l_z)
+        jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(jr_aget(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_x, l_y, l_z)
         if ((jexc != 0)) {
             break
         }
@@ -180,7 +180,7 @@ function SimultaneousCompoundIndexAnimation__m_paintThreedXYZ_4__pOIII(this, p_g
     return 0
     return 0
 }
-function SimultaneousCompoundIndexAnimation__m_set_1__pO(this, p_gl,    l_gl, l_index, jfirst_N69471) {
+function SimultaneousCompoundIndexAnimation__m_set_1__pO__xGL(this, p_gl,    l_gl, l_index, jfirst_N69471) {
     l_gl = p_gl
     l_index = jr_alen(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this))
     jfirst_N69471 = 1
@@ -189,7 +189,7 @@ function SimultaneousCompoundIndexAnimation__m_set_1__pO(this, p_gl,    l_gl, l_
         if ((!jt(jb(((l_index = ji(l_index - 1)) >= 0))))) {
             break
         }
-        jm_set_1__hO(jr_aget(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this), l_index), l_gl)
+        jm_set_1__hO__xGL(jr_aget(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this), l_index), l_gl)
         if ((jexc != 0)) {
             break
         }
@@ -205,7 +205,7 @@ function SimultaneousCompoundIndexAnimation__m_getAnimationInterfaceArray_0(this
     return 0
     return 0
 }
-function SimultaneousCompoundIndexAnimation__m_setAnimationInterfaceArray_1__pA(this, p_animationInterfaceArray,    l_animationInterfaceArray) {
+function SimultaneousCompoundIndexAnimation__m_setAnimationInterfaceArray_1__pA__xIndexedAnimationA(this, p_animationInterfaceArray,    l_animationInterfaceArray) {
     l_animationInterfaceArray = p_animationInterfaceArray
     SimultaneousCompoundIndexAnimation__uset_animationInterfaceArray(this, l_animationInterfaceArray)
     return 0

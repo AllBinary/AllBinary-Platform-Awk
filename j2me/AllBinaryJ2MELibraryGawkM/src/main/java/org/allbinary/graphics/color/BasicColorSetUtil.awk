@@ -67,7 +67,7 @@ function BasicColorSetUtil__new_0(    this) {
     return this
     return 0
 }
-function BasicColorSetUtil__m_setBasicColorP_2__pOO(this, p_graphics, p_basicColor,    l_graphics, l_basicColor) {
+function BasicColorSetUtil__m_setBasicColorP_2__pOO__xGraphics_BasicColor(this, p_graphics, p_basicColor,    l_graphics, l_basicColor) {
     l_graphics = p_graphics
     l_basicColor = p_basicColor
     jm_setColor_1__hI(l_graphics, jm_intValue_0(l_basicColor))
@@ -77,7 +77,7 @@ function BasicColorSetUtil__m_setBasicColorP_2__pOO(this, p_graphics, p_basicCol
     return 0
     return 0
 }
-function BasicColorSetUtil__m_setBasicColorP3_3__pOOI(this, p_graphics, p_basicColor, p_value,    l_graphics, l_basicColor, l_value) {
+function BasicColorSetUtil__m_setBasicColorP3_3__pOOI__xGraphics_BasicColor_int(this, p_graphics, p_basicColor, p_value,    l_graphics, l_basicColor, l_value) {
     l_graphics = p_graphics
     l_basicColor = p_basicColor
     l_value = p_value

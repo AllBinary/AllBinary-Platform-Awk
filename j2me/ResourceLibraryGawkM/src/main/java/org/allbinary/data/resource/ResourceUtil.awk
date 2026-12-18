@@ -88,16 +88,16 @@ function ResourceUtil__new_0(    this) {
 function ResourceUtil__m_setLoadingPaths_2__pSS(this, p_path, p_ext,    l_path, l_ext) {
     l_path = p_path
     l_ext = p_ext
-    jm_putF_3__hSOS(ResourceUtil__uget_logUtil(this), jgetf_NOT_IMPLEMENTED(CommonStrings__s_getInstance_0()), this, jr_str(jr_lit("jls_482edfa5d397afc1")))
+    jm_putF_3__hSOS__xString_0_String(ResourceUtil__uget_logUtil(this), jgetf_NOT_IMPLEMENTED(CommonStrings__s_getInstance_0()), this, jr_str(jr_lit("jls_482edfa5d397afc1")))
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function ResourceUtil__m_setClassLoader_1__pO(this, p_classLoader,    l_classLoader) {
+function ResourceUtil__m_setClassLoader_1__pO__xClassLoader(this, p_classLoader,    l_classLoader) {
     l_classLoader = p_classLoader
-    jm_putF_3__hSOS(ResourceUtil__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_02a9d31d4de8db95"))), jr_classNameOf(l_classLoader))), this, jr_str(jr_lit("jls_205946cd36297f78")))
+    jm_putF_3__hSOS__xString_0_String(ResourceUtil__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_02a9d31d4de8db95"))), jr_classNameOf(l_classLoader))), this, jr_str(jr_lit("jls_205946cd36297f78")))
     if ((jexc != 0)) {
         return 0
     }
@@ -168,7 +168,7 @@ function ResourceUtil__m_getResourceAsStreamAtStart_2__pSI(this, p_resource, p_s
     return 0
     return 0
 }
-function ResourceUtil__m_addResource_2__pSO(this, p_resource, p_value,    l_resource, l_value) {
+function ResourceUtil__m_addResource_2__pSO__xString_Integer(this, p_resource, p_value,    l_resource, l_value) {
     l_resource = p_resource
     l_value = p_value
     return 0

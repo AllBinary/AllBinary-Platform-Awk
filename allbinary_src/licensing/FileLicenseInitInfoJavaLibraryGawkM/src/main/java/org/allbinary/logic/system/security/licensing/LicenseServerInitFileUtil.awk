@@ -71,7 +71,7 @@ function LicenseServerInitFileUtil__m_init_0(this,    l_filePath, l_e) {
             break
         }
         if (jt(jm_isFile_1__hS(FileFactory__s_getInstance_0(), l_filePath))) {
-            jm_putF_3__hSOS(LicenseServerInitFileUtil__uget_logUtil(this), jr_str(jr_lit("jls_c75e7e1d4e75f530")), this, jgetf_INIT(LicenseServerInitFileUtil__uget_commonStrings(this)))
+            jm_putF_3__hSOS__xString_0_String(LicenseServerInitFileUtil__uget_logUtil(this), jr_str(jr_lit("jls_c75e7e1d4e75f530")), this, jgetf_INIT(LicenseServerInitFileUtil__uget_commonStrings(this)))
             if ((jexc != 0)) {
                 break
             }
@@ -86,7 +86,7 @@ function LicenseServerInitFileUtil__m_init_0(this,    l_filePath, l_e) {
     if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
         l_e = jexc
         jexc = 0
-        jm_put_4__hSOSU(LicenseServerInitFileUtil__uget_logUtil(this), jgetf_EXCEPTION(LicenseServerInitFileUtil__uget_commonStrings(this)), this, jgetf_INIT(LicenseServerInitFileUtil__uget_commonStrings(this)), l_e)
+        jm_put_4__hSOSU__xString_0_String_0(LicenseServerInitFileUtil__uget_logUtil(this), jgetf_EXCEPTION(LicenseServerInitFileUtil__uget_commonStrings(this)), this, jgetf_INIT(LicenseServerInitFileUtil__uget_commonStrings(this)), l_e)
         if ((jexc != 0)) {
             return 0
         }
@@ -97,7 +97,7 @@ function LicenseServerInitFileUtil__m_init_0(this,    l_filePath, l_e) {
     return 0
     return 0
 }
-function LicenseServerInitFileUtil__m_write_0(this,    l_fileOutputStream, l_resourceUtil, l_filePath, l_inputStream, l_fileStreamFactory, l_b, l_index, l_e, jsave_N71670) {
+function LicenseServerInitFileUtil__m_write_0(this,    l_fileOutputStream, l_resourceUtil, l_filePath, l_inputStream, l_fileStreamFactory, l_b, l_index, l_e, jsave_N72461) {
     l_fileOutputStream = LicenseServerInitFileUtil__uget_NULL_OUTPUT_STREAM(this)
     while (1) {
         l_resourceUtil = ResourceUtil__s_getInstance_0()
@@ -112,7 +112,7 @@ function LicenseServerInitFileUtil__m_write_0(this,    l_fileOutputStream, l_res
         if ((jexc != 0)) {
             break
         }
-        jm_putF_3__hSOS(LicenseServerInitFileUtil__uget_logUtil(this), jr_str(jr_lit("jls_0d975182465d9b74")), this, jgetf_INIT(LicenseServerInitFileUtil__uget_commonStrings(this)))
+        jm_putF_3__hSOS__xString_0_String(LicenseServerInitFileUtil__uget_logUtil(this), jr_str(jr_lit("jls_0d975182465d9b74")), this, jgetf_INIT(LicenseServerInitFileUtil__uget_commonStrings(this)))
         if ((jexc != 0)) {
             break
         }
@@ -143,7 +143,7 @@ function LicenseServerInitFileUtil__m_write_0(this,    l_fileOutputStream, l_res
         if ((jexc != 0)) {
             break
         }
-        jm_putF_3__hSOS(LicenseServerInitFileUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_4cc31ad7b7ff5a78")), jr_strOfLong(l_index)), this, jgetf_INIT(LicenseServerInitFileUtil__uget_commonStrings(this)))
+        jm_putF_3__hSOS__xString_0_String(LicenseServerInitFileUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_4cc31ad7b7ff5a78")), jr_strOfLong(l_index)), this, jgetf_INIT(LicenseServerInitFileUtil__uget_commonStrings(this)))
         if ((jexc != 0)) {
             break
         }
@@ -156,19 +156,19 @@ function LicenseServerInitFileUtil__m_write_0(this,    l_fileOutputStream, l_res
     if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
         l_e = jexc
         jexc = 0
-        jm_put_4__hSOSU(LicenseServerInitFileUtil__uget_logUtil(this), jgetf_EXCEPTION(LicenseServerInitFileUtil__uget_commonStrings(this)), this, jgetf_INIT(LicenseServerInitFileUtil__uget_commonStrings(this)), l_e)
+        jm_put_4__hSOSU__xString_0_String_0(LicenseServerInitFileUtil__uget_logUtil(this), jgetf_EXCEPTION(LicenseServerInitFileUtil__uget_commonStrings(this)), this, jgetf_INIT(LicenseServerInitFileUtil__uget_commonStrings(this)), l_e)
         if ((jexc != 0)) {
             return 0
         }
     }
-    jsave_N71670 = jexc
+    jsave_N72461 = jexc
     jexc = 0
-    jm_close_1__hO(StreamUtil__s_getInstance_0(), l_fileOutputStream)
+    jm_close_1__hO__xOutputStream(StreamUtil__s_getInstance_0(), l_fileOutputStream)
     if ((jexc != 0)) {
         return 0
     }
     if ((jexc == 0)) {
-        jexc = jsave_N71670
+        jexc = jsave_N72461
     }
     if ((jexc != 0)) {
         return 0

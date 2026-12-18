@@ -57,7 +57,7 @@ function Intermission__new_0(    this) {
     return this
     return 0
 }
-function Intermission__m_setListener_1__pO(this, p_enableListener,    l_enableListener) {
+function Intermission__m_setListener_1__pO__xIntermissionEnableListenerInterface(this, p_enableListener,    l_enableListener) {
     l_enableListener = p_enableListener
     Intermission__uset_intermissionEnableListener(this, l_enableListener)
     return 0

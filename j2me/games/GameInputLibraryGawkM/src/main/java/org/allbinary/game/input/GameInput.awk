@@ -65,18 +65,18 @@ function GameInput__new_2(p_gameKeyEventList, p_removalGameKeyEventList,    this
     return this
     return 0
 }
-function GameInput__m_add_1__pO(this, p_gameKeyEvent,    l_gameKeyEvent) {
+function GameInput__m_add_1__pO__xGameKeyEvent(this, p_gameKeyEvent,    l_gameKeyEvent) {
     l_gameKeyEvent = p_gameKeyEvent
-    if (jt(jb((jt(GameInput__uget_isRemoveDuplicateKeyPresses(this)) && jt(jm_contains_1__hO(GameInput__uget_gameKeyEventList(this), l_gameKeyEvent)))))) {
+    if (jt(jb((jt(GameInput__uget_isRemoveDuplicateKeyPresses(this)) && jt(jm_contains_1__hO__xGameKeyEvent(GameInput__uget_gameKeyEventList(this), l_gameKeyEvent)))))) {
         return 0
     }
     if (jt(jb((l_gameKeyEvent != 0)))) {
-        jm_add_1__hO(GameInput__uget_gameKeyEventList(this), l_gameKeyEvent)
+        jm_add_1__hO__xGameKeyEvent(GameInput__uget_gameKeyEventList(this), l_gameKeyEvent)
         if ((jexc != 0)) {
             return 0
         }
     } else {
-        jm_putF_3__hSOS(GameInput__uget_logUtil(this), jr_str(jr_lit("jls_ee8277e1d312862f")), this, jgetf_ADD(GameInput__uget_commonStrings(this)))
+        jm_putF_3__hSOS__xString_0_String(GameInput__uget_logUtil(this), jr_str(jr_lit("jls_ee8277e1d312862f")), this, jgetf_ADD(GameInput__uget_commonStrings(this)))
         if ((jexc != 0)) {
             return 0
         }
@@ -84,18 +84,18 @@ function GameInput__m_add_1__pO(this, p_gameKeyEvent,    l_gameKeyEvent) {
     return 0
     return 0
 }
-function GameInput__m_addForRemoval_1__pO(this, p_gameKeyEvent,    l_gameKeyEvent) {
+function GameInput__m_addForRemoval_1__pO__xGameKeyEvent(this, p_gameKeyEvent,    l_gameKeyEvent) {
     l_gameKeyEvent = p_gameKeyEvent
-    jm_add_1__hO(GameInput__uget_removalGameKeyEventList(this), l_gameKeyEvent)
+    jm_add_1__hO__xGameKeyEvent(GameInput__uget_removalGameKeyEventList(this), l_gameKeyEvent)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function GameInput__m_isForRemoval_1__pO(this, p_gameKeyEvent,    l_gameKeyEvent) {
+function GameInput__m_isForRemoval_1__pO__xGameKeyEvent(this, p_gameKeyEvent,    l_gameKeyEvent) {
     l_gameKeyEvent = p_gameKeyEvent
-    return jm_contains_1__hO(GameInput__uget_removalGameKeyEventList(this), l_gameKeyEvent)
+    return jm_contains_1__hO__xGameKeyEvent(GameInput__uget_removalGameKeyEventList(this), l_gameKeyEvent)
     return 0
     return 0
 }

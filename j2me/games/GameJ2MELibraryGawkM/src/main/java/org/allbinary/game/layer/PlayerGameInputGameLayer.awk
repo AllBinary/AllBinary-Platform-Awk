@@ -45,7 +45,7 @@ function PlayerGameInputGameLayer__init_1(this, p_playerInputId,    l_playerInpu
     if ((jexc != 0)) {
         return 0
     }
-    jm_putF_3__hSOS(PlayerGameInputGameLayer__uget_logUtil(this), jr_str(jr_lit("jls_f7d2dad15b76dd0b")), this, jgetf_PAINT(l_canvasStrings))
+    jm_putF_3__hSOS__xString_0_String(PlayerGameInputGameLayer__uget_logUtil(this), jr_str(jr_lit("jls_f7d2dad15b76dd0b")), this, jgetf_PAINT(l_canvasStrings))
     if ((jexc != 0)) {
         return 0
     }
@@ -71,12 +71,12 @@ function PlayerGameInputGameLayer__m_initInputProcessors_0(this) {
     return 0
     return 0
 }
-function PlayerGameInputGameLayer__m_processInput_1__pO(this, p_myManager,    l_myManager) {
+function PlayerGameInputGameLayer__m_processInput_1__pO__xAllBinaryLayerManager(this, p_myManager,    l_myManager) {
     l_myManager = p_myManager
     return 0
     return 0
 }
-function PlayerGameInputGameLayer__m_paint_1__pO(this, p_graphics,    l_graphics) {
+function PlayerGameInputGameLayer__m_paint_1__pO__xGraphics(this, p_graphics,    l_graphics) {
     l_graphics = p_graphics
     return 0
     return 0

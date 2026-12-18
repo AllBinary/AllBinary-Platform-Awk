@@ -79,7 +79,7 @@ function TimeUtil__s_getInstance_0() {
     return 0
     return 0
 }
-function TimeUtil__m_setCalendar_5__pOSSSS(this, p_calendar, p_yearString, p_monthString, p_dayString, p_hourString,    l_calendar, l_yearString, l_monthString, l_dayString, l_hourString, l_year, l_month, l_day, l_hour) {
+function TimeUtil__m_setCalendar_5__pOSSSS__xCalendar_String_String_String_String(this, p_calendar, p_yearString, p_monthString, p_dayString, p_hourString,    l_calendar, l_yearString, l_monthString, l_dayString, l_hourString, l_year, l_month, l_day, l_hour) {
     l_calendar = p_calendar
     l_yearString = p_yearString
     l_monthString = p_monthString
@@ -108,7 +108,7 @@ function TimeUtil__m_setCalendar_5__pOSSSS(this, p_calendar, p_yearString, p_mon
     return 0
     return 0
 }
-function TimeUtil__m_setCalendarWithTime_7__pOSSSSSS(this, p_calendar, p_yearString, p_monthString, p_dayString, p_hourString, p_minuteString, p_secondString,    l_calendar, l_yearString, l_monthString, l_dayString, l_hourString, l_minuteString, l_secondString, l_year, l_month, l_day, l_hour, l_minute, l_second) {
+function TimeUtil__m_setCalendarWithTime_7__pOSSSSSS__xCalendar_String_String_String_String_String_String(this, p_calendar, p_yearString, p_monthString, p_dayString, p_hourString, p_minuteString, p_secondString,    l_calendar, l_yearString, l_monthString, l_dayString, l_hourString, l_minuteString, l_secondString, l_year, l_month, l_day, l_hour, l_minute, l_second) {
     l_calendar = p_calendar
     l_yearString = p_yearString
     l_monthString = p_monthString
@@ -147,7 +147,7 @@ function TimeUtil__m_setCalendarWithTime_7__pOSSSSSS(this, p_calendar, p_yearStr
     return 0
     return 0
 }
-function TimeUtil__m_setExpirationCalendar_7__pOSSSSSS(this, p_calendar, p_yearsString, p_monthsString, p_daysString, p_hoursString, p_minutesString, p_secondsString,    l_calendar, l_yearsString, l_monthsString, l_daysString, l_hoursString, l_minutesString, l_secondsString, l_year, l_month, l_day, l_hour, l_minute, l_second) {
+function TimeUtil__m_setExpirationCalendar_7__pOSSSSSS__xCalendar_String_String_String_String_String_String(this, p_calendar, p_yearsString, p_monthsString, p_daysString, p_hoursString, p_minutesString, p_secondsString,    l_calendar, l_yearsString, l_monthsString, l_daysString, l_hoursString, l_minutesString, l_secondsString, l_year, l_month, l_day, l_hour, l_minute, l_second) {
     l_calendar = p_calendar
     l_yearsString = p_yearsString
     l_monthsString = p_monthsString
@@ -197,7 +197,7 @@ function TimeUtil__m_getTotalTime_6__pSSSSSS(this, p_yearString, p_monthString, 
     if ((jexc != 0)) {
         return 0
     }
-    jm_setExpirationCalendar_7__hOSSSSSS(this, TimeUtil__sget_calendar(), l_yearString, l_monthString, l_dayString, l_hourString, l_minuteString, l_secondString)
+    jm_setExpirationCalendar_7__hOSSSSSS__x0_String_String_String_String_String_String(this, TimeUtil__sget_calendar(), l_yearString, l_monthString, l_dayString, l_hourString, l_minuteString, l_secondString)
     if ((jexc != 0)) {
         return 0
     }

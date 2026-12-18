@@ -127,9 +127,9 @@ function UpKeyEventHandler__m_removeAllListeners_0(this,    l_index, jfirst_N674
     return 0
     return 0
 }
-function UpKeyEventHandler__m_removeListenerSingleThreaded_1__pO(this, p_eventListenerInterface,    l_eventListenerInterface, l_index, jfirst_N67640) {
+function UpKeyEventHandler__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface(this, p_eventListenerInterface,    l_eventListenerInterface, l_index, jfirst_N67640) {
     l_eventListenerInterface = p_eventListenerInterface
-    UpKeyEventHandlerBase__m_removeListenerSingleThreaded_1__hO(this, l_eventListenerInterface)
+    UpKeyEventHandlerBase__m_removeListenerSingleThreaded_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
     if ((jexc != 0)) {
         return 0
     }
@@ -143,7 +143,7 @@ function UpKeyEventHandler__m_removeListenerSingleThreaded_1__pO(this, p_eventLi
         if ((!jt(jb((l_index >= 0))))) {
             break
         }
-        jm_removeListenerSingleThreaded_1__hO(jr_aget(UpKeyEventHandler__sget_instanceArray(), l_index), l_eventListenerInterface)
+        jm_removeListenerSingleThreaded_1__hO__xEventListenerInterface(jr_aget(UpKeyEventHandler__sget_instanceArray(), l_index), l_eventListenerInterface)
         if ((jexc != 0)) {
             break
         }
@@ -154,9 +154,9 @@ function UpKeyEventHandler__m_removeListenerSingleThreaded_1__pO(this, p_eventLi
     return 0
     return 0
 }
-function UpKeyEventHandler__m_removeListener_1__pO(this, p_eventListenerInterface,    l_eventListenerInterface, l_index, jfirst_N67872) {
+function UpKeyEventHandler__m_removeListener_1__pO__xEventListenerInterface(this, p_eventListenerInterface,    l_eventListenerInterface, l_index, jfirst_N67872) {
     l_eventListenerInterface = p_eventListenerInterface
-    UpKeyEventHandlerBase__m_removeListener_1__hO(this, l_eventListenerInterface)
+    UpKeyEventHandlerBase__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
     if ((jexc != 0)) {
         return 0
     }
@@ -170,7 +170,7 @@ function UpKeyEventHandler__m_removeListener_1__pO(this, p_eventListenerInterfac
         if ((!jt(jb((l_index >= 0))))) {
             break
         }
-        jm_removeListener_1__hO(jr_aget(UpKeyEventHandler__sget_instanceArray(), l_index), l_eventListenerInterface)
+        jm_removeListener_1__hO__xEventListenerInterface(jr_aget(UpKeyEventHandler__sget_instanceArray(), l_index), l_eventListenerInterface)
         if ((jexc != 0)) {
             break
         }

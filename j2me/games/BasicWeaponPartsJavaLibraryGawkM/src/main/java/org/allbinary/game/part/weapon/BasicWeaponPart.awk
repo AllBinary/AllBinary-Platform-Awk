@@ -81,11 +81,11 @@ function BasicWeaponPart__init_5(this, p_animationInterface, p_sourceLayerInterf
         return 0
     }
     BasicWeaponPart__initFields(this)
-    jm_init_4__hOOOO(this, l_sourceLayerInterface, l_weaponProperties, l_scoreableInterface, l_relativeRelationship)
+    jm_init_4__hOOOO__xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship(this, l_sourceLayerInterface, l_weaponProperties, l_scoreableInterface, l_relativeRelationship)
     if ((jexc != 0)) {
         return 0
     }
-    jm_setAnimationInterface_1__hO(this, l_animationInterface)
+    jm_setAnimationInterface_1__hO__xAnimation(this, l_animationInterface)
     if ((jexc != 0)) {
         return 0
     }
@@ -102,16 +102,16 @@ function BasicWeaponPart__new_5(p_animationInterface, p_sourceLayerInterface, p_
     return this
     return 0
 }
-function BasicWeaponPart__m_init_4__pOOOO(this, p_sourceLayerInterface, p_weaponProperties, p_scoreableInterface, p_relativeRelationship,    l_sourceLayerInterface, l_weaponProperties, l_scoreableInterface, l_relativeRelationship) {
+function BasicWeaponPart__m_init_4__pOOOO__xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship(this, p_sourceLayerInterface, p_weaponProperties, p_scoreableInterface, p_relativeRelationship,    l_sourceLayerInterface, l_weaponProperties, l_scoreableInterface, l_relativeRelationship) {
     l_sourceLayerInterface = p_sourceLayerInterface
     l_weaponProperties = p_weaponProperties
     l_scoreableInterface = p_scoreableInterface
     l_relativeRelationship = p_relativeRelationship
-    jm_setOwnerLayerInterface_1__hO(this, l_sourceLayerInterface)
+    jm_setOwnerLayerInterface_1__hO__xAllBinaryLayer(this, l_sourceLayerInterface)
     if ((jexc != 0)) {
         return 0
     }
-    jm_setWeaponProperties_1__hO(this, l_weaponProperties)
+    jm_setWeaponProperties_1__hO__xWeaponProperties(this, l_weaponProperties)
     if ((jexc != 0)) {
         return 0
     }
@@ -120,18 +120,18 @@ function BasicWeaponPart__m_init_4__pOOOO(this, p_sourceLayerInterface, p_weapon
     return 0
     return 0
 }
-function BasicWeaponPart__m_process_3__pOII(this, p_allbinaryLayerManager, p_angle, p_otherAngle,    l_allbinaryLayerManager, l_angle, l_otherAngle) {
+function BasicWeaponPart__m_process_3__pOII__xAllBinaryLayerManager_short_short(this, p_allbinaryLayerManager, p_angle, p_otherAngle,    l_allbinaryLayerManager, l_angle, l_otherAngle) {
     l_allbinaryLayerManager = p_allbinaryLayerManager
     l_angle = p_angle
     l_otherAngle = p_otherAngle
-    jm_processScore_5__hOIIOO(this, l_allbinaryLayerManager, l_angle, l_otherAngle, jm_getWeaponProperties_0(this), BasicWeaponPart__uget_scoreableInterface(this))
+    jm_processScore_5__hOIIOO__xAllBinaryLayerManager_short_short_0_0(this, l_allbinaryLayerManager, l_angle, l_otherAngle, jm_getWeaponProperties_0(this), BasicWeaponPart__uget_scoreableInterface(this))
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function BasicWeaponPart__m_processScore_5__pOIIOO(this, p_allbinaryLayerManager, p_angle, p_otherAngle, p_weaponProperties, p_scoreableInterface,    l_allbinaryLayerManager, l_angle, l_otherAngle, l_weaponProperties, l_scoreableInterface) {
+function BasicWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface(this, p_allbinaryLayerManager, p_angle, p_otherAngle, p_weaponProperties, p_scoreableInterface,    l_allbinaryLayerManager, l_angle, l_otherAngle, l_weaponProperties, l_scoreableInterface) {
     l_allbinaryLayerManager = p_allbinaryLayerManager
     l_angle = p_angle
     l_otherAngle = p_otherAngle
@@ -149,7 +149,7 @@ function BasicWeaponPart__m_getOwnerLayerInterface_0(this) {
     return 0
     return 0
 }
-function BasicWeaponPart__m_setOwnerLayerInterface_1__pO(this, p_ownerLayerInterface,    l_ownerLayerInterface) {
+function BasicWeaponPart__m_setOwnerLayerInterface_1__pO__xAllBinaryLayer(this, p_ownerLayerInterface,    l_ownerLayerInterface) {
     l_ownerLayerInterface = p_ownerLayerInterface
     BasicWeaponPart__uset_ownerLayerInterface(this, l_ownerLayerInterface)
     return 0
@@ -160,13 +160,13 @@ function BasicWeaponPart__m_getAnimationInterface_0(this) {
     return 0
     return 0
 }
-function BasicWeaponPart__m_setAnimationInterface_1__pO(this, p_animationInterface,    l_animationInterface) {
+function BasicWeaponPart__m_setAnimationInterface_1__pO__xAnimation(this, p_animationInterface,    l_animationInterface) {
     l_animationInterface = p_animationInterface
     BasicWeaponPart__uset_animationInterface(this, l_animationInterface)
     return 0
     return 0
 }
-function BasicWeaponPart__m_paint_1__pO(this, p_graphics,    l_graphics, l_viewPosition, l_viewX, l_viewY) {
+function BasicWeaponPart__m_paint_1__pO__xGraphics(this, p_graphics,    l_graphics, l_viewPosition, l_viewX, l_viewY) {
     l_graphics = p_graphics
     l_viewPosition = jm_getViewPosition_0(jm_getOwnerLayerInterface_0(this))
     if ((jexc != 0)) {
@@ -180,14 +180,14 @@ function BasicWeaponPart__m_paint_1__pO(this, p_graphics,    l_graphics, l_viewP
     if ((jexc != 0)) {
         return 0
     }
-    jm_paintXY_3__hOII(BasicWeaponPart__uget_animationInterface(this), l_graphics, l_viewX, l_viewY)
+    jm_paintXY_3__hOII__xGraphics_int_int(BasicWeaponPart__uget_animationInterface(this), l_graphics, l_viewX, l_viewY)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function BasicWeaponPart__m_paintThreed_1__pO(this, p_graphics,    l_graphics) {
+function BasicWeaponPart__m_paintThreed_1__pO__xGraphics(this, p_graphics,    l_graphics) {
     l_graphics = p_graphics
     return 0
     return 0
@@ -197,7 +197,7 @@ function BasicWeaponPart__m_getWeaponProperties_0(this) {
     return 0
     return 0
 }
-function BasicWeaponPart__m_setWeaponProperties_1__pO(this, p_weaponProperties,    l_weaponProperties) {
+function BasicWeaponPart__m_setWeaponProperties_1__pO__xWeaponProperties(this, p_weaponProperties,    l_weaponProperties) {
     l_weaponProperties = p_weaponProperties
     BasicWeaponPart__uset_weaponProperties(this, l_weaponProperties)
     return 0

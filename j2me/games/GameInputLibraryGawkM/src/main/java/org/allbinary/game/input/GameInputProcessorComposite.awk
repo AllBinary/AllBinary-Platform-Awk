@@ -63,7 +63,7 @@ function GameInputProcessorComposite__m_update_0(this,    l_list, l_e) {
         if ((jexc != 0)) {
             break
         }
-        jm_onInput_1__hO(GameInputProcessorComposite__uget_gameInputProcessorInterface(this), l_list)
+        jm_onInput_1__hO__xBasicArrayList(GameInputProcessorComposite__uget_gameInputProcessorInterface(this), l_list)
         if ((jexc != 0)) {
             break
         }
@@ -72,7 +72,7 @@ function GameInputProcessorComposite__m_update_0(this,    l_list, l_e) {
     if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
         l_e = jexc
         jexc = 0
-        jm_put_4__hSOSU(GameInputProcessorComposite__uget_logUtil(this), jgetf_EXCEPTION(GameInputProcessorComposite__uget_commonStrings(this)), this, jgetf_UPDATE(GameInputProcessorComposite__uget_commonStrings(this)), l_e)
+        jm_put_4__hSOSU__xString_0_String_0(GameInputProcessorComposite__uget_logUtil(this), jgetf_EXCEPTION(GameInputProcessorComposite__uget_commonStrings(this)), this, jgetf_UPDATE(GameInputProcessorComposite__uget_commonStrings(this)), l_e)
         if ((jexc != 0)) {
             return 0
         }

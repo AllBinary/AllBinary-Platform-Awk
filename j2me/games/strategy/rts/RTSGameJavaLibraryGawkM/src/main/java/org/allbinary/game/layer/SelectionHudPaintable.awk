@@ -85,7 +85,7 @@ function SelectionHudPaintable__new_0(    this) {
     return this
     return 0
 }
-function SelectionHudPaintable__m_updateMeasurement_1__pO(this, p_graphics,    l_graphics, l_commonButtons, l_font) {
+function SelectionHudPaintable__m_updateMeasurement_1__pO__xGraphics(this, p_graphics,    l_graphics, l_commonButtons, l_font) {
     l_graphics = p_graphics
     l_commonButtons = CommonButtons__s_getInstance_0()
     if ((jexc != 0)) {
@@ -152,7 +152,7 @@ function SelectionHudPaintable__m_getPrimitiveLongUtil_0(this) {
     return 0
     return 0
 }
-function SelectionHudPaintable__m_setAnimationInterface_1__pO(this, p_animationInterface,    l_animationInterface) {
+function SelectionHudPaintable__m_setAnimationInterface_1__pO__xAnimation(this, p_animationInterface,    l_animationInterface) {
     l_animationInterface = p_animationInterface
     SelectionHudPaintable__uset_animationInterface(this, l_animationInterface)
     return 0
@@ -174,7 +174,7 @@ function SelectionHudPaintable__m_getName_0(this) {
     return 0
     return 0
 }
-function SelectionHudPaintable__m_setBasicColorP_1__pO(this, p_basicColor,    l_basicColor) {
+function SelectionHudPaintable__m_setBasicColorP_1__pO__xBasicColor(this, p_basicColor,    l_basicColor) {
     l_basicColor = p_basicColor
     SelectionHudPaintable__uset_basicColor(this, l_basicColor)
     jm_setColor_1__hI(this, jm_intValue_0(l_basicColor))
@@ -221,9 +221,9 @@ function SelectionHudPaintable__m_getX_0(this) {
     return 0
     return 0
 }
-function SelectionHudPaintable__m_paint_1__pO(this, p_graphics,    l_graphics) {
+function SelectionHudPaintable__m_paint_1__pO__xGraphics(this, p_graphics,    l_graphics) {
     l_graphics = p_graphics
-    jm_process_1__hO(SelectionHudPaintable__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(SelectionHudPaintable__uget_myFontProcessor(this), l_graphics)
     if ((jexc != 0)) {
         return 0
     }

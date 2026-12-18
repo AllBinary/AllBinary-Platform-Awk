@@ -66,14 +66,14 @@ function VectorUtil__s_getInstance_0() {
     return 0
     return 0
 }
-function VectorUtil__m_getSize_1__pO(this, p_anyType,    l_anyType, l_vector) {
+function VectorUtil__m_getSize_1__pO__xAny(this, p_anyType,    l_anyType, l_vector) {
     l_anyType = p_anyType
     l_vector = l_anyType
     return jm_size_0(l_vector)
     return 0
     return 0
 }
-function VectorUtil__m_elementAt_2__pOI(this, p_anyType, p_index,    l_anyType, l_index, l_vector) {
+function VectorUtil__m_elementAt_2__pOI__xAny_int(this, p_anyType, p_index,    l_anyType, l_index, l_vector) {
     l_anyType = p_anyType
     l_index = p_index
     l_vector = l_anyType

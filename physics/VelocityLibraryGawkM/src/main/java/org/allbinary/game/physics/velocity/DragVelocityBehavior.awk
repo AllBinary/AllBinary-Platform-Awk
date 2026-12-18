@@ -60,7 +60,7 @@ function DragVelocityBehavior__new_0(    this) {
     return this
     return 0
 }
-function DragVelocityBehavior__m_reduce_3__pOII(this, p_velocityProperties, p_nominator, p_denominator,    l_velocityProperties, l_nominator, l_denominator, l_basicDecimal) {
+function DragVelocityBehavior__m_reduce_3__pOII__xBasicVelocityProperties_int_int(this, p_velocityProperties, p_nominator, p_denominator,    l_velocityProperties, l_nominator, l_denominator, l_basicDecimal) {
     l_velocityProperties = p_velocityProperties
     l_nominator = p_nominator
     l_denominator = p_denominator
@@ -95,7 +95,7 @@ function DragVelocityBehavior__m_reduce_3__pOII(this, p_velocityProperties, p_no
     return 0
     return 0
 }
-function DragVelocityBehavior__m_reduceX_3__pOII(this, p_velocityProperties, p_nominator, p_denominator,    l_velocityProperties, l_nominator, l_denominator, l_basicDecimal) {
+function DragVelocityBehavior__m_reduceX_3__pOII__xBasicVelocityProperties_int_int(this, p_velocityProperties, p_nominator, p_denominator,    l_velocityProperties, l_nominator, l_denominator, l_basicDecimal) {
     l_velocityProperties = p_velocityProperties
     l_nominator = p_nominator
     l_denominator = p_denominator
@@ -116,7 +116,7 @@ function DragVelocityBehavior__m_reduceX_3__pOII(this, p_velocityProperties, p_n
     return 0
     return 0
 }
-function DragVelocityBehavior__m_reduceY_3__pOII(this, p_velocityProperties, p_nominator, p_denominator,    l_velocityProperties, l_nominator, l_denominator, l_basicDecimal) {
+function DragVelocityBehavior__m_reduceY_3__pOII__xBasicVelocityProperties_int_int(this, p_velocityProperties, p_nominator, p_denominator,    l_velocityProperties, l_nominator, l_denominator, l_basicDecimal) {
     l_velocityProperties = p_velocityProperties
     l_nominator = p_nominator
     l_denominator = p_denominator

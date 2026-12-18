@@ -55,7 +55,7 @@ function CompleteMotionGestureInputEvent__init_2(this, p_name, p_motionGestureIn
         return 0
     }
     while (1) {
-        jm_setMotionGestureInput_1__hO(this, l_motionGestureInput)
+        jm_setMotionGestureInput_1__hO__xMotionGestureInput(this, l_motionGestureInput)
         if ((jexc != 0)) {
             break
         }
@@ -68,7 +68,7 @@ function CompleteMotionGestureInputEvent__init_2(this, p_name, p_motionGestureIn
         if ((jexc != 0)) {
             return 0
         }
-        jm_put_4__hSOSU(CompleteMotionGestureInputEvent__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit("jls_30b10470b229940f")), l_e)
+        jm_put_4__hSOSU__xString_0_String_0(CompleteMotionGestureInputEvent__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit("jls_30b10470b229940f")), l_e)
         if ((jexc != 0)) {
             return 0
         }
@@ -100,7 +100,7 @@ function CompleteMotionGestureInputEvent__m_getName_0(this) {
     return 0
     return 0
 }
-function CompleteMotionGestureInputEvent__m_setMotionGestureInput_1__pO(this, p_motionGestureInput,    l_motionGestureInput) {
+function CompleteMotionGestureInputEvent__m_setMotionGestureInput_1__pO__xMotionGestureInput(this, p_motionGestureInput,    l_motionGestureInput) {
     l_motionGestureInput = p_motionGestureInput
     CompleteMotionGestureInputEvent__uset_motionGestureInput(this, l_motionGestureInput)
     return 0

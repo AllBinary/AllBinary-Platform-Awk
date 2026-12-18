@@ -63,7 +63,7 @@
         <module>../../../../workgawk/j2me/media/graphics/FormJSEJavaLibraryGawkM</module>
         -->
 
-        <!--<module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryGawkM</module>-->
+        <module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryGawkM</module>
 <!--        <module>../../media/sound/NotDeviceSpecificMIDP2JavaLibraryGawkM</module>-->
         <!--<module>../../media/sound/MediaMIDP2ForHTMLJavaLibraryGawkM</module>-->
 

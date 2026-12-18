@@ -110,7 +110,7 @@ function GeographicMapCellTypeFactory__m_getEmptyType_0(this) {
     return 0
     return 0
 }
-function GeographicMapCellTypeFactory__m_isPath_1__pO(this, p_cellType,    l_cellType) {
+function GeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType(this, p_cellType,    l_cellType) {
     l_cellType = p_cellType
     jthrow(RuntimeException__new_0())
     if ((jexc != 0)) {

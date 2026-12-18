@@ -47,7 +47,7 @@ function PathFinderGraphVisitorFactoryBase__new_0(    this) {
     return this
     return 0
 }
-function PathFinderGraphVisitorFactoryBase__m_getInstance_1__pO(this, p_geographicMapInterface,    l_geographicMapInterface) {
+function PathFinderGraphVisitorFactoryBase__m_getInstance_1__pO__xBasicGeographicMap(this, p_geographicMapInterface,    l_geographicMapInterface) {
     l_geographicMapInterface = p_geographicMapInterface
     jthrow(RuntimeException__new_0())
     if ((jexc != 0)) {

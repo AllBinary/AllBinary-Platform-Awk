@@ -66,7 +66,7 @@ function ImageCompleteUtil__s_getInstance_0() {
     return 0
     return 0
 }
-function ImageCompleteUtil__m_waitForImage_2__pOS(this, p_image, p_name,    l_image, l_name) {
+function ImageCompleteUtil__m_waitForImage_2__pOS__xImage_String(this, p_image, p_name,    l_image, l_name) {
     l_image = p_image
     l_name = p_name
     return 0

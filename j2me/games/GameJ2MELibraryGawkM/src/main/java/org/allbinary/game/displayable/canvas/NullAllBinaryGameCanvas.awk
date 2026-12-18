@@ -68,7 +68,7 @@ function NullAllBinaryGameCanvas__m_getLayerManager_0(this) {
     return 0
     return 0
 }
-function NullAllBinaryGameCanvas__m_addCommand_1__pO(this, p_cmd,    l_cmd) {
+function NullAllBinaryGameCanvas__m_addCommand_1__pO__xCommand(this, p_cmd,    l_cmd) {
     l_cmd = p_cmd
     jthrow(RuntimeException__new_0())
     if ((jexc != 0)) {
@@ -93,7 +93,7 @@ function NullAllBinaryGameCanvas__m_getWidth_0(this) {
     return 0
     return 0
 }
-function NullAllBinaryGameCanvas__m_removeCommand_1__pO(this, p_cmd,    l_cmd) {
+function NullAllBinaryGameCanvas__m_removeCommand_1__pO__xCommand(this, p_cmd,    l_cmd) {
     l_cmd = p_cmd
     jthrow(RuntimeException__new_0())
     if ((jexc != 0)) {
@@ -102,7 +102,7 @@ function NullAllBinaryGameCanvas__m_removeCommand_1__pO(this, p_cmd,    l_cmd) {
     return 0
     return 0
 }
-function NullAllBinaryGameCanvas__m_setCommandListener_1__pO(this, p_l,    l_l) {
+function NullAllBinaryGameCanvas__m_setCommandListener_1__pO__xCommandListener(this, p_l,    l_l) {
     l_l = p_l
     jthrow(RuntimeException__new_0())
     if ((jexc != 0)) {

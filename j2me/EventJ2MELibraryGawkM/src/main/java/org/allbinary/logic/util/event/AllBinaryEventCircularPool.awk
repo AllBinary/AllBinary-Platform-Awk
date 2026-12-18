@@ -57,7 +57,7 @@ function AllBinaryEventCircularPool__new_1(p_max,    this) {
     return this
     return 0
 }
-function AllBinaryEventCircularPool__m_initAllBinaryEventCircularPool_1__pO(this, p_allBinaryEventObjectFactoryInterface,    l_allBinaryEventObjectFactoryInterface, l_size, l_index, jfirst_N66453) {
+function AllBinaryEventCircularPool__m_initAllBinaryEventCircularPool_1__pO__xAllBinaryEventObjectFactoryInterface(this, p_allBinaryEventObjectFactoryInterface,    l_allBinaryEventObjectFactoryInterface, l_size, l_index, jfirst_N66453) {
     l_allBinaryEventObjectFactoryInterface = p_allBinaryEventObjectFactoryInterface
     jm_setIndex_1__hI(AllBinaryEventCircularPool__uget_circularIndexUtil(this), 0)
     if ((jexc != 0)) {

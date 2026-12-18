@@ -71,7 +71,7 @@ function LevelLayersFinder__s_getInstance_0() {
     return 0
     return 0
 }
-function LevelLayersFinder__m_get_1__pO(this, p_hashtable,    l_hashtable, l_smallIntegerSingletonFactory, l_list, l_enumeration, l_layerHashtableCanBeNull, l_integerCanBeNull, l_cachedIntegerCanBeNull) {
+function LevelLayersFinder__m_get_1__pO__xABHashtable(this, p_hashtable,    l_hashtable, l_smallIntegerSingletonFactory, l_list, l_enumeration, l_layerHashtableCanBeNull, l_integerCanBeNull, l_cachedIntegerCanBeNull) {
     l_hashtable = p_hashtable
     l_smallIntegerSingletonFactory = SmallIntegerSingletonFactory__s_getInstance_0()
     if ((jexc != 0)) {
@@ -88,12 +88,12 @@ function LevelLayersFinder__m_get_1__pO(this, p_hashtable,    l_hashtable, l_sma
     l_layerHashtableCanBeNull = 0
     l_integerCanBeNull = 0
     l_cachedIntegerCanBeNull = 0
-    while (jt(jm_hasMoreElements_1__hO(LevelLayersFinder__uget_enumerationUtil(this), l_enumeration))) {
-        l_layerHashtableCanBeNull = jm_get_1__hO(l_hashtable, jm_nextElement_1__hO(LevelLayersFinder__uget_enumerationUtil(this), l_enumeration))
+    while (jt(jm_hasMoreElements_1__hO__xEnumeration(LevelLayersFinder__uget_enumerationUtil(this), l_enumeration))) {
+        l_layerHashtableCanBeNull = jm_get_1__hO__xAny(l_hashtable, jm_nextElement_1__hO__xEnumeration(LevelLayersFinder__uget_enumerationUtil(this), l_enumeration))
         if ((jexc != 0)) {
             break
         }
-        l_integerCanBeNull = jm_get_1__hO(l_layerHashtableCanBeNull, Layer__sget_ID())
+        l_integerCanBeNull = jm_get_1__hO__xAny(l_layerHashtableCanBeNull, Layer__sget_ID())
         if ((jexc != 0)) {
             break
         }
@@ -101,8 +101,8 @@ function LevelLayersFinder__m_get_1__pO(this, p_hashtable,    l_hashtable, l_sma
         if ((jexc != 0)) {
             break
         }
-        if (jt(jnot(jm_contains_1__hO(l_list, l_cachedIntegerCanBeNull)))) {
-            jm_add_1__hO(l_list, l_cachedIntegerCanBeNull)
+        if (jt(jnot(jm_contains_1__hO__xInteger(l_list, l_cachedIntegerCanBeNull)))) {
+            jm_add_1__hO__xInteger(l_list, l_cachedIntegerCanBeNull)
             if ((jexc != 0)) {
                 break
             }

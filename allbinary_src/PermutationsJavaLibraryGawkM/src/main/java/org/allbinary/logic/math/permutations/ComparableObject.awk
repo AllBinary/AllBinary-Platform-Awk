@@ -47,11 +47,11 @@ function ComparableObject__new_0(    this) {
     return this
     return 0
 }
-function ComparableObject__m_compareTo_1__pO(this, p_anyType,    l_anyType) {
+function ComparableObject__m_compareTo_1__pO__xAny(this, p_anyType,    l_anyType) {
     l_anyType = p_anyType
-    if (jt(jb((jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this) < jm_hashCode_1__hO(TsUtil__s_getInstance_0(), l_anyType))))) {
+    if (jt(jb((jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this) < jm_hashCode_1__hO__xAny(TsUtil__s_getInstance_0(), l_anyType))))) {
         return ((-1))
-    } else if (jt(jb((jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this) > jm_hashCode_1__hO(TsUtil__s_getInstance_0(), l_anyType))))) {
+    } else if (jt(jb((jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this) > jm_hashCode_1__hO__xAny(TsUtil__s_getInstance_0(), l_anyType))))) {
         return 1
     }
     return 0

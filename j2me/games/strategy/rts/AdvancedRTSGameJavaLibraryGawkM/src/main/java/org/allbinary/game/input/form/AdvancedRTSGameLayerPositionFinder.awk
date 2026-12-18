@@ -67,14 +67,14 @@ function AdvancedRTSGameLayerPositionFinder__new_0(    this) {
     return this
     return 0
 }
-function AdvancedRTSGameLayerPositionFinder__m_getLayerInterface_1__pO(this, p_geographicMapCellPosition,    l_geographicMapCellPosition, l_layerInterface) {
+function AdvancedRTSGameLayerPositionFinder__m_getLayerInterface_1__pO__xGeographicMapCellPosition(this, p_geographicMapCellPosition,    l_geographicMapCellPosition, l_layerInterface) {
     l_geographicMapCellPosition = p_geographicMapCellPosition
-    l_layerInterface = jm_getLayerInterface_1__hO(DropCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition)
+    l_layerInterface = jm_getLayerInterface_1__hO__xGeographicMapCellPosition(DropCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition)
     if ((jexc != 0)) {
         return 0
     }
     if (jt(jb((l_layerInterface == AllBinaryLayer__sget_NULL_ALLBINARY_LAYER())))) {
-        l_layerInterface = jm_getLayerInterface_1__hO(WaypointCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition)
+        l_layerInterface = jm_getLayerInterface_1__hO__xGeographicMapCellPosition(WaypointCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition)
         if ((jexc != 0)) {
             return 0
         }

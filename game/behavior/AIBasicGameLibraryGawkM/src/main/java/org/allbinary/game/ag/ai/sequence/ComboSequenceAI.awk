@@ -51,7 +51,7 @@ function ComboSequenceAI__new_3(p_artificialIntelligenceInterface, p_ownerLayerI
     return this
     return 0
 }
-function ComboSequenceAI__m_processAI_1__pO(this, p_allBinaryLayerManager,    l_allBinaryLayerManager, l_artificialIntelligenceInterfaceArray, l_size, l_index, jfirst_N70244) {
+function ComboSequenceAI__m_processAI_1__pO__xAllBinaryLayerManager(this, p_allBinaryLayerManager,    l_allBinaryLayerManager, l_artificialIntelligenceInterfaceArray, l_size, l_index, jfirst_N70259) {
     l_allBinaryLayerManager = p_allBinaryLayerManager
     l_artificialIntelligenceInterfaceArray = jm_getArtificialIntelligenceInterface_0(this)
     if ((jexc != 0)) {
@@ -59,12 +59,12 @@ function ComboSequenceAI__m_processAI_1__pO(this, p_allBinaryLayerManager,    l_
     }
     l_size = jr_alen(l_artificialIntelligenceInterfaceArray)
     l_index = 0
-    jfirst_N70244 = 1
+    jfirst_N70259 = 1
     while (1) {
-        if ((!jfirst_N70244)) {
+        if ((!jfirst_N70259)) {
             l_index = ji((l_index + 1))
         }
-        jfirst_N70244 = 0
+        jfirst_N70259 = 0
         if ((!jt(jb((l_index < l_size))))) {
             break
         }
@@ -72,7 +72,7 @@ function ComboSequenceAI__m_processAI_1__pO(this, p_allBinaryLayerManager,    l_
         if ((jexc != 0)) {
             break
         }
-        SequenceAI__m_processAI_1__hO(this, l_allBinaryLayerManager)
+        SequenceAI__m_processAI_1__hO__xAllBinaryLayerManager(this, l_allBinaryLayerManager)
         if ((jexc != 0)) {
             break
         }

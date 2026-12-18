@@ -79,12 +79,12 @@ function ImageModifierUtil__s_getInstanceOrCreate_0() {
     return 0
     return 0
 }
-function ImageModifierUtil__m_setBasicColorP_1__pO(this, p_basicColor,    l_basicColor) {
+function ImageModifierUtil__m_setBasicColorP_1__pO__xBasicColor(this, p_basicColor,    l_basicColor) {
     l_basicColor = p_basicColor
     return 0
     return 0
 }
-function ImageModifierUtil__m_setColor_4__pOOIO(this, p_unusedOriginalImage, p_image, p_imageIndex, p_basicColor,    l_unusedOriginalImage, l_image, l_imageIndex, l_basicColor, l_newBufferedImage, l_swtImage, l_r, l_g, l_b, l_width, l_height, l_imageData, l_rx, l_gx, l_bx, l_index3, l_index, jfirst_N74799, l_index2, jfirst_N74807) {
+function ImageModifierUtil__m_setColor_4__pOOIO__xImage_Image_int_BasicColor(this, p_unusedOriginalImage, p_image, p_imageIndex, p_basicColor,    l_unusedOriginalImage, l_image, l_imageIndex, l_basicColor, l_newBufferedImage, l_swtImage, l_r, l_g, l_b, l_width, l_height, l_imageData, l_rx, l_gx, l_bx, l_index3, l_index, jfirst_N74832, l_index2, jfirst_N74840) {
     l_unusedOriginalImage = p_unusedOriginalImage
     l_image = p_image
     l_imageIndex = p_imageIndex
@@ -124,22 +124,22 @@ function ImageModifierUtil__m_setColor_4__pOOIO(this, p_unusedOriginalImage, p_i
         l_bx = 0
         l_index3 = 0
         l_index = 0
-        jfirst_N74799 = 1
+        jfirst_N74832 = 1
         while (1) {
-            if ((!jfirst_N74799)) {
+            if ((!jfirst_N74832)) {
                 l_index = ji((l_index + 1))
             }
-            jfirst_N74799 = 0
+            jfirst_N74832 = 0
             if ((!jt(jb((l_index < l_width))))) {
                 break
             }
             l_index2 = 0
-            jfirst_N74807 = 1
+            jfirst_N74840 = 1
             while (1) {
-                if ((!jfirst_N74807)) {
+                if ((!jfirst_N74840)) {
                     l_index2 = ji((l_index2 + 1))
                 }
-                jfirst_N74807 = 0
+                jfirst_N74840 = 0
                 if ((!jt(jb((l_index2 < l_height))))) {
                     break
                 }
@@ -182,14 +182,14 @@ function ImageModifierUtil__m_setColor_4__pOOIO(this, p_unusedOriginalImage, p_i
     return 0
     return 0
 }
-function ImageModifierUtil__m_changeColor_4__pOOIO(this, p_unusedOriginalImage, p_image, p_imageIndex, p_basicColor,    l_unusedOriginalImage, l_image, l_imageIndex, l_basicColor, l_openGLESImage, l_newBufferedImage, l_swtImage, l_MAX, l_r, l_g, l_b, l_rx, l_gx, l_bx, l_imageData, l_size, l_index, jfirst_N76794) {
+function ImageModifierUtil__m_changeColor_4__pOOIO__xImage_Image_int_BasicColor(this, p_unusedOriginalImage, p_image, p_imageIndex, p_basicColor,    l_unusedOriginalImage, l_image, l_imageIndex, l_basicColor, l_openGLESImage, l_newBufferedImage, l_swtImage, l_MAX, l_r, l_g, l_b, l_rx, l_gx, l_bx, l_imageData, l_size, l_index, jfirst_N76827) {
     l_unusedOriginalImage = p_unusedOriginalImage
     l_image = p_image
     l_imageIndex = p_imageIndex
     l_basicColor = p_basicColor
     if (jt(jm_isFeature_1__hU(ImageModifierUtil__uget_features(this), jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0())))) {
         if (jt(jb((jm_getType_0(l_image) >= OpenGLESImage__sget_TYPE())))) {
-            l_openGLESImage = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(l_image)
+            l_openGLESImage = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(l_image)
             if ((jexc != 0)) {
                 return 0
             }
@@ -240,12 +240,12 @@ function ImageModifierUtil__m_changeColor_4__pOOIO(this, p_unusedOriginalImage, 
     if (jt(jb((jgetf_depth(l_imageData) == 24)))) {
         l_size = jr_alen(jgetf_data(l_imageData))
         l_index = 0
-        jfirst_N76794 = 1
+        jfirst_N76827 = 1
         while (1) {
-            if ((!jfirst_N76794)) {
+            if ((!jfirst_N76827)) {
                 l_index = ji((l_index + 4))
             }
-            jfirst_N76794 = 0
+            jfirst_N76827 = 0
             if ((!jt(jb((l_index < l_size))))) {
                 break
             }
@@ -284,14 +284,14 @@ function ImageModifierUtil__m_changeColor_4__pOOIO(this, p_unusedOriginalImage, 
     return 0
     return 0
 }
-function ImageModifierUtil__m_setAlpha_4__pOOII(this, p_unusedOriginalImage, p_image, p_imageIndex, p_alphaInt,    l_unusedOriginalImage, l_image, l_imageIndex, l_alphaInt, l_openGLESImage) {
+function ImageModifierUtil__m_setAlpha_4__pOOII__xImage_Image_int_int(this, p_unusedOriginalImage, p_image, p_imageIndex, p_alphaInt,    l_unusedOriginalImage, l_image, l_imageIndex, l_alphaInt, l_openGLESImage) {
     l_unusedOriginalImage = p_unusedOriginalImage
     l_image = p_image
     l_imageIndex = p_imageIndex
     l_alphaInt = p_alphaInt
     if (jt(jm_isFeature_1__hU(ImageModifierUtil__uget_features(this), jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0())))) {
         if (jt(jb((jm_getType_0(l_image) >= OpenGLESImage__sget_TYPE())))) {
-            l_openGLESImage = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(l_image)
+            l_openGLESImage = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(l_image)
             if ((jexc != 0)) {
                 return 0
             }
@@ -303,14 +303,14 @@ function ImageModifierUtil__m_setAlpha_4__pOOII(this, p_unusedOriginalImage, p_i
             return 0
         }
     }
-    jm_setAlphaSWT_2__hOI(this, l_image, l_alphaInt)
+    jm_setAlphaSWT_2__hOI__xImage_int(this, l_image, l_alphaInt)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function ImageModifierUtil__m_setAlphaSWT_2__pOI(this, p_image, p_alphaInt,    l_image, l_alphaInt, l_alpha, l_newBufferedImage, l_swtImage) {
+function ImageModifierUtil__m_setAlphaSWT_2__pOI__xImage_int(this, p_image, p_alphaInt,    l_image, l_alphaInt, l_alpha, l_newBufferedImage, l_swtImage) {
     l_image = p_image
     l_alphaInt = p_alphaInt
     l_alpha = jr_i8(l_alphaInt)
@@ -335,7 +335,7 @@ function ImageModifierUtil__m_setAlphaSWT_2__pOI(this, p_image, p_alphaInt,    l
     return 0
     return 0
 }
-function ImageModifierUtil__m_getImageArray_1__pA(this, p_originalImageArray,    l_originalImageArray, l_newImageArray, l_size, l_originalImage, l_index, jfirst_N78557, l_image, l_e, l_commonStrings) {
+function ImageModifierUtil__m_getImageArray_1__pA__xImageA(this, p_originalImageArray,    l_originalImageArray, l_newImageArray, l_size, l_originalImage, l_index, jfirst_N78590, l_image, l_e, l_commonStrings) {
     l_originalImageArray = p_originalImageArray
     while (1) {
         l_newImageArray = jr_newArray(jr_alen(l_originalImageArray))
@@ -345,12 +345,12 @@ function ImageModifierUtil__m_getImageArray_1__pA(this, p_originalImageArray,   
         l_size = jr_alen(l_newImageArray)
         l_originalImage = 0
         l_index = 0
-        jfirst_N78557 = 1
+        jfirst_N78590 = 1
         while (1) {
-            if ((!jfirst_N78557)) {
+            if ((!jfirst_N78590)) {
                 l_index = ji((l_index + 1))
             }
-            jfirst_N78557 = 0
+            jfirst_N78590 = 0
             if ((!jt(jb((l_index < l_size))))) {
                 break
             }
@@ -358,7 +358,7 @@ function ImageModifierUtil__m_getImageArray_1__pA(this, p_originalImageArray,   
             if ((jexc != 0)) {
                 break
             }
-            l_image = jm_createImage_1__hO(ImageModifierUtil__uget_imageCopyUtil(this), l_originalImage)
+            l_image = jm_createImage_1__hO__xImage(ImageModifierUtil__uget_imageCopyUtil(this), l_originalImage)
             if ((jexc != 0)) {
                 break
             }
@@ -380,7 +380,7 @@ function ImageModifierUtil__m_getImageArray_1__pA(this, p_originalImageArray,   
         if ((jexc != 0)) {
             return 0
         }
-        PreLogUtil__s_putOE_4__hSOSU(jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit("jls_69ec0a32d9bc4412")), l_e)
+        PreLogUtil__s_putOE_4__hSOSU__xString_0_String_0(jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit("jls_69ec0a32d9bc4412")), l_e)
         if ((jexc != 0)) {
             return 0
         }
@@ -392,7 +392,7 @@ function ImageModifierUtil__m_getImageArray_1__pA(this, p_originalImageArray,   
     return 0
     return 0
 }
-function ImageModifierUtil__m_handleImage_3__pAIO(this, p_imageArray, p_index, p_image,    l_imageArray, l_index, l_image) {
+function ImageModifierUtil__m_handleImage_3__pAIO__xImageA_int_Image(this, p_imageArray, p_index, p_image,    l_imageArray, l_index, l_image) {
     l_imageArray = p_imageArray
     l_index = p_index
     l_image = p_image

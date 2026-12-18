@@ -67,11 +67,11 @@ function TrackingEventHandler__new_0(    this) {
     return this
     return 0
 }
-function TrackingEventHandler__m_process_2__pOO(this, p_eventObject, p_eventListenerInterface,    l_eventObject, l_eventListenerInterface, l_trackingEventListenerInterface) {
+function TrackingEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface(this, p_eventObject, p_eventListenerInterface,    l_eventObject, l_eventListenerInterface, l_trackingEventListenerInterface) {
     l_eventObject = p_eventObject
     l_eventListenerInterface = p_eventListenerInterface
     l_trackingEventListenerInterface = l_eventListenerInterface
-    jm_onMovement_1__hO(l_trackingEventListenerInterface, l_eventObject)
+    jm_onMovement_1__hO__xTrackingEvent(l_trackingEventListenerInterface, l_eventObject)
     if ((jexc != 0)) {
         return 0
     }

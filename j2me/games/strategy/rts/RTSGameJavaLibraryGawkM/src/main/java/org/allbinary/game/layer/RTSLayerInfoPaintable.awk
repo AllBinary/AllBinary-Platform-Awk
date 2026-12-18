@@ -61,22 +61,22 @@ function RTSLayerInfoPaintable__m_update_0(this) {
     return 0
     return 0
 }
-function RTSLayerInfoPaintable__m_paint_1__pO(this, p_graphics,    l_graphics) {
+function RTSLayerInfoPaintable__m_paint_1__pO__xGraphics(this, p_graphics,    l_graphics) {
     l_graphics = p_graphics
-    jm_paint_1__hO(RTSLayerInfoPaintable__uget_initUpdatePaintable(this), l_graphics)
+    jm_paint_1__hO__xGraphics(RTSLayerInfoPaintable__uget_initUpdatePaintable(this), l_graphics)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function RTSLayerInfoPaintable__m_updateRTSLayerInfoInit_1__pO(this, p_hudPaintable,    l_hudPaintable) {
+function RTSLayerInfoPaintable__m_updateRTSLayerInfoInit_1__pO__xInitUpdatePaintable(this, p_hudPaintable,    l_hudPaintable) {
     l_hudPaintable = p_hudPaintable
     RTSLayerInfoPaintable__uset_initUpdatePaintable(this, l_hudPaintable)
     return 0
     return 0
 }
-function RTSLayerInfoPaintable__m_updateRTSLayerInfoSelection_1__pO(this, p_hudPaintable,    l_hudPaintable) {
+function RTSLayerInfoPaintable__m_updateRTSLayerInfoSelection_1__pO__xSelectionHudPaintable(this, p_hudPaintable,    l_hudPaintable) {
     l_hudPaintable = p_hudPaintable
     jm_updateSelectionInfo_0(l_hudPaintable)
     if ((jexc != 0)) {

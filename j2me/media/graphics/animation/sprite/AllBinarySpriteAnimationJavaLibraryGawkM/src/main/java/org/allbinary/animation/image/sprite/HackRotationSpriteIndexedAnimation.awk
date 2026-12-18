@@ -60,7 +60,7 @@ function HackRotationSpriteIndexedAnimation__m_getAnimationSize_0(this) {
     return 0
     return 0
 }
-function HackRotationSpriteIndexedAnimation__m_paintFrame_4__pOIII(this, p_g, p_frame, p_x, p_y,    l_g, l_frame, l_x, l_y) {
+function HackRotationSpriteIndexedAnimation__m_paintFrame_4__pOIII__xGraphics_int_int_int(this, p_g, p_frame, p_x, p_y,    l_g, l_frame, l_x, l_y) {
     l_g = p_g
     l_frame = p_frame
     l_x = p_x
@@ -69,14 +69,14 @@ function HackRotationSpriteIndexedAnimation__m_paintFrame_4__pOIII(this, p_g, p_
     if ((jexc != 0)) {
         return 0
     }
-    jm_paintXY_3__hOII(this, l_g, l_x, l_y)
+    jm_paintXY_3__hOII__xGraphics_int_int(this, l_g, l_x, l_y)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function HackRotationSpriteIndexedAnimation__m_paintXY_3__pOII(this, p_g, p_x, p_y,    l_g, l_x, l_y) {
+function HackRotationSpriteIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int(this, p_g, p_x, p_y,    l_g, l_x, l_y) {
     l_g = p_g
     l_x = p_x
     l_y = p_y
@@ -84,16 +84,16 @@ function HackRotationSpriteIndexedAnimation__m_paintXY_3__pOII(this, p_g, p_x, p
     if ((jexc != 0)) {
         return 0
     }
-    jm_paint_1__hO(this, l_g)
+    jm_paint_1__hO__xGraphics(this, l_g)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function HackRotationSpriteIndexedAnimation__m_paint_1__pO(this, p_g,    l_g) {
+function HackRotationSpriteIndexedAnimation__m_paint_1__pO__xGraphics(this, p_g,    l_g) {
     l_g = p_g
-    jm_paint_1__hO(HackRotationSpriteIndexedAnimation__uget_sprite(this), l_g)
+    jm_paint_1__hO__xGraphics(HackRotationSpriteIndexedAnimation__uget_sprite(this), l_g)
     if ((jexc != 0)) {
         return 0
     }
@@ -135,7 +135,7 @@ function HackRotationSpriteIndexedAnimation__m_getFrame_0(this) {
     return 0
     return 0
 }
-function HackRotationSpriteIndexedAnimation__m_setSequence_1__pA(this, p_sequence,    l_sequence) {
+function HackRotationSpriteIndexedAnimation__m_setSequence_1__pA__xintA(this, p_sequence,    l_sequence) {
     l_sequence = p_sequence
     return 0
     return 0

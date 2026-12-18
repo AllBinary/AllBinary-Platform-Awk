@@ -50,7 +50,7 @@ function HealthBarTwodAnimation__new_2(p_layerInterface, p_location,    this) {
     return this
     return 0
 }
-function HealthBarTwodAnimation__m_paintXY_3__pOII(this, p_graphics, p_x, p_y,    l_graphics, l_x, l_y, l_ax) {
+function HealthBarTwodAnimation__m_paintXY_3__pOII__xGraphics_int_int(this, p_graphics, p_x, p_y,    l_graphics, l_x, l_y, l_ax) {
     l_graphics = p_graphics
     l_x = p_x
     l_y = p_y
@@ -58,11 +58,11 @@ function HealthBarTwodAnimation__m_paintXY_3__pOII(this, p_graphics, p_x, p_y,  
     if ((jexc != 0)) {
         return 0
     }
-    jm_setBasicColorP3_3__hOUU(HealthBarTwodAnimation__uget_basicSetColorUtil(this), l_graphics, HealthBarTwodAnimation__uget_basicColor(this), HealthBarTwodAnimation__uget_colorP(this))
+    jm_setBasicColorP3_3__hOUU__xGraphics_0_0(HealthBarTwodAnimation__uget_basicSetColorUtil(this), l_graphics, HealthBarTwodAnimation__uget_basicColor(this), HealthBarTwodAnimation__uget_colorP(this))
     if ((jexc != 0)) {
         return 0
     }
-    jm_fillRect_4__hIIUU(l_graphics, l_ax, ji((jm_getY_0(this) - 1)), HealthBarTwodAnimation__uget_x2(this), HealthBarTwodAnimation__uget_thickness(this))
+    jm_fillRect_4__hIIUU__xint_int_0_0(l_graphics, l_ax, ji((jm_getY_0(this) - 1)), HealthBarTwodAnimation__uget_x2(this), HealthBarTwodAnimation__uget_thickness(this))
     if ((jexc != 0)) {
         return 0
     }

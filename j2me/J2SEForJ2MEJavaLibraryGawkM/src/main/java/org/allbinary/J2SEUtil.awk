@@ -66,7 +66,7 @@ function J2SEUtil__s_getInstance_0() {
     return 0
     return 0
 }
-function J2SEUtil__m_getHashMapAsArray_1__pO(this, p_hashMap,    l_hashMap, l_objectArray) {
+function J2SEUtil__m_getHashMapAsArray_1__pO__xHashMap(this, p_hashMap,    l_hashMap, l_objectArray) {
     l_hashMap = p_hashMap
     l_objectArray = jm_toArray_0(jm_keySet_0(l_hashMap))
     if ((jexc != 0)) {
@@ -76,7 +76,7 @@ function J2SEUtil__m_getHashMapAsArray_1__pO(this, p_hashMap,    l_hashMap, l_ob
     return 0
     return 0
 }
-function J2SEUtil__m_getMapAsArray_1__pO(this, p_map,    l_map, l_objectArray) {
+function J2SEUtil__m_getMapAsArray_1__pO__xMap(this, p_map,    l_map, l_objectArray) {
     l_map = p_map
     l_objectArray = jm_toArray_0(jm_keySet_0(l_map))
     if ((jexc != 0)) {
@@ -86,7 +86,7 @@ function J2SEUtil__m_getMapAsArray_1__pO(this, p_map,    l_map, l_objectArray) {
     return 0
     return 0
 }
-function J2SEUtil__m_getSetAsArray_1__pO(this, p_set,    l_set, l_objectArray) {
+function J2SEUtil__m_getSetAsArray_1__pO__xSet(this, p_set,    l_set, l_objectArray) {
     l_set = p_set
     l_objectArray = jm_toArray_0(l_set)
     if ((jexc != 0)) {

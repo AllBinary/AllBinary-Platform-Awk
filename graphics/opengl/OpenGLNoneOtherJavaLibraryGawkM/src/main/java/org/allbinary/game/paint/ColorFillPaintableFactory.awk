@@ -66,7 +66,7 @@ function ColorFillPaintableFactory__s_getInstance_0() {
     return 0
     return 0
 }
-function ColorFillPaintableFactory__m_getInstance_2__pOZ(this, p_basicColor, p_forThreedCanvas,    l_basicColor, l_forThreedCanvas, l_operatingSystem) {
+function ColorFillPaintableFactory__m_getInstance_2__pOZ__xBasicColor_boolean(this, p_basicColor, p_forThreedCanvas,    l_basicColor, l_forThreedCanvas, l_operatingSystem) {
     l_basicColor = p_basicColor
     l_forThreedCanvas = p_forThreedCanvas
     l_operatingSystem = jm_getOperatingSystemInstance_0(OperatingSystemFactory__s_getInstance_0())

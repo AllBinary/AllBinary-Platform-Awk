@@ -59,7 +59,7 @@ function BasicCrypt__init_1(this, p_keyAsString,    l_keyAsString, l_key, l_e, l
         if ((jexc != 0)) {
             return 0
         }
-        PreLogUtil__s_putOE_4__hSOSU(jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit("jls_9af46513ee5478bc")), l_e)
+        PreLogUtil__s_putOE_4__hSOSU__xString_0_String_0(jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit("jls_9af46513ee5478bc")), l_e)
         if ((jexc != 0)) {
             return 0
         }
@@ -81,16 +81,16 @@ function BasicCrypt__new_1(p_keyAsString,    this) {
     return this
     return 0
 }
-function BasicCrypt__m_encrypt_1__pA(this, p_array,    l_array, l_e) {
+function BasicCrypt__m_encrypt_1__pA__xbyteA(this, p_array,    l_array, l_e) {
     l_array = p_array
     while (1) {
-        return jm_mutilate_1__hA(this, l_array)
+        return jm_mutilate_1__hA__xbyteA(this, l_array)
         break
     }
     if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
         l_e = jexc
         jexc = 0
-        PreLogUtil__s_putOE_4__hSOSU(jr_str(jr_lit("jls_dd73901c2fa68014")), this, jr_str(jr_lit("jls_a20a03fd57c26623")), l_e)
+        PreLogUtil__s_putOE_4__hSOSU__xString_0_String_0(jr_str(jr_lit("jls_dd73901c2fa68014")), this, jr_str(jr_lit("jls_a20a03fd57c26623")), l_e)
         if ((jexc != 0)) {
             return 0
         }
@@ -102,16 +102,16 @@ function BasicCrypt__m_encrypt_1__pA(this, p_array,    l_array, l_e) {
     return 0
     return 0
 }
-function BasicCrypt__m_decrypt_1__pA(this, p_array,    l_array, l_e) {
+function BasicCrypt__m_decrypt_1__pA__xbyteA(this, p_array,    l_array, l_e) {
     l_array = p_array
     while (1) {
-        return jm_mutilate_1__hA(this, l_array)
+        return jm_mutilate_1__hA__xbyteA(this, l_array)
         break
     }
     if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
         l_e = jexc
         jexc = 0
-        PreLogUtil__s_putOE_4__hSOSU(jr_str(jr_lit("jls_22f660162dab4e66")), this, jr_str(jr_lit("jls_e7f5efc7fcc17f95")), l_e)
+        PreLogUtil__s_putOE_4__hSOSU__xString_0_String_0(jr_str(jr_lit("jls_22f660162dab4e66")), this, jr_str(jr_lit("jls_e7f5efc7fcc17f95")), l_e)
         if ((jexc != 0)) {
             return 0
         }
@@ -123,7 +123,7 @@ function BasicCrypt__m_decrypt_1__pA(this, p_array,    l_array, l_e) {
     return 0
     return 0
 }
-function BasicCrypt__m_mutilate_1__pA(this, p_array,    l_array, l_value, l_index, jfirst_N67760) {
+function BasicCrypt__m_mutilate_1__pA__xbyteA(this, p_array,    l_array, l_value, l_index, jfirst_N67760) {
     l_array = p_array
     l_value = 0
     l_index = 0
@@ -140,7 +140,7 @@ function BasicCrypt__m_mutilate_1__pA(this, p_array,    l_array, l_value, l_inde
         if ((jexc != 0)) {
             break
         }
-        l_array = jm_xor_2__hAI(BasicCrypt__uget_byteUtil(this), l_array, l_value)
+        l_array = jm_xor_2__hAI__xbyteA_byte(BasicCrypt__uget_byteUtil(this), l_array, l_value)
         if ((jexc != 0)) {
             break
         }

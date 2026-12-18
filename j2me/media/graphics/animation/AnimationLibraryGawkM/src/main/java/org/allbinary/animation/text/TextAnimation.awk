@@ -83,7 +83,7 @@ function TextAnimation__new_2(p_text, p_animationBehavior,    this) {
     return this
     return 0
 }
-function TextAnimation__m_updateMeasurement_1__pO(this, p_graphics,    l_graphics, l_font, l_adjustedFontHeight) {
+function TextAnimation__m_updateMeasurement_1__pO__xGraphics(this, p_graphics,    l_graphics, l_font, l_adjustedFontHeight) {
     l_graphics = p_graphics
     l_font = jm_getFont_0(l_graphics)
     if ((jexc != 0)) {
@@ -117,26 +117,26 @@ function TextAnimation__m_nextFrame_0(this) {
     return 0
     return 0
 }
-function TextAnimation__m_paintXY_3__pOII(this, p_graphics, p_x, p_y,    l_graphics, l_x, l_y) {
+function TextAnimation__m_paintXY_3__pOII__xGraphics_int_int(this, p_graphics, p_x, p_y,    l_graphics, l_x, l_y) {
     l_graphics = p_graphics
     l_x = p_x
     l_y = p_y
-    jm_process_1__hO(TextAnimation__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(TextAnimation__uget_myFontProcessor(this), l_graphics)
     if ((jexc != 0)) {
         return 0
     }
-    jm_paintXYNoUpdate_3__hOII(this, l_graphics, l_x, l_y)
+    jm_paintXYNoUpdate_3__hOII__xGraphics_int_int(this, l_graphics, l_x, l_y)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function TextAnimation__m_paintXYNoUpdate_3__pOII(this, p_graphics, p_x, p_y,    l_graphics, l_x, l_y, l_size, l_index, jfirst_N77363) {
+function TextAnimation__m_paintXYNoUpdate_3__pOII__xGraphics_int_int(this, p_graphics, p_x, p_y,    l_graphics, l_x, l_y, l_size, l_index, jfirst_N77363) {
     l_graphics = p_graphics
     l_x = p_x
     l_y = p_y
-    jm_setBasicColorP3_3__hOUI(TextAnimation__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this), jm_getColor_0(this))
+    jm_setBasicColorP3_3__hOUI__xGraphics_0_int(TextAnimation__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this), jm_getColor_0(this))
     if ((jexc != 0)) {
         return 0
     }
@@ -162,7 +162,7 @@ function TextAnimation__m_paintXYNoUpdate_3__pOII(this, p_graphics, p_x, p_y,   
     return 0
     return 0
 }
-function TextAnimation__m_setTextWithOnMeasure_2__pSO(this, p_text, p_textChangeListener,    l_text, l_textChangeListener) {
+function TextAnimation__m_setTextWithOnMeasure_2__pSO__xString_TextChangeListener(this, p_text, p_textChangeListener,    l_text, l_textChangeListener) {
     l_text = p_text
     l_textChangeListener = p_textChangeListener
     jm_setText_1__hS(this, l_text)

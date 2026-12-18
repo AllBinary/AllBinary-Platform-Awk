@@ -67,11 +67,11 @@ function LastDisplayChangeEventHandler__new_0(    this) {
     return this
     return 0
 }
-function LastDisplayChangeEventHandler__m_process_2__pOO(this, p_eventObject, p_eventListenerInterface,    l_eventObject, l_eventListenerInterface, l_displayChangeEventListener) {
+function LastDisplayChangeEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface(this, p_eventObject, p_eventListenerInterface,    l_eventObject, l_eventListenerInterface, l_displayChangeEventListener) {
     l_eventObject = p_eventObject
     l_eventListenerInterface = p_eventListenerInterface
     l_displayChangeEventListener = (l_eventListenerInterface)
-    jm_onDisplayChangeEvent_1__hO(l_displayChangeEventListener, l_eventObject)
+    jm_onDisplayChangeEvent_1__hO__xDisplayChangeEvent(l_displayChangeEventListener, l_eventObject)
     if ((jexc != 0)) {
         return 0
     }

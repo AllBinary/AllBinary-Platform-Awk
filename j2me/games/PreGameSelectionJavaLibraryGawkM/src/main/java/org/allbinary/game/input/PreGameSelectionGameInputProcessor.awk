@@ -81,7 +81,7 @@ function PreGameSelectionGameInputProcessor__m_process_0(this) {
     return 0
     return 0
 }
-function PreGameSelectionGameInputProcessor__m_onInput_1__pO(this, p_list,    l_list, l_size, l_index, jfirst_N85179, l_anyType, l_key, l_selectedIndex) {
+function PreGameSelectionGameInputProcessor__m_onInput_1__pO__xBasicArrayList(this, p_list,    l_list, l_size, l_index, jfirst_N85179, l_anyType, l_key, l_selectedIndex) {
     l_list = p_list
     l_size = jm_size_0(l_list)
     if ((jexc != 0)) {
@@ -101,7 +101,7 @@ function PreGameSelectionGameInputProcessor__m_onInput_1__pO(this, p_list,    l_
         if ((jexc != 0)) {
             break
         }
-        l_key = GameKeyEventUtil__s_getKey_1__hO(l_anyType)
+        l_key = GameKeyEventUtil__s_getKey_1__hO__xAny(l_anyType)
         if ((jexc != 0)) {
             break
         }
@@ -128,7 +128,7 @@ function PreGameSelectionGameInputProcessor__m_onInput_1__pO(this, p_list,    l_
                     if ((jexc != 0)) {
                         break
                     }
-                    jm_processThread_1__hO(ThreadObjectUtil__s_getInstance_0(), PreGameSelectionGameInputProcessor__uget_abRunnable(this))
+                    jm_processThread_1__hO__xABRunnable(ThreadObjectUtil__s_getInstance_0(), PreGameSelectionGameInputProcessor__uget_abRunnable(this))
                     if ((jexc != 0)) {
                         break
                     }
@@ -157,7 +157,7 @@ function PreGameSelectionGameInputProcessor__m_getPreGameSelectorPaintable_0(thi
     return 0
     return 0
 }
-function PreGameSelectionGameInputProcessor__m_processInput_1__pO(this, p_layerManager,    l_layerManager) {
+function PreGameSelectionGameInputProcessor__m_processInput_1__pO__xAllBinaryLayerManager(this, p_layerManager,    l_layerManager) {
     l_layerManager = p_layerManager
     return 0
     return 0
@@ -176,7 +176,7 @@ function PreGameSelectionGameInputProcessor__m_getPlayerGameInput_0(this) {
     return 0
     return 0
 }
-# jclass PreGameSelectionRunnable extends Processor
+# jclass PreGameSelectionRunnable extends ABRunnable
 # jfield PreGameSelectionRunnable jouter inputProcessor
 # jouter PreGameSelectionRunnable PreGameSelectionGameInputProcessor
 # jglobal PreGameSelectionRunnable__sinit
@@ -185,7 +185,7 @@ function PreGameSelectionRunnable__clinit() {
         return 0
     }
     PreGameSelectionRunnable__sinit = 1
-    Processor__clinit()
+    ABRunnable__clinit()
     return 0
     return 0
 }
@@ -193,28 +193,29 @@ function PreGameSelectionRunnable__initFields(this) {
     return 0
     return 0
 }
-function PreGameSelectionGameInputProcessor__init_1(this, p_inputProcessor,    l_inputProcessor) {
+function PreGameSelectionRunnable__init_2(this, p_jouter, p_inputProcessor,    l_inputProcessor) {
+    PreGameSelectionRunnable__uset_jouter(this, p_jouter)
     l_inputProcessor = p_inputProcessor
-    Processor__init_0(this)
+    ABRunnable__init_0(this)
     if ((jexc != 0)) {
         return 0
     }
-    PreGameSelectionGameInputProcessor__initFields(this)
-    PreGameSelectionGameInputProcessor__uset_inputProcessor(this, l_inputProcessor)
+    PreGameSelectionRunnable__initFields(this)
+    PreGameSelectionRunnable__uset_inputProcessor(this, l_inputProcessor)
     return 0
     return 0
 }
-function PreGameSelectionGameInputProcessor__new_1(p_inputProcessor,    this) {
-    PreGameSelectionGameInputProcessor__clinit()
-    this = jnew(jcid_PreGameSelectionGameInputProcessor, jsize_PreGameSelectionGameInputProcessor)
-    PreGameSelectionGameInputProcessor__init_1(this, p_inputProcessor)
+function PreGameSelectionRunnable__new_2(p_jouter, p_inputProcessor,    this) {
+    PreGameSelectionRunnable__clinit()
+    this = jnew(jcid_PreGameSelectionRunnable, jsize_PreGameSelectionRunnable)
+    PreGameSelectionRunnable__init_2(this, p_jouter, p_inputProcessor)
     if ((jexc != 0)) {
         return 0
     }
     return this
     return 0
 }
-function PreGameSelectionGameInputProcessor__m_run_0(this,    l_e, l_logUtil, l_commonStrings) {
+function PreGameSelectionRunnable__m_run_0(this,    l_e, l_logUtil, l_commonStrings) {
     while (1) {
         jm_setRunning_1__hZ(this, 1)
         if ((jexc != 0)) {
@@ -224,11 +225,11 @@ function PreGameSelectionGameInputProcessor__m_run_0(this,    l_e, l_logUtil, l_
         if ((jexc != 0)) {
             break
         }
-        jm_setGameState_1__hU(jgetf_gameCanvas(PreGameSelectionGameInputProcessor__uget_inputProcessor(this)), jgetf_nextGameState(PreGameSelectionGameInputProcessor__uget_inputProcessor(this)))
+        jm_setGameState_1__hU(jgetf_gameCanvas(PreGameSelectionRunnable__uget_inputProcessor(this)), jgetf_nextGameState(PreGameSelectionRunnable__uget_inputProcessor(this)))
         if ((jexc != 0)) {
             break
         }
-        jm_removeListener_1__hU(GameKeyEventHandler__s_getInstance_0(), jm_getPlayerGameInput_0(PreGameSelectionGameInputProcessor__uget_inputProcessor(this)))
+        jm_removeListener_1__hU(GameKeyEventHandler__s_getInstance_0(), jm_getPlayerGameInput_0(PreGameSelectionRunnable__uget_inputProcessor(this)))
         if ((jexc != 0)) {
             break
         }
@@ -253,7 +254,7 @@ function PreGameSelectionGameInputProcessor__m_run_0(this,    l_e, l_logUtil, l_
         if ((jexc != 0)) {
             return 0
         }
-        jm_put_4__hSOSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e)
+        jm_put_4__hSOSU__xString_0_String_0(l_logUtil, jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e)
         if ((jexc != 0)) {
             return 0
         }

@@ -60,7 +60,7 @@ function NullRecordFilter__new_0(    this) {
     return this
     return 0
 }
-function NullRecordFilter__m_matches_1__pA(this, p_candidate,    l_candidate) {
+function NullRecordFilter__m_matches_1__pA__xbyteA(this, p_candidate,    l_candidate) {
     l_candidate = p_candidate
     return 1
     return 0

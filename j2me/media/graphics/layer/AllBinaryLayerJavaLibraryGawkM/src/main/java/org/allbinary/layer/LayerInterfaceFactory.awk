@@ -87,7 +87,7 @@ function LayerInterfaceFactory__m_init_0(this) {
     return 0
     return 0
 }
-function LayerInterfaceFactory__m_getNexInstance_4__pOIII(this, p_hashtable, p_x, p_y, p_z,    l_hashtable, l_x, l_y, l_z, l_commonStrings, l_typeInteger, l_layerInterfaceFactoryInterface) {
+function LayerInterfaceFactory__m_getNexInstance_4__pOIII__xABHashtable_int_int_int(this, p_hashtable, p_x, p_y, p_z,    l_hashtable, l_x, l_y, l_z, l_commonStrings, l_typeInteger, l_layerInterfaceFactoryInterface) {
     l_hashtable = p_hashtable
     l_x = p_x
     l_y = p_y
@@ -96,11 +96,11 @@ function LayerInterfaceFactory__m_getNexInstance_4__pOIII(this, p_hashtable, p_x
     if ((jexc != 0)) {
         return 0
     }
-    jm_putF_3__hSOS(LayerInterfaceFactory__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), LayerInterfaceFactory__uget_HASHTABLE_LABEL(this)), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_hashtable))), this, jgetf_GET_INSTANCE(l_commonStrings))
+    jm_putF_3__hSOS__xString_0_String(LayerInterfaceFactory__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), LayerInterfaceFactory__uget_HASHTABLE_LABEL(this)), jm_toString_1__hO__xABHashtable(StringUtil__s_getInstance_0(), l_hashtable))), this, jgetf_GET_INSTANCE(l_commonStrings))
     if ((jexc != 0)) {
         return 0
     }
-    l_typeInteger = jm_get_1__hO(l_hashtable, Layer__sget_ID())
+    l_typeInteger = jm_get_1__hO__xAny(l_hashtable, Layer__sget_ID())
     if ((jexc != 0)) {
         return 0
     }
@@ -108,13 +108,13 @@ function LayerInterfaceFactory__m_getNexInstance_4__pOIII(this, p_hashtable, p_x
     if ((jexc != 0)) {
         return 0
     }
-    return jm_getNextInstance_4__hOIII(l_layerInterfaceFactoryInterface, l_hashtable, l_x, l_y, l_z)
+    return jm_getNextInstance_4__hOIII__xABHashtable_int_int_int(l_layerInterfaceFactoryInterface, l_hashtable, l_x, l_y, l_z)
     return 0
     return 0
 }
-function LayerInterfaceFactory__m_add_1__pO(this, p_layerInterfaceFactoryInterface,    l_layerInterfaceFactoryInterface) {
+function LayerInterfaceFactory__m_add_1__pO__xLayerInterfaceFactoryInterface(this, p_layerInterfaceFactoryInterface,    l_layerInterfaceFactoryInterface) {
     l_layerInterfaceFactoryInterface = p_layerInterfaceFactoryInterface
-    jm_add_1__hO(LayerInterfaceFactory__uget_list(this), l_layerInterfaceFactoryInterface)
+    jm_add_1__hO__xLayerInterfaceFactoryInterface(LayerInterfaceFactory__uget_list(this), l_layerInterfaceFactoryInterface)
     if ((jexc != 0)) {
         return 0
     }

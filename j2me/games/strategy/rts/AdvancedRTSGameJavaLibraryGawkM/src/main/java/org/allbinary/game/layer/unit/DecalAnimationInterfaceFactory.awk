@@ -66,7 +66,7 @@ function DecalAnimationInterfaceFactory__s_getInstance_0() {
     return 0
     return 0
 }
-function DecalAnimationInterfaceFactory__m_getAnimationFactory_2__pOO(this, p_basicGameResources, p_basicColor,    l_basicGameResources, l_basicColor, l_animationInterfaceFactoryInterface) {
+function DecalAnimationInterfaceFactory__m_getAnimationFactory_2__pOO__xBasicGameResources_BasicColor(this, p_basicGameResources, p_basicColor,    l_basicGameResources, l_basicColor, l_animationInterfaceFactoryInterface) {
     l_basicGameResources = p_basicGameResources
     l_basicColor = p_basicColor
     l_animationInterfaceFactoryInterface = 0

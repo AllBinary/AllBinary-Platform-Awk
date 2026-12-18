@@ -70,30 +70,30 @@ function PathFindingThreadPool__new_3(p_poolName, p_numThreads, p_priority,    t
     return this
     return 0
 }
-function PathFindingThreadPool__m_runTaskWithPriority_1__pO(this, p_task,    l_task) {
+function PathFindingThreadPool__m_runTaskWithPriority_1__pO__xPriorityRunnable(this, p_task,    l_task) {
     l_task = p_task
-    ThreadPool__m_runTaskWithPriority_1__hO(this, l_task)
+    ThreadPool__m_runTaskWithPriority_1__hO__xPriorityRunnable(this, l_task)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function PathFindingThreadPool__m_runTask_1__pO(this, p_task,    l_task) {
+function PathFindingThreadPool__m_runTask_1__pO__xRunnable(this, p_task,    l_task) {
     l_task = p_task
-    ThreadPool__m_runTask_1__hO(this, l_task)
+    ThreadPool__m_runTask_1__hO__xRunnable(this, l_task)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function PathFindingThreadPool__m_startTask_1__pO(this, p_task,    l_task) {
+function PathFindingThreadPool__m_startTask_1__pO__xRunnable(this, p_task,    l_task) {
     l_task = p_task
     return 0
     return 0
 }
-function PathFindingThreadPool__m_completedTask_1__pO(this, p_task,    l_task) {
+function PathFindingThreadPool__m_completedTask_1__pO__xRunnable(this, p_task,    l_task) {
     l_task = p_task
     return 0
     return 0

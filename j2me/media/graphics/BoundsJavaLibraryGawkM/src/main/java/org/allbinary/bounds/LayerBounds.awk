@@ -60,21 +60,21 @@ function LayerBounds__m_getRectangleP_0(this) {
     return 0
     return 0
 }
-function LayerBounds__m_visit_1__pO(this, p_boundsVisitorInterface,    l_boundsVisitorInterface) {
+function LayerBounds__m_visit_1__pO__xBoundsVisitorInterface(this, p_boundsVisitorInterface,    l_boundsVisitorInterface) {
     l_boundsVisitorInterface = p_boundsVisitorInterface
     return 0
     return 0
 }
-function LayerBounds__m_onEvent_1__pO(this, p_eventObject,    l_eventObject) {
+function LayerBounds__m_onEvent_1__pO__xAllBinaryEventObject(this, p_eventObject,    l_eventObject) {
     l_eventObject = p_eventObject
-    ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
+    ForcedLogUtil__s_log_2__hSO__xString_0(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function LayerBounds__m_onBoundsChangeEvent_1__pO(this, p_boundsChangeEvent,    l_boundsChangeEvent) {
+function LayerBounds__m_onBoundsChangeEvent_1__pO__xBoundsChangeEvent(this, p_boundsChangeEvent,    l_boundsChangeEvent) {
     l_boundsChangeEvent = p_boundsChangeEvent
     LayerBounds__uset_rectangle(this, jm_getRectangle_0(l_boundsChangeEvent))
     if ((jexc != 0)) {

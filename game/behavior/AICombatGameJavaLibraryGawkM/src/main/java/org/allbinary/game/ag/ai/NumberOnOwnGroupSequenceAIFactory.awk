@@ -52,7 +52,7 @@ function NumberOnOwnGroupSequenceAIFactory__new_0(    this) {
     return this
     return 0
 }
-function NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO(this, p_hashtable, p_artificialIntelligenceInterface, p_ownerLayerInterface, p_gameInput,    l_hashtable, l_artificialIntelligenceInterface, l_ownerLayerInterface, l_gameInput, l_integerArray, l_list, l_index, jfirst_N71220, l_integerCanBeNull, l_stringBuffer, l_commonStrings, l_numberOnSameTeam, jfirst_N71984) {
+function NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO__xABHashtable_ArtificialIntelligenceInterfaceA_AllBinaryLayer_GameInput(this, p_hashtable, p_artificialIntelligenceInterface, p_ownerLayerInterface, p_gameInput,    l_hashtable, l_artificialIntelligenceInterface, l_ownerLayerInterface, l_gameInput, l_integerArray, l_list, l_index, jfirst_N71278, l_integerCanBeNull, l_stringBuffer, l_commonStrings, l_numberOnSameTeam, jfirst_N72042) {
     l_hashtable = p_hashtable
     l_artificialIntelligenceInterface = p_artificialIntelligenceInterface
     l_ownerLayerInterface = p_ownerLayerInterface
@@ -66,23 +66,23 @@ function NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO(this, p_hasht
         return 0
     }
     l_index = 0
-    jfirst_N71220 = 1
+    jfirst_N71278 = 1
     while (1) {
-        if ((!jfirst_N71220)) {
+        if ((!jfirst_N71278)) {
             l_index = ji((l_index + 1))
         }
-        jfirst_N71220 = 0
+        jfirst_N71278 = 0
         if ((!jt(jb((l_index < jr_alen(l_integerArray)))))) {
             break
         }
-        l_integerCanBeNull = jm_get_1__hO(l_hashtable, jr_aget(l_integerArray, l_index))
+        l_integerCanBeNull = jm_get_1__hO__xAny(l_hashtable, jr_aget(l_integerArray, l_index))
         if ((jexc != 0)) {
             break
         }
         if (jt(jb((l_integerCanBeNull == 0)))) {
             break
         }
-        jm_add_1__hO(l_list, l_integerCanBeNull)
+        jm_add_1__hO__xAny(l_list, l_integerCanBeNull)
         if ((jexc != 0)) {
             break
         }
@@ -118,7 +118,7 @@ function NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO(this, p_hasht
     if ((jexc != 0)) {
         return 0
     }
-    jm_putF_3__hSOS(NumberOnOwnGroupSequenceAIFactory__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_GET_INSTANCE(l_commonStrings))
+    jm_putF_3__hSOS__xString_0_String(NumberOnOwnGroupSequenceAIFactory__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_GET_INSTANCE(l_commonStrings))
     if ((jexc != 0)) {
         return 0
     }
@@ -139,12 +139,12 @@ function NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO(this, p_hasht
         return 0
     }
     l_index = 0
-    jfirst_N71984 = 1
+    jfirst_N72042 = 1
     while (1) {
-        if ((!jfirst_N71984)) {
+        if ((!jfirst_N72042)) {
             l_index = ji((l_index + 1))
         }
-        jfirst_N71984 = 0
+        jfirst_N72042 = 0
         if ((!jt(jb((l_index < jr_alen(l_numberOnSameTeam)))))) {
             break
         }

@@ -47,7 +47,7 @@ function OpenGLESStrings__new_0(    this) {
     return this
     return 0
 }
-function OpenGLESStrings__m_set_1__pO(this, p_gl,    l_gl) {
+function OpenGLESStrings__m_set_1__pO__xGL10(this, p_gl,    l_gl) {
     l_gl = p_gl
     jthrow(RuntimeException__new_0())
     if ((jexc != 0)) {
@@ -56,18 +56,7 @@ function OpenGLESStrings__m_set_1__pO(this, p_gl,    l_gl) {
     return 0
     return 0
 }
-function OpenGLESStrings__m_initFont_3__pOII(this, p_gl, p_width, p_height,    l_gl, l_width, l_height) {
-    l_gl = p_gl
-    l_width = p_width
-    l_height = p_height
-    jthrow(RuntimeException__new_0())
-    if ((jexc != 0)) {
-        return 0
-    }
-    return 0
-    return 0
-}
-function OpenGLESStrings__m_update_3__pOII(this, p_gl, p_width, p_height,    l_gl, l_width, l_height) {
+function OpenGLESStrings__m_initFont_3__pOII__xGL10_int_int(this, p_gl, p_width, p_height,    l_gl, l_width, l_height) {
     l_gl = p_gl
     l_width = p_width
     l_height = p_height
@@ -78,7 +67,18 @@ function OpenGLESStrings__m_update_3__pOII(this, p_gl, p_width, p_height,    l_g
     return 0
     return 0
 }
-function OpenGLESStrings__m_drawChar_6__pOOCIII(this, p_gl, p_graphics, p_character, p_x, p_y, p_anchor,    l_gl, l_graphics, l_character, l_x, l_y, l_anchor) {
+function OpenGLESStrings__m_update_3__pOII__xGL10_int_int(this, p_gl, p_width, p_height,    l_gl, l_width, l_height) {
+    l_gl = p_gl
+    l_width = p_width
+    l_height = p_height
+    jthrow(RuntimeException__new_0())
+    if ((jexc != 0)) {
+        return 0
+    }
+    return 0
+    return 0
+}
+function OpenGLESStrings__m_drawChar_6__pOOCIII__xGL10_Graphics_char_int_int_int(this, p_gl, p_graphics, p_character, p_x, p_y, p_anchor,    l_gl, l_graphics, l_character, l_x, l_y, l_anchor) {
     l_gl = p_gl
     l_graphics = p_graphics
     l_character = p_character
@@ -92,7 +92,7 @@ function OpenGLESStrings__m_drawChar_6__pOOCIII(this, p_gl, p_graphics, p_charac
     return 0
     return 0
 }
-function OpenGLESStrings__m_drawChars_8__pOOAIIIII(this, p_gl, p_graphics, p_data, p_offset, p_length, p_x, p_y, p_anchor,    l_gl, l_graphics, l_data, l_offset, l_length, l_x, l_y, l_anchor) {
+function OpenGLESStrings__m_drawChars_8__pOOAIIIII__xGL10_Graphics_charA_int_int_int_int_int(this, p_gl, p_graphics, p_data, p_offset, p_length, p_x, p_y, p_anchor,    l_gl, l_graphics, l_data, l_offset, l_length, l_x, l_y, l_anchor) {
     l_gl = p_gl
     l_graphics = p_graphics
     l_data = p_data
@@ -108,7 +108,7 @@ function OpenGLESStrings__m_drawChars_8__pOOAIIIII(this, p_gl, p_graphics, p_dat
     return 0
     return 0
 }
-function OpenGLESStrings__m_drawString_6__pOOSIII(this, p_gl, p_graphics, p_string, p_x, p_y, p_anchor,    l_gl, l_graphics, l_string, l_x, l_y, l_anchor) {
+function OpenGLESStrings__m_drawString_6__pOOSIII__xGL10_Graphics_String_int_int_int(this, p_gl, p_graphics, p_string, p_x, p_y, p_anchor,    l_gl, l_graphics, l_string, l_x, l_y, l_anchor) {
     l_gl = p_gl
     l_graphics = p_graphics
     l_string = p_string
@@ -122,7 +122,7 @@ function OpenGLESStrings__m_drawString_6__pOOSIII(this, p_gl, p_graphics, p_stri
     return 0
     return 0
 }
-function OpenGLESStrings__m_drawSubstring_8__pOOSIIIII(this, p_gl, p_graphics, p_string, p_offset, p_len, p_x, p_y, p_anchor,    l_gl, l_graphics, l_string, l_offset, l_len, l_x, l_y, l_anchor) {
+function OpenGLESStrings__m_drawSubstring_8__pOOSIIIII__xGL10_Graphics_String_int_int_int_int_int(this, p_gl, p_graphics, p_string, p_offset, p_len, p_x, p_y, p_anchor,    l_gl, l_graphics, l_string, l_offset, l_len, l_x, l_y, l_anchor) {
     l_gl = p_gl
     l_graphics = p_graphics
     l_string = p_string
@@ -147,7 +147,7 @@ function OpenGLESStrings__m_charWidth_1__pC(this, p_ch,    l_ch) {
     return 0
     return 0
 }
-function OpenGLESStrings__m_charsWidth_3__pAII(this, p_ch, p_offset, p_length,    l_ch, l_offset, l_length) {
+function OpenGLESStrings__m_charsWidth_3__pAII__xcharA_int_int(this, p_ch, p_offset, p_length,    l_ch, l_offset, l_length) {
     l_ch = p_ch
     l_offset = p_offset
     l_length = p_length

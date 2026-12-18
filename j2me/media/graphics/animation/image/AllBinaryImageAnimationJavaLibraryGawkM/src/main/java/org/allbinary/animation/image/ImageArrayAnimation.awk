@@ -50,7 +50,7 @@ function ImageArrayAnimation__init_2(this, p_imageArray, p_animationBehavior,   
         return 0
     }
     ImageArrayAnimation__initFields(this)
-    jm_setImageArray_1__hA(this, l_imageArray)
+    jm_setImageArray_1__hA__xImageA(this, l_imageArray)
     if ((jexc != 0)) {
         return 0
     }
@@ -107,7 +107,7 @@ function ImageArrayAnimation__m_getSize_0(this) {
     return 0
     return 0
 }
-function ImageArrayAnimation__m_setSequence_1__pA(this, p_sequence,    l_sequence) {
+function ImageArrayAnimation__m_setSequence_1__pA__xintA(this, p_sequence,    l_sequence) {
     l_sequence = p_sequence
     return 0
     return 0
@@ -128,7 +128,7 @@ function ImageArrayAnimation__m_getImageArray_0(this) {
     return 0
     return 0
 }
-function ImageArrayAnimation__m_setImageArray_1__pA(this, p_imageArray,    l_imageArray) {
+function ImageArrayAnimation__m_setImageArray_1__pA__xImageA(this, p_imageArray,    l_imageArray) {
     l_imageArray = p_imageArray
     ImageArrayAnimation__uset_imageArray(this, l_imageArray)
     ImageArrayAnimation__uset_totalFrames(this, jr_alen(l_imageArray))
@@ -139,11 +139,11 @@ function ImageArrayAnimation__m_setImageArray_1__pA(this, p_imageArray,    l_ima
     return 0
     return 0
 }
-function ImageArrayAnimation__m_paintXY_3__pOII(this, p_graphics, p_x, p_y,    l_graphics, l_x, l_y) {
+function ImageArrayAnimation__m_paintXY_3__pOII__xGraphics_int_int(this, p_graphics, p_x, p_y,    l_graphics, l_x, l_y) {
     l_graphics = p_graphics
     l_x = p_x
     l_y = p_y
-    jm_drawImage_4__hOIII(l_graphics, jr_aget(ImageArrayAnimation__uget_imageArray(this), jm_getIndex_0(ImageArrayAnimation__uget_circularIndexUtil(this))), l_x, l_y, ImageArrayAnimation__uget_anchor(this))
+    jm_drawImage_4__hOIII__x0_int_int_int(l_graphics, jr_aget(ImageArrayAnimation__uget_imageArray(this), jm_getIndex_0(ImageArrayAnimation__uget_circularIndexUtil(this))), l_x, l_y, ImageArrayAnimation__uget_anchor(this))
     if ((jexc != 0)) {
         return 0
     }

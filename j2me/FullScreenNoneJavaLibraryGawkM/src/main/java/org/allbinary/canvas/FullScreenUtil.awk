@@ -66,11 +66,11 @@ function FullScreenUtil__s_getInstance_0() {
     return 0
     return 0
 }
-function FullScreenUtil__m_initOnRun_2__pOO(this, p_fullScreenInterface, p_commandListener,    l_fullScreenInterface, l_commandListener) {
+function FullScreenUtil__m_initOnRun_2__pOO__xCanvas_CommandListener(this, p_fullScreenInterface, p_commandListener,    l_fullScreenInterface, l_commandListener) {
     l_fullScreenInterface = p_fullScreenInterface
     l_commandListener = p_commandListener
     if (jt(jb((l_commandListener != 0)))) {
-        jm_init_1__hO(this, l_fullScreenInterface)
+        jm_init_1__hO__xCanvas(this, l_fullScreenInterface)
         if ((jexc != 0)) {
             return 0
         }
@@ -78,7 +78,7 @@ function FullScreenUtil__m_initOnRun_2__pOO(this, p_fullScreenInterface, p_comma
     return 0
     return 0
 }
-function FullScreenUtil__m_init_1__pO(this, p_fullScreenInterface,    l_fullScreenInterface) {
+function FullScreenUtil__m_init_1__pO__xCanvas(this, p_fullScreenInterface,    l_fullScreenInterface) {
     l_fullScreenInterface = p_fullScreenInterface
     return 0
     return 0
@@ -100,7 +100,7 @@ function FullScreenUtil__m_isScreenChange_1__pZ(this, p_isFullScreen,    l_isFul
     return 0
     return 0
 }
-function FullScreenUtil__m_isScreenChangeCanvas_1__pO(this, p_fullScreenInterface,    l_fullScreenInterface) {
+function FullScreenUtil__m_isScreenChangeCanvas_1__pO__xCanvas(this, p_fullScreenInterface,    l_fullScreenInterface) {
     l_fullScreenInterface = p_fullScreenInterface
     return jm_isScreenChange_1__hZ(this, 0)
     return 0

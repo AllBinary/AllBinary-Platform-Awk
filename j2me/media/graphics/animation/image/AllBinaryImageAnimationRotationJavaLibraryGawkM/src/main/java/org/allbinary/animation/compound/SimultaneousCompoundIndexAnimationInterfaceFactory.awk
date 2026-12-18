@@ -78,11 +78,11 @@ function SimultaneousCompoundIndexAnimationInterfaceFactory__m_getInstance_1__pI
     if ((jexc != 0)) {
         return 0
     }
-    return jm_getOrCreate_1__hA(this, l_animationInterfaceArray)
+    return jm_getOrCreate_1__hA__xIndexedAnimationA(this, l_animationInterfaceArray)
     return 0
     return 0
 }
-function SimultaneousCompoundIndexAnimationInterfaceFactory__m_getOrCreate_1__pA(this, p_animationInterfaceArray,    l_animationInterfaceArray) {
+function SimultaneousCompoundIndexAnimationInterfaceFactory__m_getOrCreate_1__pA__xIndexedAnimationA(this, p_animationInterfaceArray,    l_animationInterfaceArray) {
     l_animationInterfaceArray = p_animationInterfaceArray
     return SimultaneousCompoundIndexAnimation__new_2(l_animationInterfaceArray, jm_getOrCreateInstance_0(SimultaneousCompoundIndexAnimationInterfaceFactory__uget_animationBehaviorFactory(this)))
     return 0
@@ -93,7 +93,7 @@ function SimultaneousCompoundIndexAnimationInterfaceFactory__m_getBasicAnimation
     return 0
     return 0
 }
-function SimultaneousCompoundIndexAnimationInterfaceFactory__m_setInitialScale_1__pO(this, p_scaleProperties,    l_scaleProperties) {
+function SimultaneousCompoundIndexAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties(this, p_scaleProperties,    l_scaleProperties) {
     l_scaleProperties = p_scaleProperties
     return 0
     return 0

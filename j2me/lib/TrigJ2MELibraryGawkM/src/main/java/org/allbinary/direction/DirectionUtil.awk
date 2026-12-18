@@ -116,13 +116,13 @@ function DirectionUtil__new_0(    this) {
     return this
     return 0
 }
-function DirectionUtil__m_getAngle_1__pO(this, p_direction,    l_direction) {
+function DirectionUtil__m_getAngle_1__pO__xDirection(this, p_direction,    l_direction) {
     l_direction = p_direction
     return jr_aget(DirectionUtil__uget_directionArray2(this), jm_getValue_0(l_direction))
     return 0
     return 0
 }
-function DirectionUtil__m_getFrameAngle_1__pO(this, p_direction,    l_direction) {
+function DirectionUtil__m_getFrameAngle_1__pO__xDirection(this, p_direction,    l_direction) {
     l_direction = p_direction
     return jr_aget(DirectionUtil__uget_directionArray(this), jm_getValue_0(l_direction))
     return 0

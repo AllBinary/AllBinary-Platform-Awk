@@ -57,14 +57,14 @@ function ArrayUtil__s_getInstance_0() {
     return 0
     return 0
 }
-function ArrayUtil__m_copyOf_2__pAI(this, p_original, p_newLength,    l_original, l_newLength) {
+function ArrayUtil__m_copyOf_2__pAI__xAnyA_int(this, p_original, p_newLength,    l_original, l_newLength) {
     l_original = p_original
     l_newLength = p_newLength
-    return jm_copyOfType_3__hAIU(this, l_original, l_newLength, jr_classNameOf(l_original))
+    return jm_copyOfType_3__hAIU__xAnyA_int_0(this, l_original, l_newLength, jr_classNameOf(l_original))
     return 0
     return 0
 }
-function ArrayUtil__m_copyOfType_3__pAIO(this, p_original, p_newLength, p_newType,    l_original, l_newLength, l_newType, l_copy) {
+function ArrayUtil__m_copyOfType_3__pAIO__xAnyA_int_Class(this, p_original, p_newLength, p_newType,    l_original, l_newLength, l_newType, l_copy) {
     l_original = p_original
     l_newLength = p_newLength
     l_newType = p_newType
@@ -80,7 +80,7 @@ function ArrayUtil__m_copyOfType_3__pAIO(this, p_original, p_newLength, p_newTyp
     return 0
     return 0
 }
-function ArrayUtil__m_copyOfbyte_2__pAI(this, p_original, p_newLength,    l_original, l_newLength, l_copy) {
+function ArrayUtil__m_copyOfbyte_2__pAI__xbyteA_int(this, p_original, p_newLength,    l_original, l_newLength, l_copy) {
     l_original = p_original
     l_newLength = p_newLength
     l_copy = jr_newArray(l_newLength)
@@ -95,7 +95,7 @@ function ArrayUtil__m_copyOfbyte_2__pAI(this, p_original, p_newLength,    l_orig
     return 0
     return 0
 }
-function ArrayUtil__m_copyOfshort_2__pAI(this, p_original, p_newLength,    l_original, l_newLength, l_copy) {
+function ArrayUtil__m_copyOfshort_2__pAI__xshortA_int(this, p_original, p_newLength,    l_original, l_newLength, l_copy) {
     l_original = p_original
     l_newLength = p_newLength
     l_copy = jr_newArray(l_newLength)
@@ -110,7 +110,7 @@ function ArrayUtil__m_copyOfshort_2__pAI(this, p_original, p_newLength,    l_ori
     return 0
     return 0
 }
-function ArrayUtil__m_copyOfint_2__pAI(this, p_original, p_newLength,    l_original, l_newLength, l_copy) {
+function ArrayUtil__m_copyOfint_2__pAI__xintA_int(this, p_original, p_newLength,    l_original, l_newLength, l_copy) {
     l_original = p_original
     l_newLength = p_newLength
     l_copy = jr_newArray(l_newLength)
@@ -125,7 +125,7 @@ function ArrayUtil__m_copyOfint_2__pAI(this, p_original, p_newLength,    l_origi
     return 0
     return 0
 }
-function ArrayUtil__m_copyOflong_2__pAI(this, p_original, p_newLength,    l_original, l_newLength, l_copy) {
+function ArrayUtil__m_copyOflong_2__pAI__xlongA_int(this, p_original, p_newLength,    l_original, l_newLength, l_copy) {
     l_original = p_original
     l_newLength = p_newLength
     l_copy = jr_newArray(l_newLength)
@@ -140,7 +140,7 @@ function ArrayUtil__m_copyOflong_2__pAI(this, p_original, p_newLength,    l_orig
     return 0
     return 0
 }
-function ArrayUtil__m_copyOfchar_2__pAI(this, p_original, p_newLength,    l_original, l_newLength, l_copy) {
+function ArrayUtil__m_copyOfchar_2__pAI__xcharA_int(this, p_original, p_newLength,    l_original, l_newLength, l_copy) {
     l_original = p_original
     l_newLength = p_newLength
     l_copy = jr_newArray(l_newLength)
@@ -155,7 +155,7 @@ function ArrayUtil__m_copyOfchar_2__pAI(this, p_original, p_newLength,    l_orig
     return 0
     return 0
 }
-function ArrayUtil__m_copyOffloat_2__pAI(this, p_original, p_newLength,    l_original, l_newLength, l_copy) {
+function ArrayUtil__m_copyOffloat_2__pAI__xfloatA_int(this, p_original, p_newLength,    l_original, l_newLength, l_copy) {
     l_original = p_original
     l_newLength = p_newLength
     l_copy = jr_newArray(l_newLength)
@@ -170,7 +170,7 @@ function ArrayUtil__m_copyOffloat_2__pAI(this, p_original, p_newLength,    l_ori
     return 0
     return 0
 }
-function ArrayUtil__m_copyOfdouble_2__pAI(this, p_original, p_newLength,    l_original, l_newLength, l_copy) {
+function ArrayUtil__m_copyOfdouble_2__pAI__xdoubleA_int(this, p_original, p_newLength,    l_original, l_newLength, l_copy) {
     l_original = p_original
     l_newLength = p_newLength
     l_copy = jr_newArray(l_newLength)
@@ -185,7 +185,7 @@ function ArrayUtil__m_copyOfdouble_2__pAI(this, p_original, p_newLength,    l_or
     return 0
     return 0
 }
-function ArrayUtil__m_copyOfboolean_2__pAI(this, p_original, p_newLength,    l_original, l_newLength, l_copy) {
+function ArrayUtil__m_copyOfboolean_2__pAI__xbooleanA_int(this, p_original, p_newLength,    l_original, l_newLength, l_copy) {
     l_original = p_original
     l_newLength = p_newLength
     l_copy = jr_newArray(l_newLength)
@@ -200,7 +200,7 @@ function ArrayUtil__m_copyOfboolean_2__pAI(this, p_original, p_newLength,    l_o
     return 0
     return 0
 }
-function ArrayUtil__m_reverse_1__pA(this, p_intArray,    l_intArray, l_length, l_temp, l_size, l_index, jfirst_N70021) {
+function ArrayUtil__m_reverse_1__pA__xintA(this, p_intArray,    l_intArray, l_length, l_temp, l_size, l_index, jfirst_N70021) {
     l_intArray = p_intArray
     l_length = ji((jr_alen(l_intArray) - 1))
     l_temp = 0
@@ -234,7 +234,7 @@ function ArrayUtil__m_reverse_1__pA(this, p_intArray,    l_intArray, l_length, l
     return 0
     return 0
 }
-function ArrayUtil__m_flip_3__pAII(this, p_intArray, p_width, p_height,    l_intArray, l_width, l_height, l_length, l_temp, l_index, l_rowIndex, l_y, jfirst_N70424, l_x, jfirst_N70432) {
+function ArrayUtil__m_flip_3__pAII__xintA_int_int(this, p_intArray, p_width, p_height,    l_intArray, l_width, l_height, l_length, l_temp, l_index, l_rowIndex, l_y, jfirst_N70424, l_x, jfirst_N70432) {
     l_intArray = p_intArray
     l_width = p_width
     l_height = p_height
@@ -287,7 +287,7 @@ function ArrayUtil__m_flip_3__pAII(this, p_intArray, p_width, p_height,    l_int
     return 0
     return 0
 }
-function ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA(this, p_twoDimensionalIntArray,    l_twoDimensionalIntArray, l_stringBuffer, l_commonSeps, l_endIndex, l_endIndex2, l_index, jfirst_N71144, l_index2, jfirst_N71191) {
+function ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA__xintAA(this, p_twoDimensionalIntArray,    l_twoDimensionalIntArray, l_stringBuffer, l_commonSeps, l_endIndex, l_endIndex2, l_index, jfirst_N71144, l_index2, jfirst_N71191) {
     l_twoDimensionalIntArray = p_twoDimensionalIntArray
     l_stringBuffer = StringMaker__new_0()
     if ((jexc != 0)) {
@@ -354,7 +354,7 @@ function ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA(this, p_twoDimensiona
     return 0
     return 0
 }
-function ArrayUtil__m_toStringFromObjectArray_1__pA(this, p_objectArray,    l_objectArray, l_stringBuffer, l_commonSeps, l_index, jfirst_N71693) {
+function ArrayUtil__m_toStringFromObjectArray_1__pA__xAnyA(this, p_objectArray,    l_objectArray, l_stringBuffer, l_commonSeps, l_index, jfirst_N71693) {
     l_objectArray = p_objectArray
     l_stringBuffer = StringMaker__new_0()
     if ((jexc != 0)) {
@@ -390,7 +390,7 @@ function ArrayUtil__m_toStringFromObjectArray_1__pA(this, p_objectArray,    l_ob
     return 0
     return 0
 }
-function ArrayUtil__m_toStringFromByteArray_1__pA(this, p_byteArray,    l_byteArray, l_stringBuffer, l_commonSeps, l_index, jfirst_N72073) {
+function ArrayUtil__m_toStringFromByteArray_1__pA__xbyteA(this, p_byteArray,    l_byteArray, l_stringBuffer, l_commonSeps, l_index, jfirst_N72073) {
     l_byteArray = p_byteArray
     l_stringBuffer = StringMaker__new_0()
     if ((jexc != 0)) {

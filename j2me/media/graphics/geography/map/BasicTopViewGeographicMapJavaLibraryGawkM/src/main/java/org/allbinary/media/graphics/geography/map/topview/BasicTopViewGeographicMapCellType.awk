@@ -119,7 +119,7 @@ function BasicTopViewGeographicMapCellType__new_3(p_name, p_types, p_cost,    th
     return this
     return 0
 }
-function BasicTopViewGeographicMapCellType__m_isType_1__pO(this, p_type,    l_type) {
+function BasicTopViewGeographicMapCellType__m_isType_1__pO__xGeographicMapCellType(this, p_type,    l_type) {
     l_type = p_type
     return jm_hasType_1__hI(this, jm_getType_0(l_type))
     return 0

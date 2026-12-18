@@ -66,7 +66,7 @@ function TiledLayerUtil__s_getInstance_0() {
     return 0
     return 0
 }
-function TiledLayerUtil__m_keepOnBorderdMapX_4__pOIII(this, p_terrainTiledLayer, p_x, p_width, p_mapBorderBufferWidth,    l_terrainTiledLayer, l_x, l_width, l_mapBorderBufferWidth, l_newX, l_maxRight) {
+function TiledLayerUtil__m_keepOnBorderdMapX_4__pOIII__xAllBinaryTiledLayer_int_int_int(this, p_terrainTiledLayer, p_x, p_width, p_mapBorderBufferWidth,    l_terrainTiledLayer, l_x, l_width, l_mapBorderBufferWidth, l_newX, l_maxRight) {
     l_terrainTiledLayer = p_terrainTiledLayer
     l_x = p_x
     l_width = p_width
@@ -86,7 +86,7 @@ function TiledLayerUtil__m_keepOnBorderdMapX_4__pOIII(this, p_terrainTiledLayer,
     return 0
     return 0
 }
-function TiledLayerUtil__m_keepOnBorderdMapY_4__pOIII(this, p_terrainTiledLayer, p_y, p_height, p_mapBorderBufferHeight,    l_terrainTiledLayer, l_y, l_height, l_mapBorderBufferHeight, l_newY, l_maxBottom) {
+function TiledLayerUtil__m_keepOnBorderdMapY_4__pOIII__xAllBinaryTiledLayer_int_int_int(this, p_terrainTiledLayer, p_y, p_height, p_mapBorderBufferHeight,    l_terrainTiledLayer, l_y, l_height, l_mapBorderBufferHeight, l_newY, l_maxBottom) {
     l_terrainTiledLayer = p_terrainTiledLayer
     l_y = p_y
     l_height = p_height
@@ -106,7 +106,7 @@ function TiledLayerUtil__m_keepOnBorderdMapY_4__pOIII(this, p_terrainTiledLayer,
     return 0
     return 0
 }
-function TiledLayerUtil__m_keepOnMapX_3__pOII(this, p_terrainTiledLayer, p_x, p_width,    l_terrainTiledLayer, l_x, l_width, l_newX, l_maxRight) {
+function TiledLayerUtil__m_keepOnMapX_3__pOII__xAllBinaryTiledLayer_int_int(this, p_terrainTiledLayer, p_x, p_width,    l_terrainTiledLayer, l_x, l_width, l_newX, l_maxRight) {
     l_terrainTiledLayer = p_terrainTiledLayer
     l_x = p_x
     l_width = p_width
@@ -125,7 +125,7 @@ function TiledLayerUtil__m_keepOnMapX_3__pOII(this, p_terrainTiledLayer, p_x, p_
     return 0
     return 0
 }
-function TiledLayerUtil__m_keepOnMapY_3__pOII(this, p_terrainTiledLayer, p_y, p_height,    l_terrainTiledLayer, l_y, l_height, l_newY, l_maxBottom) {
+function TiledLayerUtil__m_keepOnMapY_3__pOII__xAllBinaryTiledLayer_int_int(this, p_terrainTiledLayer, p_y, p_height,    l_terrainTiledLayer, l_y, l_height, l_newY, l_maxBottom) {
     l_terrainTiledLayer = p_terrainTiledLayer
     l_y = p_y
     l_height = p_height

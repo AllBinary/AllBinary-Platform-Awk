@@ -70,7 +70,7 @@ function RaceTrackInfo__m_getId_0(this) {
     return 0
     return 0
 }
-function RaceTrackInfo__m_setId_1__pO(this, p_id,    l_id) {
+function RaceTrackInfo__m_setId_1__pO__xInteger(this, p_id,    l_id) {
     l_id = p_id
     RaceTrackInfo__uset_id(this, l_id)
     return 0
@@ -125,7 +125,7 @@ function RaceTrackInfo__m_getForegroundBasicColor_0(this) {
     return 0
     return 0
 }
-function RaceTrackInfo__m_setForegroundBasicColor_1__pO(this, p_foregroundBasicColor,    l_foregroundBasicColor) {
+function RaceTrackInfo__m_setForegroundBasicColor_1__pO__xBasicColor(this, p_foregroundBasicColor,    l_foregroundBasicColor) {
     l_foregroundBasicColor = p_foregroundBasicColor
     RaceTrackInfo__uset_foregroundBasicColor(this, l_foregroundBasicColor)
     return 0
@@ -136,7 +136,7 @@ function RaceTrackInfo__m_getBackgroundBasicColor_0(this) {
     return 0
     return 0
 }
-function RaceTrackInfo__m_setBackgroundBasicColor_1__pO(this, p_backgroundBasicColor,    l_backgroundBasicColor) {
+function RaceTrackInfo__m_setBackgroundBasicColor_1__pO__xBasicColor(this, p_backgroundBasicColor,    l_backgroundBasicColor) {
     l_backgroundBasicColor = p_backgroundBasicColor
     RaceTrackInfo__uset_backgroundBasicColor(this, l_backgroundBasicColor)
     return 0
@@ -147,7 +147,7 @@ function RaceTrackInfo__m_getRaceTrackFrictionProperties_0(this) {
     return 0
     return 0
 }
-function RaceTrackInfo__m_setRaceTrackFrictionProperties_1__pO(this, p_raceTrackFrictionProperties,    l_raceTrackFrictionProperties) {
+function RaceTrackInfo__m_setRaceTrackFrictionProperties_1__pO__xRaceTrackFrictionProperties(this, p_raceTrackFrictionProperties,    l_raceTrackFrictionProperties) {
     l_raceTrackFrictionProperties = p_raceTrackFrictionProperties
     RaceTrackInfo__uset_raceTrackFrictionProperties(this, l_raceTrackFrictionProperties)
     return 0

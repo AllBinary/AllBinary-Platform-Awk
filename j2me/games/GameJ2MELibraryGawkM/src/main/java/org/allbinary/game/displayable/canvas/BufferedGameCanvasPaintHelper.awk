@@ -108,13 +108,13 @@ function BufferedGameCanvasPaintHelper__m_process_0(this,    l_myCanvas) {
     return 0
     return 0
 }
-function BufferedGameCanvasPaintHelper__m_paint_1__pO(this, p_graphics,    l_graphics) {
+function BufferedGameCanvasPaintHelper__m_paint_1__pO__xGraphics(this, p_graphics,    l_graphics) {
     l_graphics = p_graphics
     BufferedGameCanvasPaintHelper__uset_previousImage(this, jr_aget(BufferedGameCanvasPaintHelper__uget_offScreenImage(this), jm_getIndex_0(BufferedGameCanvasPaintHelper__uget_drawCircularIndexUtil(this))))
     if ((jexc != 0)) {
         return 0
     }
-    jm_drawImage_4__hOIII(l_graphics, BufferedGameCanvasPaintHelper__uget_previousImage(this), 0, 0, BufferedGameCanvasPaintHelper__uget_anchor(this))
+    jm_drawImage_4__hOIII__x0_int_int_int(l_graphics, BufferedGameCanvasPaintHelper__uget_previousImage(this), 0, 0, BufferedGameCanvasPaintHelper__uget_anchor(this))
     if ((jexc != 0)) {
         return 0
     }

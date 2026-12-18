@@ -108,11 +108,11 @@ function OpenGLESGL10Image__m_initVertices_0(this) {
     return 0
     return 0
 }
-function OpenGLESGL10Image__m_set_1__pO(this, p_gl,    l_gl, l_gl10) {
+function OpenGLESGL10Image__m_set_1__pO__xGL(this, p_gl,    l_gl, l_gl10) {
     l_gl = p_gl
     l_gl10 = l_gl
-    if (jt(OpenGLESImage__m_initTexture_1__hO(this, l_gl10))) {
-        jm_load_6__hOIIOIZ(OpenGLESGL10Image__uget_textureFactory(this), l_gl10, GL10__sget_GL_TEXTURE_2D(), 0, this, 0, 1)
+    if (jt(OpenGLESImage__m_initTexture_1__hO__xGL10(this, l_gl10))) {
+        jm_load_6__hOIIOIZ__xGL10_int_int_0_int_boolean(OpenGLESGL10Image__uget_textureFactory(this), l_gl10, GL10__sget_GL_TEXTURE_2D(), 0, this, 0, 1)
         if ((jexc != 0)) {
             return 0
         }
@@ -121,7 +121,7 @@ function OpenGLESGL10Image__m_set_1__pO(this, p_gl,    l_gl, l_gl10) {
             return 0
         }
         OpenGLESGL10Image__uset_openGLESImageDraw(this, OpenGLESGL10Image__uget_realOpenGLESImageDraw(this))
-        jm_logError_2__hOO(OpenGLLogUtil__s_getInstance_0(), l_gl10, this)
+        jm_logError_2__hOO__xGL10_0(OpenGLLogUtil__s_getInstance_0(), l_gl10, this)
         if ((jexc != 0)) {
             return 0
         }
@@ -129,7 +129,7 @@ function OpenGLESGL10Image__m_set_1__pO(this, p_gl,    l_gl, l_gl10) {
     return 0
     return 0
 }
-function OpenGLESGL10Image__m_drawRegion_9__pOIDDDDIII(this, p_gl, p_viewHeight, p_x_src, p_y_src, p_width, p_height, p_x, p_y, p_z,    l_gl, l_viewHeight, l_x_src, l_y_src, l_width, l_height, l_x, l_y, l_z) {
+function OpenGLESGL10Image__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int(this, p_gl, p_viewHeight, p_x_src, p_y_src, p_width, p_height, p_x, p_y, p_z,    l_gl, l_viewHeight, l_x_src, l_y_src, l_width, l_height, l_x, l_y, l_z) {
     l_gl = p_gl
     l_viewHeight = p_viewHeight
     l_x_src = p_x_src
@@ -139,19 +139,19 @@ function OpenGLESGL10Image__m_drawRegion_9__pOIDDDDIII(this, p_gl, p_viewHeight,
     l_x = p_x
     l_y = p_y
     l_z = p_z
-    jm_drawRegion_9__hOIDDDDIII(OpenGLESGL10Image__uget_openGLESImageDraw(this), l_gl, l_viewHeight, l_x_src, l_y_src, l_width, l_height, l_x, l_y, l_z)
+    jm_drawRegion_9__hOIDDDDIII__xGL10_int_float_float_float_float_int_int_int(OpenGLESGL10Image__uget_openGLESImageDraw(this), l_gl, l_viewHeight, l_x_src, l_y_src, l_width, l_height, l_x, l_y, l_z)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function OpenGLESGL10Image__m_draw_4__pOIII(this, p_gl, p_x, p_y, p_z,    l_gl, l_x, l_y, l_z) {
+function OpenGLESGL10Image__m_draw_4__pOIII__xGL10_int_int_int(this, p_gl, p_x, p_y, p_z,    l_gl, l_x, l_y, l_z) {
     l_gl = p_gl
     l_x = p_x
     l_y = p_y
     l_z = p_z
-    jm_draw_4__hOIII(OpenGLESGL10Image__uget_openGLESImageDraw(this), l_gl, l_x, l_y, l_z)
+    jm_draw_4__hOIII__xGL10_int_int_int(OpenGLESGL10Image__uget_openGLESImageDraw(this), l_gl, l_x, l_y, l_z)
     if ((jexc != 0)) {
         return 0
     }
@@ -215,7 +215,7 @@ function OpenGLESGL10Image_1__new_1(p_jouter,    this) {
     return this
     return 0
 }
-function OpenGLESGL10Image_1__m_drawRegion_9__pOIDDDDIII(this, p_gl, p_viewHeight, p_x_src, p_y_src, p_width, p_height, p_x, p_y, p_z,    l_gl, l_viewHeight, l_x_src, l_y_src, l_width, l_height, l_x, l_y, l_z, l_imageWidth, l_imageHeight, l_u_center, l_v_center, l_imageProcessor) {
+function OpenGLESGL10Image_1__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int(this, p_gl, p_viewHeight, p_x_src, p_y_src, p_width, p_height, p_x, p_y, p_z,    l_gl, l_viewHeight, l_x_src, l_y_src, l_width, l_height, l_x, l_y, l_z, l_imageWidth, l_imageHeight, l_u_center, l_v_center, l_imageProcessor) {
     l_gl = p_gl
     l_viewHeight = p_viewHeight
     l_x_src = p_x_src
@@ -297,7 +297,7 @@ function OpenGLESGL10Image_1__m_drawRegion_9__pOIDDDDIII(this, p_gl, p_viewHeigh
     if ((jexc != 0)) {
         return 0
     }
-    jm_rotateUVs_4__hUDDD(OpenGLESGL10Image_1__uget_glUtil(this), OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(this), jd2f(jl2d(ji((0 - jgetf_angle(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)))))), l_u_center, l_v_center)
+    jm_rotateUVs_4__hUDDD__x0_float_float_float(OpenGLESGL10Image_1__uget_glUtil(this), OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(this), jd2f(jl2d(ji((0 - jgetf_angle(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)))))), l_u_center, l_v_center)
     if ((jexc != 0)) {
         return 0
     }
@@ -306,19 +306,19 @@ function OpenGLESGL10Image_1__m_drawRegion_9__pOIDDDDIII(this, p_gl, p_viewHeigh
         return 0
     }
     l_imageProcessor = OpenGLESGL10Image_1__uget_imageProcessor(this)
-    jm_translate_4__hUODD(OpenGLESGL10Image_1__uget_openGLESImageTranslate(this), l_gl, OpenGLESGL10Image_1__uget_jouter(this), jd2f(jl2d(l_x)), jd2f(jl2d(ji((0 - l_y)))))
+    jm_translate_4__hUODD__xGL10_0_float_float(OpenGLESGL10Image_1__uget_openGLESImageTranslate(this), l_gl, OpenGLESGL10Image_1__uget_jouter(this), jd2f(jl2d(l_x)), jd2f(jl2d(ji((0 - l_y)))))
     if ((jexc != 0)) {
         return 0
     }
-    jm_scale_3__hUDD(l_imageProcessor, l_gl, jgetf_scaleX(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_scaleY(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)))
+    jm_scale_3__hUDD__xGL10_float_float(l_imageProcessor, l_gl, jgetf_scaleX(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_scaleY(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)))
     if ((jexc != 0)) {
         return 0
     }
-    jm_colorMask_5__hUDDDD(l_imageProcessor, l_gl, jgetf_redf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_greenf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_bluef(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_alphaf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)))
+    jm_colorMask_5__hUDDDD__xGL10_float_float_float_float(l_imageProcessor, l_gl, jgetf_redf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_greenf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_bluef(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_alphaf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)))
     if ((jexc != 0)) {
         return 0
     }
-    jm_translate2_2__hUO(OpenGLESGL10Image_1__uget_openGLESImageTranslate(this), l_gl, OpenGLESGL10Image_1__uget_jouter(this))
+    jm_translate2_2__hUO__xGL10_0(OpenGLESGL10Image_1__uget_openGLESImageTranslate(this), l_gl, OpenGLESGL10Image_1__uget_jouter(this))
     if ((jexc != 0)) {
         return 0
     }
@@ -326,11 +326,11 @@ function OpenGLESGL10Image_1__m_drawRegion_9__pOIDDDDIII(this, p_gl, p_viewHeigh
     if ((jexc != 0)) {
         return 0
     }
-    jm_position_2__hUI(OpenGLESGL10Image_1__uget_glUtil(this), OpenGLESGL10Image_1__uget_regionRectangleVertexFloatBuffer(this), 0)
+    jm_position_2__hUI__x0_int(OpenGLESGL10Image_1__uget_glUtil(this), OpenGLESGL10Image_1__uget_regionRectangleVertexFloatBuffer(this), 0)
     if ((jexc != 0)) {
         return 0
     }
-    jm_glVertexPointer_4__hIIIU(l_gl, 3, GL10__sget_GL_FLOAT(), 0, OpenGLESGL10Image_1__uget_regionRectangleVertexFloatBuffer(this))
+    jm_glVertexPointer_4__hIIIU__xint_int_int_0(l_gl, 3, GL10__sget_GL_FLOAT(), 0, OpenGLESGL10Image_1__uget_regionRectangleVertexFloatBuffer(this))
     if ((jexc != 0)) {
         return 0
     }
@@ -354,11 +354,11 @@ function OpenGLESGL10Image_1__m_drawRegion_9__pOIDDDDIII(this, p_gl, p_viewHeigh
     if ((jexc != 0)) {
         return 0
     }
-    jm_position_2__hUI(OpenGLESGL10Image_1__uget_glUtil(this), OpenGLESGL10Image_1__uget_regionTextureVertexFloatBuffer(this), 0)
+    jm_position_2__hUI__x0_int(OpenGLESGL10Image_1__uget_glUtil(this), OpenGLESGL10Image_1__uget_regionTextureVertexFloatBuffer(this), 0)
     if ((jexc != 0)) {
         return 0
     }
-    jm_glTexCoordPointer_4__hIIIU(l_gl, 2, GL10__sget_GL_FLOAT(), 0, OpenGLESGL10Image_1__uget_regionTextureVertexFloatBuffer(this))
+    jm_glTexCoordPointer_4__hIIIU__xint_int_int_0(l_gl, 2, GL10__sget_GL_FLOAT(), 0, OpenGLESGL10Image_1__uget_regionTextureVertexFloatBuffer(this))
     if ((jexc != 0)) {
         return 0
     }
@@ -385,7 +385,7 @@ function OpenGLESGL10Image_1__m_drawRegion_9__pOIDDDDIII(this, p_gl, p_viewHeigh
     return 0
     return 0
 }
-function OpenGLESGL10Image_1__m_draw_4__pOIII(this, p_gl, p_x, p_y, p_z,    l_gl, l_x, l_y, l_z, l_width, l_height, l_imageProcessor) {
+function OpenGLESGL10Image_1__m_draw_4__pOIII__xGL10_int_int_int(this, p_gl, p_x, p_y, p_z,    l_gl, l_x, l_y, l_z, l_width, l_height, l_imageProcessor) {
     l_gl = p_gl
     l_x = p_x
     l_y = p_y
@@ -458,20 +458,20 @@ function OpenGLESGL10Image_1__m_draw_4__pOIII(this, p_gl, p_x, p_y, p_z,    l_gl
     if ((jexc != 0)) {
         return 0
     }
-    jm_translate_4__hUODD(OpenGLESGL10Image_1__uget_openGLESImageTranslate(this), l_gl, OpenGLESGL10Image_1__uget_jouter(this), jd2f(jl2d(l_x)), jd2f(jl2d(ji((0 - l_y)))))
+    jm_translate_4__hUODD__xGL10_0_float_float(OpenGLESGL10Image_1__uget_openGLESImageTranslate(this), l_gl, OpenGLESGL10Image_1__uget_jouter(this), jd2f(jl2d(l_x)), jd2f(jl2d(ji((0 - l_y)))))
     if ((jexc != 0)) {
         return 0
     }
     l_imageProcessor = OpenGLESGL10Image_1__uget_imageProcessor(this)
-    jm_scale_3__hUDD(l_imageProcessor, l_gl, jgetf_scaleX(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_scaleY(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)))
+    jm_scale_3__hUDD__xGL10_float_float(l_imageProcessor, l_gl, jgetf_scaleX(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_scaleY(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)))
     if ((jexc != 0)) {
         return 0
     }
-    jm_colorMask_5__hUDDDD(l_imageProcessor, l_gl, jgetf_redf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_greenf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_bluef(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_alphaf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)))
+    jm_colorMask_5__hUDDDD__xGL10_float_float_float_float(l_imageProcessor, l_gl, jgetf_redf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_greenf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_bluef(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_alphaf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)))
     if ((jexc != 0)) {
         return 0
     }
-    jm_translate2_2__hUO(OpenGLESGL10Image_1__uget_openGLESImageTranslate(this), l_gl, OpenGLESGL10Image_1__uget_jouter(this))
+    jm_translate2_2__hUO__xGL10_0(OpenGLESGL10Image_1__uget_openGLESImageTranslate(this), l_gl, OpenGLESGL10Image_1__uget_jouter(this))
     if ((jexc != 0)) {
         return 0
     }
@@ -479,11 +479,11 @@ function OpenGLESGL10Image_1__m_draw_4__pOIII(this, p_gl, p_x, p_y, p_z,    l_gl
     if ((jexc != 0)) {
         return 0
     }
-    jm_position_2__hUI(OpenGLESGL10Image_1__uget_glUtil(this), OpenGLESGL10Image_1__uget_regionRectangleVertexFloatBuffer(this), 0)
+    jm_position_2__hUI__x0_int(OpenGLESGL10Image_1__uget_glUtil(this), OpenGLESGL10Image_1__uget_regionRectangleVertexFloatBuffer(this), 0)
     if ((jexc != 0)) {
         return 0
     }
-    jm_glVertexPointer_4__hIIIU(l_gl, 3, GL10__sget_GL_FLOAT(), 0, OpenGLESGL10Image_1__uget_regionRectangleVertexFloatBuffer(this))
+    jm_glVertexPointer_4__hIIIU__xint_int_int_0(l_gl, 3, GL10__sget_GL_FLOAT(), 0, OpenGLESGL10Image_1__uget_regionRectangleVertexFloatBuffer(this))
     if ((jexc != 0)) {
         return 0
     }
@@ -503,11 +503,11 @@ function OpenGLESGL10Image_1__m_draw_4__pOIII(this, p_gl, p_x, p_y, p_z,    l_gl
     if ((jexc != 0)) {
         return 0
     }
-    jm_rotateUVs_4__hUDDD(OpenGLESGL10Image_1__uget_glUtil(this), OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(this), jd2f(jl2d(ji((0 - jgetf_angle(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)))))), jd(0.5), jd(0.5))
+    jm_rotateUVs_4__hUDDD__x0_float_float_float(OpenGLESGL10Image_1__uget_glUtil(this), OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(this), jd2f(jl2d(ji((0 - jgetf_angle(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)))))), jd(0.5), jd(0.5))
     if ((jexc != 0)) {
         return 0
     }
-    jm_position_2__hOI(OpenGLESGL10Image_1__uget_glUtil(this), OpenGLESGL10Image_1__uget_textureVertexFloatBuffer(this), 0)
+    jm_position_2__hOI__x0_int(OpenGLESGL10Image_1__uget_glUtil(this), OpenGLESGL10Image_1__uget_textureVertexFloatBuffer(this), 0)
     if ((jexc != 0)) {
         return 0
     }
@@ -515,11 +515,11 @@ function OpenGLESGL10Image_1__m_draw_4__pOIII(this, p_gl, p_x, p_y, p_z,    l_gl
     if ((jexc != 0)) {
         return 0
     }
-    jm_position_2__hOI(OpenGLESGL10Image_1__uget_glUtil(this), OpenGLESGL10Image_1__uget_textureVertexFloatBuffer(this), 0)
+    jm_position_2__hOI__x0_int(OpenGLESGL10Image_1__uget_glUtil(this), OpenGLESGL10Image_1__uget_textureVertexFloatBuffer(this), 0)
     if ((jexc != 0)) {
         return 0
     }
-    jm_glTexCoordPointer_4__hIIIO(l_gl, 2, GL10__sget_GL_FLOAT(), 0, OpenGLESGL10Image_1__uget_textureVertexFloatBuffer(this))
+    jm_glTexCoordPointer_4__hIIIO__xint_int_int_0(l_gl, 2, GL10__sget_GL_FLOAT(), 0, OpenGLESGL10Image_1__uget_textureVertexFloatBuffer(this))
     if ((jexc != 0)) {
         return 0
     }

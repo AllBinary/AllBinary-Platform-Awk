@@ -66,7 +66,7 @@ function NotificationUtil__s_getInstance_0() {
     return 0
     return 0
 }
-function NotificationUtil__m_notify_3__pOSS(this, p_command, p_resource, p_message,    l_command, l_resource, l_message) {
+function NotificationUtil__m_notify_3__pOSS__xCommand_String_String(this, p_command, p_resource, p_message,    l_command, l_resource, l_message) {
     l_command = p_command
     l_resource = p_resource
     l_message = p_message

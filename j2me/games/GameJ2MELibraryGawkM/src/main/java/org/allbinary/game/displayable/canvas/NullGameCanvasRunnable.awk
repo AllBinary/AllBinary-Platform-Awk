@@ -107,7 +107,7 @@ function NullGameCanvasRunnable__m_isGameOver_0(this) {
     return 0
     return 0
 }
-function NullGameCanvasRunnable__m_initCommands_1__pO(this, p_cmdListener,    l_cmdListener) {
+function NullGameCanvasRunnable__m_initCommands_1__pO__xCommandListener(this, p_cmdListener,    l_cmdListener) {
     l_cmdListener = p_cmdListener
     return 0
     return 0
@@ -122,7 +122,7 @@ function NullGameCanvasRunnable__m_getLoadStateHashtable_0(this) {
     return 0
     return 0
 }
-function NullGameCanvasRunnable__m_setLoadStateHashtable_1__pO(this, p_hashtable,    l_hashtable) {
+function NullGameCanvasRunnable__m_setLoadStateHashtable_1__pO__xABHashtable(this, p_hashtable,    l_hashtable) {
     l_hashtable = p_hashtable
     return 0
     return 0
@@ -132,7 +132,7 @@ function NullGameCanvasRunnable__m_getType_0(this) {
     return 0
     return 0
 }
-function NullGameCanvasRunnable__m_setGameState_1__pO(this, p_gameState,    l_gameState) {
+function NullGameCanvasRunnable__m_setGameState_1__pO__xGameState(this, p_gameState,    l_gameState) {
     l_gameState = p_gameState
     return 0
     return 0
@@ -142,17 +142,17 @@ function NullGameCanvasRunnable__m_getGameState_0(this) {
     return 0
     return 0
 }
-function NullGameCanvasRunnable__m_itemStateChanged_1__pO(this, p_item,    l_item) {
+function NullGameCanvasRunnable__m_itemStateChanged_1__pO__xLcduiItem(this, p_item,    l_item) {
     l_item = p_item
     return 0
     return 0
 }
-function NullGameCanvasRunnable__m_paint_1__pO(this, p_graphics,    l_graphics) {
+function NullGameCanvasRunnable__m_paint_1__pO__xGraphics(this, p_graphics,    l_graphics) {
     l_graphics = p_graphics
     return 0
     return 0
 }
-function NullGameCanvasRunnable__m_paintThreed_1__pO(this, p_graphics,    l_graphics) {
+function NullGameCanvasRunnable__m_paintThreed_1__pO__xGraphics(this, p_graphics,    l_graphics) {
     l_graphics = p_graphics
     return 0
     return 0
@@ -167,7 +167,7 @@ function NullGameCanvasRunnable__m_setRunning_1__pZ(this, p_isRunning,    l_isRu
     return 0
     return 0
 }
-function NullGameCanvasRunnable__m_setThread_1__pO(this, p_thread,    l_thread) {
+function NullGameCanvasRunnable__m_setThread_1__pO__xThread(this, p_thread,    l_thread) {
     l_thread = p_thread
     return 0
     return 0

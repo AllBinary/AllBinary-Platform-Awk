@@ -80,14 +80,14 @@ function AdvancedRTSGameLayer__init_18(this, p_remoteInfo, p_parentLayer, p_adva
     if ((jexc != 0)) {
         return 0
     }
-    jm_setWaypointBehavior_1__hO(this, WaypointBehaviorBase__new_0())
+    jm_setWaypointBehavior_1__hO__xWaypointBehaviorBase(this, WaypointBehaviorBase__new_0())
     if ((jexc != 0)) {
         return 0
     }
     AdvancedRTSGameLayer__uset_shakeListener(this, jgetf_shakeListener(l_advancedRTSProperties))
     AdvancedRTSGameLayer__uset_vibration(this, jgetf_vibration(l_advancedRTSProperties))
     AdvancedRTSGameLayer__uset_duration(this, jgetf_duration(l_advancedRTSProperties))
-    jm_setParentLayer_1__hO(this, l_parentLayer)
+    jm_setParentLayer_1__hO__xPathFindingLayerInterface(this, l_parentLayer)
     if ((jexc != 0)) {
         return 0
     }
@@ -104,9 +104,9 @@ function AdvancedRTSGameLayer__new_18(p_remoteInfo, p_parentLayer, p_advancedRTS
     return this
     return 0
 }
-function AdvancedRTSGameLayer__m_updateWaypointBehavior_1__pO(this, p_geographicMapInterface,    l_geographicMapInterface) {
+function AdvancedRTSGameLayer__m_updateWaypointBehavior_1__pO__xBasicGeographicMap(this, p_geographicMapInterface,    l_geographicMapInterface) {
     l_geographicMapInterface = p_geographicMapInterface
-    RTSLayer__m_updateWaypointBehavior_1__hO(this, l_geographicMapInterface)
+    RTSLayer__m_updateWaypointBehavior_1__hO__xBasicGeographicMap(this, l_geographicMapInterface)
     if ((jexc != 0)) {
         return 0
     }
@@ -117,7 +117,7 @@ function AdvancedRTSGameLayer__m_updateWaypointBehavior_1__pO(this, p_geographic
     return 0
     return 0
 }
-function AdvancedRTSGameLayer__m_initVisibility_1__pO(this, p_rtsPlayerLayerInterface,    l_rtsPlayerLayerInterface, l_advancedRTSPlayerLayerInterface) {
+function AdvancedRTSGameLayer__m_initVisibility_1__pO__xRTSPlayerLayerInterface(this, p_rtsPlayerLayerInterface,    l_rtsPlayerLayerInterface, l_advancedRTSPlayerLayerInterface) {
     l_rtsPlayerLayerInterface = p_rtsPlayerLayerInterface
     l_advancedRTSPlayerLayerInterface = l_rtsPlayerLayerInterface
     if (jt(jb((jt(jm_isLocalPlayer_0(l_advancedRTSPlayerLayerInterface)) || jt(jb((jm_getGameType_0(l_advancedRTSPlayerLayerInterface) == jgetf_BOT(GameTypeFactory__s_getInstance_0())))))))) {
@@ -134,13 +134,13 @@ function AdvancedRTSGameLayer__m_initVisibility_1__pO(this, p_rtsPlayerLayerInte
     return 0
     return 0
 }
-function AdvancedRTSGameLayer__m_construct_1__pO(this, p_rtsPlayerLayerInterface,    l_rtsPlayerLayerInterface) {
+function AdvancedRTSGameLayer__m_construct_1__pO__xRTSPlayerLayerInterface(this, p_rtsPlayerLayerInterface,    l_rtsPlayerLayerInterface) {
     l_rtsPlayerLayerInterface = p_rtsPlayerLayerInterface
-    RTSLayer__m_construct_1__hO(this, l_rtsPlayerLayerInterface)
+    RTSLayer__m_construct_1__hO__xRTSPlayerLayerInterface(this, l_rtsPlayerLayerInterface)
     if ((jexc != 0)) {
         return 0
     }
-    jm_initVisibility_1__hO(this, l_rtsPlayerLayerInterface)
+    jm_initVisibility_1__hO__xRTSPlayerLayerInterface(this, l_rtsPlayerLayerInterface)
     if ((jexc != 0)) {
         return 0
     }
@@ -183,7 +183,7 @@ function AdvancedRTSGameLayer__m_getParentLayer_0(this) {
     return 0
     return 0
 }
-function AdvancedRTSGameLayer__m_setParentLayer_1__pO(this, p_parentLayer,    l_parentLayer) {
+function AdvancedRTSGameLayer__m_setParentLayer_1__pO__xPathFindingLayerInterface(this, p_parentLayer,    l_parentLayer) {
     l_parentLayer = p_parentLayer
     AdvancedRTSGameLayer__uset_parentLayer(this, l_parentLayer)
     return 0
@@ -194,7 +194,7 @@ function AdvancedRTSGameLayer__m_getWaypointBehavior_0(this) {
     return 0
     return 0
 }
-function AdvancedRTSGameLayer__m_setWaypointBehavior_1__pO(this, p_unitWaypointHelper,    l_unitWaypointHelper) {
+function AdvancedRTSGameLayer__m_setWaypointBehavior_1__pO__xWaypointBehaviorBase(this, p_unitWaypointHelper,    l_unitWaypointHelper) {
     l_unitWaypointHelper = p_unitWaypointHelper
     AdvancedRTSGameLayer__uset_waypointBehaviorBase(this, l_unitWaypointHelper)
     return 0
@@ -234,14 +234,14 @@ function AdvancedRTSGameLayer__m_isWaypointListEmptyOrOnlyTargets_0(this) {
     return 0
     return 0
 }
-function AdvancedRTSGameLayer__m_buildingChase_2__pOO(this, p_allbinaryLayer, p_cellPosition,    l_allbinaryLayer, l_cellPosition, l_geographicMapCellPosition, l_buildingDirection, l_angleInfo, l_angle, l_gameKeyEventFactory) {
+function AdvancedRTSGameLayer__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition(this, p_allbinaryLayer, p_cellPosition,    l_allbinaryLayer, l_cellPosition, l_geographicMapCellPosition, l_buildingDirection, l_angleInfo, l_angle, l_gameKeyEventFactory) {
     l_allbinaryLayer = p_allbinaryLayer
     l_cellPosition = p_cellPosition
     l_geographicMapCellPosition = jm_getCurrentGeographicMapCellPosition_0(this)
     if ((jexc != 0)) {
         return 0
     }
-    l_buildingDirection = jm_getDirectionFromCellPositionToAdjacentCellPosition_2__hOO(GeographicMapDirectionUtil__s_getInstance_0(), l_geographicMapCellPosition, l_cellPosition)
+    l_buildingDirection = jm_getDirectionFromCellPositionToAdjacentCellPosition_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition(GeographicMapDirectionUtil__s_getInstance_0(), l_geographicMapCellPosition, l_cellPosition)
     if ((jexc != 0)) {
         return 0
     }
@@ -263,7 +263,7 @@ function AdvancedRTSGameLayer__m_buildingChase_2__pOO(this, p_allbinaryLayer, p_
             return 0
         }
         if (jt(jb((jt(jb((l_angle > 180))) && jt(jb((l_angle < 360))))))) {
-            jm_buildingChaseLeft_2__hOI(AdvancedRTSGameLayer__uget_rtsLayer2LogHelper(this), this, l_angle)
+            jm_buildingChaseLeft_2__hOI__x0_int(AdvancedRTSGameLayer__uget_rtsLayer2LogHelper(this), this, l_angle)
             if ((jexc != 0)) {
                 return 0
             }
@@ -275,7 +275,7 @@ function AdvancedRTSGameLayer__m_buildingChase_2__pOO(this, p_allbinaryLayer, p_
                 return 1
             }
         } else {
-            jm_buildingChaseRight_2__hOI(AdvancedRTSGameLayer__uget_rtsLayer2LogHelper(this), this, l_angle)
+            jm_buildingChaseRight_2__hOI__x0_int(AdvancedRTSGameLayer__uget_rtsLayer2LogHelper(this), this, l_angle)
             if ((jexc != 0)) {
                 return 0
             }
@@ -293,7 +293,7 @@ function AdvancedRTSGameLayer__m_buildingChase_2__pOO(this, p_allbinaryLayer, p_
             return 0
         }
         if (jt(jb((jt(jb((l_angle > 180))) && jt(jb((l_angle < 360))))))) {
-            jm_buildingChaseLeft_2__hOI(AdvancedRTSGameLayer__uget_rtsLayer2LogHelper(this), this, l_angle)
+            jm_buildingChaseLeft_2__hOI__x0_int(AdvancedRTSGameLayer__uget_rtsLayer2LogHelper(this), this, l_angle)
             if ((jexc != 0)) {
                 return 0
             }
@@ -305,7 +305,7 @@ function AdvancedRTSGameLayer__m_buildingChase_2__pOO(this, p_allbinaryLayer, p_
                 return 1
             }
         } else {
-            jm_buildingChaseRight_2__hOI(AdvancedRTSGameLayer__uget_rtsLayer2LogHelper(this), this, l_angle)
+            jm_buildingChaseRight_2__hOI__x0_int(AdvancedRTSGameLayer__uget_rtsLayer2LogHelper(this), this, l_angle)
             if ((jexc != 0)) {
                 return 0
             }
@@ -323,7 +323,7 @@ function AdvancedRTSGameLayer__m_buildingChase_2__pOO(this, p_allbinaryLayer, p_
             return 0
         }
         if (jt(jb((jt(jb((l_angle > 90))) && jt(jb((l_angle < 270))))))) {
-            jm_buildingChaseDown_2__hOI(AdvancedRTSGameLayer__uget_rtsLayer2LogHelper(this), this, l_angle)
+            jm_buildingChaseDown_2__hOI__x0_int(AdvancedRTSGameLayer__uget_rtsLayer2LogHelper(this), this, l_angle)
             if ((jexc != 0)) {
                 return 0
             }
@@ -335,7 +335,7 @@ function AdvancedRTSGameLayer__m_buildingChase_2__pOO(this, p_allbinaryLayer, p_
                 return 1
             }
         } else {
-            jm_buildingChaseUp_2__hOI(AdvancedRTSGameLayer__uget_rtsLayer2LogHelper(this), this, l_angle)
+            jm_buildingChaseUp_2__hOI__x0_int(AdvancedRTSGameLayer__uget_rtsLayer2LogHelper(this), this, l_angle)
             if ((jexc != 0)) {
                 return 0
             }
@@ -353,7 +353,7 @@ function AdvancedRTSGameLayer__m_buildingChase_2__pOO(this, p_allbinaryLayer, p_
             return 0
         }
         if (jt(jb((jt(jb((l_angle > 90))) && jt(jb((l_angle < 270))))))) {
-            jm_buildingChaseDown_2__hOI(AdvancedRTSGameLayer__uget_rtsLayer2LogHelper(this), this, l_angle)
+            jm_buildingChaseDown_2__hOI__x0_int(AdvancedRTSGameLayer__uget_rtsLayer2LogHelper(this), this, l_angle)
             if ((jexc != 0)) {
                 return 0
             }
@@ -365,7 +365,7 @@ function AdvancedRTSGameLayer__m_buildingChase_2__pOO(this, p_allbinaryLayer, p_
                 return 1
             }
         } else {
-            jm_buildingChaseUp_2__hOI(AdvancedRTSGameLayer__uget_rtsLayer2LogHelper(this), this, l_angle)
+            jm_buildingChaseUp_2__hOI__x0_int(AdvancedRTSGameLayer__uget_rtsLayer2LogHelper(this), this, l_angle)
             if ((jexc != 0)) {
                 return 0
             }
@@ -390,7 +390,7 @@ function AdvancedRTSGameLayer__m_getSurroundingGeographicMapCellPositionList_0(t
     if ((jexc != 0)) {
         return 0
     }
-    jm_update_1__hO(AdvancedRTSGameLayer__uget_geographicMapCellPositionAreaBase(this), l_geographicMapInterface)
+    jm_update_1__hO__xBasicGeographicMap(AdvancedRTSGameLayer__uget_geographicMapCellPositionAreaBase(this), l_geographicMapInterface)
     if ((jexc != 0)) {
         return 0
     }
@@ -436,7 +436,7 @@ function AdvancedRTSGameLayer__m_setSelected_1__pZ(this, p_selected,    l_select
     return 0
     return 0
 }
-function AdvancedRTSGameLayer__m_onDestroyed_1__pO(this, p_destroyedEvent,    l_destroyedEvent, l_layerInterface, l_waypoint, l_e) {
+function AdvancedRTSGameLayer__m_onDestroyed_1__pO__xDestroyedEvent(this, p_destroyedEvent,    l_destroyedEvent, l_layerInterface, l_waypoint, l_e) {
     l_destroyedEvent = p_destroyedEvent
     while (1) {
         l_layerInterface = jm_getLayerInterface_0(l_destroyedEvent)
@@ -462,7 +462,7 @@ function AdvancedRTSGameLayer__m_onDestroyed_1__pO(this, p_destroyedEvent,    l_
     if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
         l_e = jexc
         jexc = 0
-        jm_put_4__hSOSU(AdvancedRTSGameLayer__uget_logUtil(this), jgetf_EXCEPTION(AdvancedRTSGameLayer__uget_commonStrings(this)), this, jr_str(jr_lit("jls_e1e86321b99cd76e")), l_e)
+        jm_put_4__hSOSU__xString_0_String_0(AdvancedRTSGameLayer__uget_logUtil(this), jgetf_EXCEPTION(AdvancedRTSGameLayer__uget_commonStrings(this)), this, jr_str(jr_lit("jls_e1e86321b99cd76e")), l_e)
         if ((jexc != 0)) {
             return 0
         }

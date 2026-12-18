@@ -75,7 +75,7 @@ function WaypointBehaviorBase__m_isRunning_0(this) {
     return 0
     return 0
 }
-function WaypointBehaviorBase__m_processTick_1__pO(this, p_allBinaryLayerManager,    l_allBinaryLayerManager) {
+function WaypointBehaviorBase__m_processTick_1__pO__xAllBinaryLayerManager(this, p_allBinaryLayerManager,    l_allBinaryLayerManager) {
     l_allBinaryLayerManager = p_allBinaryLayerManager
     return 0
     return 0
@@ -90,7 +90,7 @@ function WaypointBehaviorBase__m_getWaypoint_0(this) {
     return 0
     return 0
 }
-function WaypointBehaviorBase__m_setWaypoint_1__pO(this, p_waypoint,    l_waypoint) {
+function WaypointBehaviorBase__m_setWaypoint_1__pO__xWaypointBase(this, p_waypoint,    l_waypoint) {
     l_waypoint = p_waypoint
     WaypointBehaviorBase__uset_waypoint(this, l_waypoint)
     return 0
@@ -117,7 +117,7 @@ function WaypointBehaviorBase__m_isWaypointListEmptyOrOnlyTargets_0(this) {
     return 0
     return 0
 }
-function WaypointBehaviorBase__m_isInSensorRange_2__pOI(this, p_layerInterface, p_targetDistance,    l_layerInterface, l_targetDistance) {
+function WaypointBehaviorBase__m_isInSensorRange_2__pOI__xCollidableDestroyableDamageableLayer_int(this, p_layerInterface, p_targetDistance,    l_layerInterface, l_targetDistance) {
     l_layerInterface = p_layerInterface
     l_targetDistance = p_targetDistance
     jthrow(RuntimeException__new_0())
@@ -188,7 +188,7 @@ function WaypointBehaviorBase__m_needToMove_0(this) {
     return 0
     return 0
 }
-function WaypointBehaviorBase__m_setWaypointPathsList_1__pO(this, p_waypointPathsList,    l_waypointPathsList) {
+function WaypointBehaviorBase__m_setWaypointPathsList_1__pO__xBasicArrayList(this, p_waypointPathsList,    l_waypointPathsList) {
     l_waypointPathsList = p_waypointPathsList
     jthrow(RuntimeException__new_0())
     if ((jexc != 0)) {
@@ -205,7 +205,7 @@ function WaypointBehaviorBase__m_getWaypointPathsList_0(this) {
     return 0
     return 0
 }
-function WaypointBehaviorBase__m_setTarget_1__pO(this, p_layerInterface,    l_layerInterface) {
+function WaypointBehaviorBase__m_setTarget_1__pO__xPathFindingLayerInterface(this, p_layerInterface,    l_layerInterface) {
     l_layerInterface = p_layerInterface
     jthrow(RuntimeException__new_0())
     if ((jexc != 0)) {
@@ -214,7 +214,7 @@ function WaypointBehaviorBase__m_setTarget_1__pO(this, p_layerInterface,    l_la
     return 0
     return 0
 }
-function WaypointBehaviorBase__m_setTargetWithDistance_2__pOI(this, p_layerInterface, p_anotherTargetDistance,    l_layerInterface, l_anotherTargetDistance) {
+function WaypointBehaviorBase__m_setTargetWithDistance_2__pOI__xPathFindingLayerInterface_int(this, p_layerInterface, p_anotherTargetDistance,    l_layerInterface, l_anotherTargetDistance) {
     l_layerInterface = p_layerInterface
     l_anotherTargetDistance = p_anotherTargetDistance
     jthrow(RuntimeException__new_0())

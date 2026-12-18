@@ -51,13 +51,13 @@ function ScrollSelectionFormVerticalPaintable__new_1(p_scrollSelectionForm,    t
     return this
     return 0
 }
-function ScrollSelectionFormVerticalPaintable__m_paint_5__pOIOII(this, p_graphics, p_index, p_item, p_dx, p_dy,    l_graphics, l_index, l_item, l_dx, l_dy) {
+function ScrollSelectionFormVerticalPaintable__m_paint_5__pOIOII__xGraphics_int_ABCustomItem_int_int(this, p_graphics, p_index, p_item, p_dx, p_dy,    l_graphics, l_index, l_item, l_dx, l_dy) {
     l_graphics = p_graphics
     l_index = p_index
     l_item = p_item
     l_dx = p_dx
     l_dy = p_dy
-    return jm_paintItemVertical_5__hOIOII(ScrollSelectionFormVerticalPaintable__uget_scrollSelectionForm(this), l_graphics, l_index, l_item, l_dx, l_dy)
+    return jm_paintItemVertical_5__hOIOII__xGraphics_int_ABCustomItem_int_int(ScrollSelectionFormVerticalPaintable__uget_scrollSelectionForm(this), l_graphics, l_index, l_item, l_dx, l_dy)
     return 0
     return 0
 }

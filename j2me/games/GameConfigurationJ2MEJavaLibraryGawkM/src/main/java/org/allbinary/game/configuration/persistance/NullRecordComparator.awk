@@ -60,7 +60,7 @@ function NullRecordComparator__new_0(    this) {
     return this
     return 0
 }
-function NullRecordComparator__m_compare_2__pAA(this, p_rec1, p_rec2,    l_rec1, l_rec2) {
+function NullRecordComparator__m_compare_2__pAA__xbyteA_byteA(this, p_rec1, p_rec2,    l_rec1, l_rec2) {
     l_rec1 = p_rec1
     l_rec2 = p_rec2
     return 0

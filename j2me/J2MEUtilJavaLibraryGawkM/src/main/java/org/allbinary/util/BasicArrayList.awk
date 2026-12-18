@@ -58,7 +58,7 @@ function BasicArrayList__new_1(p_objectArray,    this) {
     return this
     return 0
 }
-function BasicArrayList__m_addAt_2__pIO(this, p_index, p_element,    l_index, l_element, l_stringBuffer) {
+function BasicArrayList__m_addAt_2__pIO__xint_Any(this, p_index, p_element,    l_index, l_element, l_stringBuffer) {
     l_index = p_index
     l_element = p_element
     if (jt(jb((jt(jb((l_index > BasicArrayList__uget_currentIndex(this)))) || jt(jb((l_index < 0))))))) {
@@ -103,7 +103,7 @@ function BasicArrayList__m_addAt_2__pIO(this, p_index, p_element,    l_index, l_
     return 0
     return 0
 }
-function BasicArrayList__m_add_1__pO(this, p_anyType,    l_anyType) {
+function BasicArrayList__m_add_1__pO__xAny(this, p_anyType,    l_anyType) {
     l_anyType = p_anyType
     jm_ensureCapacity_1__hI(this, ji((BasicArrayList__uget_currentIndex(this) + 1)))
     if ((jexc != 0)) {
@@ -164,7 +164,7 @@ function BasicArrayList__m_removeAt_1__pI(this, p_index,    l_index, l_stringBuf
     return 0
     return 0
 }
-function BasicArrayList__m_remove_1__pO(this, p_anyType,    l_anyType, l_index, jfirst_N69308, l_numMoved, jfirst_N68906) {
+function BasicArrayList__m_remove_1__pO__xAny(this, p_anyType,    l_anyType, l_index, jfirst_N69308, l_numMoved, jfirst_N68906) {
     l_anyType = p_anyType
     if (jt(jb((l_anyType == 0)))) {
         l_index = 0
@@ -229,7 +229,7 @@ function BasicArrayList__m_remove_1__pO(this, p_anyType,    l_anyType, l_index, 
     return 0
     return 0
 }
-function BasicArrayList__m_removeAll2_1__pO(this, p_list,    l_list, l_result, l_size, l_index, jfirst_N69795) {
+function BasicArrayList__m_removeAll2_1__pO__xBasicArrayList(this, p_list,    l_list, l_result, l_size, l_index, jfirst_N69795) {
     l_list = p_list
     l_result = 1
     l_size = jm_size_0(l_list)
@@ -258,7 +258,7 @@ function BasicArrayList__m_removeAll2_1__pO(this, p_list,    l_list, l_result, l
     return 0
     return 0
 }
-function BasicArrayList__m_addAll2_1__pO(this, p_list,    l_list, l_listSize, l_index, jfirst_N70110) {
+function BasicArrayList__m_addAll2_1__pO__xBasicArrayList(this, p_list,    l_list, l_listSize, l_index, jfirst_N70110) {
     l_list = p_list
     jm_ensureCapacity_1__hU(this, ji((BasicArrayList__uget_currentIndex(this) + jgetf_currentIndex(l_list))))
     if ((jexc != 0)) {
@@ -287,17 +287,17 @@ function BasicArrayList__m_addAll2_1__pO(this, p_list,    l_list, l_listSize, l_
     return 0
     return 0
 }
-function BasicArrayList__m_addAllList_1__pO(this, p_list,    l_list, l_newObjectArray) {
+function BasicArrayList__m_addAllList_1__pO__xBasicArrayList(this, p_list,    l_list, l_newObjectArray) {
     l_list = p_list
     l_newObjectArray = jm_toArray_0(l_list)
     if ((jexc != 0)) {
         return 0
     }
-    return jm_addAll_1__hA(this, l_newObjectArray)
+    return jm_addAll_1__hA__xAnyA(this, l_newObjectArray)
     return 0
     return 0
 }
-function BasicArrayList__m_addAll_1__pA(this, p_newObjectArray,    l_newObjectArray, l_numSize) {
+function BasicArrayList__m_addAll_1__pA__xAnyA(this, p_newObjectArray,    l_newObjectArray, l_numSize) {
     l_newObjectArray = p_newObjectArray
     l_numSize = jr_alen(l_newObjectArray)
     jm_ensureCapacity_1__hI(this, ji((BasicArrayList__uget_currentIndex(this) + l_numSize)))
@@ -321,7 +321,7 @@ function BasicArrayList__m_ensureCapacity_1__pI(this, p_minSize,    l_minSize, l
         if (jt(jb((l_newCapacity < l_minSize)))) {
             l_newCapacity = l_minSize
         }
-        BasicArrayList__uset_objectArray(this, jm_copyOf_2__hAI(BasicArrayList__uget_arrayUtil(this), BasicArrayList__uget_objectArray(this), l_newCapacity))
+        BasicArrayList__uset_objectArray(this, jm_copyOf_2__hAI__x0_int(BasicArrayList__uget_arrayUtil(this), BasicArrayList__uget_objectArray(this), l_newCapacity))
         if ((jexc != 0)) {
             return 0
         }
@@ -332,7 +332,7 @@ function BasicArrayList__m_ensureCapacity_1__pI(this, p_minSize,    l_minSize, l
 function BasicArrayList__m_trimToSize_0(this,    l_oldCapacity) {
     l_oldCapacity = jr_alen(BasicArrayList__uget_objectArray(this))
     if (jt(jb((BasicArrayList__uget_currentIndex(this) < l_oldCapacity)))) {
-        BasicArrayList__uset_objectArray(this, jm_copyOf_2__hAI(BasicArrayList__uget_arrayUtil(this), BasicArrayList__uget_objectArray(this), BasicArrayList__uget_currentIndex(this)))
+        BasicArrayList__uset_objectArray(this, jm_copyOf_2__hAI__x0_int(BasicArrayList__uget_arrayUtil(this), BasicArrayList__uget_objectArray(this), BasicArrayList__uget_currentIndex(this)))
         if ((jexc != 0)) {
             return 0
         }
@@ -340,7 +340,7 @@ function BasicArrayList__m_trimToSize_0(this,    l_oldCapacity) {
     return 0
     return 0
 }
-function BasicArrayList__m_indexOf_1__pO(this, p_anyType,    l_anyType, l_i, jfirst_N71421, jfirst_N71272) {
+function BasicArrayList__m_indexOf_1__pO__xAny(this, p_anyType,    l_anyType, l_i, jfirst_N71421, jfirst_N71272) {
     l_anyType = p_anyType
     if (jt(jb((l_anyType == 0)))) {
         l_i = 0
@@ -383,7 +383,7 @@ function BasicArrayList__m_indexOf_1__pO(this, p_anyType,    l_anyType, l_i, jfi
     return 0
     return 0
 }
-function BasicArrayList__m_lastIndexOf_1__pO(this, p_anyType,    l_anyType, l_i, jfirst_N71814, jfirst_N71656) {
+function BasicArrayList__m_lastIndexOf_1__pO__xAny(this, p_anyType,    l_anyType, l_i, jfirst_N71814, jfirst_N71656) {
     l_anyType = p_anyType
     if (jt(jb((l_anyType == 0)))) {
         l_i = ji((BasicArrayList__uget_currentIndex(this) - 1))
@@ -458,7 +458,7 @@ function BasicArrayList__m_get_1__pI(this, p_index,    l_index, l_stringBuffer) 
     return 0
     return 0
 }
-function BasicArrayList__m_set_2__pIO(this, p_index, p_element,    l_index, l_element, l_stringBuffer, l_oldValue) {
+function BasicArrayList__m_set_2__pIO__xint_Any(this, p_index, p_element,    l_index, l_element, l_stringBuffer, l_oldValue) {
     l_index = p_index
     l_element = p_element
     if (jt(jb((l_index >= BasicArrayList__uget_currentIndex(this))))) {
@@ -532,21 +532,21 @@ function BasicArrayList__m_isEmpty_0(this) {
     return 0
     return 0
 }
-function BasicArrayList__m_contains_1__pO(this, p_anyType,    l_anyType) {
+function BasicArrayList__m_contains_1__pO__xAny(this, p_anyType,    l_anyType) {
     l_anyType = p_anyType
-    return jb((jm_indexOf_1__hO(this, l_anyType) >= 0))
+    return jb((jm_indexOf_1__hO__xAny(this, l_anyType) >= 0))
     return 0
     return 0
 }
 function BasicArrayList__m_toArray_0(this) {
-    return jm_copyOf_2__hAI(BasicArrayList__uget_arrayUtil(this), BasicArrayList__uget_objectArray(this), BasicArrayList__uget_currentIndex(this))
+    return jm_copyOf_2__hAI__x0_int(BasicArrayList__uget_arrayUtil(this), BasicArrayList__uget_objectArray(this), BasicArrayList__uget_currentIndex(this))
     return 0
     return 0
 }
-function BasicArrayList__m_toArrayType_1__pA(this, p_objectArray,    l_objectArray) {
+function BasicArrayList__m_toArrayType_1__pA__xAnyA(this, p_objectArray,    l_objectArray) {
     l_objectArray = p_objectArray
     if (jt(jb((jr_alen(l_objectArray) < BasicArrayList__uget_currentIndex(this))))) {
-        return jm_copyOfType_3__hAIU(BasicArrayList__uget_arrayUtil(this), BasicArrayList__uget_objectArray(this), BasicArrayList__uget_currentIndex(this), jr_classNameOf(l_objectArray))
+        return jm_copyOfType_3__hAIU__x0_int_0(BasicArrayList__uget_arrayUtil(this), BasicArrayList__uget_objectArray(this), BasicArrayList__uget_currentIndex(this), jr_classNameOf(l_objectArray))
     }
     jr_arraycopy(BasicArrayList__uget_objectArray(this), 0, l_objectArray, 0, BasicArrayList__uget_currentIndex(this))
     if ((jexc != 0)) {
@@ -586,7 +586,7 @@ function BasicArrayList__m_clone_0(this,    l_size, l_list, l_anyType, l_index, 
         if ((jexc != 0)) {
             break
         }
-        jm_add_1__hO(l_list, l_anyType)
+        jm_add_1__hO__xAny(l_list, l_anyType)
         if ((jexc != 0)) {
             break
         }

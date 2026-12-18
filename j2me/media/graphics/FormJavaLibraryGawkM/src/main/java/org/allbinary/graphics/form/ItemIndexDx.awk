@@ -66,7 +66,7 @@ function ItemIndexDx__s_getInstance_0() {
     return 0
     return 0
 }
-function ItemIndexDx__m_getDx_4__pIOII(this, p_index, p_item, p_dx, p_dy,    l_index, l_item, l_dx, l_dy) {
+function ItemIndexDx__m_getDx_4__pIOII__xint_ABCustomItem_int_int(this, p_index, p_item, p_dx, p_dy,    l_index, l_item, l_dx, l_dy) {
     l_index = p_index
     l_item = p_item
     l_dx = p_dx

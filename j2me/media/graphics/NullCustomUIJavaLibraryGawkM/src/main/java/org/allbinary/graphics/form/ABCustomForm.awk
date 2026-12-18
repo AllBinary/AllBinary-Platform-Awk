@@ -76,19 +76,19 @@ function ABCustomForm__m_delete_1__pI(this, p_itemNum,    l_itemNum) {
     return 0
     return 0
 }
-function ABCustomForm__m_append_1__pO(this, p_item,    l_item) {
+function ABCustomForm__m_append_1__pO__xABCustomItem(this, p_item,    l_item) {
     l_item = p_item
     return ((-1))
     return 0
     return 0
 }
-function ABCustomForm__m_insert_2__pIO(this, p_itemNum, p_item,    l_itemNum, l_item) {
+function ABCustomForm__m_insert_2__pIO__xint_ABCustomItem(this, p_itemNum, p_item,    l_itemNum, l_item) {
     l_itemNum = p_itemNum
     l_item = p_item
     return 0
     return 0
 }
-function ABCustomForm__m_set_2__pIO(this, p_itemNum, p_item,    l_itemNum, l_item) {
+function ABCustomForm__m_set_2__pIO__xint_ABCustomItem(this, p_itemNum, p_item,    l_itemNum, l_item) {
     l_itemNum = p_itemNum
     l_item = p_item
     return 0
@@ -108,7 +108,7 @@ function ABCustomForm__m_getWidth_0(this) {
     return 0
     return 0
 }
-function ABCustomForm__m_paint_1__pO(this, p_graphics,    l_graphics) {
+function ABCustomForm__m_paint_1__pO__xGraphics(this, p_graphics,    l_graphics) {
     l_graphics = p_graphics
     return 0
     return 0

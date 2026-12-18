@@ -104,7 +104,7 @@ function NullShaderComposite_1__new_9(p_jouter, a1, a2, a3, a4, a5, a6, a7, a8, 
     return this
     return 0
 }
-function NullShaderComposite_1__m_init_1__pO(this, p_gl,    l_gl) {
+function NullShaderComposite_1__m_init_1__pO__xGL10(this, p_gl,    l_gl) {
     l_gl = p_gl
     return 0
     return 0

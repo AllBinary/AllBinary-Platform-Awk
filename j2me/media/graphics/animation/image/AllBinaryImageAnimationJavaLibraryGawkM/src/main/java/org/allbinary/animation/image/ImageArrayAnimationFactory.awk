@@ -75,7 +75,7 @@ function ImageArrayAnimationFactory__m_getInstance_1__pI(this, p_instanceId,    
     return 0
     return 0
 }
-function ImageArrayAnimationFactory__m_setInitialScale_1__pO(this, p_scaleProperties,    l_scaleProperties) {
+function ImageArrayAnimationFactory__m_setInitialScale_1__pO__xScaleProperties(this, p_scaleProperties,    l_scaleProperties) {
     l_scaleProperties = p_scaleProperties
     return 0
     return 0

@@ -58,7 +58,7 @@ function OpenGLTextureFactory__new_0(    this) {
     return this
     return 0
 }
-function OpenGLTextureFactory__m_load_6__pOIIOIZ(this, p_gl, p_target, p_level, p_image, p_border, p_flip,    l_gl, l_target, l_level, l_image, l_border, l_flip) {
+function OpenGLTextureFactory__m_load_6__pOIIOIZ__xGL10_int_int_Image_int_boolean(this, p_gl, p_target, p_level, p_image, p_border, p_flip,    l_gl, l_target, l_level, l_image, l_border, l_flip) {
     l_gl = p_gl
     l_target = p_target
     l_level = p_level

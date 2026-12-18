@@ -66,18 +66,18 @@ function IconLayer__new_3(p_animationInterface, p_width, p_height,    this) {
     return this
     return 0
 }
-function IconLayer__m_paint_1__pO(this, p_graphics,    l_graphics) {
+function IconLayer__m_paint_1__pO__xGraphics(this, p_graphics,    l_graphics) {
     l_graphics = p_graphics
-    jm_paintXY_3__hOUU(IconLayer__uget_animationInterface(this), l_graphics, IconLayer__uget_x(this), IconLayer__uget_y(this))
+    jm_paintXY_3__hOUU__xGraphics_0_0(IconLayer__uget_animationInterface(this), l_graphics, IconLayer__uget_x(this), IconLayer__uget_y(this))
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function IconLayer__m_paintThreed_1__pO(this, p_graphics,    l_graphics) {
+function IconLayer__m_paintThreed_1__pO__xGraphics(this, p_graphics,    l_graphics) {
     l_graphics = p_graphics
-    jm_paintThreedXYZ_4__hOUUU(IconLayer__uget_animationInterface(this), l_graphics, IconLayer__uget_x(this), IconLayer__uget_y(this), IconLayer__uget_z(this))
+    jm_paintThreedXYZ_4__hOUUU__xGraphics_0_0_0(IconLayer__uget_animationInterface(this), l_graphics, IconLayer__uget_x(this), IconLayer__uget_y(this), IconLayer__uget_z(this))
     if ((jexc != 0)) {
         return 0
     }

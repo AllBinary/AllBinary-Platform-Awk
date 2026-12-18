@@ -92,7 +92,7 @@ function PlatformInputMappingFactory__m_getPersistentInputMappingInstance_0(this
         if ((jexc != 0)) {
             return 0
         }
-        jm_put_4__hSOSU(PlatformInputMappingFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e)
+        jm_put_4__hSOSU__xString_0_String_0(PlatformInputMappingFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e)
         if ((jexc != 0)) {
             return 0
         }

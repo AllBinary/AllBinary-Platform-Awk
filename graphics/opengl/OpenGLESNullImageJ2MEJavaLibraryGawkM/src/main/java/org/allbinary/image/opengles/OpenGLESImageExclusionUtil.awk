@@ -71,7 +71,7 @@ function OpenGLESImageExclusionUtil__s_getInstance_0() {
     return 0
     return 0
 }
-function OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO(this, p_image,    l_image) {
+function OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO__xImage(this, p_image,    l_image) {
     l_image = p_image
     return 0
     return 0

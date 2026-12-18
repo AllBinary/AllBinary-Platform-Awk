@@ -79,7 +79,7 @@ function AllBinaryTiledLayer__new_5(p_dataId, p_width, p_height, p_cellWidth, p_
     return this
     return 0
 }
-function AllBinaryTiledLayer__m_setCells_1__pA(this, p_mapTwoDArray,    l_mapTwoDArray, l_stringBuffer, l_rows, l_columns, l_col, jfirst_N70274, l_row, jfirst_N70282) {
+function AllBinaryTiledLayer__m_setCells_1__pA__xintAA(this, p_mapTwoDArray,    l_mapTwoDArray, l_stringBuffer, l_rows, l_columns, l_col, jfirst_N70274, l_row, jfirst_N70282) {
     l_mapTwoDArray = p_mapTwoDArray
     l_stringBuffer = StringMaker__new_0()
     if ((jexc != 0)) {
@@ -117,7 +117,7 @@ function AllBinaryTiledLayer__m_setCells_1__pA(this, p_mapTwoDArray,    l_mapTwo
     if ((jexc != 0)) {
         return 0
     }
-    jm_putF_3__hSOS(AllBinaryTiledLayer__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit("jls_ac3a2ae8f915a2c0")))
+    jm_putF_3__hSOS__xString_0_String(AllBinaryTiledLayer__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit("jls_ac3a2ae8f915a2c0")))
     if ((jexc != 0)) {
         return 0
     }
@@ -149,7 +149,7 @@ function AllBinaryTiledLayer__m_setCells_1__pA(this, p_mapTwoDArray,    l_mapTwo
             if ((!jt(jb((l_row < l_rows))))) {
                 break
             }
-            jm_setCell_3__hIIU(this, l_col, l_row, jr_aget(jr_aget(l_mapTwoDArray, l_row), l_col))
+            jm_setCell_3__hIIU__xint_int_0(this, l_col, l_row, jr_aget(jr_aget(l_mapTwoDArray, l_row), l_col))
             if ((jexc != 0)) {
                 break
             }
@@ -164,7 +164,7 @@ function AllBinaryTiledLayer__m_setCells_1__pA(this, p_mapTwoDArray,    l_mapTwo
     return 0
     return 0
 }
-function AllBinaryTiledLayer__m_updateCells_3__pAII(this, p_mapTwoDArray, p_fromTileId, p_toTileId,    l_mapTwoDArray, l_fromTileId, l_toTileId, l_rows, l_columns, l_col, jfirst_N70632, l_row, jfirst_N70640) {
+function AllBinaryTiledLayer__m_updateCells_3__pAII__xintAA_int_int(this, p_mapTwoDArray, p_fromTileId, p_toTileId,    l_mapTwoDArray, l_fromTileId, l_toTileId, l_rows, l_columns, l_col, jfirst_N70632, l_row, jfirst_N70640) {
     l_mapTwoDArray = p_mapTwoDArray
     l_fromTileId = p_fromTileId
     l_toTileId = p_toTileId
@@ -201,7 +201,7 @@ function AllBinaryTiledLayer__m_updateCells_3__pAII(this, p_mapTwoDArray, p_from
                 if ((jexc != 0)) {
                     break
                 }
-                jm_setCell_3__hIIU(this, l_col, l_row, jr_aget(jr_aget(l_mapTwoDArray, l_row), l_col))
+                jm_setCell_3__hIIU__xint_int_0(this, l_col, l_row, jr_aget(jr_aget(l_mapTwoDArray, l_row), l_col))
                 if ((jexc != 0)) {
                     break
                 }
@@ -222,12 +222,12 @@ function AllBinaryTiledLayer__m_getName_0(this) {
     return 0
     return 0
 }
-function AllBinaryTiledLayer__m_paint_1__pO(this, p_graphics,    l_graphics) {
+function AllBinaryTiledLayer__m_paint_1__pO__xGraphics(this, p_graphics,    l_graphics) {
     l_graphics = p_graphics
     return 0
     return 0
 }
-function AllBinaryTiledLayer__m_paintThreed_1__pO(this, p_graphics,    l_graphics) {
+function AllBinaryTiledLayer__m_paintThreed_1__pO__xGraphics(this, p_graphics,    l_graphics) {
     l_graphics = p_graphics
     return 0
     return 0

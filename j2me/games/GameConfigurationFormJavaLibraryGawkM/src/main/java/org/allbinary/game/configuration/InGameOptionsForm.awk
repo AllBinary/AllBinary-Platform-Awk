@@ -78,7 +78,7 @@ function InGameOptionsForm__init_4(this, p_commandListener, p_title, p_backgroun
         return 0
     }
     InGameOptionsForm__initFields(this)
-    jm_putF_3__hSOS(InGameOptionsForm__uget_logUtil(this), jgetf_START(InGameOptionsForm__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(InGameOptionsForm__uget_commonStrings(this)))
+    jm_putF_3__hSOS__xString_0_String(InGameOptionsForm__uget_logUtil(this), jgetf_START(InGameOptionsForm__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(InGameOptionsForm__uget_commonStrings(this)))
     if ((jexc != 0)) {
         return 0
     }
@@ -86,15 +86,15 @@ function InGameOptionsForm__init_4(this, p_commandListener, p_title, p_backgroun
     if ((jexc != 0)) {
         return 0
     }
-    jm_addChoiceGroup_3__hOUI(l_gameFeatureFormUtil, this, jm_get_0(InGameFeatureChoiceGroups__s_getExclusiveInstance_0()), Choice__sget_EXCLUSIVE())
+    jm_addChoiceGroup_3__hOUI__x0_0_int(l_gameFeatureFormUtil, this, jm_get_0(InGameFeatureChoiceGroups__s_getExclusiveInstance_0()), Choice__sget_EXCLUSIVE())
     if ((jexc != 0)) {
         return 0
     }
-    jm_addChoiceGroup_3__hOUI(l_gameFeatureFormUtil, this, jm_get_0(InGameFeatureChoiceGroups__s_getMultipleInstance_0()), Choice__sget_MULTIPLE())
+    jm_addChoiceGroup_3__hOUI__x0_0_int(l_gameFeatureFormUtil, this, jm_get_0(InGameFeatureChoiceGroups__s_getMultipleInstance_0()), Choice__sget_MULTIPLE())
     if ((jexc != 0)) {
         return 0
     }
-    jm_initCommands_1__hO(this, l_commandListener)
+    jm_initCommands_1__hO__xCommandListener(this, l_commandListener)
     if ((jexc != 0)) {
         return 0
     }
@@ -111,7 +111,7 @@ function InGameOptionsForm__new_4(p_commandListener, p_title, p_backgrounBasicCo
     return this
     return 0
 }
-function InGameOptionsForm__m_initCommands_1__pO(this, p_cmdListener,    l_cmdListener) {
+function InGameOptionsForm__m_initCommands_1__pO__xCommandListener(this, p_cmdListener,    l_cmdListener) {
     l_cmdListener = p_cmdListener
     jm_removeAllCommands_0(this)
     if ((jexc != 0)) {
@@ -125,7 +125,7 @@ function InGameOptionsForm__m_initCommands_1__pO(this, p_cmdListener,    l_cmdLi
     if ((jexc != 0)) {
         return 0
     }
-    jm_setCommandListener_1__hO(this, l_cmdListener)
+    jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener)
     if ((jexc != 0)) {
         return 0
     }

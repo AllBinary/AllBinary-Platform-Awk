@@ -70,19 +70,19 @@ function ImageCacheBase__initFields(this) {
     return 0
     return 0
 }
-function ImageCacheBase__init_0(this,    l_index, jfirst_N74824, jfirst_N74966) {
+function ImageCacheBase__init_0(this,    l_index, jfirst_N74894, jfirst_N75036) {
     Object__init_0(this)
     if ((jexc != 0)) {
         return 0
     }
     ImageCacheBase__initFields(this)
     l_index = ji((jr_alen(ImageCacheBase__uget_listOfList(this)) - 1))
-    jfirst_N74824 = 1
+    jfirst_N74894 = 1
     while (1) {
-        if ((!jfirst_N74824)) {
+        if ((!jfirst_N74894)) {
             l_index = ji((l_index - 1))
         }
-        jfirst_N74824 = 0
+        jfirst_N74894 = 0
         if ((!jt(jb((l_index >= 0))))) {
             break
         }
@@ -95,12 +95,12 @@ function ImageCacheBase__init_0(this,    l_index, jfirst_N74824, jfirst_N74966) 
         return 0
     }
     l_index = ji((jr_alen(ImageCacheBase__uget_availableListOfList(this)) - 1))
-    jfirst_N74966 = 1
+    jfirst_N75036 = 1
     while (1) {
-        if ((!jfirst_N74966)) {
+        if ((!jfirst_N75036)) {
             l_index = ji((l_index - 1))
         }
-        jfirst_N74966 = 0
+        jfirst_N75036 = 0
         if ((!jt(jb((l_index >= 0))))) {
             break
         }
@@ -125,9 +125,9 @@ function ImageCacheBase__new_0(    this) {
     return this
     return 0
 }
-function ImageCacheBase__m_getImage_1__pO(this, p_resourceId,    l_resourceId, l_imageCanBeNull) {
+function ImageCacheBase__m_getImage_1__pO__xAny(this, p_resourceId,    l_resourceId, l_imageCanBeNull) {
     l_resourceId = p_resourceId
-    l_imageCanBeNull = jm_get_1__hO(ImageCacheBase__uget_hashtable(this), l_resourceId)
+    l_imageCanBeNull = jm_get_1__hO__xAny(ImageCacheBase__uget_hashtable(this), l_resourceId)
     if ((jexc != 0)) {
         return 0
     }
@@ -138,14 +138,14 @@ function ImageCacheBase__m_getImage_1__pO(this, p_resourceId,    l_resourceId, l
     return 0
     return 0
 }
-function ImageCacheBase__m_releaseAll_0(this,    l_index, jfirst_N75322) {
+function ImageCacheBase__m_releaseAll_0(this,    l_index, jfirst_N75392) {
     l_index = ji((jr_alen(ImageCacheBase__uget_listOfList(this)) - 1))
-    jfirst_N75322 = 1
+    jfirst_N75392 = 1
     while (1) {
-        if ((!jfirst_N75322)) {
+        if ((!jfirst_N75392)) {
             l_index = ji((l_index - 1))
         }
-        jfirst_N75322 = 0
+        jfirst_N75392 = 0
         if ((!jt(jb((l_index >= 0))))) {
             break
         }
@@ -161,25 +161,25 @@ function ImageCacheBase__m_releaseAll_0(this,    l_index, jfirst_N75322) {
     if ((jexc != 0)) {
         return 0
     }
-    jm_putF_3__hSOS(ImageCacheBase__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_7138352670cee5cc"))), jm_toString_0(this))), this, jr_str(jr_lit("jls_eee4245d4a87ab83")))
+    jm_putF_3__hSOS__xString_0_String(ImageCacheBase__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_7138352670cee5cc"))), jm_toString_0(this))), this, jr_str(jr_lit("jls_eee4245d4a87ab83")))
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function ImageCacheBase__m_getIndexWH_2__pII(this, p_width, p_height,    l_width, l_height, l_foundIndex, l_size, l_index, jfirst_N75701) {
+function ImageCacheBase__m_getIndexWH_2__pII(this, p_width, p_height,    l_width, l_height, l_foundIndex, l_size, l_index, jfirst_N75771) {
     l_width = p_width
     l_height = p_height
     l_foundIndex = ((-1))
     l_size = jr_alen(ImageCacheBase__uget_widths(this))
     l_index = 0
-    jfirst_N75701 = 1
+    jfirst_N75771 = 1
     while (1) {
-        if ((!jfirst_N75701)) {
+        if ((!jfirst_N75771)) {
             l_index = ji((l_index + 1))
         }
-        jfirst_N75701 = 0
+        jfirst_N75771 = 0
         if ((!jt(jb((l_index < l_size))))) {
             break
         }
@@ -223,7 +223,7 @@ function ImageCacheBase__m_get_3__pSII(this, p_caller, p_width, p_height,    l_c
     return 0
     return 0
 }
-function ImageCacheBase__m_getWithKey_1__pO(this, p_key,    l_key) {
+function ImageCacheBase__m_getWithKey_1__pO__xAny(this, p_key,    l_key) {
     l_key = p_key
     jthrow(RuntimeException__new_0())
     if ((jexc != 0)) {
@@ -240,25 +240,25 @@ function ImageCacheBase__m_createImage_3__pSII(this, p_caller, p_width, p_height
     return 0
     return 0
 }
-function ImageCacheBase__m_createImageFromInputStream_2__pOO(this, p_key, p_inputStream,    l_key, l_inputStream) {
+function ImageCacheBase__m_createImageFromInputStream_2__pOO__xAny_InputStream(this, p_key, p_inputStream,    l_key, l_inputStream) {
     l_key = p_key
     l_inputStream = p_inputStream
-    return jm_createImageFromInputStream_2__hOO(ImageCacheBase__uget_imageFactory(this), l_key, l_inputStream)
+    return jm_createImageFromInputStream_2__hOO__xAny_InputStream(ImageCacheBase__uget_imageFactory(this), l_key, l_inputStream)
     return 0
     return 0
 }
-function ImageCacheBase__m_toString_0(this,    l_stringBuffer, l_index, jfirst_N76842, l_width, l_height, l_total, l_totalAvailable) {
+function ImageCacheBase__m_toString_0(this,    l_stringBuffer, l_index, jfirst_N76912, l_width, l_height, l_total, l_totalAvailable) {
     l_stringBuffer = StringMaker__new_0()
     if ((jexc != 0)) {
         return 0
     }
     l_index = ji((ImageCacheBase__uget_nextIndex(this) - 1))
-    jfirst_N76842 = 1
+    jfirst_N76912 = 1
     while (1) {
-        if ((!jfirst_N76842)) {
+        if ((!jfirst_N76912)) {
             l_index = ji((l_index - 1))
         }
-        jfirst_N76842 = 0
+        jfirst_N76912 = 0
         if ((!jt(jb((l_index >= 0))))) {
             break
         }
@@ -327,7 +327,7 @@ function ImageCacheBase__m_getHashtableP_0(this) {
     return 0
     return 0
 }
-function ImageCacheBase__m_init_1__pO(this, p_image,    l_image) {
+function ImageCacheBase__m_init_1__pO__xImage(this, p_image,    l_image) {
     l_image = p_image
     return 0
     return 0

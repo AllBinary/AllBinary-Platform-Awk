@@ -52,7 +52,7 @@ function SensorGameUpdateProcessor__new_0(    this) {
     return this
     return 0
 }
-function SensorGameUpdateProcessor__m_setInputSensor_1__pO(this, p_inputSensor,    l_inputSensor) {
+function SensorGameUpdateProcessor__m_setInputSensor_1__pO__xAllBinarySensor(this, p_inputSensor,    l_inputSensor) {
     l_inputSensor = p_inputSensor
     SensorGameUpdateProcessor__uset_inputSensor(this, l_inputSensor)
     return 0
@@ -63,12 +63,12 @@ function SensorGameUpdateProcessor__m_getInputSensor_0(this) {
     return 0
     return 0
 }
-function SensorGameUpdateProcessor__m_process_1__pO(this, p_anyType,    l_anyType) {
+function SensorGameUpdateProcessor__m_process_1__pO__xAny(this, p_anyType,    l_anyType) {
     l_anyType = p_anyType
     return 0
     return 0
 }
-function SensorGameUpdateProcessor__m_sendNotifications_1__pO(this, p_anyType,    l_anyType) {
+function SensorGameUpdateProcessor__m_sendNotifications_1__pO__xAny(this, p_anyType,    l_anyType) {
     l_anyType = p_anyType
     return 0
     return 0

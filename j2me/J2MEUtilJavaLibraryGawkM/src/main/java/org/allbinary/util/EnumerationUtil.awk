@@ -66,26 +66,26 @@ function EnumerationUtil__s_getInstance_0() {
     return 0
     return 0
 }
-function EnumerationUtil__m_hasMoreElements_1__pO(this, p_enumeration,    l_enumeration) {
+function EnumerationUtil__m_hasMoreElements_1__pO__xEnumeration(this, p_enumeration,    l_enumeration) {
     l_enumeration = p_enumeration
     return jm_hasMoreElements_0(l_enumeration)
     return 0
     return 0
 }
-function EnumerationUtil__m_nextElement_1__pO(this, p_enumeration,    l_enumeration) {
+function EnumerationUtil__m_nextElement_1__pO__xEnumeration(this, p_enumeration,    l_enumeration) {
     l_enumeration = p_enumeration
     return jm_nextElement_0(l_enumeration)
     return 0
     return 0
 }
-function EnumerationUtil__m_getAsArray_1__pO(this, p_enumeration,    l_enumeration, l_basicArrayList) {
+function EnumerationUtil__m_getAsArray_1__pO__xEnumeration(this, p_enumeration,    l_enumeration, l_basicArrayList) {
     l_enumeration = p_enumeration
     l_basicArrayList = BasicArrayListD__new_0()
     if ((jexc != 0)) {
         return 0
     }
-    while (jt(jm_hasMoreElements_1__hO(this, l_enumeration))) {
-        jm_add_1__hO(l_basicArrayList, jm_nextElement_1__hO(this, l_enumeration))
+    while (jt(jm_hasMoreElements_1__hO__xEnumeration(this, l_enumeration))) {
+        jm_add_1__hO(l_basicArrayList, jm_nextElement_1__hO__xEnumeration(this, l_enumeration))
         if ((jexc != 0)) {
             break
         }

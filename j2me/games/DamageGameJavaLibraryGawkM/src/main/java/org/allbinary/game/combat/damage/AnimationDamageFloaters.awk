@@ -34,7 +34,7 @@ function AnimationDamageFloaters__initFields(this) {
     return 0
     return 0
 }
-function AnimationDamageFloaters__init_4(this, p_layerInterface, p_animationInterfaceArray, p_dx, p_dy,    l_layerInterface, l_animationInterfaceArray, l_dx, l_dy, l_index, jfirst_N71420) {
+function AnimationDamageFloaters__init_4(this, p_layerInterface, p_animationInterfaceArray, p_dx, p_dy,    l_layerInterface, l_animationInterfaceArray, l_dx, l_dy, l_index, jfirst_N71435) {
     l_layerInterface = p_layerInterface
     l_animationInterfaceArray = p_animationInterfaceArray
     l_dx = p_dx
@@ -46,12 +46,12 @@ function AnimationDamageFloaters__init_4(this, p_layerInterface, p_animationInte
     AnimationDamageFloaters__initFields(this)
     AnimationDamageFloaters__uset_animationInterfaceArray(this, l_animationInterfaceArray)
     l_index = ji((jr_alen(AnimationDamageFloaters__uget_animationInterfaceArray(this)) - 1))
-    jfirst_N71420 = 1
+    jfirst_N71435 = 1
     while (1) {
-        if ((!jfirst_N71420)) {
+        if ((!jfirst_N71435)) {
             l_index = ji((l_index - 1))
         }
-        jfirst_N71420 = 0
+        jfirst_N71435 = 0
         if ((!jt(jb((l_index >= 0))))) {
             break
         }
@@ -100,7 +100,7 @@ function AnimationDamageFloaters__m_add_1__pI(this, p_damage,    l_damage, l_i) 
     return 0
     return 0
 }
-function AnimationDamageFloaters__m_paint_1__pO(this, p_graphics,    l_graphics, l_viewPosition, l_x, l_y, l_index, jfirst_N72148, l_animationInterface, l_delta, l_e, l_commonStrings, l_canvasStrings) {
+function AnimationDamageFloaters__m_paint_1__pO__xGraphics(this, p_graphics,    l_graphics, l_viewPosition, l_x, l_y, l_index, jfirst_N72163, l_animationInterface, l_delta, l_e, l_commonStrings, l_canvasStrings) {
     l_graphics = p_graphics
     while (1) {
         l_viewPosition = jm_getViewPosition_0(AnimationDamageFloaters__uget_layerInterface(this))
@@ -116,12 +116,12 @@ function AnimationDamageFloaters__m_paint_1__pO(this, p_graphics,    l_graphics,
             break
         }
         l_index = 0
-        jfirst_N72148 = 1
+        jfirst_N72163 = 1
         while (1) {
-            if ((!jfirst_N72148)) {
+            if ((!jfirst_N72163)) {
                 l_index = ji((l_index + 1))
             }
-            jfirst_N72148 = 0
+            jfirst_N72163 = 0
             if ((!jt(jb((l_index < jr_alen(AnimationDamageFloaters__uget_animationInterfaceArray(this))))))) {
                 break
             }
@@ -134,7 +134,7 @@ function AnimationDamageFloaters__m_paint_1__pO(this, p_graphics,    l_graphics,
                 if ((jexc != 0)) {
                     break
                 }
-                jm_paintXY_3__hOII(l_animationInterface, l_graphics, ji((l_x + AnimationDamageFloaters__uget_dx(this))), ji((ji((l_y - l_delta)) + AnimationDamageFloaters__uget_dy(this))))
+                jm_paintXY_3__hOII__xGraphics_int_int(l_animationInterface, l_graphics, ji((l_x + AnimationDamageFloaters__uget_dx(this))), ji((ji((l_y - l_delta)) + AnimationDamageFloaters__uget_dy(this))))
                 if ((jexc != 0)) {
                     break
                 }
@@ -160,7 +160,7 @@ function AnimationDamageFloaters__m_paint_1__pO(this, p_graphics,    l_graphics,
         if ((jexc != 0)) {
             return 0
         }
-        jm_put_4__hSOSU(AnimationDamageFloaters__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_PAINT(l_canvasStrings), l_e)
+        jm_put_4__hSOSU__xString_0_String_0(AnimationDamageFloaters__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_PAINT(l_canvasStrings), l_e)
         if ((jexc != 0)) {
             return 0
         }

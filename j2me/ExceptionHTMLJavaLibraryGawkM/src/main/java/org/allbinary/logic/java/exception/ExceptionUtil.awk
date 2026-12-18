@@ -85,7 +85,7 @@ function ExceptionUtil__new_0(    this) {
     return this
     return 0
 }
-function ExceptionUtil__m_getStackTrace_1__pO(this, p_e,    l_e) {
+function ExceptionUtil__m_getStackTrace_1__pO__xThrowable(this, p_e,    l_e) {
     l_e = p_e
     jm_printStackTrace_0(l_e)
     if ((jexc != 0)) {

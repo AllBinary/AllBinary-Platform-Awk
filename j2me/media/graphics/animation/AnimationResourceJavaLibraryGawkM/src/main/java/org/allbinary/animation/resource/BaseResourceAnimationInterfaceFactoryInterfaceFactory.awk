@@ -76,7 +76,7 @@ function BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_init_1__pI(thi
     if ((jexc != 0)) {
         return 0
     }
-    jm_putF_3__hSOS(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_a85e17dc4b2aa7b7"))), jm_toString_0(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(this)))), this, jgetf_INIT(l_commonStrings))
+    jm_putF_3__hSOS__xString_0_String(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_a85e17dc4b2aa7b7"))), jm_toString_0(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(this)))), this, jgetf_INIT(l_commonStrings))
     if ((jexc != 0)) {
         return 0
     }
@@ -87,22 +87,22 @@ function BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_init_1__pI(thi
     return 0
     return 0
 }
-function BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI(this, p_imageCache, p_level,    l_imageCache, l_level) {
+function BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI__xImageCache_int(this, p_imageCache, p_level,    l_imageCache, l_level) {
     l_imageCache = p_imageCache
     l_level = p_level
     return 0
     return 0
 }
-function BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_add_2__pSO(this, p_resource, p_animationInterfaceFactoryInterface,    l_resource, l_animationInterfaceFactoryInterface) {
+function BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_add_2__pSO__xString_BasicAnimationInterfaceFactoryInterface(this, p_resource, p_animationInterfaceFactoryInterface,    l_resource, l_animationInterfaceFactoryInterface) {
     l_resource = p_resource
     l_animationInterfaceFactoryInterface = p_animationInterfaceFactoryInterface
-    if (jt(jm_containsKey_1__hO(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(this), l_resource))) {
+    if (jt(jm_containsKey_1__hO__xAny(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(this), l_resource))) {
         jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_6b489aa3cb1cbc56"))), l_resource))))
         if ((jexc != 0)) {
             return 0
         }
     }
-    jm_put_2__hSO(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(this), l_resource, l_animationInterfaceFactoryInterface)
+    jm_put_2__hSO__xString_BasicAnimationInterfaceFactoryInterface(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(this), l_resource, l_animationInterfaceFactoryInterface)
     if ((jexc != 0)) {
         return 0
     }
@@ -135,10 +135,10 @@ function BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getRectangle_1
     return 0
     return 0
 }
-function BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangle_2__pSO(this, p_resource, p_rectangle,    l_resource, l_rectangle) {
+function BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangle_2__pSO__xString_Rectangle(this, p_resource, p_rectangle,    l_resource, l_rectangle) {
     l_resource = p_resource
     l_rectangle = p_rectangle
-    jm_put_2__hSO(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleHashtable(this), l_resource, l_rectangle)
+    jm_put_2__hSO__xString_Rectangle(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleHashtable(this), l_resource, l_rectangle)
     if ((jexc != 0)) {
         return 0
     }
@@ -160,10 +160,10 @@ function BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getRectangleAr
     return 0
     return 0
 }
-function BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangleArrayOfArrays_2__pSA(this, p_resource, p_rectangleArrayOfArrays,    l_resource, l_rectangleArrayOfArrays) {
+function BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangleArrayOfArrays_2__pSA__xString_RectangleAA(this, p_resource, p_rectangleArrayOfArrays,    l_resource, l_rectangleArrayOfArrays) {
     l_resource = p_resource
     l_rectangleArrayOfArrays = p_rectangleArrayOfArrays
-    jm_put_2__hSA(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleArrayOfArraysHashtable(this), l_resource, l_rectangleArrayOfArrays)
+    jm_put_2__hSA__xString_RectangleAA(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleArrayOfArraysHashtable(this), l_resource, l_rectangleArrayOfArrays)
     if ((jexc != 0)) {
         return 0
     }

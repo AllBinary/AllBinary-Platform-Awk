@@ -56,7 +56,7 @@ function AllBinaryAdjustedSpriteRotationAnimation__new_5(p_sprite, p_image, p_dx
     return this
     return 0
 }
-function AllBinaryAdjustedSpriteRotationAnimation__m_paintXY_3__pOII(this, p_g, p_x, p_y,    l_g, l_x, l_y) {
+function AllBinaryAdjustedSpriteRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int(this, p_g, p_x, p_y,    l_g, l_x, l_y) {
     l_g = p_g
     l_x = p_x
     l_y = p_y
@@ -64,7 +64,7 @@ function AllBinaryAdjustedSpriteRotationAnimation__m_paintXY_3__pOII(this, p_g, 
     if ((jexc != 0)) {
         return 0
     }
-    jm_paint_1__hO(this, l_g)
+    jm_paint_1__hO__xGraphics(this, l_g)
     if ((jexc != 0)) {
         return 0
     }

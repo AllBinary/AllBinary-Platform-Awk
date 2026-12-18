@@ -60,7 +60,7 @@ function Rectangle__m_getPoint_0(this) {
     return 0
     return 0
 }
-function Rectangle__m_setPoint_1__pO(this, p_point,    l_point) {
+function Rectangle__m_setPoint_1__pO__xGPoint(this, p_point,    l_point) {
     l_point = p_point
     Rectangle__uset_point(this, l_point)
     return 0

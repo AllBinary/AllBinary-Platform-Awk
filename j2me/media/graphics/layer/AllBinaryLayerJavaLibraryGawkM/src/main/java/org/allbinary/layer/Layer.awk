@@ -153,7 +153,7 @@ function Layer__m_isVisible_0(this) {
     return 0
     return 0
 }
-function Layer__m_paint_1__pO(this, p_graphics,    l_graphics, l_commonStrings, l_canvasStrings) {
+function Layer__m_paint_1__pO__xGraphics(this, p_graphics,    l_graphics, l_commonStrings, l_canvasStrings) {
     l_graphics = p_graphics
     l_commonStrings = CommonStrings__s_getInstance_0()
     if ((jexc != 0)) {
@@ -163,7 +163,7 @@ function Layer__m_paint_1__pO(this, p_graphics,    l_graphics, l_commonStrings, 
     if ((jexc != 0)) {
         return 0
     }
-    jm_putF_3__hSOS(Layer__uget_logUtil(this), jgetf_NOT_IMPLEMENTED(l_commonStrings), this, jgetf_PAINT(l_canvasStrings))
+    jm_putF_3__hSOS__xString_0_String(Layer__uget_logUtil(this), jgetf_NOT_IMPLEMENTED(l_commonStrings), this, jgetf_PAINT(l_canvasStrings))
     if ((jexc != 0)) {
         return 0
     }
@@ -194,7 +194,7 @@ function Layer__m_setLayerHeight_1__pI(this, p_height,    l_height) {
     return 0
     return 0
 }
-function Layer__m_toStringAppend_1__pO(this, p_stringBuffer,    l_stringBuffer) {
+function Layer__m_toStringAppend_1__pO__xStringMaker(this, p_stringBuffer,    l_stringBuffer) {
     l_stringBuffer = p_stringBuffer
     return 0
     return 0

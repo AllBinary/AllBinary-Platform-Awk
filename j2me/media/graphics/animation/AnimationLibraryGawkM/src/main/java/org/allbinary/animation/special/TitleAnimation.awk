@@ -131,7 +131,7 @@ function TitleAnimation__m_isComplete_0(this,    l_indexedAnimationBehavior) {
     return 0
     return 0
 }
-function TitleAnimation__m_setSequence_1__pA(this, p_sequence,    l_sequence) {
+function TitleAnimation__m_setSequence_1__pA__xintA(this, p_sequence,    l_sequence) {
     l_sequence = p_sequence
     return 0
     return 0
@@ -220,7 +220,7 @@ function TitleAnimation__m_previousFrame_0(this,    l_index, jfirst_N71755) {
     return 0
     return 0
 }
-function TitleAnimation__m_paintFrameXY_4__pOIII(this, p_graphics, p_frame, p_x, p_y,    l_graphics, l_frame, l_x, l_y) {
+function TitleAnimation__m_paintFrameXY_4__pOIII__xGraphics_int_int_int(this, p_graphics, p_frame, p_x, p_y,    l_graphics, l_frame, l_x, l_y) {
     l_graphics = p_graphics
     l_frame = p_frame
     l_x = p_x
@@ -229,14 +229,14 @@ function TitleAnimation__m_paintFrameXY_4__pOIII(this, p_graphics, p_frame, p_x,
     if ((jexc != 0)) {
         return 0
     }
-    jm_paintXY_3__hOII(this, l_graphics, l_x, l_y)
+    jm_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, l_x, l_y)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function TitleAnimation__m_paintXY_3__pOII(this, p_graphics, p_ax, p_ay,    l_graphics, l_ax, l_ay, l_x, l_deltaX, l_deltaY, l_index, jfirst_N72338) {
+function TitleAnimation__m_paintXY_3__pOII__xGraphics_int_int(this, p_graphics, p_ax, p_ay,    l_graphics, l_ax, l_ay, l_x, l_deltaX, l_deltaY, l_index, jfirst_N72338) {
     l_graphics = p_graphics
     l_ax = p_ax
     l_ay = p_ay
@@ -268,12 +268,12 @@ function TitleAnimation__m_paintXY_3__pOII(this, p_graphics, p_ax, p_ay,    l_gr
             break
         }
         if (jt(jb((jr_aget(TitleAnimation__uget_basicColorArray(this), l_index) != TitleAnimation__uget_CLEAR_COLOR(this))))) {
-            jm_setBasicColorP_2__hOO(TitleAnimation__uget_basicSetColorUtil(this), l_graphics, jr_aget(TitleAnimation__uget_basicColorArray(this), l_index))
+            jm_setBasicColorP_2__hOO__xGraphics_0(TitleAnimation__uget_basicSetColorUtil(this), l_graphics, jr_aget(TitleAnimation__uget_basicColorArray(this), l_index))
             if ((jexc != 0)) {
                 break
             }
         }
-        jm_paintXY_3__hOII(jr_aget(TitleAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_deltaX, l_deltaY)
+        jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(TitleAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_deltaX, l_deltaY)
         if ((jexc != 0)) {
             break
         }

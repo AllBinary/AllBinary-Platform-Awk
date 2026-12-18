@@ -49,7 +49,7 @@ function SourceCollisionHelper__new_1(p_layerInterface,    this) {
     return this
     return 0
 }
-function SourceCollisionHelper__m_isCollidable_1__pO(this, p_layerInterface,    l_layerInterface) {
+function SourceCollisionHelper__m_isCollidable_1__pO__xCollidableCompositeLayer(this, p_layerInterface,    l_layerInterface) {
     l_layerInterface = p_layerInterface
     if (jt(jb((SourceCollisionHelper__uget_sourceLayerInterface(this) != l_layerInterface)))) {
         return 1

@@ -49,27 +49,27 @@ function CollidableWaypointBehavior__new_1(p_collidable,    this) {
     return this
     return 0
 }
-function CollidableWaypointBehavior__m_isCollision_2__pOO(this, p_ownerLayer, p_collisionLayer,    l_ownerLayer, l_collisionLayer) {
+function CollidableWaypointBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(this, p_ownerLayer, p_collisionLayer,    l_ownerLayer, l_collisionLayer) {
     l_ownerLayer = p_ownerLayer
     l_collisionLayer = p_collisionLayer
     return 0
     return 0
     return 0
 }
-function CollidableWaypointBehavior__m_collide_2__pOO(this, p_ownerLayer, p_collisionLayer,    l_ownerLayer, l_collisionLayer) {
+function CollidableWaypointBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(this, p_ownerLayer, p_collisionLayer,    l_ownerLayer, l_collisionLayer) {
     l_ownerLayer = p_ownerLayer
     l_collisionLayer = p_collisionLayer
     return 0
     return 0
 }
-function CollidableWaypointBehavior__m_isCollisionInterface_2__pOO(this, p_ownerLayer, p_collidableInterface,    l_ownerLayer, l_collidableInterface) {
+function CollidableWaypointBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(this, p_ownerLayer, p_collidableInterface,    l_ownerLayer, l_collidableInterface) {
     l_ownerLayer = p_ownerLayer
     l_collidableInterface = p_collidableInterface
     return 0
     return 0
     return 0
 }
-function CollidableWaypointBehavior__m_collideInterface_2__pOO(this, p_ownerLayer, p_collidableInterface,    l_ownerLayer, l_collidableInterface) {
+function CollidableWaypointBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(this, p_ownerLayer, p_collidableInterface,    l_ownerLayer, l_collidableInterface) {
     l_ownerLayer = p_ownerLayer
     l_collidableInterface = p_collidableInterface
     return 0

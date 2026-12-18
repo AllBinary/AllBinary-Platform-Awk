@@ -34,7 +34,7 @@ function NullClip__clinit() {
     }
     NullClip__sinit = 1
     Object__clinit()
-    NullClip__sv_NULL_CONTROL = NullJ2SEControl__new_1(jgetf_MUTE(BooleanControl__sget_Type()))
+    NullClip__sv_NULL_CONTROL = NullJ2SEControl__new_1(BooleanControl_Type__sget_MUTE())
     return 0
     return 0
 }
@@ -60,7 +60,7 @@ function NullClip__new_0(    this) {
     return this
     return 0
 }
-function NullClip__m_open_4__pOAII(this, p_format, p_data, p_offset, p_bufferSize,    l_format, l_data, l_offset, l_bufferSize) {
+function NullClip__m_open_4__pOAII__xAudioFormat_byteA_int_int(this, p_format, p_data, p_offset, p_bufferSize,    l_format, l_data, l_offset, l_bufferSize) {
     l_format = p_format
     l_data = p_data
     l_offset = p_offset
@@ -68,7 +68,7 @@ function NullClip__m_open_4__pOAII(this, p_format, p_data, p_offset, p_bufferSiz
     return 0
     return 0
 }
-function NullClip__m_open_1__pO(this, p_stream,    l_stream) {
+function NullClip__m_open_1__pO__xAudioInputStream(this, p_stream,    l_stream) {
     l_stream = p_stream
     return 0
     return 0
@@ -166,7 +166,7 @@ function NullClip__m_getLevel_0(this) {
     return 0
 }
 function NullClip__m_getLineInfo_0(this) {
-    return Info__new_2(jr_classNameOf(this), NullAudioFormat__sget_NULL_AUDIO_FORMAT())
+    return DataLine_Info__new_2(jr_classNameOf(this), NullAudioFormat__sget_NULL_AUDIO_FORMAT())
     return 0
     return 0
 }
@@ -188,24 +188,24 @@ function NullClip__m_getControls_0(this) {
     return 0
     return 0
 }
-function NullClip__m_isControlSupported_1__pO(this, p_control,    l_control) {
+function NullClip__m_isControlSupported_1__pO__xControl_Type(this, p_control,    l_control) {
     l_control = p_control
     return 0
     return 0
     return 0
 }
-function NullClip__m_getControl_1__pO(this, p_control,    l_control) {
+function NullClip__m_getControl_1__pO__xControl_Type(this, p_control,    l_control) {
     l_control = p_control
     return NullClip__sget_NULL_CONTROL()
     return 0
     return 0
 }
-function NullClip__m_addLineListener_1__pO(this, p_listener,    l_listener) {
+function NullClip__m_addLineListener_1__pO__xLineListener(this, p_listener,    l_listener) {
     l_listener = p_listener
     return 0
     return 0
 }
-function NullClip__m_removeLineListener_1__pO(this, p_listener,    l_listener) {
+function NullClip__m_removeLineListener_1__pO__xLineListener(this, p_listener,    l_listener) {
     l_listener = p_listener
     return 0
     return 0

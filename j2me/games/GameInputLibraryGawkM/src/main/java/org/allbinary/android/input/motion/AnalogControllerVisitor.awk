@@ -47,7 +47,7 @@ function AnalogControllerVisitor__new_0(    this) {
     return this
     return 0
 }
-function AnalogControllerVisitor__m_process_2__pOO(this, p_allbinaryLayerManager, p_analogLocationInputProcessor,    l_allbinaryLayerManager, l_analogLocationInputProcessor) {
+function AnalogControllerVisitor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInputProcessor(this, p_allbinaryLayerManager, p_analogLocationInputProcessor,    l_allbinaryLayerManager, l_analogLocationInputProcessor) {
     l_allbinaryLayerManager = p_allbinaryLayerManager
     l_analogLocationInputProcessor = p_analogLocationInputProcessor
     return 0

@@ -48,7 +48,7 @@ function DatabaseEncoder__new_0(    this) {
     return this
     return 0
 }
-function DatabaseEncoder__s_encode_1__pA(p_value,    l_value, l_array, l_stringBuffer, l_index, jfirst_N67942, l_e, l_commonStrings) {
+function DatabaseEncoder__s_encode_1__pA(p_value,    l_value, l_array, l_stringBuffer, l_index, jfirst_N69125, l_e, l_commonStrings) {
     DatabaseEncoder__clinit()
     l_value = p_value
     while (1) {
@@ -58,12 +58,12 @@ function DatabaseEncoder__s_encode_1__pA(p_value,    l_value, l_array, l_stringB
             break
         }
         l_index = 0
-        jfirst_N67942 = 1
+        jfirst_N69125 = 1
         while (1) {
-            if ((!jfirst_N67942)) {
+            if ((!jfirst_N69125)) {
                 l_index = ji((l_index + 1))
             }
-            jfirst_N67942 = 0
+            jfirst_N69125 = 0
             if ((!jt(jb((l_index < jr_alen(l_array)))))) {
                 break
             }
@@ -91,7 +91,7 @@ function DatabaseEncoder__s_encode_1__pA(p_value,    l_value, l_array, l_stringB
         if ((jexc != 0)) {
             return 0
         }
-        PreLogUtil__s_putOE_4__hSSSU(jgetf_EXCEPTION(l_commonStrings), jr_str(jr_lit("jls_4a7a675b7ea7590e")), jr_str(jr_lit("jls_229bb95704db0670")), l_e)
+        PreLogUtil__s_putOE_4__hSSSU__xString_String_String_0(jgetf_EXCEPTION(l_commonStrings), jr_str(jr_lit("jls_4a7a675b7ea7590e")), jr_str(jr_lit("jls_229bb95704db0670")), l_e)
         if ((jexc != 0)) {
             return 0
         }
@@ -103,7 +103,7 @@ function DatabaseEncoder__s_encode_1__pA(p_value,    l_value, l_array, l_stringB
     return 0
     return 0
 }
-function DatabaseEncoder__s_decode_1__pS(p_value,    l_value, l_tokenizer, l_vector, l_size, l_decode, l_byteOfData, l_index, jfirst_N68725, l_e, l_commonStrings) {
+function DatabaseEncoder__s_decode_1__pS(p_value,    l_value, l_tokenizer, l_vector, l_size, l_decode, l_byteOfData, l_index, jfirst_N69908, l_e, l_commonStrings) {
     DatabaseEncoder__clinit()
     l_value = p_value
     while (1) {
@@ -111,7 +111,7 @@ function DatabaseEncoder__s_decode_1__pS(p_value,    l_value, l_tokenizer, l_vec
         if ((jexc != 0)) {
             break
         }
-        l_vector = jm_getTokensFromString_2__hSO(l_tokenizer, l_value, BasicArrayListD__new_0())
+        l_vector = jm_getTokensFromString_2__hSO__xString_BasicArrayListD(l_tokenizer, l_value, BasicArrayListD__new_0())
         if ((jexc != 0)) {
             break
         }
@@ -125,12 +125,12 @@ function DatabaseEncoder__s_decode_1__pS(p_value,    l_value, l_tokenizer, l_vec
         }
         l_byteOfData = 0
         l_index = 0
-        jfirst_N68725 = 1
+        jfirst_N69908 = 1
         while (1) {
-            if ((!jfirst_N68725)) {
+            if ((!jfirst_N69908)) {
                 l_index = ji((l_index + 1))
             }
-            jfirst_N68725 = 0
+            jfirst_N69908 = 0
             if ((!jt(jb((l_index < l_size))))) {
                 break
             }
@@ -156,7 +156,7 @@ function DatabaseEncoder__s_decode_1__pS(p_value,    l_value, l_tokenizer, l_vec
         if ((jexc != 0)) {
             return 0
         }
-        PreLogUtil__s_putSE_4__hSSSU(jgetf_EXCEPTION(l_commonStrings), jr_str(jr_lit("jls_4a7a675b7ea7590e")), jr_str(jr_lit("jls_229bb95704db0670")), l_e)
+        PreLogUtil__s_putSE_4__hSSSU__xString_String_String_0(jgetf_EXCEPTION(l_commonStrings), jr_str(jr_lit("jls_4a7a675b7ea7590e")), jr_str(jr_lit("jls_229bb95704db0670")), l_e)
         if ((jexc != 0)) {
             return 0
         }

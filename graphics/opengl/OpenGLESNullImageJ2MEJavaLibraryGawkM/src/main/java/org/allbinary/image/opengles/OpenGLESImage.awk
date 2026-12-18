@@ -86,7 +86,7 @@ function OpenGLESImage__init_3(this, p_image, p_bitmapFactory, p_textureFactory,
         return 0
     }
     OpenGLESImage__initFields(this)
-    OpenGLESImage__uset_openGLBitmap(this, jm_createBitmap_1__hO(l_bitmapFactory, l_image))
+    OpenGLESImage__uset_openGLBitmap(this, jm_createBitmap_1__hO__xImage(l_bitmapFactory, l_image))
     if ((jexc != 0)) {
         return 0
     }
@@ -104,7 +104,7 @@ function OpenGLESImage__new_3(p_image, p_bitmapFactory, p_textureFactory,    thi
     return this
     return 0
 }
-function OpenGLESImage__m_set_1__pO(this, p_gl,    l_gl) {
+function OpenGLESImage__m_set_1__pO__xGL(this, p_gl,    l_gl) {
     l_gl = p_gl
     jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(OpenGLESImage__uget_commonStrings(this))))
     if ((jexc != 0)) {
@@ -113,13 +113,13 @@ function OpenGLESImage__m_set_1__pO(this, p_gl,    l_gl) {
     return 0
     return 0
 }
-function OpenGLESImage__m_initTexture_1__pO(this, p_gl,    l_gl) {
+function OpenGLESImage__m_initTexture_1__pO__xGL10(this, p_gl,    l_gl) {
     l_gl = p_gl
     return 0
     return 0
     return 0
 }
-function OpenGLESImage__m_drawRegion_9__pOIDDDDIII(this, p_gl, p_viewHeight, p_x_src, p_y_src, p_width, p_height, p_x, p_y, p_z,    l_gl, l_viewHeight, l_x_src, l_y_src, l_width, l_height, l_x, l_y, l_z) {
+function OpenGLESImage__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int(this, p_gl, p_viewHeight, p_x_src, p_y_src, p_width, p_height, p_x, p_y, p_z,    l_gl, l_viewHeight, l_x_src, l_y_src, l_width, l_height, l_x, l_y, l_z) {
     l_gl = p_gl
     l_viewHeight = p_viewHeight
     l_x_src = p_x_src
@@ -132,7 +132,7 @@ function OpenGLESImage__m_drawRegion_9__pOIDDDDIII(this, p_gl, p_viewHeight, p_x
     return 0
     return 0
 }
-function OpenGLESImage__m_draw_4__pOIII(this, p_gl, p_x, p_y, p_z,    l_gl, l_x, l_y, l_z) {
+function OpenGLESImage__m_draw_4__pOIII__xGL10_int_int_int(this, p_gl, p_x, p_y, p_z,    l_gl, l_x, l_y, l_z) {
     l_gl = p_gl
     l_x = p_x
     l_y = p_y

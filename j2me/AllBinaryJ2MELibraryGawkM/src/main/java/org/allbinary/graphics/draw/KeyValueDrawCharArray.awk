@@ -61,7 +61,7 @@ function KeyValueDrawCharArray__new_2(p_label, p_x,    this) {
     return this
     return 0
 }
-function KeyValueDrawCharArray__m_updateMeasurement_1__pO(this, p_graphics,    l_graphics, l_labelWidth) {
+function KeyValueDrawCharArray__m_updateMeasurement_1__pO__xGraphics(this, p_graphics,    l_graphics, l_labelWidth) {
     l_graphics = p_graphics
     l_labelWidth = ji((jm_stringWidth_1__hS(jm_getFont_0(l_graphics), KeyValueDrawCharArray__uget_LABEL(this)) - jm_length_0(KeyValueDrawCharArray__uget_LABEL(this))))
     if ((jexc != 0)) {
@@ -75,10 +75,10 @@ function KeyValueDrawCharArray__m_updateMeasurement_1__pO(this, p_graphics,    l
     return 0
     return 0
 }
-function KeyValueDrawCharArray__m_paint_2__pOI(this, p_graphics, p_y,    l_graphics, l_y) {
+function KeyValueDrawCharArray__m_paint_2__pOI__xGraphics_int(this, p_graphics, p_y,    l_graphics, l_y) {
     l_graphics = p_graphics
     l_y = p_y
-    jm_process_1__hO(KeyValueDrawCharArray__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(KeyValueDrawCharArray__uget_myFontProcessor(this), l_graphics)
     if ((jexc != 0)) {
         return 0
     }
@@ -86,14 +86,14 @@ function KeyValueDrawCharArray__m_paint_2__pOI(this, p_graphics, p_y,    l_graph
     if ((jexc != 0)) {
         return 0
     }
-    jm_drawChars_6__hAIIIII(l_graphics, KeyValueDrawCharArray__uget_value(this), 0, KeyValueDrawCharArray__uget_len(this), KeyValueDrawCharArray__uget_valueX(this), l_y, 0)
+    jm_drawChars_6__hAIIIII__x0_int_int_int_int_int(l_graphics, KeyValueDrawCharArray__uget_value(this), 0, KeyValueDrawCharArray__uget_len(this), KeyValueDrawCharArray__uget_valueX(this), l_y, 0)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function KeyValueDrawCharArray__m_update_2__pAI(this, p_value, p_len,    l_value, l_len) {
+function KeyValueDrawCharArray__m_update_2__pAI__xcharA_int(this, p_value, p_len,    l_value, l_len) {
     l_value = p_value
     l_len = p_len
     KeyValueDrawCharArray__uset_value(this, l_value)

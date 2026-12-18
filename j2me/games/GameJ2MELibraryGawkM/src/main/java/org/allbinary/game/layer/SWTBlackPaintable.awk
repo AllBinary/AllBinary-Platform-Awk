@@ -56,9 +56,9 @@ function SWTBlackPaintable__new_0(    this) {
     return this
     return 0
 }
-function SWTBlackPaintable__m_paint_1__pO(this, p_graphics,    l_graphics) {
+function SWTBlackPaintable__m_paint_1__pO__xGraphics(this, p_graphics,    l_graphics) {
     l_graphics = p_graphics
-    jm_setBasicColorP_2__hOO(SWTBlackPaintable__uget_basicSetColorUtil(this), l_graphics, SWTBlackPaintable__uget_BLACK(this))
+    jm_setBasicColorP_2__hOO__xGraphics_0(SWTBlackPaintable__uget_basicSetColorUtil(this), l_graphics, SWTBlackPaintable__uget_BLACK(this))
     if ((jexc != 0)) {
         return 0
     }

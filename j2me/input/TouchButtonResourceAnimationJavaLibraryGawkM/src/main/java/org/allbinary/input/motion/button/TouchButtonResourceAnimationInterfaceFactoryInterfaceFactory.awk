@@ -57,14 +57,14 @@ function TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__new_1(p_n
 }
 function TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_init_1__pI(this, p_level,    l_level) {
     l_level = p_level
-    jm_initImageCache_2__hUI(this, ImageCacheFactory__s_getInstance_0(), l_level)
+    jm_initImageCache_2__hUI__x0_int(this, ImageCacheFactory__s_getInstance_0(), l_level)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI(this, p_imageCache, p_level,    l_imageCache, l_level, l_portion, l_loadingString, l_index, l_progressCanvas, l_touchButtonBlankResource, l_touchButtonGenericActionResource, l_touchButtonStartResource, l_touchButtonUpResource, l_touchButtonDownResource, l_touchButtonTurnLeftResource, l_touchButtonTurnRightResource, l_touchButtonStrafeLeftResource, l_touchButtonStrafeRightResource, l_touchButtonBlankResourceImage, l_touchButtonGenericActionResourceImage, l_touchButtonStartResourceImage, l_touchButtonUpResourceImage, l_touchButtonDownResourceImage, l_touchButtonTurnLeftResourceImage, l_touchButtonTurnRightResourceImage, l_touchButtonStrafeLeftResourceImage, l_touchButtonStrafeRightResourceImage, l_nullAnimationFactory, l_imageCompleteUtil, l_touchButtonStartHintResource) {
+function TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI__xImageCache_int(this, p_imageCache, p_level,    l_imageCache, l_level, l_portion, l_loadingString, l_index, l_progressCanvas, l_touchButtonBlankResource, l_touchButtonGenericActionResource, l_touchButtonStartResource, l_touchButtonUpResource, l_touchButtonDownResource, l_touchButtonTurnLeftResource, l_touchButtonTurnRightResource, l_touchButtonStrafeLeftResource, l_touchButtonStrafeRightResource, l_touchButtonBlankResourceImage, l_touchButtonGenericActionResourceImage, l_touchButtonStartResourceImage, l_touchButtonUpResourceImage, l_touchButtonDownResourceImage, l_touchButtonTurnLeftResourceImage, l_touchButtonTurnRightResourceImage, l_touchButtonStrafeLeftResourceImage, l_touchButtonStrafeRightResourceImage, l_nullAnimationFactory, l_imageCompleteUtil, l_touchButtonStartHintResource) {
     l_imageCache = p_imageCache
     l_level = p_level
     if (jt(jm_isInitialized_0(this))) {
@@ -178,31 +178,15 @@ function TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initIma
     if ((jexc != 0)) {
         return 0
     }
-    jm_waitForImage_2__hOS(l_imageCompleteUtil, l_touchButtonBlankResourceImage, jgetf_RESOURCE(l_touchButtonBlankResource))
+    jm_waitForImage_2__hOS__xImage_String(l_imageCompleteUtil, l_touchButtonBlankResourceImage, jgetf_RESOURCE(l_touchButtonBlankResource))
     if ((jexc != 0)) {
         return 0
     }
-    jm_add_2__hSU(this, jgetf_RESOURCE(l_touchButtonBlankResource), OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU(l_touchButtonBlankResourceImage, AnimationBehaviorFactory__s_getInstance_0()))
+    jm_add_2__hSU__xString_0(this, jgetf_RESOURCE(l_touchButtonBlankResource), OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU__xImage_0(l_touchButtonBlankResourceImage, AnimationBehaviorFactory__s_getInstance_0()))
     if ((jexc != 0)) {
         return 0
     }
-    jm_add_2__hSO(this, jgetf_HINT(l_touchButtonBlankResource), l_nullAnimationFactory)
-    if ((jexc != 0)) {
-        return 0
-    }
-    jm_addPortion_3__hISI(l_progressCanvas, l_portion, l_loadingString, ((l_index = ji(l_index + 1)) == -2147483648 ? 2147483647 : l_index - 1))
-    if ((jexc != 0)) {
-        return 0
-    }
-    jm_waitForImage_2__hOS(l_imageCompleteUtil, l_touchButtonGenericActionResourceImage, jgetf_RESOURCE(l_touchButtonGenericActionResource))
-    if ((jexc != 0)) {
-        return 0
-    }
-    jm_add_2__hSU(this, jgetf_RESOURCE(l_touchButtonGenericActionResource), OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU(l_touchButtonGenericActionResourceImage, AnimationBehaviorFactory__s_getInstance_0()))
-    if ((jexc != 0)) {
-        return 0
-    }
-    jm_add_2__hSO(this, jgetf_HINT(l_touchButtonGenericActionResource), l_nullAnimationFactory)
+    jm_add_2__hSO__xString_NullAnimationFactory(this, jgetf_HINT(l_touchButtonBlankResource), l_nullAnimationFactory)
     if ((jexc != 0)) {
         return 0
     }
@@ -210,27 +194,15 @@ function TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initIma
     if ((jexc != 0)) {
         return 0
     }
-    jm_waitForImage_2__hOS(l_imageCompleteUtil, l_touchButtonStartResourceImage, jgetf_RESOURCE(l_touchButtonStartResource))
+    jm_waitForImage_2__hOS__xImage_String(l_imageCompleteUtil, l_touchButtonGenericActionResourceImage, jgetf_RESOURCE(l_touchButtonGenericActionResource))
     if ((jexc != 0)) {
         return 0
     }
-    jm_add_2__hSU(this, jgetf_RESOURCE(l_touchButtonStartResource), OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU(l_touchButtonStartResourceImage, AnimationBehaviorFactory__s_getInstance_0()))
+    jm_add_2__hSU__xString_0(this, jgetf_RESOURCE(l_touchButtonGenericActionResource), OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU__xImage_0(l_touchButtonGenericActionResourceImage, AnimationBehaviorFactory__s_getInstance_0()))
     if ((jexc != 0)) {
         return 0
     }
-    jm_addPortion_3__hISI(l_progressCanvas, l_portion, l_loadingString, ((l_index = ji(l_index + 1)) == -2147483648 ? 2147483647 : l_index - 1))
-    if ((jexc != 0)) {
-        return 0
-    }
-    jm_waitForImage_2__hOS(l_imageCompleteUtil, l_touchButtonUpResourceImage, jgetf_RESOURCE(l_touchButtonUpResource))
-    if ((jexc != 0)) {
-        return 0
-    }
-    jm_add_2__hSU(this, jgetf_RESOURCE(l_touchButtonUpResource), OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU(l_touchButtonUpResourceImage, AnimationBehaviorFactory__s_getInstance_0()))
-    if ((jexc != 0)) {
-        return 0
-    }
-    jm_add_2__hSO(this, jgetf_HINT(l_touchButtonUpResource), l_nullAnimationFactory)
+    jm_add_2__hSO__xString_NullAnimationFactory(this, jgetf_HINT(l_touchButtonGenericActionResource), l_nullAnimationFactory)
     if ((jexc != 0)) {
         return 0
     }
@@ -238,15 +210,11 @@ function TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initIma
     if ((jexc != 0)) {
         return 0
     }
-    jm_waitForImage_2__hOS(l_imageCompleteUtil, l_touchButtonDownResourceImage, jgetf_RESOURCE(l_touchButtonDownResource))
+    jm_waitForImage_2__hOS__xImage_String(l_imageCompleteUtil, l_touchButtonStartResourceImage, jgetf_RESOURCE(l_touchButtonStartResource))
     if ((jexc != 0)) {
         return 0
     }
-    jm_add_2__hSU(this, jgetf_RESOURCE(l_touchButtonDownResource), OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU(l_touchButtonDownResourceImage, AnimationBehaviorFactory__s_getInstance_0()))
-    if ((jexc != 0)) {
-        return 0
-    }
-    jm_add_2__hSO(this, jgetf_HINT(l_touchButtonDownResource), l_nullAnimationFactory)
+    jm_add_2__hSU__xString_0(this, jgetf_RESOURCE(l_touchButtonStartResource), OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU__xImage_0(l_touchButtonStartResourceImage, AnimationBehaviorFactory__s_getInstance_0()))
     if ((jexc != 0)) {
         return 0
     }
@@ -254,31 +222,15 @@ function TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initIma
     if ((jexc != 0)) {
         return 0
     }
-    jm_waitForImage_2__hOS(l_imageCompleteUtil, l_touchButtonTurnLeftResourceImage, jgetf_RESOURCE(l_touchButtonTurnLeftResource))
+    jm_waitForImage_2__hOS__xImage_String(l_imageCompleteUtil, l_touchButtonUpResourceImage, jgetf_RESOURCE(l_touchButtonUpResource))
     if ((jexc != 0)) {
         return 0
     }
-    jm_add_2__hSU(this, jgetf_RESOURCE(l_touchButtonTurnLeftResource), OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU(l_touchButtonTurnLeftResourceImage, AnimationBehaviorFactory__s_getInstance_0()))
+    jm_add_2__hSU__xString_0(this, jgetf_RESOURCE(l_touchButtonUpResource), OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU__xImage_0(l_touchButtonUpResourceImage, AnimationBehaviorFactory__s_getInstance_0()))
     if ((jexc != 0)) {
         return 0
     }
-    jm_add_2__hSO(this, jgetf_HINT(l_touchButtonTurnLeftResource), l_nullAnimationFactory)
-    if ((jexc != 0)) {
-        return 0
-    }
-    jm_addPortion_3__hISI(l_progressCanvas, l_portion, l_loadingString, ((l_index = ji(l_index + 1)) == -2147483648 ? 2147483647 : l_index - 1))
-    if ((jexc != 0)) {
-        return 0
-    }
-    jm_waitForImage_2__hOS(l_imageCompleteUtil, l_touchButtonTurnRightResourceImage, jgetf_RESOURCE(l_touchButtonTurnRightResource))
-    if ((jexc != 0)) {
-        return 0
-    }
-    jm_add_2__hSU(this, jgetf_RESOURCE(l_touchButtonTurnRightResource), OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU(l_touchButtonTurnRightResourceImage, AnimationBehaviorFactory__s_getInstance_0()))
-    if ((jexc != 0)) {
-        return 0
-    }
-    jm_add_2__hSO(this, jgetf_HINT(l_touchButtonTurnRightResource), l_nullAnimationFactory)
+    jm_add_2__hSO__xString_NullAnimationFactory(this, jgetf_HINT(l_touchButtonUpResource), l_nullAnimationFactory)
     if ((jexc != 0)) {
         return 0
     }
@@ -286,15 +238,15 @@ function TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initIma
     if ((jexc != 0)) {
         return 0
     }
-    jm_waitForImage_2__hOS(l_imageCompleteUtil, l_touchButtonStrafeLeftResourceImage, jgetf_RESOURCE(l_touchButtonStrafeLeftResource))
+    jm_waitForImage_2__hOS__xImage_String(l_imageCompleteUtil, l_touchButtonDownResourceImage, jgetf_RESOURCE(l_touchButtonDownResource))
     if ((jexc != 0)) {
         return 0
     }
-    jm_add_2__hSU(this, jgetf_RESOURCE(l_touchButtonStrafeLeftResource), OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU(l_touchButtonStrafeLeftResourceImage, AnimationBehaviorFactory__s_getInstance_0()))
+    jm_add_2__hSU__xString_0(this, jgetf_RESOURCE(l_touchButtonDownResource), OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU__xImage_0(l_touchButtonDownResourceImage, AnimationBehaviorFactory__s_getInstance_0()))
     if ((jexc != 0)) {
         return 0
     }
-    jm_add_2__hSO(this, jgetf_HINT(l_touchButtonStrafeLeftResource), l_nullAnimationFactory)
+    jm_add_2__hSO__xString_NullAnimationFactory(this, jgetf_HINT(l_touchButtonDownResource), l_nullAnimationFactory)
     if ((jexc != 0)) {
         return 0
     }
@@ -302,15 +254,63 @@ function TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initIma
     if ((jexc != 0)) {
         return 0
     }
-    jm_waitForImage_2__hOS(l_imageCompleteUtil, l_touchButtonStrafeRightResourceImage, jgetf_RESOURCE(l_touchButtonStrafeRightResource))
+    jm_waitForImage_2__hOS__xImage_String(l_imageCompleteUtil, l_touchButtonTurnLeftResourceImage, jgetf_RESOURCE(l_touchButtonTurnLeftResource))
     if ((jexc != 0)) {
         return 0
     }
-    jm_add_2__hSU(this, jgetf_RESOURCE(l_touchButtonStrafeRightResource), OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU(l_touchButtonStrafeRightResourceImage, AnimationBehaviorFactory__s_getInstance_0()))
+    jm_add_2__hSU__xString_0(this, jgetf_RESOURCE(l_touchButtonTurnLeftResource), OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU__xImage_0(l_touchButtonTurnLeftResourceImage, AnimationBehaviorFactory__s_getInstance_0()))
     if ((jexc != 0)) {
         return 0
     }
-    jm_add_2__hSO(this, jgetf_HINT(l_touchButtonStrafeRightResource), l_nullAnimationFactory)
+    jm_add_2__hSO__xString_NullAnimationFactory(this, jgetf_HINT(l_touchButtonTurnLeftResource), l_nullAnimationFactory)
+    if ((jexc != 0)) {
+        return 0
+    }
+    jm_addPortion_3__hISI(l_progressCanvas, l_portion, l_loadingString, ((l_index = ji(l_index + 1)) == -2147483648 ? 2147483647 : l_index - 1))
+    if ((jexc != 0)) {
+        return 0
+    }
+    jm_waitForImage_2__hOS__xImage_String(l_imageCompleteUtil, l_touchButtonTurnRightResourceImage, jgetf_RESOURCE(l_touchButtonTurnRightResource))
+    if ((jexc != 0)) {
+        return 0
+    }
+    jm_add_2__hSU__xString_0(this, jgetf_RESOURCE(l_touchButtonTurnRightResource), OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU__xImage_0(l_touchButtonTurnRightResourceImage, AnimationBehaviorFactory__s_getInstance_0()))
+    if ((jexc != 0)) {
+        return 0
+    }
+    jm_add_2__hSO__xString_NullAnimationFactory(this, jgetf_HINT(l_touchButtonTurnRightResource), l_nullAnimationFactory)
+    if ((jexc != 0)) {
+        return 0
+    }
+    jm_addPortion_3__hISI(l_progressCanvas, l_portion, l_loadingString, ((l_index = ji(l_index + 1)) == -2147483648 ? 2147483647 : l_index - 1))
+    if ((jexc != 0)) {
+        return 0
+    }
+    jm_waitForImage_2__hOS__xImage_String(l_imageCompleteUtil, l_touchButtonStrafeLeftResourceImage, jgetf_RESOURCE(l_touchButtonStrafeLeftResource))
+    if ((jexc != 0)) {
+        return 0
+    }
+    jm_add_2__hSU__xString_0(this, jgetf_RESOURCE(l_touchButtonStrafeLeftResource), OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU__xImage_0(l_touchButtonStrafeLeftResourceImage, AnimationBehaviorFactory__s_getInstance_0()))
+    if ((jexc != 0)) {
+        return 0
+    }
+    jm_add_2__hSO__xString_NullAnimationFactory(this, jgetf_HINT(l_touchButtonStrafeLeftResource), l_nullAnimationFactory)
+    if ((jexc != 0)) {
+        return 0
+    }
+    jm_addPortion_3__hISI(l_progressCanvas, l_portion, l_loadingString, ((l_index = ji(l_index + 1)) == -2147483648 ? 2147483647 : l_index - 1))
+    if ((jexc != 0)) {
+        return 0
+    }
+    jm_waitForImage_2__hOS__xImage_String(l_imageCompleteUtil, l_touchButtonStrafeRightResourceImage, jgetf_RESOURCE(l_touchButtonStrafeRightResource))
+    if ((jexc != 0)) {
+        return 0
+    }
+    jm_add_2__hSU__xString_0(this, jgetf_RESOURCE(l_touchButtonStrafeRightResource), OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU__xImage_0(l_touchButtonStrafeRightResourceImage, AnimationBehaviorFactory__s_getInstance_0()))
+    if ((jexc != 0)) {
+        return 0
+    }
+    jm_add_2__hSO__xString_NullAnimationFactory(this, jgetf_HINT(l_touchButtonStrafeRightResource), l_nullAnimationFactory)
     if ((jexc != 0)) {
         return 0
     }
@@ -319,12 +319,12 @@ function TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initIma
         if ((jexc != 0)) {
             return 0
         }
-        jm_add_2__hSU(this, jgetf_HINT(l_touchButtonStartResource), OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU(l_touchButtonStartHintResource, AnimationBehaviorFactory__s_getInstance_0()))
+        jm_add_2__hSU__xString_0(this, jgetf_HINT(l_touchButtonStartResource), OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU__xImage_0(l_touchButtonStartHintResource, AnimationBehaviorFactory__s_getInstance_0()))
         if ((jexc != 0)) {
             return 0
         }
     } else {
-        jm_add_2__hSO(this, jgetf_HINT(l_touchButtonStartResource), l_nullAnimationFactory)
+        jm_add_2__hSO__xString_NullAnimationFactory(this, jgetf_HINT(l_touchButtonStartResource), l_nullAnimationFactory)
         if ((jexc != 0)) {
             return 0
         }

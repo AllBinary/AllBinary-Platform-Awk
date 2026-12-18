@@ -103,7 +103,7 @@ function GLUtil__m_makeFloatBuffer3_3__pDDD(this, p_p_a, p_p_b, p_p_c,    l_p_a,
     if ((jexc != 0)) {
         return 0
     }
-    jm_position_2__hOI(this, l_buffer, 0)
+    jm_position_2__hOI__xFloatBuffer_int(this, l_buffer, 0)
     if ((jexc != 0)) {
         return 0
     }
@@ -144,7 +144,7 @@ function GLUtil__m_makeFloatBuffer4_4__pDDDD(this, p_p_a, p_p_b, p_p_c, p_p_d,  
     if ((jexc != 0)) {
         return 0
     }
-    jm_position_2__hOI(this, l_buffer, 0)
+    jm_position_2__hOI__xFloatBuffer_int(this, l_buffer, 0)
     if ((jexc != 0)) {
         return 0
     }
@@ -152,7 +152,7 @@ function GLUtil__m_makeFloatBuffer4_4__pDDDD(this, p_p_a, p_p_b, p_p_c, p_p_d,  
     return 0
     return 0
 }
-function GLUtil__m_makeFloatBuffer_1__pO(this, p_byteBuffer,    l_byteBuffer, l_b, l_buffer, l_unsigned, l_v) {
+function GLUtil__m_makeFloatBuffer_1__pO__xByteBuffer(this, p_byteBuffer,    l_byteBuffer, l_b, l_buffer, l_unsigned, l_v) {
     l_byteBuffer = p_byteBuffer
     l_b = ByteBuffer__s_allocateDirect_1__hU(ji((jm_limit_0(l_byteBuffer) * GLUtil__uget_BYTES_PER_FLOAT(this))))
     if ((jexc != 0)) {
@@ -182,7 +182,7 @@ function GLUtil__m_makeFloatBuffer_1__pO(this, p_byteBuffer,    l_byteBuffer, l_
     if ((jexc != 0)) {
         return 0
     }
-    jm_position_2__hOI(this, l_buffer, 0)
+    jm_position_2__hOI__xFloatBuffer_int(this, l_buffer, 0)
     if ((jexc != 0)) {
         return 0
     }
@@ -190,14 +190,14 @@ function GLUtil__m_makeFloatBuffer_1__pO(this, p_byteBuffer,    l_byteBuffer, l_
     return 0
     return 0
 }
-function GLUtil__m_position_2__pOI(this, p_buffer, p_newPosition,    l_buffer, l_newPosition) {
+function GLUtil__m_position_2__pOI__xBuffer_int(this, p_buffer, p_newPosition,    l_buffer, l_newPosition) {
     l_buffer = p_buffer
     l_newPosition = p_newPosition
     return jm_position_1__hI(l_buffer, l_newPosition)
     return 0
     return 0
 }
-function GLUtil__m_rotateUVs_4__pADDD(this, p_uvs, p_angleDegrees, p_pivotU, p_pivotV,    l_uvs, l_angleDegrees, l_pivotU, l_pivotV, l_angleRad, l_cosA, l_sinA, l_i, jfirst_N67646, l_u, l_v, l_du, l_dv, l_ru, l_rv) {
+function GLUtil__m_rotateUVs_4__pADDD__xfloatA_float_float_float(this, p_uvs, p_angleDegrees, p_pivotU, p_pivotV,    l_uvs, l_angleDegrees, l_pivotU, l_pivotV, l_angleRad, l_cosA, l_sinA, l_i, jfirst_N67646, l_u, l_v, l_du, l_dv, l_ru, l_rv) {
     l_uvs = p_uvs
     l_angleDegrees = p_angleDegrees
     l_pivotU = p_pivotU

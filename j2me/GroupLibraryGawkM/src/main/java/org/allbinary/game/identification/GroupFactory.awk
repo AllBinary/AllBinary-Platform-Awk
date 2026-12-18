@@ -107,7 +107,7 @@ function GroupFactory__m_getNextGroupByName_1__pS(this, p_name,    l_name, l_gro
     return 0
     return 0
 }
-function GroupFactory__m_init_2__pIA(this, p_groups, p_nameArray,    l_groups, l_nameArray, l_stringMaker, l_stringUtil, l_TEAM, l_size, l_name) {
+function GroupFactory__m_init_2__pIA__xshort_StringA(this, p_groups, p_nameArray,    l_groups, l_nameArray, l_stringMaker, l_stringUtil, l_TEAM, l_size, l_name) {
     l_groups = p_groups
     l_nameArray = p_nameArray
     l_stringMaker = StringMaker__new_0()
@@ -146,7 +146,7 @@ function GroupFactory__m_init_2__pIA(this, p_groups, p_nameArray,    l_groups, l
                 break
             }
         }
-        jm_add_1__hO(GroupFactory__uget_list(this), Group__new_2(l_name, jr_i16((ji((l_size + 3))))))
+        jm_add_1__hO__xGroup(GroupFactory__uget_list(this), Group__new_2(l_name, jr_i16((ji((l_size + 3))))))
         if ((jexc != 0)) {
             break
         }

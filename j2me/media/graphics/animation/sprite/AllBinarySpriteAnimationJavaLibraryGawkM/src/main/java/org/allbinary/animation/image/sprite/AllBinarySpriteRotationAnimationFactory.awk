@@ -56,7 +56,7 @@ function AllBinarySpriteRotationAnimationFactory__s_createWH_2__pOO(p_image, p_a
     AllBinarySpriteRotationAnimationFactory__clinit()
     l_image = p_image
     l_animationBehaviorFactory = p_animationBehaviorFactory
-    return AllBinarySpriteRotationAnimationFactory__s_createWHDY_4__hOIIO(l_image, 0, 0, l_animationBehaviorFactory)
+    return AllBinarySpriteRotationAnimationFactory__s_createWHDY_4__hOIIO__xImage_int_int_AnimationBehaviorFactory(l_image, 0, 0, l_animationBehaviorFactory)
     return 0
     return 0
 }
@@ -126,7 +126,7 @@ function AllBinarySpriteRotationAnimationFactory__init_7(this, p_image, p_sequen
     }
     AllBinarySpriteRotationAnimationFactory__initFields(this)
     if (jt(jb((l_animationBehaviorFactory == AnimationBehaviorFactory__s_getInstance_0())))) {
-        ForcedLogUtil__s_log_2__hSO(jr_str(jr_lit("jls_1fe83860bc76887c")), this)
+        ForcedLogUtil__s_log_2__hSO__xString_0(jr_str(jr_lit("jls_1fe83860bc76887c")), this)
         if ((jexc != 0)) {
             return 0
         }
@@ -166,7 +166,7 @@ function AllBinarySpriteRotationAnimationFactory__m_initWH_2__pII(this, p_dx, p_
 }
 function AllBinarySpriteRotationAnimationFactory__m_getInstance_1__pI(this, p_instanceId,    l_instanceId, l_sprite) {
     l_instanceId = p_instanceId
-    l_sprite = jm_createImage_5__hUIIII(AllBinarySpriteRotationAnimationFactory__uget_animationFactorySpriteScaleUtil(this), jm_getImage_0(this), jgetf_width(AllBinarySpriteRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_height(AllBinarySpriteRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_scaleWidth(AllBinarySpriteRotationAnimationFactory__uget_scaleProperties(this)), jgetf_scaleHeight(AllBinarySpriteRotationAnimationFactory__uget_scaleProperties(this)))
+    l_sprite = jm_createImage_5__hUIIII__x0_int_int_int_int(AllBinarySpriteRotationAnimationFactory__uget_animationFactorySpriteScaleUtil(this), jm_getImage_0(this), jgetf_width(AllBinarySpriteRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_height(AllBinarySpriteRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_scaleWidth(AllBinarySpriteRotationAnimationFactory__uget_scaleProperties(this)), jgetf_scaleHeight(AllBinarySpriteRotationAnimationFactory__uget_scaleProperties(this)))
     if ((jexc != 0)) {
         return 0
     }
@@ -178,7 +178,7 @@ function AllBinarySpriteRotationAnimationFactory__m_getInstance_1__pI(this, p_in
     return 0
     return 0
 }
-function AllBinarySpriteRotationAnimationFactory__m_getInstanceAnimation_1__pO(this, p_animationInterface,    l_animationInterface) {
+function AllBinarySpriteRotationAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation(this, p_animationInterface,    l_animationInterface) {
     l_animationInterface = p_animationInterface
     return jm_getInstance_1__hI(this, 0)
     return 0

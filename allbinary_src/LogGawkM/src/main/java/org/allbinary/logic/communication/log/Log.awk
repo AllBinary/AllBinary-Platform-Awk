@@ -96,7 +96,7 @@ function Log__m_toString_0(this,    l_className, l_clazz) {
             return 0
         }
     }
-    return jm_get_4__hSSSO(Log__uget_logFormatUtil(this), l_className, Log__uget_functionName(this), Log__uget_specialMessage(this), Log__uget_exception(this))
+    return jm_get_4__hSSSO__xString_String_String_0(Log__uget_logFormatUtil(this), l_className, Log__uget_functionName(this), Log__uget_specialMessage(this), Log__uget_exception(this))
     return 0
     return 0
 }

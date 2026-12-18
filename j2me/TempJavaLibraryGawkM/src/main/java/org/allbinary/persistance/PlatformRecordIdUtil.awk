@@ -71,7 +71,7 @@ function PlatformRecordIdUtil__s_getInstance_0() {
     return 0
     return 0
 }
-function PlatformRecordIdUtil__m_getRecordId_2__pOS(this, p_abeClientInformation, p_baseRecordId,    l_abeClientInformation, l_baseRecordId) {
+function PlatformRecordIdUtil__m_getRecordId_2__pOS__xAbeClientInformationInterface_String(this, p_abeClientInformation, p_baseRecordId,    l_abeClientInformation, l_baseRecordId) {
     l_abeClientInformation = p_abeClientInformation
     l_baseRecordId = p_baseRecordId
     return jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_toShortString_0(l_abeClientInformation)), jgetf_UNDERSCORE(CommonSeps__s_getInstance_0())), PlatformRecordIdUtil__uget_PLATFORM_SHORT_NAME(this)), l_baseRecordId))

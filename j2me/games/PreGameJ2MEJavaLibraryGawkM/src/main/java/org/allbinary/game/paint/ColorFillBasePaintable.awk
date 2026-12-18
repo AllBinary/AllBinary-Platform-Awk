@@ -41,7 +41,7 @@ function ColorFillBasePaintable__init_1(this, p_basicColor,    l_basicColor) {
         return 0
     }
     ColorFillBasePaintable__initFields(this)
-    jm_setBasicColorP_1__hO(this, l_basicColor)
+    jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
     if ((jexc != 0)) {
         return 0
     }
@@ -58,7 +58,7 @@ function ColorFillBasePaintable__new_1(p_basicColor,    this) {
     return this
     return 0
 }
-function ColorFillBasePaintable__m_setBasicColorP_1__pO(this, p_basicColor,    l_basicColor) {
+function ColorFillBasePaintable__m_setBasicColorP_1__pO__xBasicColor(this, p_basicColor,    l_basicColor) {
     l_basicColor = p_basicColor
     ColorFillBasePaintable__uset_basicColor(this, l_basicColor)
     jm_setColor_1__hI(this, jm_intValue_0(jm_getBasicColorP_0(this)))
@@ -84,7 +84,7 @@ function ColorFillBasePaintable__m_setColor_1__pI(this, p_color,    l_color) {
     return 0
     return 0
 }
-function ColorFillBasePaintable__m_paint_1__pO(this, p_graphics,    l_graphics) {
+function ColorFillBasePaintable__m_paint_1__pO__xGraphics(this, p_graphics,    l_graphics) {
     l_graphics = p_graphics
     return 0
     return 0

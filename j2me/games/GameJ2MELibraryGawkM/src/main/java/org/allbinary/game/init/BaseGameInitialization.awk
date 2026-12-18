@@ -87,11 +87,11 @@ function BaseGameInitialization__m_initKey_1__pI(this, p_portion,    l_portion) 
     return 0
     return 0
 }
-function BaseGameInitialization__m_initKeyMapping_2__pOI(this, p_abeClientInformation, p_portion,    l_abeClientInformation, l_portion) {
+function BaseGameInitialization__m_initKeyMapping_2__pOI__xAbeClientInformationInterface_int(this, p_abeClientInformation, p_portion,    l_abeClientInformation, l_portion) {
     l_abeClientInformation = p_abeClientInformation
     l_portion = p_portion
     if (jt(jm_isChangedFeature_1__hU(ChangedGameFeatureListener__s_getInstance_0(), jgetf_INPUT_MAPPING(InputFeatureFactory__s_getInstance_0())))) {
-        jm_init_1__hO(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0()), l_abeClientInformation)
+        jm_init_1__hO__xAbeClientInformationInterface(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0()), l_abeClientInformation)
         if ((jexc != 0)) {
             return 0
         }
@@ -107,7 +107,7 @@ function BaseGameInitialization__m_initKeyMapping_2__pOI(this, p_abeClientInform
     return 0
     return 0
 }
-function BaseGameInitialization__m_init_3__pOOI(this, p_abeClientInformation, p_commandListener, p_level,    l_abeClientInformation, l_commandListener, l_level, l_resourceLoadingLevelFactory, l_localPortion, l_progressCanvas) {
+function BaseGameInitialization__m_init_3__pOOI__xAbeClientInformationInterface_CommandListener_int(this, p_abeClientInformation, p_commandListener, p_level,    l_abeClientInformation, l_commandListener, l_level, l_resourceLoadingLevelFactory, l_localPortion, l_progressCanvas) {
     l_abeClientInformation = p_abeClientInformation
     l_commandListener = p_commandListener
     l_level = p_level
@@ -128,7 +128,7 @@ function BaseGameInitialization__m_init_3__pOOI(this, p_abeClientInformation, p_
         if ((jexc != 0)) {
             return 0
         }
-        jm_initKeyMapping_2__hOI(this, l_abeClientInformation, jm_getPortion_0(this))
+        jm_initKeyMapping_2__hOI__xAbeClientInformationInterface_int(this, l_abeClientInformation, jm_getPortion_0(this))
         if ((jexc != 0)) {
             return 0
         }

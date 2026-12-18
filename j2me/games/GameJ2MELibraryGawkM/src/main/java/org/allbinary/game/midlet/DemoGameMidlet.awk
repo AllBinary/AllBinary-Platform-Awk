@@ -68,7 +68,7 @@ function DemoGameMidlet__m_getHighestLevel_0(this) {
     return 0
 }
 function DemoGameMidlet__m_createDemoGameCanvasRunnableInterface_0(this) {
-    jm_putF_3__hSOS(DemoGameMidlet__uget_logUtil(this), jgetf_NOT_IMPLEMENTED(DemoGameMidlet__uget_commonStrings(this)), this, jgetf_CREATE(DemoGameMidlet__uget_commonStrings(this)))
+    jm_putF_3__hSOS__xString_0_String(DemoGameMidlet__uget_logUtil(this), jgetf_NOT_IMPLEMENTED(DemoGameMidlet__uget_commonStrings(this)), this, jgetf_CREATE(DemoGameMidlet__uget_commonStrings(this)))
     if ((jexc != 0)) {
         return 0
     }
@@ -76,7 +76,7 @@ function DemoGameMidlet__m_createDemoGameCanvasRunnableInterface_0(this) {
     return 0
     return 0
 }
-function DemoGameMidlet__m_createGameCanvasRunnable_1__pO(this, p_allBinaryGameLayerManager,    l_allBinaryGameLayerManager) {
+function DemoGameMidlet__m_createGameCanvasRunnable_1__pO__xAllBinaryGameLayerManager(this, p_allBinaryGameLayerManager,    l_allBinaryGameLayerManager) {
     l_allBinaryGameLayerManager = p_allBinaryGameLayerManager
     jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(DemoGameMidlet__uget_commonStrings(this))))
     if ((jexc != 0)) {
@@ -99,7 +99,7 @@ function DemoGameMidlet__m_postDemoSetup_0(this) {
     return 0
 }
 function DemoGameMidlet__m_setDemo_0(this,    l_progressCanvas) {
-    jm_putF_3__hSOS(DemoGameMidlet__uget_logUtil(this), jgetf_START(DemoGameMidlet__uget_commonStrings(this)), this, jr_str(jr_lit("jls_515e5c7ee06a6f66")))
+    jm_putF_3__hSOS__xString_0_String(DemoGameMidlet__uget_logUtil(this), jgetf_START(DemoGameMidlet__uget_commonStrings(this)), this, jr_str(jr_lit("jls_515e5c7ee06a6f66")))
     if ((jexc != 0)) {
         return 0
     }
@@ -111,7 +111,7 @@ function DemoGameMidlet__m_setDemo_0(this,    l_progressCanvas) {
     if ((jexc != 0)) {
         return 0
     }
-    jm_runTask_1__hO(PrimaryThreadPool__s_getInstance_0(), DemoRunnable__new_1(this))
+    jm_runTask_1__hO__xDemoRunnable(PrimaryThreadPool__s_getInstance_0(), DemoRunnable__new_1(this))
     if ((jexc != 0)) {
         return 0
     }
@@ -120,7 +120,7 @@ function DemoGameMidlet__m_setDemo_0(this,    l_progressCanvas) {
 }
 function DemoGameMidlet__m_createGame_0(this,    l_CREATE_GAME, l_progressCanvas, l_hashtable) {
     l_CREATE_GAME = jr_str(jr_lit("jls_3924a2b22fd88d22"))
-    jm_putF_3__hSOS(DemoGameMidlet__uget_logUtil(this), jgetf_START(DemoGameMidlet__uget_commonStrings(this)), this, l_CREATE_GAME)
+    jm_putF_3__hSOS__xString_0_String(DemoGameMidlet__uget_logUtil(this), jgetf_START(DemoGameMidlet__uget_commonStrings(this)), this, l_CREATE_GAME)
     if ((jexc != 0)) {
         return 0
     }
@@ -140,11 +140,11 @@ function DemoGameMidlet__m_createGame_0(this,    l_CREATE_GAME, l_progressCanvas
     if ((jexc != 0)) {
         return 0
     }
-    jm_runTask_1__hO(PrimaryThreadPool__s_getInstance_0(), CreateGameRunnable__new_2(this, l_hashtable))
+    jm_runTask_1__hO__xCreateGameRunnable(PrimaryThreadPool__s_getInstance_0(), CreateGameRunnable__new_2(this, l_hashtable))
     if ((jexc != 0)) {
         return 0
     }
-    jm_putF_3__hSOS(DemoGameMidlet__uget_logUtil(this), jgetf_END(DemoGameMidlet__uget_commonStrings(this)), this, l_CREATE_GAME)
+    jm_putF_3__hSOS__xString_0_String(DemoGameMidlet__uget_logUtil(this), jgetf_END(DemoGameMidlet__uget_commonStrings(this)), this, l_CREATE_GAME)
     if ((jexc != 0)) {
         return 0
     }

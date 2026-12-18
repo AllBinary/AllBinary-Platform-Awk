@@ -111,7 +111,7 @@ function LicenseInitInfo__m_getServerList_0(this) {
     return 0
     return 0
 }
-function LicenseInitInfo__m_setServerList_1__pO(this, p_servers,    l_servers) {
+function LicenseInitInfo__m_setServerList_1__pO__xBasicArrayList(this, p_servers,    l_servers) {
     l_servers = p_servers
     if (jt(jb((DebugFactory__s_getInstance_0() == NoDebug__s_getInstance_0())))) {
         LicenseInitInfo__uset_serverVector(this, l_servers)

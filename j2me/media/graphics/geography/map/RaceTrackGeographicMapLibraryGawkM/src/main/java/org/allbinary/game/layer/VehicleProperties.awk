@@ -58,7 +58,7 @@ function VehicleProperties__m_getVehicleFrictionProperties_0(this) {
     return 0
     return 0
 }
-function VehicleProperties__m_setVehicleFrictionProperties_1__pO(this, p_vehicleFrictionProperties,    l_vehicleFrictionProperties) {
+function VehicleProperties__m_setVehicleFrictionProperties_1__pO__xVehicleFrictionProperties(this, p_vehicleFrictionProperties,    l_vehicleFrictionProperties) {
     l_vehicleFrictionProperties = p_vehicleFrictionProperties
     VehicleProperties__uset_vehicleFrictionProperties(this, l_vehicleFrictionProperties)
     return 0

@@ -43,12 +43,12 @@ function OpenGLESGraphics__new_0(    this) {
     return this
     return 0
 }
-function OpenGLESGraphics__m_updateGL_1__pO(this, p_gl,    l_gl) {
+function OpenGLESGraphics__m_updateGL_1__pO__xGL(this, p_gl,    l_gl) {
     l_gl = p_gl
     return 0
     return 0
 }
-function OpenGLESGraphics__m_set_1__pO(this, p_gl,    l_gl) {
+function OpenGLESGraphics__m_set_1__pO__xGL(this, p_gl,    l_gl) {
     l_gl = p_gl
     return 0
     return 0
@@ -74,7 +74,7 @@ function OpenGLESGraphics__m_getGlP_0(this) {
     return 0
     return 0
 }
-function OpenGLESGraphics__m_setFontDebug_2__pOO(this, p_font, p_fontDebug,    l_font, l_fontDebug) {
+function OpenGLESGraphics__m_setFontDebug_2__pOO__xFont_FontDebugBase(this, p_font, p_fontDebug,    l_font, l_fontDebug) {
     l_font = p_font
     l_fontDebug = p_fontDebug
     jthrow(RuntimeException__new_0())

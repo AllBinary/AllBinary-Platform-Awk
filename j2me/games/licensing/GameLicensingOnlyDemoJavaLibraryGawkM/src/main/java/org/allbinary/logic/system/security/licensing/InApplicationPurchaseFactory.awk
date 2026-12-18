@@ -59,13 +59,13 @@ function InApplicationPurchaseFactory__new_0(    this) {
     return this
     return 0
 }
-function InApplicationPurchaseFactory__m_init_2__pOO(this, p_anyType, p_stateObject,    l_anyType, l_stateObject) {
+function InApplicationPurchaseFactory__m_init_2__pOO__xAny_Any(this, p_anyType, p_stateObject,    l_anyType, l_stateObject) {
     l_anyType = p_anyType
     l_stateObject = p_stateObject
     return 0
     return 0
 }
-function InApplicationPurchaseFactory__m_onCreate_2__pOO(this, p_anyType, p_stateObject,    l_anyType, l_stateObject) {
+function InApplicationPurchaseFactory__m_onCreate_2__pOO__xAny_Any(this, p_anyType, p_stateObject,    l_anyType, l_stateObject) {
     l_anyType = p_anyType
     l_stateObject = p_stateObject
     return 0
@@ -75,14 +75,14 @@ function InApplicationPurchaseFactory__m_onStart_0(this) {
     return 0
     return 0
 }
-function InApplicationPurchaseFactory__m_onResult_3__pIIO(this, p_requestCode, p_resultCode, p_data,    l_requestCode, l_resultCode, l_data) {
+function InApplicationPurchaseFactory__m_onResult_3__pIIO__xint_int_Any(this, p_requestCode, p_resultCode, p_data,    l_requestCode, l_resultCode, l_data) {
     l_requestCode = p_requestCode
     l_resultCode = p_resultCode
     l_data = p_data
     return 0
     return 0
 }
-function InApplicationPurchaseFactory__m_onSaveState_1__pO(this, p_anyType,    l_anyType) {
+function InApplicationPurchaseFactory__m_onSaveState_1__pO__xAny(this, p_anyType,    l_anyType) {
     l_anyType = p_anyType
     return 0
     return 0
@@ -95,18 +95,18 @@ function InApplicationPurchaseFactory__m_onDestroy_0(this) {
     return 0
     return 0
 }
-function InApplicationPurchaseFactory__m_purchase_1__pO(this, p_lockableFeature,    l_lockableFeature) {
+function InApplicationPurchaseFactory__m_purchase_1__pO__xLockableFeature(this, p_lockableFeature,    l_lockableFeature) {
     l_lockableFeature = p_lockableFeature
     return 0
     return 0
 }
-function InApplicationPurchaseFactory__m_isPurchased_1__pO(this, p_lockableFeature,    l_lockableFeature) {
+function InApplicationPurchaseFactory__m_isPurchased_1__pO__xLockableFeature(this, p_lockableFeature,    l_lockableFeature) {
     l_lockableFeature = p_lockableFeature
     return 0
     return 0
     return 0
 }
-function InApplicationPurchaseFactory__m_add_1__pO(this, p_lockableFeature,    l_lockableFeature) {
+function InApplicationPurchaseFactory__m_add_1__pO__xLockableFeature(this, p_lockableFeature,    l_lockableFeature) {
     l_lockableFeature = p_lockableFeature
     return 0
     return 0

@@ -63,7 +63,7 @@ function BaseRaceTrackGeographicMap__init_7(this, p_raceTrackInfo, p_raceTrackDa
         if ((jexc != 0)) {
             return 0
         }
-        jm_putF_3__hSOS(BaseRaceTrackGeographicMap__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings))
+        jm_putF_3__hSOS__xString_0_String(BaseRaceTrackGeographicMap__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings))
         if ((jexc != 0)) {
             return 0
         }
@@ -78,7 +78,7 @@ function BaseRaceTrackGeographicMap__init_7(this, p_raceTrackInfo, p_raceTrackDa
         if ((jexc != 0)) {
             return 0
         }
-        jm_putF_3__hSOS(BaseRaceTrackGeographicMap__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings))
+        jm_putF_3__hSOS__xString_0_String(BaseRaceTrackGeographicMap__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings))
         if ((jexc != 0)) {
             return 0
         }
@@ -105,13 +105,13 @@ function BaseRaceTrackGeographicMap__m_getRaceTrackInfo_0(this) {
     return 0
     return 0
 }
-function BaseRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO(this, p_aRaceTrackInfo,    l_aRaceTrackInfo) {
+function BaseRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO__xRaceTrackInfo(this, p_aRaceTrackInfo,    l_aRaceTrackInfo) {
     l_aRaceTrackInfo = p_aRaceTrackInfo
     BaseRaceTrackGeographicMap__uset_raceTrackInfo(this, l_aRaceTrackInfo)
     return 0
     return 0
 }
-function BaseRaceTrackGeographicMap__m_setMiniBasicGeographicMap_1__pO(this, p_miniBasicGeographicMap,    l_miniBasicGeographicMap) {
+function BaseRaceTrackGeographicMap__m_setMiniBasicGeographicMap_1__pO__xBasicGeographicMap(this, p_miniBasicGeographicMap,    l_miniBasicGeographicMap) {
     l_miniBasicGeographicMap = p_miniBasicGeographicMap
     BaseRaceTrackGeographicMap__uset_miniGeographicMap(this, l_miniBasicGeographicMap)
     return 0
@@ -127,7 +127,7 @@ function BaseRaceTrackGeographicMap__m_getRaceTrackData_0(this) {
     return 0
     return 0
 }
-function BaseRaceTrackGeographicMap__m_setRaceTrackData_1__pO(this, p_raceTrackData,    l_raceTrackData) {
+function BaseRaceTrackGeographicMap__m_setRaceTrackData_1__pO__xRaceTrackData(this, p_raceTrackData,    l_raceTrackData) {
     l_raceTrackData = p_raceTrackData
     BaseRaceTrackGeographicMap__uset_raceTrackData(this, l_raceTrackData)
     return 0
@@ -162,9 +162,9 @@ function BaseRaceTrackGeographicMap__m_getCellTypeFromMapCellTypeInt_1__pI(this,
     return 0
     return 0
 }
-function BaseRaceTrackGeographicMap__m_getCellTypeAt_1__pO(this, p_cellPosition,    l_cellPosition) {
+function BaseRaceTrackGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition(this, p_cellPosition,    l_cellPosition) {
     l_cellPosition = p_cellPosition
-    return BasicGeographicMap__m_getCellTypeAt_1__hO(this, l_cellPosition)
+    return BasicGeographicMap__m_getCellTypeAt_1__hO__xGeographicMapCellPosition(this, l_cellPosition)
     return 0
     return 0
 }

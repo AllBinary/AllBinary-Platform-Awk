@@ -65,9 +65,9 @@ function AdvancedRTSLayerUtil__s_getInstance_0() {
     return 0
     return 0
 }
-function AdvancedRTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO(this, p_baseRaceTrackGeographicMap,    l_baseRaceTrackGeographicMap, l_hashtable) {
+function AdvancedRTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO__xBaseRaceTrackGeographicMap(this, p_baseRaceTrackGeographicMap,    l_baseRaceTrackGeographicMap, l_hashtable) {
     l_baseRaceTrackGeographicMap = p_baseRaceTrackGeographicMap
-    l_hashtable = jm_createFakeRTSLayerHashtable_1__hO(RTSLayerUtil__s_getInstance_0(), l_baseRaceTrackGeographicMap)
+    l_hashtable = jm_createFakeRTSLayerHashtable_1__hO__xBaseRaceTrackGeographicMap(RTSLayerUtil__s_getInstance_0(), l_baseRaceTrackGeographicMap)
     if ((jexc != 0)) {
         return 0
     }

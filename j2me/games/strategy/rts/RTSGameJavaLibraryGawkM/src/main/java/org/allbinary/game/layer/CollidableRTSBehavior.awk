@@ -49,20 +49,20 @@ function CollidableRTSBehavior__new_1(p_collidable,    this) {
     return this
     return 0
 }
-function CollidableRTSBehavior__m_isCollision_2__pOO(this, p_ownerLayer, p_collidableInterfaceCompositeInterface,    l_ownerLayer, l_collidableInterfaceCompositeInterface, l_collisionTypeFactory, l_collisionType) {
+function CollidableRTSBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(this, p_ownerLayer, p_collidableInterfaceCompositeInterface,    l_ownerLayer, l_collidableInterfaceCompositeInterface, l_collisionTypeFactory, l_collisionType) {
     l_ownerLayer = p_ownerLayer
     l_collidableInterfaceCompositeInterface = p_collidableInterfaceCompositeInterface
     l_collisionTypeFactory = CollisionTypeFactory__s_getInstance_0()
     if ((jexc != 0)) {
         return 0
     }
-    l_collisionType = jm_getCollisionTypeWith_1__hO(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface), l_ownerLayer)
+    l_collisionType = jm_getCollisionTypeWith_1__hO__xCollidableCompositeLayer(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface), l_ownerLayer)
     if ((jexc != 0)) {
         return 0
     }
     if (jt(jb((l_collisionType == jgetf_PICKUP(l_collisionTypeFactory))))) {
     } else if (jt(jb((l_collisionType == jgetf_COLLISION(l_collisionTypeFactory))))) {
-        return CollidableDestroyableDamageableBehavior__m_isCollision_2__hOO(this, l_ownerLayer, l_collidableInterfaceCompositeInterface)
+        return CollidableDestroyableDamageableBehavior__m_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(this, l_ownerLayer, l_collidableInterfaceCompositeInterface)
     } else {
         if (jt(jb((jt(jb((jt(jb((jt(jb((jm_getX2_0(l_collidableInterfaceCompositeInterface) <= jm_getXP_0(l_ownerLayer)))) || jt(jb((jm_getY2_0(l_collidableInterfaceCompositeInterface) <= jm_getYP_0(l_ownerLayer))))))) || jt(jb((jm_getYP_0(l_collidableInterfaceCompositeInterface) >= jm_getY2_0(l_ownerLayer))))))) || jt(jb((jm_getXP_0(l_collidableInterfaceCompositeInterface) >= jm_getX2_0(l_ownerLayer)))))))) {
             return 0
@@ -74,25 +74,25 @@ function CollidableRTSBehavior__m_isCollision_2__pOO(this, p_ownerLayer, p_colli
     return 0
     return 0
 }
-function CollidableRTSBehavior__m_collide_2__pOO(this, p_ownerLayer, p_collidableInterfaceCompositeInterface,    l_ownerLayer, l_collidableInterfaceCompositeInterface, l_collisionTypeFactory, l_collisionType) {
+function CollidableRTSBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(this, p_ownerLayer, p_collidableInterfaceCompositeInterface,    l_ownerLayer, l_collidableInterfaceCompositeInterface, l_collisionTypeFactory, l_collisionType) {
     l_ownerLayer = p_ownerLayer
     l_collidableInterfaceCompositeInterface = p_collidableInterfaceCompositeInterface
     l_collisionTypeFactory = CollisionTypeFactory__s_getInstance_0()
     if ((jexc != 0)) {
         return 0
     }
-    l_collisionType = jm_getCollisionTypeWith_1__hO(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface), l_ownerLayer)
+    l_collisionType = jm_getCollisionTypeWith_1__hO__xCollidableCompositeLayer(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface), l_ownerLayer)
     if ((jexc != 0)) {
         return 0
     }
     if (jt(jb((l_collisionType == jgetf_PICKUP(l_collisionTypeFactory))))) {
     } else if (jt(jb((l_collisionType == jgetf_COLLISION(l_collisionTypeFactory))))) {
-        CollidableDestroyableDamageableBehavior__m_collide_2__hOO(this, l_ownerLayer, l_collidableInterfaceCompositeInterface)
+        CollidableDestroyableDamageableBehavior__m_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(this, l_ownerLayer, l_collidableInterfaceCompositeInterface)
         if ((jexc != 0)) {
             return 0
         }
     } else {
-        jm_collideNone_2__hOO(this, l_ownerLayer, l_collidableInterfaceCompositeInterface)
+        jm_collideNone_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(this, l_ownerLayer, l_collidableInterfaceCompositeInterface)
         if ((jexc != 0)) {
             return 0
         }
@@ -100,7 +100,7 @@ function CollidableRTSBehavior__m_collide_2__pOO(this, p_ownerLayer, p_collidabl
     return 0
     return 0
 }
-function CollidableRTSBehavior__m_collideNone_2__pOO(this, p_ownerLayer, p_collidableInterface,    l_ownerLayer, l_collidableInterface) {
+function CollidableRTSBehavior__m_collideNone_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(this, p_ownerLayer, p_collidableInterface,    l_ownerLayer, l_collidableInterface) {
     l_ownerLayer = p_ownerLayer
     l_collidableInterface = p_collidableInterface
     return 0

@@ -60,7 +60,7 @@ function PathFindingNodeCostInfoFactoryBase__new_0(    this) {
     return this
     return 0
 }
-function PathFindingNodeCostInfoFactoryBase__m_create_5__pOOOLL(this, p_geographicMapInterface, p_comingFromGeographicMapCellPosition, p_geographicMapCellPosition, p_costFromStart, p_costToEnd,    l_geographicMapInterface, l_comingFromGeographicMapCellPosition, l_geographicMapCellPosition, l_costFromStart, l_costToEnd) {
+function PathFindingNodeCostInfoFactoryBase__m_create_5__pOOOLL__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition_long_long(this, p_geographicMapInterface, p_comingFromGeographicMapCellPosition, p_geographicMapCellPosition, p_costFromStart, p_costToEnd,    l_geographicMapInterface, l_comingFromGeographicMapCellPosition, l_geographicMapCellPosition, l_costFromStart, l_costToEnd) {
     l_geographicMapInterface = p_geographicMapInterface
     l_comingFromGeographicMapCellPosition = p_comingFromGeographicMapCellPosition
     l_geographicMapCellPosition = p_geographicMapCellPosition
@@ -73,7 +73,7 @@ function PathFindingNodeCostInfoFactoryBase__m_create_5__pOOOLL(this, p_geograph
     return 0
     return 0
 }
-function PathFindingNodeCostInfoFactoryBase__m_getTotalCost_3__pOOO(this, p_geographicMapInterface, p_comingFromGeographicMapCellPosition, p_geographicMapCellPosition,    l_geographicMapInterface, l_comingFromGeographicMapCellPosition, l_geographicMapCellPosition) {
+function PathFindingNodeCostInfoFactoryBase__m_getTotalCost_3__pOOO__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition(this, p_geographicMapInterface, p_comingFromGeographicMapCellPosition, p_geographicMapCellPosition,    l_geographicMapInterface, l_comingFromGeographicMapCellPosition, l_geographicMapCellPosition) {
     l_geographicMapInterface = p_geographicMapInterface
     l_comingFromGeographicMapCellPosition = p_comingFromGeographicMapCellPosition
     l_geographicMapCellPosition = p_geographicMapCellPosition

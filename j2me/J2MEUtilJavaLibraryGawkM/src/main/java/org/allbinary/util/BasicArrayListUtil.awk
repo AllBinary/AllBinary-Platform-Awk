@@ -79,9 +79,9 @@ function BasicArrayListUtil__s_getInstance_0() {
     return 0
     return 0
 }
-function BasicArrayListUtil__m_getRandom_1__pO(this, p_list,    l_list, l_i_random) {
+function BasicArrayListUtil__m_getRandom_1__pO__xBasicArrayList(this, p_list,    l_list, l_i_random) {
     l_list = p_list
-    l_i_random = jm_getRandomIndex_1__hO(this, l_list)
+    l_i_random = jm_getRandomIndex_1__hO__xBasicArrayList(this, l_list)
     if ((jexc != 0)) {
         return 0
     }
@@ -89,13 +89,13 @@ function BasicArrayListUtil__m_getRandom_1__pO(this, p_list,    l_list, l_i_rand
     return 0
     return 0
 }
-function BasicArrayListUtil__m_getRandomIndex_1__pO(this, p_list,    l_list) {
+function BasicArrayListUtil__m_getRandomIndex_1__pO__xBasicArrayList(this, p_list,    l_list) {
     l_list = p_list
     return jm_getAbsoluteNextInt_1__hI(BasicArrayListUtil__uget_myRandomFactory(this), jm_size_0(l_list))
     return 0
     return 0
 }
-function BasicArrayListUtil__m_reverse_1__pO(this, p_list,    l_list, l_lastMinusOneIndex, l_temp, l_size, l_secondSwapIndex, l_index, jfirst_N68114) {
+function BasicArrayListUtil__m_reverse_1__pO__xBasicArrayList(this, p_list,    l_list, l_lastMinusOneIndex, l_temp, l_size, l_secondSwapIndex, l_index, jfirst_N68114) {
     l_list = p_list
     l_lastMinusOneIndex = ji((jm_size_0(l_list) - 2))
     if ((jexc != 0)) {
@@ -119,11 +119,11 @@ function BasicArrayListUtil__m_reverse_1__pO(this, p_list,    l_list, l_lastMinu
         if ((jexc != 0)) {
             break
         }
-        jm_addAt_2__hIU(l_list, l_index, jm_removeAt_1__hI(l_list, l_secondSwapIndex))
+        jm_addAt_2__hIU__xint_0(l_list, l_index, jm_removeAt_1__hI(l_list, l_secondSwapIndex))
         if ((jexc != 0)) {
             break
         }
-        jm_addAt_2__hIO(l_list, ji((l_secondSwapIndex + 1)), l_temp)
+        jm_addAt_2__hIO__xint_Any(l_list, ji((l_secondSwapIndex + 1)), l_temp)
         if ((jexc != 0)) {
             break
         }
@@ -134,7 +134,7 @@ function BasicArrayListUtil__m_reverse_1__pO(this, p_list,    l_list, l_lastMinu
     return 0
     return 0
 }
-function BasicArrayListUtil__m_log_1__pO(this, p_list,    l_list, l_S_LABEL, l_size, l_stringBuffer, l_index, jfirst_N68640, l_usedList) {
+function BasicArrayListUtil__m_log_1__pO__xBasicArrayList(this, p_list,    l_list, l_S_LABEL, l_size, l_stringBuffer, l_index, jfirst_N68640, l_usedList) {
     l_list = p_list
     l_S_LABEL = jr_str(jr_lit("jls_fff68f98414677f1"))
     l_size = jm_size_0(l_list)
@@ -235,7 +235,7 @@ function BasicArrayListUtil__s_main_1__pA(p_args,    l_args, l_commonPhoneString
     if ((jexc != 0)) {
         return 0
     }
-    jm_reverse_1__hO(BasicArrayListUtil__s_getInstance_0(), l_list)
+    jm_reverse_1__hO__xBasicArrayList(BasicArrayListUtil__s_getInstance_0(), l_list)
     if ((jexc != 0)) {
         return 0
     }

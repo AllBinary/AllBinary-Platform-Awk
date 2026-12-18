@@ -52,7 +52,7 @@ function TouchButtonsListBuilder__new_0(    this) {
     return this
     return 0
 }
-function TouchButtonsListBuilder__m_addList_1__pO(this, p_list,    l_list, l_size, l_baseTouchInput, l_index, jfirst_N66811) {
+function TouchButtonsListBuilder__m_addList_1__pO__xBasicArrayList(this, p_list,    l_list, l_size, l_baseTouchInput, l_index, jfirst_N66811) {
     l_list = p_list
     l_size = jm_size_0(TouchButtonsListBuilder__uget_baseTouchInputList(this))
     if ((jexc != 0)) {
@@ -84,9 +84,9 @@ function TouchButtonsListBuilder__m_addList_1__pO(this, p_list,    l_list, l_siz
     return 0
     return 0
 }
-function TouchButtonsListBuilder__m_add_1__pO(this, p_baseTouchInput,    l_baseTouchInput) {
+function TouchButtonsListBuilder__m_add_1__pO__xBaseTouchInput(this, p_baseTouchInput,    l_baseTouchInput) {
     l_baseTouchInput = p_baseTouchInput
-    jm_add_1__hO(TouchButtonsListBuilder__uget_baseTouchInputList(this), l_baseTouchInput)
+    jm_add_1__hO__xBaseTouchInput(TouchButtonsListBuilder__uget_baseTouchInputList(this), l_baseTouchInput)
     if ((jexc != 0)) {
         return 0
     }

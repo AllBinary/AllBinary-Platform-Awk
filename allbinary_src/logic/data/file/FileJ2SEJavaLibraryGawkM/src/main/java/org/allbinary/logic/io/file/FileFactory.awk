@@ -72,10 +72,10 @@ function FileFactory__m_getInstance_1__pS(this, p_filePath,    l_filePath) {
     return 0
     return 0
 }
-function FileFactory__m_getInstance_2__pOS(this, p_file, p_childFilePath,    l_file, l_childFilePath) {
+function FileFactory__m_getInstance_2__pOS__xAbFile_String(this, p_file, p_childFilePath,    l_file, l_childFilePath) {
     l_file = p_file
     l_childFilePath = p_childFilePath
-    return AbFile__s_createAbFileWithChild_2__hOS(l_file, l_childFilePath)
+    return AbFile__s_createAbFileWithChild_2__hOS__xAbFile_String(l_file, l_childFilePath)
     return 0
     return 0
 }

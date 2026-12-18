@@ -120,7 +120,7 @@ function LogFormatUtil__new_0(    this) {
     return this
     return 0
 }
-function LogFormatUtil__m_get_4__pSSSO(this, p_className, p_functionName, p_specialMessage, p_exception,    l_className, l_functionName, l_specialMessage, l_exception, l_stringBuffer) {
+function LogFormatUtil__m_get_4__pSSSO__xString_String_String_Any(this, p_className, p_functionName, p_specialMessage, p_exception,    l_className, l_functionName, l_specialMessage, l_exception, l_stringBuffer) {
     l_className = p_className
     l_functionName = p_functionName
     l_specialMessage = p_specialMessage
@@ -129,7 +129,7 @@ function LogFormatUtil__m_get_4__pSSSO(this, p_className, p_functionName, p_spec
     if ((jexc != 0)) {
         return 0
     }
-    jm_append_1(l_stringBuffer, jr_strOf(jm_getO_1__hO(this, l_exception)))
+    jm_append_1(l_stringBuffer, jr_strOf(jm_getO_1__hO__xAny(this, l_exception)))
     if ((jexc != 0)) {
         return 0
     }
@@ -208,7 +208,7 @@ function LogFormatUtil__m_getF_2__pSS(this, p_className, p_functionName,    l_cl
     return 0
     return 0
 }
-function LogFormatUtil__m_getO_1__pO(this, p_exception,    l_exception, l_stringBuffer, l_exceptionAsString) {
+function LogFormatUtil__m_getO_1__pO__xAny(this, p_exception,    l_exception, l_stringBuffer, l_exceptionAsString) {
     l_exception = p_exception
     if (jt(jb((l_exception != jgetf_NULL_OBJECT(LogFormatUtil__uget_nullUtil(this)))))) {
         l_stringBuffer = StringMaker__new_0()
@@ -232,7 +232,7 @@ function LogFormatUtil__m_getO_1__pO(this, p_exception,    l_exception, l_string
             return 0
         }
         if (jt(jb((l_exception != jgetf_NULL_OBJECT(LogFormatUtil__uget_nullUtil(this)))))) {
-            jm_append_1__hS(l_stringBuffer, jm_getStackTrace_1__hO(LogFormatUtil__uget_exceptionUtil(this), l_exception))
+            jm_append_1__hS(l_stringBuffer, jm_getStackTrace_1__hO__xThrowable(LogFormatUtil__uget_exceptionUtil(this), l_exception))
             if ((jexc != 0)) {
                 return 0
             }

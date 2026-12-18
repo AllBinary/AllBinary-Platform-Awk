@@ -50,7 +50,7 @@ function UniformLightPositionOpenGLProcessor__new_2(p_shaderComposite, p_handleI
     return this
     return 0
 }
-function UniformLightPositionOpenGLProcessor__m_process_2__pOO(this, p_gl, p_unused,    l_gl, l_unused) {
+function UniformLightPositionOpenGLProcessor__m_process_2__pOO__xGL10_Any(this, p_gl, p_unused,    l_gl, l_unused) {
     l_gl = p_gl
     l_unused = p_unused
     return 0

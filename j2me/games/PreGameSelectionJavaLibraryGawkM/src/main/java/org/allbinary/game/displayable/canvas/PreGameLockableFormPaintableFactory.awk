@@ -51,7 +51,7 @@ function PreGameLockableFormPaintableFactory__new_1(p_lockedIndex,    this) {
     return this
     return 0
 }
-function PreGameLockableFormPaintableFactory__m_getInstanceItemPaintable_1__pO(this, p_paintableForm,    l_paintableForm) {
+function PreGameLockableFormPaintableFactory__m_getInstanceItemPaintable_1__pO__xPaintableForm(this, p_paintableForm,    l_paintableForm) {
     l_paintableForm = p_paintableForm
     return PreGameLockablePaintable__new_2(l_paintableForm, PreGameLockableFormPaintableFactory__uget_lockedIndex(this))
     return 0

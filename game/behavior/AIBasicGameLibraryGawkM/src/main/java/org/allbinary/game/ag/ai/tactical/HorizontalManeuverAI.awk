@@ -56,7 +56,7 @@ function HorizontalManeuverAI__new_2(p_ownerLayerInterface, p_gameInput,    this
     return this
     return 0
 }
-function HorizontalManeuverAI__m_processAI_1__pO(this, p_allBinaryLayerManager,    l_allBinaryLayerManager, l_ownerLayerInterface, l_x) {
+function HorizontalManeuverAI__m_processAI_1__pO__xAllBinaryLayerManager(this, p_allBinaryLayerManager,    l_allBinaryLayerManager, l_ownerLayerInterface, l_x) {
     l_allBinaryLayerManager = p_allBinaryLayerManager
     l_ownerLayerInterface = jm_getOwnerLayerInterface_0(this)
     if ((jexc != 0)) {

@@ -110,7 +110,7 @@ function BasicPlatormGeographicMapCellType__new_1(p_types,    this) {
     return this
     return 0
 }
-function BasicPlatormGeographicMapCellType__m_isType_1__pO(this, p_type,    l_type) {
+function BasicPlatormGeographicMapCellType__m_isType_1__pO__xGeographicMapCellType(this, p_type,    l_type) {
     l_type = p_type
     return jm_hasType_1__hI(this, jm_getType_0(l_type))
     return 0

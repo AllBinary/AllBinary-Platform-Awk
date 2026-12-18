@@ -84,9 +84,9 @@ function BasicGameDemoPaintable__m_setState_1__pI(this, p_state,    l_state) {
     return 0
     return 0
 }
-function BasicGameDemoPaintable__m_paint_1__pO(this, p_graphics,    l_graphics) {
+function BasicGameDemoPaintable__m_paint_1__pO__xGraphics(this, p_graphics,    l_graphics) {
     l_graphics = p_graphics
-    jm_paint_1__hO(jm_getCurrentStatePaintable_0(this), l_graphics)
+    jm_paint_1__hO__xGraphics(jm_getCurrentStatePaintable_0(this), l_graphics)
     if ((jexc != 0)) {
         return 0
     }
@@ -98,7 +98,7 @@ function BasicGameDemoPaintable__m_getHelpPaintableInterface_0(this) {
     return 0
     return 0
 }
-function BasicGameDemoPaintable__m_setCurrentStatePaintable_1__pO(this, p_currentStatePaintable,    l_currentStatePaintable) {
+function BasicGameDemoPaintable__m_setCurrentStatePaintable_1__pO__xPaintable(this, p_currentStatePaintable,    l_currentStatePaintable) {
     l_currentStatePaintable = p_currentStatePaintable
     BasicGameDemoPaintable__uset_currentStatePaintable(this, l_currentStatePaintable)
     return 0

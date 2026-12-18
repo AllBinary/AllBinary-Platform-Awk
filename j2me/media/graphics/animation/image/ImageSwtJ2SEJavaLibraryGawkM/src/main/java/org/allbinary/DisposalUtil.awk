@@ -71,14 +71,14 @@ function DisposalUtil__s_getInstance_0() {
     return 0
     return 0
 }
-function DisposalUtil__m_disposeImage_1__pO(this, p_image,    l_image, l_mutableImage) {
+function DisposalUtil__m_disposeImage_1__pO__xImage(this, p_image,    l_image, l_mutableImage) {
     l_image = p_image
     if (jt(jb((l_image == 0)))) {
         return 0
     }
     if (jt(jm_isMutable_0(l_image))) {
         l_mutableImage = l_image
-        jm_disposeResource_1__hO(this, jm_getImage_0(l_mutableImage))
+        jm_disposeResource_1__hO__xResource(this, jm_getImage_0(l_mutableImage))
         if ((jexc != 0)) {
             return 0
         }
@@ -87,7 +87,7 @@ function DisposalUtil__m_disposeImage_1__pO(this, p_image,    l_image, l_mutable
     return 0
     return 0
 }
-function DisposalUtil__m_disposeResource_1__pO(this, p_resource,    l_resource) {
+function DisposalUtil__m_disposeResource_1__pO__xResource(this, p_resource,    l_resource) {
     l_resource = p_resource
     if (jt(jnot(jm_isDisposed_0(l_resource)))) {
         jr_println(jgetf_CLOSE(DisposalUtil__uget_commonStrings(this)))

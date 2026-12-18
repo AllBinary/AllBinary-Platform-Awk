@@ -59,7 +59,7 @@ function HudGraphicsPosition__init_2(this, p_point, p_anchor,    l_point, l_anch
     if ((jexc != 0)) {
         return 0
     }
-    jm_setPoint_1__hO(this, l_point)
+    jm_setPoint_1__hO__xGPoint(this, l_point)
     if ((jexc != 0)) {
         return 0
     }
@@ -92,7 +92,7 @@ function HudGraphicsPosition__m_getPoint_0(this) {
     return 0
     return 0
 }
-function HudGraphicsPosition__m_setPoint_1__pO(this, p_point,    l_point) {
+function HudGraphicsPosition__m_setPoint_1__pO__xGPoint(this, p_point,    l_point) {
     l_point = p_point
     HudGraphicsPosition__uset_point(this, l_point)
     return 0

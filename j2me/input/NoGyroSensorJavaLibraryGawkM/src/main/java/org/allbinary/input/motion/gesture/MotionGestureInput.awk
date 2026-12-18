@@ -41,7 +41,7 @@ function MotionGestureInput__init_2(this, p_id, p_name,    l_id, l_name, l_input
     if ((jexc != 0)) {
         return 0
     }
-    jm_add_2__hIO(l_inputFactory, jm_getId_0(this), this)
+    jm_add_2__hIO__xint_0(l_inputFactory, jm_getId_0(this), this)
     if ((jexc != 0)) {
         return 0
     }

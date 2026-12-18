@@ -47,11 +47,11 @@ function AllBinaryTiledLayerFactory__new_0(    this) {
     return this
     return 0
 }
-function AllBinaryTiledLayerFactory__m_getInstance_2__pOO(this, p_raceTrackInfo, p_raceTrackData,    l_raceTrackInfo, l_raceTrackData, l_allbinaryTiledLayer, l_tiledLayer) {
+function AllBinaryTiledLayerFactory__m_getInstance_2__pOO__xRaceTrackInfo_RaceTrackData(this, p_raceTrackInfo, p_raceTrackData,    l_raceTrackInfo, l_raceTrackData, l_allbinaryTiledLayer, l_tiledLayer) {
     l_raceTrackInfo = p_raceTrackInfo
     l_raceTrackData = p_raceTrackData
     l_allbinaryTiledLayer = 0
-    l_tiledLayer = jm_getInstance_1__hO(TiledLayerFactory__new_0(), l_raceTrackData)
+    l_tiledLayer = jm_getInstance_1__hO__xRaceTrackData(TiledLayerFactory__new_0(), l_raceTrackData)
     if ((jexc != 0)) {
         return 0
     }
@@ -67,13 +67,13 @@ function AllBinaryTiledLayerFactory__m_getInstance_2__pOO(this, p_raceTrackInfo,
     return 0
     return 0
 }
-function AllBinaryTiledLayerFactory__m_getMiniInstance_1__pO(this, p_raceTrackData,    l_raceTrackData, l_smallIntegerSingletonFactory, l_tiledLayer, l_allbinaryTiledLayer) {
+function AllBinaryTiledLayerFactory__m_getMiniInstance_1__pO__xRaceTrackData(this, p_raceTrackData,    l_raceTrackData, l_smallIntegerSingletonFactory, l_tiledLayer, l_allbinaryTiledLayer) {
     l_raceTrackData = p_raceTrackData
     l_smallIntegerSingletonFactory = SmallIntegerSingletonFactory__s_getInstance_0()
     if ((jexc != 0)) {
         return 0
     }
-    l_tiledLayer = jm_getMiniInstance_1__hO(TiledLayerFactory__new_0(), l_raceTrackData)
+    l_tiledLayer = jm_getMiniInstance_1__hO__xRaceTrackData(TiledLayerFactory__new_0(), l_raceTrackData)
     if ((jexc != 0)) {
         return 0
     }

@@ -75,7 +75,7 @@ function RandomRotationFactory__s_getInstance_0() {
     return 0
     return 0
 }
-function RandomRotationFactory__m_getInstanceList_2__pOI(this, p_vector, p_howMuch,    l_vector, l_howMuch, l_graphicsPipe) {
+function RandomRotationFactory__m_getInstanceList_2__pOI__xBasicArrayList_int(this, p_vector, p_howMuch,    l_vector, l_howMuch, l_graphicsPipe) {
     l_vector = p_vector
     l_howMuch = p_howMuch
     l_graphicsPipe = BasicGraphicsPipeline__new_1(l_vector)

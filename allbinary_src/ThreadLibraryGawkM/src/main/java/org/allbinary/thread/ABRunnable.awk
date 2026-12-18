@@ -52,7 +52,7 @@ function ABRunnable__new_0(    this) {
     return this
     return 0
 }
-function ABRunnable__m_setThread_1__pO(this, p_thread,    l_thread) {
+function ABRunnable__m_setThread_1__pO__xThread(this, p_thread,    l_thread) {
     l_thread = p_thread
     return 0
     return 0

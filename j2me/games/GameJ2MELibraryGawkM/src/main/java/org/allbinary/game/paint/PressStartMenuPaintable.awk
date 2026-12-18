@@ -88,7 +88,7 @@ function PressStartMenuPaintable__new_0(    this) {
     return this
     return 0
 }
-function PressStartMenuPaintable__m_updateMeasurement_1__pO(this, p_graphics,    l_graphics, l_font) {
+function PressStartMenuPaintable__m_updateMeasurement_1__pO__xGraphics(this, p_graphics,    l_graphics, l_font) {
     l_graphics = p_graphics
     l_font = jm_getFont_0(l_graphics)
     if ((jexc != 0)) {
@@ -98,7 +98,7 @@ function PressStartMenuPaintable__m_updateMeasurement_1__pO(this, p_graphics,   
     if ((jexc != 0)) {
         return 0
     }
-    PressStartMenuPaintable__uset_line(this, ji(((ji((4 * MyFontProcessor__s_defaultCharWidth_1__hO(l_font)))) + (jishr(jm_getHeight_0(l_font), 1)))))
+    PressStartMenuPaintable__uset_line(this, ji(((ji((4 * MyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font)))) + (jishr(jm_getHeight_0(l_font), 1)))))
     if ((jexc != 0)) {
         return 0
     }
@@ -109,7 +109,7 @@ function PressStartMenuPaintable__m_updateMeasurement_1__pO(this, p_graphics,   
     return 0
     return 0
 }
-function PressStartMenuPaintable__m_paint_1__pO(this, p_graphics,    l_graphics) {
+function PressStartMenuPaintable__m_paint_1__pO__xGraphics(this, p_graphics,    l_graphics) {
     l_graphics = p_graphics
     if (jt(jm_isTimeTNT_0(PressStartMenuPaintable__uget_timeDelayHelper(this)))) {
         if (jt(jm_isFlash_0(this))) {
@@ -125,7 +125,7 @@ function PressStartMenuPaintable__m_paint_1__pO(this, p_graphics,    l_graphics)
         }
     }
     if (jt(jm_isFlash_0(this))) {
-        jm_process_1__hO(PressStartMenuPaintable__uget_myFontProcessor(this), l_graphics)
+        jm_process_1__hO__xGraphics(PressStartMenuPaintable__uget_myFontProcessor(this), l_graphics)
         if ((jexc != 0)) {
             return 0
         }

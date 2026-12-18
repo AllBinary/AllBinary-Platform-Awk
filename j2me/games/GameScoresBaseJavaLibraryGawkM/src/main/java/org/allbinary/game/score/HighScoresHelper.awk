@@ -56,9 +56,9 @@ function HighScoresHelper__new_0(    this) {
     return this
     return 0
 }
-function HighScoresHelper__m_setHighScoresArray_1__pA(this, p_highScoresArrayP,    l_highScoresArrayP) {
+function HighScoresHelper__m_setHighScoresArray_1__pA__xHighScoresA(this, p_highScoresArrayP,    l_highScoresArrayP) {
     l_highScoresArrayP = p_highScoresArrayP
-    HighScoresHelperBase__m_setHighScoresArray_1__hA(this, l_highScoresArrayP)
+    HighScoresHelperBase__m_setHighScoresArray_1__hA__xHighScoresA(this, l_highScoresArrayP)
     if ((jexc != 0)) {
         return 0
     }

@@ -73,7 +73,7 @@ function PathAnimation__new_2(p_pathFindingLayer, p_linePathAnimation,    this) 
     return this
     return 0
 }
-function PathAnimation__m_setAllBinaryGameLayerManager_1__pO(this, p_allBinaryGameLayerManager,    l_allBinaryGameLayerManager) {
+function PathAnimation__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager(this, p_allBinaryGameLayerManager,    l_allBinaryGameLayerManager) {
     l_allBinaryGameLayerManager = p_allBinaryGameLayerManager
     PathAnimation__uset_allBinaryGameLayerManagerP(this, l_allBinaryGameLayerManager)
     return 0
@@ -83,7 +83,7 @@ function PathAnimation__m_nextFrame_0(this) {
     return 0
     return 0
 }
-function PathAnimation__m_paintXY_3__pOII(this, p_graphics, p_x, p_y,    l_graphics, l_x, l_y, l_waypointBehaviorBase, l_geographicMapCellHistory, l_list, l_size, l_geographicMapCompositeInterface, l_geographicMapInterface, l_tiledLayer, l_geographicMapCellPosition, l_nextPoint, l_point, l_start, l_index, jfirst_N76923, l_e) {
+function PathAnimation__m_paintXY_3__pOII__xGraphics_int_int(this, p_graphics, p_x, p_y,    l_graphics, l_x, l_y, l_waypointBehaviorBase, l_geographicMapCellHistory, l_list, l_size, l_geographicMapCompositeInterface, l_geographicMapInterface, l_tiledLayer, l_geographicMapCellPosition, l_nextPoint, l_point, l_start, l_index, jfirst_N76938, l_e) {
     l_graphics = p_graphics
     l_x = p_x
     l_y = p_y
@@ -120,12 +120,12 @@ function PathAnimation__m_paintXY_3__pOII(this, p_graphics, p_x, p_y,    l_graph
                 l_point = 0
                 l_start = ji((l_size - 2))
                 l_index = 0
-                jfirst_N76923 = 1
+                jfirst_N76938 = 1
                 while (1) {
-                    if ((!jfirst_N76923)) {
+                    if ((!jfirst_N76938)) {
                         l_index = ji((l_index + 1))
                     }
-                    jfirst_N76923 = 0
+                    jfirst_N76938 = 0
                     if ((!jt(jb((l_index < ji((l_size - 1))))))) {
                         break
                     }
@@ -134,16 +134,16 @@ function PathAnimation__m_paintXY_3__pOII(this, p_graphics, p_x, p_y,    l_graph
                         if ((jexc != 0)) {
                             break
                         }
-                        jm_setBasicColorP3_3__hOUI(PathAnimation__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this), jm_getColor_0(this))
+                        jm_setBasicColorP3_3__hOUI__xGraphics_0_int(PathAnimation__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this), jm_getColor_0(this))
                         if ((jexc != 0)) {
                             break
                         }
-                    } else if (jt(jm_isVisited_1__hO(l_geographicMapCellHistory, l_geographicMapCellPosition))) {
+                    } else if (jt(jm_isVisited_1__hO__xGeographicMapCellPosition(l_geographicMapCellHistory, l_geographicMapCellPosition))) {
                         jm_setBasicColorP_1__hO(this, PathAnimation__uget_endColor(this))
                         if ((jexc != 0)) {
                             break
                         }
-                        jm_setBasicColorP3_3__hOUI(PathAnimation__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this), jm_getColor_0(this))
+                        jm_setBasicColorP3_3__hOUI__xGraphics_0_int(PathAnimation__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this), jm_getColor_0(this))
                         if ((jexc != 0)) {
                             break
                         }
@@ -152,7 +152,7 @@ function PathAnimation__m_paintXY_3__pOII(this, p_graphics, p_x, p_y,    l_graph
                         if ((jexc != 0)) {
                             break
                         }
-                        jm_setBasicColorP3_3__hOUI(PathAnimation__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this), jm_getColor_0(this))
+                        jm_setBasicColorP3_3__hOUI__xGraphics_0_int(PathAnimation__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this), jm_getColor_0(this))
                         if ((jexc != 0)) {
                             break
                         }
@@ -173,7 +173,7 @@ function PathAnimation__m_paintXY_3__pOII(this, p_graphics, p_x, p_y,    l_graph
                     if ((jexc != 0)) {
                         break
                     }
-                    jm_paint_4__hOOOO(PathAnimation__uget_linePathAnimation(this), l_graphics, l_point, l_nextPoint, l_tiledLayer)
+                    jm_paint_4__hOOOO__xGraphics_GPoint_GPoint_AllBinaryTiledLayer(PathAnimation__uget_linePathAnimation(this), l_graphics, l_point, l_nextPoint, l_tiledLayer)
                     if ((jexc != 0)) {
                         break
                     }
@@ -188,7 +188,7 @@ function PathAnimation__m_paintXY_3__pOII(this, p_graphics, p_x, p_y,    l_graph
     if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
         l_e = jexc
         jexc = 0
-        jm_putF_3__hSOS(PathAnimation__uget_logUtil(this), jr_str(jr_lit("jls_65ac08f5f878e644")), this, jgetf_PAINT(CanvasStrings__s_getInstance_0()))
+        jm_putF_3__hSOS__xString_0_String(PathAnimation__uget_logUtil(this), jr_str(jr_lit("jls_65ac08f5f878e644")), this, jgetf_PAINT(CanvasStrings__s_getInstance_0()))
         if ((jexc != 0)) {
             return 0
         }

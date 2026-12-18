@@ -51,15 +51,15 @@ function Aggression__init_3(this, p_ram, p_projectile, p_drops,    l_ram, l_proj
         return 0
     }
     Aggression__initFields(this)
-    jm_setRam_1__hO(this, l_ram)
+    jm_setRam_1__hO__xInteger(this, l_ram)
     if ((jexc != 0)) {
         return 0
     }
-    jm_setProjectile_1__hO(this, l_projectile)
+    jm_setProjectile_1__hO__xInteger(this, l_projectile)
     if ((jexc != 0)) {
         return 0
     }
-    jm_setDrops_1__hO(this, l_drops)
+    jm_setDrops_1__hO__xInteger(this, l_drops)
     if ((jexc != 0)) {
         return 0
     }
@@ -81,7 +81,7 @@ function Aggression__m_getRam_0(this) {
     return 0
     return 0
 }
-function Aggression__m_setRam_1__pO(this, p_ram,    l_ram) {
+function Aggression__m_setRam_1__pO__xInteger(this, p_ram,    l_ram) {
     l_ram = p_ram
     Aggression__uset_ram(this, l_ram)
     return 0
@@ -92,7 +92,7 @@ function Aggression__m_getProjectile_0(this) {
     return 0
     return 0
 }
-function Aggression__m_setProjectile_1__pO(this, p_projectile,    l_projectile) {
+function Aggression__m_setProjectile_1__pO__xInteger(this, p_projectile,    l_projectile) {
     l_projectile = p_projectile
     Aggression__uset_projectile(this, l_projectile)
     return 0
@@ -103,7 +103,7 @@ function Aggression__m_getDrops_0(this) {
     return 0
     return 0
 }
-function Aggression__m_setDrops_1__pO(this, p_drops,    l_drops) {
+function Aggression__m_setDrops_1__pO__xInteger(this, p_drops,    l_drops) {
     l_drops = p_drops
     Aggression__uset_drops(this, l_drops)
     return 0

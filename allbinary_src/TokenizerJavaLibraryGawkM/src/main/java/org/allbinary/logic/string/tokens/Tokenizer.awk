@@ -116,7 +116,7 @@ function Tokenizer__m_getInsideSep_1__pS(this, p_string,    l_string, l_tokenLis
     return 0
     return 0
 }
-function Tokenizer__m_getTokensFromString_2__pSO(this, p_string, p_tokenVector,    l_string, l_tokenVector, l_index, l_end) {
+function Tokenizer__m_getTokensFromString_2__pSO__xString_BasicArrayList(this, p_string, p_tokenVector,    l_string, l_tokenVector, l_index, l_end) {
     l_string = p_string
     l_tokenVector = p_tokenVector
     l_index = 0
@@ -150,7 +150,7 @@ function Tokenizer__m_getTokensFromString_2__pSO(this, p_string, p_tokenVector, 
     return 0
     return 0
 }
-function Tokenizer__m_getTokens_1__pO(this, p_stringVector,    l_stringVector, l_tokenHashtable, l_string, l_end, l_size, l_index, jfirst_N69647) {
+function Tokenizer__m_getTokens_1__pO__xBasicArrayList(this, p_stringVector,    l_stringVector, l_tokenHashtable, l_string, l_end, l_size, l_index, jfirst_N70873) {
     l_stringVector = p_stringVector
     l_tokenHashtable = jm_createHashtable_0(StdUtil__s_getInstance_0())
     if ((jexc != 0)) {
@@ -166,12 +166,12 @@ function Tokenizer__m_getTokens_1__pO(this, p_stringVector,    l_stringVector, l
         return 0
     }
     l_index = 0
-    jfirst_N69647 = 1
+    jfirst_N70873 = 1
     while (1) {
-        if ((!jfirst_N69647)) {
+        if ((!jfirst_N70873)) {
             l_index = ji((l_index + 1))
         }
-        jfirst_N69647 = 0
+        jfirst_N70873 = 0
         if ((!jt(jb((l_index < l_size))))) {
             break
         }

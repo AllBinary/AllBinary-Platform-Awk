@@ -67,7 +67,7 @@ function AbCrypt__m_init_1__pS(this, p_keyAsString,    l_keyAsString, l_commonSt
     }
     while (1) {
         while (1) {
-            Security__s_addProvider_1__hO(BouncyCastleProvider__new_0())
+            Security__s_addProvider_1__hO__xBouncyCastleProvider(BouncyCastleProvider__new_0())
             if ((jexc != 0)) {
                 break
             }
@@ -76,7 +76,7 @@ function AbCrypt__m_init_1__pS(this, p_keyAsString,    l_keyAsString, l_commonSt
         if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
             l_e = jexc
             jexc = 0
-            PreLogUtil__s_putOE_4__hSOSU(jgetf_EXCEPTION(l_commonStrings), this, jgetf_INIT(l_commonStrings), l_e)
+            PreLogUtil__s_putOE_4__hSOSU__xString_0_String_0(jgetf_EXCEPTION(l_commonStrings), this, jgetf_INIT(l_commonStrings), l_e)
             if ((jexc != 0)) {
                 break
             }
@@ -88,7 +88,7 @@ function AbCrypt__m_init_1__pS(this, p_keyAsString,    l_keyAsString, l_commonSt
         if ((jexc != 0)) {
             break
         }
-        l_keySpec = jm_getInstance_2__hSA(KeySpecFactory__s_getInstance_0(), AbCrypt__uget_algorithm(this), l_key)
+        l_keySpec = jm_getInstance_2__hSA__xString_byteA(KeySpecFactory__s_getInstance_0(), AbCrypt__uget_algorithm(this), l_key)
         if ((jexc != 0)) {
             break
         }
@@ -96,7 +96,7 @@ function AbCrypt__m_init_1__pS(this, p_keyAsString,    l_keyAsString, l_commonSt
         if ((jexc != 0)) {
             break
         }
-        l_secretKey = jm_generateSecret_1__hO(l_keyFactory, l_keySpec)
+        l_secretKey = jm_generateSecret_1__hO__xKeySpec(l_keyFactory, l_keySpec)
         if ((jexc != 0)) {
             break
         }
@@ -113,7 +113,7 @@ function AbCrypt__m_init_1__pS(this, p_keyAsString,    l_keyAsString, l_commonSt
     if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
         l_e = jexc
         jexc = 0
-        PreLogUtil__s_putOE_4__hSOSU(jr_str(jr_lit("jls_37c08f585c17f5d1")), this, jgetf_INIT(l_commonStrings), l_e)
+        PreLogUtil__s_putOE_4__hSOSU__xString_0_String_0(jr_str(jr_lit("jls_37c08f585c17f5d1")), this, jgetf_INIT(l_commonStrings), l_e)
         if ((jexc != 0)) {
             return 0
         }
@@ -124,16 +124,16 @@ function AbCrypt__m_init_1__pS(this, p_keyAsString,    l_keyAsString, l_commonSt
     return 0
     return 0
 }
-function AbCrypt__m_encrypt_1__pA(this, p_array,    l_array, l_e) {
+function AbCrypt__m_encrypt_1__pA__xbyteA(this, p_array,    l_array, l_e) {
     l_array = p_array
     while (1) {
-        return jm_encrypt_1__hA(AbCrypt__uget_secretComposite(this), l_array)
+        return jm_encrypt_1__hA__xbyteA(AbCrypt__uget_secretComposite(this), l_array)
         break
     }
     if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
         l_e = jexc
         jexc = 0
-        PreLogUtil__s_putOE_4__hSOSU(jr_str(jr_lit("jls_dd73901c2fa68014")), this, jr_str(jr_lit("jls_a20a03fd57c26623")), l_e)
+        PreLogUtil__s_putOE_4__hSOSU__xString_0_String_0(jr_str(jr_lit("jls_dd73901c2fa68014")), this, jr_str(jr_lit("jls_a20a03fd57c26623")), l_e)
         if ((jexc != 0)) {
             return 0
         }
@@ -145,16 +145,16 @@ function AbCrypt__m_encrypt_1__pA(this, p_array,    l_array, l_e) {
     return 0
     return 0
 }
-function AbCrypt__m_decrypt_1__pA(this, p_array,    l_array, l_e) {
+function AbCrypt__m_decrypt_1__pA__xbyteA(this, p_array,    l_array, l_e) {
     l_array = p_array
     while (1) {
-        return jm_decrypt_1__hA(AbCrypt__uget_secretComposite(this), l_array)
+        return jm_decrypt_1__hA__xbyteA(AbCrypt__uget_secretComposite(this), l_array)
         break
     }
     if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
         l_e = jexc
         jexc = 0
-        PreLogUtil__s_putOE_4__hSOSU(jr_str(jr_lit("jls_22f660162dab4e66")), this, jr_str(jr_lit("jls_e7f5efc7fcc17f95")), l_e)
+        PreLogUtil__s_putOE_4__hSOSU__xString_0_String_0(jr_str(jr_lit("jls_22f660162dab4e66")), this, jr_str(jr_lit("jls_e7f5efc7fcc17f95")), l_e)
         if ((jexc != 0)) {
             return 0
         }

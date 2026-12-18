@@ -47,7 +47,7 @@ function TopViewCharacterBehavior__new_0(    this) {
     return this
     return 0
 }
-function TopViewCharacterBehavior__m_terrainEvent_6__pOOIIAO(this, p_layer, p_direction, p_x, p_y, p_geographicMapInterfaceArray, p_geographicMapCellPosition,    l_layer, l_direction, l_x, l_y, l_geographicMapInterfaceArray, l_geographicMapCellPosition) {
+function TopViewCharacterBehavior__m_terrainEvent_6__pOOIIAO__xAllBinaryLayer_Direction_int_int_BasicGeographicMapA_GeographicMapCellPosition(this, p_layer, p_direction, p_x, p_y, p_geographicMapInterfaceArray, p_geographicMapCellPosition,    l_layer, l_direction, l_x, l_y, l_geographicMapInterfaceArray, l_geographicMapCellPosition) {
     l_layer = p_layer
     l_direction = p_direction
     l_x = p_x
@@ -57,7 +57,7 @@ function TopViewCharacterBehavior__m_terrainEvent_6__pOOIIAO(this, p_layer, p_di
     return 0
     return 0
 }
-function TopViewCharacterBehavior__m_terrainMove_4__pOAII(this, p_layer, p_geographicMapInterfaceArray, p_x, p_y,    l_layer, l_geographicMapInterfaceArray, l_x, l_y) {
+function TopViewCharacterBehavior__m_terrainMove_4__pOAII__xAllBinaryLayer_BasicGeographicMapA_int_int(this, p_layer, p_geographicMapInterfaceArray, p_x, p_y,    l_layer, l_geographicMapInterfaceArray, l_x, l_y) {
     l_layer = p_layer
     l_geographicMapInterfaceArray = p_geographicMapInterfaceArray
     l_x = p_x
@@ -65,18 +65,18 @@ function TopViewCharacterBehavior__m_terrainMove_4__pOAII(this, p_layer, p_geogr
     return 0
     return 0
 }
-function TopViewCharacterBehavior__m_hasSolidBlock_2__pAA(this, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray,    l_geographicMapInterfaceArray, l_geographicMapCellTypeArray, l_size, l_basicTopViewGeographicMapCellTypeFactory, l_index, jfirst_N70375) {
+function TopViewCharacterBehavior__m_hasSolidBlock_2__pAA__xBasicGeographicMapA_GeographicMapCellTypeA(this, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray,    l_geographicMapInterfaceArray, l_geographicMapCellTypeArray, l_size, l_basicTopViewGeographicMapCellTypeFactory, l_index, jfirst_N70390) {
     l_geographicMapInterfaceArray = p_geographicMapInterfaceArray
     l_geographicMapCellTypeArray = p_geographicMapCellTypeArray
     l_size = jr_alen(l_geographicMapInterfaceArray)
     l_basicTopViewGeographicMapCellTypeFactory = 0
     l_index = 0
-    jfirst_N70375 = 1
+    jfirst_N70390 = 1
     while (1) {
-        if ((!jfirst_N70375)) {
+        if ((!jfirst_N70390)) {
             l_index = ji((l_index + 1))
         }
-        jfirst_N70375 = 0
+        jfirst_N70390 = 0
         if ((!jt(jb((l_index < l_size))))) {
             break
         }

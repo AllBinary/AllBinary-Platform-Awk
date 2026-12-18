@@ -67,7 +67,7 @@ function Unit1DecalGameResources__init_0(this,    l_ROOT, l_SMALL, l_MEDIUM, l_S
     l_SIZE_FIVE = l_SMALL
     l_SIZE_SIX = l_SMALL
     l_SIZE = jr_aend(jr_abegin(5) + jr_aput(l_SMALL) + jr_aput(l_MEDIUM) + jr_aput(l_SIZE_FOUR) + jr_aput(l_SIZE_FIVE) + jr_aput(l_SIZE_SIX))
-    BasicGameResources__m_init_2__hSA(this, l_ROOT, l_SIZE)
+    BasicGameResources__m_init_2__hSA__xString_StringA(this, l_ROOT, l_SIZE)
     if ((jexc != 0)) {
         return 0
     }

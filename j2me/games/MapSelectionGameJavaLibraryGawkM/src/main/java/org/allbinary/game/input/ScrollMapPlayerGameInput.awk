@@ -158,12 +158,12 @@ function ScrollMapPlayerGameInput__m_scrollY_1__pI(this, p_anchor,    l_anchor, 
         return 0
     }
     if (jt(jb((l_anchor == Graphics__sget_TOP())))) {
-        jm_putF_3__hSOS(ScrollMapPlayerGameInput__uget_logUtil(this), jr_str(jr_lit("jls_b5b273408b7f9cc6")), this, jr_str(jr_lit("jls_bf6fcf7cee1d66db")))
+        jm_putF_3__hSOS__xString_0_String(ScrollMapPlayerGameInput__uget_logUtil(this), jr_str(jr_lit("jls_b5b273408b7f9cc6")), this, jr_str(jr_lit("jls_bf6fcf7cee1d66db")))
         if ((jexc != 0)) {
             return 0
         }
     } else if (jt(jb((l_anchor == Graphics__sget_BOTTOM())))) {
-        jm_putF_3__hSOS(ScrollMapPlayerGameInput__uget_logUtil(this), jr_str(jr_lit("jls_d2bb823243c5ac58")), this, jr_str(jr_lit("jls_bf6fcf7cee1d66db")))
+        jm_putF_3__hSOS__xString_0_String(ScrollMapPlayerGameInput__uget_logUtil(this), jr_str(jr_lit("jls_d2bb823243c5ac58")), this, jr_str(jr_lit("jls_bf6fcf7cee1d66db")))
         if ((jexc != 0)) {
             return 0
         }
@@ -176,7 +176,7 @@ function ScrollMapPlayerGameInput__m_scrollY_1__pI(this, p_anchor,    l_anchor, 
             return 0
         }
     } else if (jt(jb((l_anchor == Graphics__sget_VCENTER())))) {
-        jm_putF_3__hSOS(ScrollMapPlayerGameInput__uget_logUtil(this), jr_str(jr_lit("jls_3e135f82824ed744")), this, jr_str(jr_lit("jls_bf6fcf7cee1d66db")))
+        jm_putF_3__hSOS__xString_0_String(ScrollMapPlayerGameInput__uget_logUtil(this), jr_str(jr_lit("jls_3e135f82824ed744")), this, jr_str(jr_lit("jls_bf6fcf7cee1d66db")))
         if ((jexc != 0)) {
             return 0
         }
@@ -286,7 +286,7 @@ function ScrollMapPlayerGameInput__m_processInputKey_1__pI(this, p_key,    l_key
     return 0
     return 0
 }
-function ScrollMapPlayerGameInput__m_processInput_1__pO(this, p_layerManager,    l_layerManager, l_size, l_key, l_index, jfirst_N81940, l_gameKeyEvent, l_e) {
+function ScrollMapPlayerGameInput__m_processInput_1__pO__xAllBinaryLayerManager(this, p_layerManager,    l_layerManager, l_size, l_key, l_index, jfirst_N82018, l_gameKeyEvent, l_e) {
     l_layerManager = p_layerManager
     while (1) {
         l_size = jm_size_0(ScrollMapPlayerGameInput__uget_inputList(this))
@@ -295,12 +295,12 @@ function ScrollMapPlayerGameInput__m_processInput_1__pO(this, p_layerManager,   
         }
         l_key = 0
         l_index = 0
-        jfirst_N81940 = 1
+        jfirst_N82018 = 1
         while (1) {
-            if ((!jfirst_N81940)) {
+            if ((!jfirst_N82018)) {
                 l_index = ji((l_index + 1))
             }
-            jfirst_N81940 = 0
+            jfirst_N82018 = 0
             if ((!jt(jb((l_index < l_size))))) {
                 break
             }
@@ -336,7 +336,7 @@ function ScrollMapPlayerGameInput__m_processInput_1__pO(this, p_layerManager,   
     if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
         l_e = jexc
         jexc = 0
-        jm_put_4__hSOSU(ScrollMapPlayerGameInput__uget_logUtil(this), jgetf_EXCEPTION(ScrollMapPlayerGameInput__uget_commonStrings(this)), this, jgetf_PROCESS_INPUT(ScrollMapPlayerGameInput__uget_gameInputStrings(this)), l_e)
+        jm_put_4__hSOSU__xString_0_String_0(ScrollMapPlayerGameInput__uget_logUtil(this), jgetf_EXCEPTION(ScrollMapPlayerGameInput__uget_commonStrings(this)), this, jgetf_PROCESS_INPUT(ScrollMapPlayerGameInput__uget_gameInputStrings(this)), l_e)
         if ((jexc != 0)) {
             return 0
         }

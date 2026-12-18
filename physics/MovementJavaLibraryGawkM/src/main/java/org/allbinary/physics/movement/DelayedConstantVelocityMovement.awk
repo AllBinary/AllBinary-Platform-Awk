@@ -55,17 +55,17 @@ function DelayedConstantVelocityMovement__new_2(p_basicDecimal, p_velocityProper
     return this
     return 0
 }
-function DelayedConstantVelocityMovement__m_init_3__pOII(this, p_speedBasicDecimal, p_angle, p_otherAngle,    l_speedBasicDecimal, l_angle, l_otherAngle) {
+function DelayedConstantVelocityMovement__m_init_3__pOII__xBasicDecimal_int_int(this, p_speedBasicDecimal, p_angle, p_otherAngle,    l_speedBasicDecimal, l_angle, l_otherAngle) {
     l_speedBasicDecimal = p_speedBasicDecimal
     l_angle = p_angle
     l_otherAngle = p_otherAngle
     return 0
     return 0
 }
-function DelayedConstantVelocityMovement__m_process_1__pO(this, p_layer,    l_layer) {
+function DelayedConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer(this, p_layer,    l_layer) {
     l_layer = p_layer
     if (jt(jm_isTime_1__hL(DelayedConstantVelocityMovement__uget_timeDelayHelper(this), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0())))) {
-        BasicConstantVelocityMovement__m_process_1__hO(this, l_layer)
+        BasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer(this, l_layer)
         if ((jexc != 0)) {
             return 0
         }

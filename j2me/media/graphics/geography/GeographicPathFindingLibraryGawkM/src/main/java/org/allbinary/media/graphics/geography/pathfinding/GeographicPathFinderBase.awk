@@ -65,7 +65,7 @@ function GeographicPathFinderBase__new_0(    this) {
     return this
     return 0
 }
-function GeographicPathFinderBase__m_searchTotalPath_3__pOOI(this, p_startPathFindingNodeList, p_endPathFindingNodeList, p_totalPaths,    l_startPathFindingNodeList, l_endPathFindingNodeList, l_totalPaths) {
+function GeographicPathFinderBase__m_searchTotalPath_3__pOOI__xBasicArrayList_BasicArrayList_int(this, p_startPathFindingNodeList, p_endPathFindingNodeList, p_totalPaths,    l_startPathFindingNodeList, l_endPathFindingNodeList, l_totalPaths) {
     l_startPathFindingNodeList = p_startPathFindingNodeList
     l_endPathFindingNodeList = p_endPathFindingNodeList
     l_totalPaths = p_totalPaths
@@ -76,7 +76,7 @@ function GeographicPathFinderBase__m_searchTotalPath_3__pOOI(this, p_startPathFi
     return 0
     return 0
 }
-function GeographicPathFinderBase__m_searchTotalPathN_4__pOOIO(this, p_startPathFindingNodeList, p_endPathFindingNodeList, p_totalPaths, p_multipassState,    l_startPathFindingNodeList, l_endPathFindingNodeList, l_totalPaths, l_multipassState) {
+function GeographicPathFinderBase__m_searchTotalPathN_4__pOOIO__xBasicArrayList_BasicArrayList_int_MultipassState(this, p_startPathFindingNodeList, p_endPathFindingNodeList, p_totalPaths, p_multipassState,    l_startPathFindingNodeList, l_endPathFindingNodeList, l_totalPaths, l_multipassState) {
     l_startPathFindingNodeList = p_startPathFindingNodeList
     l_endPathFindingNodeList = p_endPathFindingNodeList
     l_totalPaths = p_totalPaths

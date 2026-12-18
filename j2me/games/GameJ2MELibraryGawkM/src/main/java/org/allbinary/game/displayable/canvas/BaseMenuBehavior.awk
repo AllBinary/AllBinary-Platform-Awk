@@ -66,13 +66,13 @@ function BaseMenuBehavior__s_getInstance_0() {
     return 0
     return 0
 }
-function BaseMenuBehavior__m_onDisplayChangeEvent_2__pOO(this, p_allBinaryGameCanvas, p_displayChangeEvent,    l_allBinaryGameCanvas, l_displayChangeEvent) {
+function BaseMenuBehavior__m_onDisplayChangeEvent_2__pOO__xAllBinaryGameCanvas_DisplayChangeEvent(this, p_allBinaryGameCanvas, p_displayChangeEvent,    l_allBinaryGameCanvas, l_displayChangeEvent) {
     l_allBinaryGameCanvas = p_allBinaryGameCanvas
     l_displayChangeEvent = p_displayChangeEvent
     return 0
     return 0
 }
-function BaseMenuBehavior__m_initSpecialPaint_1__pO(this, p_allBinaryGameCanvas,    l_allBinaryGameCanvas) {
+function BaseMenuBehavior__m_initSpecialPaint_1__pO__xAllBinaryGameCanvas(this, p_allBinaryGameCanvas,    l_allBinaryGameCanvas) {
     l_allBinaryGameCanvas = p_allBinaryGameCanvas
     jm_setNonBotPaintableP_1__hU(l_allBinaryGameCanvas, NullPaintable__s_getInstance_0())
     if ((jexc != 0)) {
@@ -81,22 +81,22 @@ function BaseMenuBehavior__m_initSpecialPaint_1__pO(this, p_allBinaryGameCanvas,
     return 0
     return 0
 }
-function BaseMenuBehavior__m_initMenu_1__pO(this, p_allBinaryGameCanvas,    l_allBinaryGameCanvas) {
+function BaseMenuBehavior__m_initMenu_1__pO__xAllBinaryGameCanvas(this, p_allBinaryGameCanvas,    l_allBinaryGameCanvas) {
     l_allBinaryGameCanvas = p_allBinaryGameCanvas
     return 0
     return 0
 }
-function BaseMenuBehavior__m_updateMenu_1__pO(this, p_allBinaryGameCanvas,    l_allBinaryGameCanvas) {
+function BaseMenuBehavior__m_updateMenu_1__pO__xAllBinaryGameCanvas(this, p_allBinaryGameCanvas,    l_allBinaryGameCanvas) {
     l_allBinaryGameCanvas = p_allBinaryGameCanvas
     return 0
     return 0
 }
-function BaseMenuBehavior__m_popupMenu_1__pO(this, p_allBinaryGameCanvas,    l_allBinaryGameCanvas) {
+function BaseMenuBehavior__m_popupMenu_1__pO__xAllBinaryGameCanvas(this, p_allBinaryGameCanvas,    l_allBinaryGameCanvas) {
     l_allBinaryGameCanvas = p_allBinaryGameCanvas
     return 0
     return 0
 }
-function BaseMenuBehavior__m_closeMenu_1__pO(this, p_allBinaryGameCanvas,    l_allBinaryGameCanvas) {
+function BaseMenuBehavior__m_closeMenu_1__pO__xAllBinaryGameCanvas(this, p_allBinaryGameCanvas,    l_allBinaryGameCanvas) {
     l_allBinaryGameCanvas = p_allBinaryGameCanvas
     return 0
     return 0

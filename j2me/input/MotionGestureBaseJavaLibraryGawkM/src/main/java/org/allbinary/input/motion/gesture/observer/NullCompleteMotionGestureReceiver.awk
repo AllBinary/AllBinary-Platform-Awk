@@ -44,7 +44,7 @@ function NullCompleteMotionGestureReceiver__init_0(this,    l_commonStrings) {
     if ((jexc != 0)) {
         return 0
     }
-    jm_putF_3__hSOS(NullCompleteMotionGestureReceiver__uget_logUtil(this), jr_str(jr_lit("jls_ff0a0ac99013775c")), this, jgetf_CONSTRUCTOR(l_commonStrings))
+    jm_putF_3__hSOS__xString_0_String(NullCompleteMotionGestureReceiver__uget_logUtil(this), jr_str(jr_lit("jls_ff0a0ac99013775c")), this, jgetf_CONSTRUCTOR(l_commonStrings))
     if ((jexc != 0)) {
         return 0
     }
@@ -61,7 +61,7 @@ function NullCompleteMotionGestureReceiver__new_0(    this) {
     return this
     return 0
 }
-function NullCompleteMotionGestureReceiver__m_onMotionGestureCompleted_1__pO(this, p_list,    l_list) {
+function NullCompleteMotionGestureReceiver__m_onMotionGestureCompleted_1__pO__xBasicArrayList(this, p_list,    l_list) {
     l_list = p_list
     return 0
     return 0

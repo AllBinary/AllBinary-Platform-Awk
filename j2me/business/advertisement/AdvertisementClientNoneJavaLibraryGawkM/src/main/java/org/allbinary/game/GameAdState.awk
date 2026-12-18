@@ -53,14 +53,14 @@ function GameAdState__new_1(p_adConfiguration,    this) {
     return this
     return 0
 }
-function GameAdState__m_onVirtualKeyboardEvent_1__pO(this, p_virtualKeyboardEvent,    l_virtualKeyboardEvent) {
+function GameAdState__m_onVirtualKeyboardEvent_1__pO__xVirtualKeyboardEvent(this, p_virtualKeyboardEvent,    l_virtualKeyboardEvent) {
     l_virtualKeyboardEvent = p_virtualKeyboardEvent
     return 0
     return 0
 }
-function GameAdState__m_onEvent_1__pO(this, p_eventObject,    l_eventObject) {
+function GameAdState__m_onEvent_1__pO__xAllBinaryEventObject(this, p_eventObject,    l_eventObject) {
     l_eventObject = p_eventObject
-    GameAdStateBase__m_onEvent_1__hO(this, l_eventObject)
+    GameAdStateBase__m_onEvent_1__hO__xAllBinaryEventObject(this, l_eventObject)
     if ((jexc != 0)) {
         return 0
     }

@@ -56,13 +56,13 @@ function CustomGravityConstantVelocityMovement__new_2(p_speedBasicDecimal, p_cus
     return this
     return 0
 }
-function CustomGravityConstantVelocityMovement__m_process_1__pO(this, p_layer,    l_layer, l_velocityProperties) {
+function CustomGravityConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer(this, p_layer,    l_layer, l_velocityProperties) {
     l_layer = p_layer
-    BasicConstantVelocityMovement__m_process_1__hO(this, l_layer)
+    BasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer(this, l_layer)
     if ((jexc != 0)) {
         return 0
     }
-    jm_process_2__hUI(CustomGravityConstantVelocityMovement__uget_gravityUtil(this), jm_getVelocityProperties_0(this), CustomGravityConstantVelocityMovement__uget_customGravity(this))
+    jm_process_2__hUI__x0_int(CustomGravityConstantVelocityMovement__uget_gravityUtil(this), jm_getVelocityProperties_0(this), CustomGravityConstantVelocityMovement__uget_customGravity(this))
     if ((jexc != 0)) {
         return 0
     }

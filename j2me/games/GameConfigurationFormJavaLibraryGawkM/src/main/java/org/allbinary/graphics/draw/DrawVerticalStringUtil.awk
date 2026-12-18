@@ -79,7 +79,7 @@ function DrawVerticalStringUtil__s_getInstance_0() {
     return 0
     return 0
 }
-function DrawVerticalStringUtil__m_updateMeasurement_2__pOS(this, p_graphics, p_string,    l_graphics, l_string, l_openGLFeatureUtil, l_font, l_size, l_aChar, l_offsetXArray, l_index, jfirst_N69181) {
+function DrawVerticalStringUtil__m_updateMeasurement_2__pOS__xGraphics_String(this, p_graphics, p_string,    l_graphics, l_string, l_openGLFeatureUtil, l_font, l_size, l_aChar, l_offsetXArray, l_index, jfirst_N69181) {
     l_graphics = p_graphics
     l_string = p_string
     l_openGLFeatureUtil = OpenGLFeatureUtil__s_getInstance_0()
@@ -141,7 +141,7 @@ function DrawVerticalStringUtil__m_updateMeasurement_2__pOS(this, p_graphics, p_
     return 0
     return 0
 }
-function DrawVerticalStringUtil__m_paintVerticle_5__pOSIII(this, p_graphics, p_string, p_x, p_y, p_anchor,    l_graphics, l_string, l_x, l_y, l_anchor, l_size, l_aChar, l_index, jfirst_N69573) {
+function DrawVerticalStringUtil__m_paintVerticle_5__pOSIII__xGraphics_String_int_int_int(this, p_graphics, p_string, p_x, p_y, p_anchor,    l_graphics, l_string, l_x, l_y, l_anchor, l_size, l_aChar, l_index, jfirst_N69573) {
     l_graphics = p_graphics
     l_string = p_string
     l_x = p_x
@@ -177,7 +177,7 @@ function DrawVerticalStringUtil__m_paintVerticle_5__pOSIII(this, p_graphics, p_s
     return 0
     return 0
 }
-function DrawVerticalStringUtil__m_drawCenterString_6__pOSIIII(this, p_graphics, p_string, p_offset, p_length, p_x, p_y,    l_graphics, l_string, l_offset, l_length, l_x, l_y, l_width, l_e) {
+function DrawVerticalStringUtil__m_drawCenterString_6__pOSIIII__xGraphics_String_int_int_int_int(this, p_graphics, p_string, p_offset, p_length, p_x, p_y,    l_graphics, l_string, l_offset, l_length, l_x, l_y, l_width, l_e) {
     l_graphics = p_graphics
     l_string = p_string
     l_offset = p_offset
@@ -198,7 +198,7 @@ function DrawVerticalStringUtil__m_drawCenterString_6__pOSIIII(this, p_graphics,
     if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
         l_e = jexc
         jexc = 0
-        PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_3d7cb6d791ef2780"))), jm_length_0(l_string)), jr_str(jr_lit("jls_e3cfa42ac0496608"))), l_offset), jr_str(jr_lit("jls_f7085a9b10151385"))), l_length)), this, jr_str(jr_lit("jls_73dbe26990b33831")))
+        PreLogUtil__s_put_3__hSOS__xString_0_String(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_3d7cb6d791ef2780"))), jm_length_0(l_string)), jr_str(jr_lit("jls_e3cfa42ac0496608"))), l_offset), jr_str(jr_lit("jls_f7085a9b10151385"))), l_length)), this, jr_str(jr_lit("jls_73dbe26990b33831")))
         if ((jexc != 0)) {
             return 0
         }
@@ -209,7 +209,7 @@ function DrawVerticalStringUtil__m_drawCenterString_6__pOSIIII(this, p_graphics,
     return 0
     return 0
 }
-function DrawVerticalStringUtil__m_drawCenterStrings_5__pOAIII(this, p_graphics, p_stringArray, p_maxWidth, p_x, p_y,    l_graphics, l_stringArray, l_maxWidth, l_x, l_y, l_extraLines, l_index, jfirst_N70517, l_string, l_width, l_minTotalLines, l_linePortion, l_offset, l_currentLength, l_size) {
+function DrawVerticalStringUtil__m_drawCenterStrings_5__pOAIII__xGraphics_StringA_int_int_int(this, p_graphics, p_stringArray, p_maxWidth, p_x, p_y,    l_graphics, l_stringArray, l_maxWidth, l_x, l_y, l_extraLines, l_index, jfirst_N70517, l_string, l_width, l_minTotalLines, l_linePortion, l_offset, l_currentLength, l_size) {
     l_graphics = p_graphics
     l_stringArray = p_stringArray
     l_maxWidth = p_maxWidth
@@ -264,7 +264,7 @@ function DrawVerticalStringUtil__m_drawCenterStrings_5__pOAIII(this, p_graphics,
                         l_currentLength = l_linePortion
                     }
                 }
-                jm_drawCenterString_6__hOSIIII(this, l_graphics, l_string, l_offset, l_currentLength, l_x, ji((l_y + (ji(((ji((l_index + ((l_extraLines = ji(l_extraLines + 1)) == -2147483648 ? 2147483647 : l_extraLines - 1)))) * DrawVerticalStringUtil__uget_charHeight(this)))))))
+                jm_drawCenterString_6__hOSIIII__xGraphics_String_int_int_int_int(this, l_graphics, l_string, l_offset, l_currentLength, l_x, ji((l_y + (ji(((ji((l_index + ((l_extraLines = ji(l_extraLines + 1)) == -2147483648 ? 2147483647 : l_extraLines - 1)))) * DrawVerticalStringUtil__uget_charHeight(this)))))))
                 if ((jexc != 0)) {
                     break
                 }

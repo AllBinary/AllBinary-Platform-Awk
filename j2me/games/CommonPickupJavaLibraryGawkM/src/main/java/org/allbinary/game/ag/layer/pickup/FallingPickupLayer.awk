@@ -62,7 +62,7 @@ function FallingPickupLayer__new_1(p_remoteInfo,    this) {
     return this
     return 0
 }
-function FallingPickupLayer__m_processTick_1__pO(this, p_allBinaryLayerManager,    l_allBinaryLayerManager) {
+function FallingPickupLayer__m_processTick_1__pO__xAllBinaryLayerManager(this, p_allBinaryLayerManager,    l_allBinaryLayerManager) {
     l_allBinaryLayerManager = p_allBinaryLayerManager
     jm_setPosition_3__hUUU(this, FallingPickupLayer__uget_x(this), ji((FallingPickupLayer__uget_y(this) + 1)), FallingPickupLayer__uget_z(this))
     if ((jexc != 0)) {

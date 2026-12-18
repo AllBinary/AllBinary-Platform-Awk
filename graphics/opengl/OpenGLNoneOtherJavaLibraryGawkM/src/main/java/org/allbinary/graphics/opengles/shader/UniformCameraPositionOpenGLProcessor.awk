@@ -50,7 +50,7 @@ function UniformCameraPositionOpenGLProcessor__new_2(p_shaderComposite, p_handle
     return this
     return 0
 }
-function UniformCameraPositionOpenGLProcessor__m_process_2__pOO(this, p_gl, p_anyType,    l_gl, l_anyType) {
+function UniformCameraPositionOpenGLProcessor__m_process_2__pOO__xGL10_Any(this, p_gl, p_anyType,    l_gl, l_anyType) {
     l_gl = p_gl
     l_anyType = p_anyType
     return 0

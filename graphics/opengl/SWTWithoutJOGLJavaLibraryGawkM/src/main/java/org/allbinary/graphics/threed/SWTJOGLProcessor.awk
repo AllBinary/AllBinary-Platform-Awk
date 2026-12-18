@@ -71,7 +71,7 @@ function SWTJOGLProcessor__s_getInstance_0() {
     return 0
     return 0
 }
-function SWTJOGLProcessor__m_init_2__pOO(this, p_display, p_comp,    l_display, l_comp) {
+function SWTJOGLProcessor__m_init_2__pOO__xAny_Any(this, p_display, p_comp,    l_display, l_comp) {
     l_display = p_display
     l_comp = p_comp
     return 0
@@ -82,7 +82,7 @@ function SWTJOGLProcessor__m_isHolderCreated_0(this) {
     return 0
     return 0
 }
-function SWTJOGLProcessor__m_setRenderer_1__pO(this, p_renderer,    l_renderer) {
+function SWTJOGLProcessor__m_setRenderer_1__pO__xAny(this, p_renderer,    l_renderer) {
     l_renderer = p_renderer
     return 0
     return 0
@@ -100,7 +100,7 @@ function SWTJOGLProcessor__m_onSurfaceCreated_0(this) {
     return 0
     return 0
 }
-function SWTJOGLProcessor__m_onSurfaceChangedForEvent_1__pO(this, p_event,    l_event) {
+function SWTJOGLProcessor__m_onSurfaceChangedForEvent_1__pO__xAny(this, p_event,    l_event) {
     l_event = p_event
     return 0
     return 0
@@ -119,7 +119,7 @@ function SWTJOGLProcessor__m_addListener_0(this) {
     return 0
     return 0
 }
-function SWTJOGLProcessor__m_addListeners_1__pO(this, p_midlet,    l_midlet) {
+function SWTJOGLProcessor__m_addListeners_1__pO__xMIDlet(this, p_midlet,    l_midlet) {
     l_midlet = p_midlet
     return 0
     return 0
@@ -139,12 +139,12 @@ function SWTJOGLProcessor__m_setCustom_3__pIID(this, p_width, p_height, p_ratio,
     return 0
     return 0
 }
-function SWTJOGLProcessor__m_setRatioProcessor_1__pO(this, p_ratioProcessor,    l_ratioProcessor) {
+function SWTJOGLProcessor__m_setRatioProcessor_1__pO__xRatioProcessor(this, p_ratioProcessor,    l_ratioProcessor) {
     l_ratioProcessor = p_ratioProcessor
     return 0
     return 0
 }
-function SWTJOGLProcessor__m_charWidth_2__pOC(this, p_font, p_ch,    l_font, l_ch) {
+function SWTJOGLProcessor__m_charWidth_2__pOC__xFont_char(this, p_font, p_ch,    l_font, l_ch) {
     l_font = p_font
     l_ch = p_ch
     jthrow(RuntimeException__new_0())
@@ -154,7 +154,7 @@ function SWTJOGLProcessor__m_charWidth_2__pOC(this, p_font, p_ch,    l_font, l_c
     return 0
     return 0
 }
-function SWTJOGLProcessor__m_charsWidth_4__pOAII(this, p_font, p_ch, p_offset, p_length,    l_font, l_ch, l_offset, l_length) {
+function SWTJOGLProcessor__m_charsWidth_4__pOAII__xFont_charA_int_int(this, p_font, p_ch, p_offset, p_length,    l_font, l_ch, l_offset, l_length) {
     l_font = p_font
     l_ch = p_ch
     l_offset = p_offset
@@ -166,7 +166,7 @@ function SWTJOGLProcessor__m_charsWidth_4__pOAII(this, p_font, p_ch, p_offset, p
     return 0
     return 0
 }
-function SWTJOGLProcessor__m_stringWidth_2__pOS(this, p_font, p_str,    l_font, l_str) {
+function SWTJOGLProcessor__m_stringWidth_2__pOS__xFont_String(this, p_font, p_str,    l_font, l_str) {
     l_font = p_font
     l_str = p_str
     jthrow(RuntimeException__new_0())
@@ -176,7 +176,7 @@ function SWTJOGLProcessor__m_stringWidth_2__pOS(this, p_font, p_str,    l_font, 
     return 0
     return 0
 }
-function SWTJOGLProcessor__m_substringWidth_4__pOSII(this, p_font, p_str, p_offset, p_len,    l_font, l_str, l_offset, l_len) {
+function SWTJOGLProcessor__m_substringWidth_4__pOSII__xFont_String_int_int(this, p_font, p_str, p_offset, p_len,    l_font, l_str, l_offset, l_len) {
     l_font = p_font
     l_str = p_str
     l_offset = p_offset
@@ -213,7 +213,7 @@ function SWTJOGLProcessor_1__new_1(p_jouter,    this) {
     return this
     return 0
 }
-function SWTJOGLProcessor_1__m_run_1__pO(this, p_renderer,    l_renderer) {
+function SWTJOGLProcessor_1__m_run_1__pO__xAny(this, p_renderer,    l_renderer) {
     l_renderer = p_renderer
     return 0
     return 0

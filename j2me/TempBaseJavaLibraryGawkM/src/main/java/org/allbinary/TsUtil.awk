@@ -78,13 +78,13 @@ function TsUtil__m_intBitsToFloat_1__pI(this, p_bits,    l_bits) {
     return 0
     return 0
 }
-function TsUtil__m_hashCode_1__pO(this, p_anyType,    l_anyType) {
+function TsUtil__m_hashCode_1__pO__xAny(this, p_anyType,    l_anyType) {
     l_anyType = p_anyType
     return jm_hashCode_0(l_anyType)
     return 0
     return 0
 }
-function TsUtil__m_waitFor_2__pOL(this, p_any, p_timeoutMillis,    l_any, l_timeoutMillis, l_anyType) {
+function TsUtil__m_waitFor_2__pOL__xAny_long(this, p_any, p_timeoutMillis,    l_any, l_timeoutMillis, l_anyType) {
     l_any = p_any
     l_timeoutMillis = p_timeoutMillis
     l_anyType = l_any

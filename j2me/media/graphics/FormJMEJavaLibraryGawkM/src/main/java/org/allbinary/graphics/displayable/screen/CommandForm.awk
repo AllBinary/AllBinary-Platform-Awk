@@ -91,7 +91,7 @@ function CommandForm__init_4(this, p_commandListener, p_formTitle, p_backgrounBa
     if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
         l_e = jexc
         jexc = 0
-        jm_put_4__hSOSU(CommandForm__uget_logUtil(this), jgetf_EXCEPTION(CommandForm__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(CommandForm__uget_commonStrings(this)), l_e)
+        jm_put_4__hSOSU__xString_0_String_0(CommandForm__uget_logUtil(this), jgetf_EXCEPTION(CommandForm__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(CommandForm__uget_commonStrings(this)), l_e)
         if ((jexc != 0)) {
             return 0
         }
@@ -112,13 +112,13 @@ function CommandForm__new_4(p_commandListener, p_formTitle, p_backgrounBasicColo
     return this
     return 0
 }
-function CommandForm__m_initCommands_1__pO(this, p_cmdListener,    l_cmdListener) {
+function CommandForm__m_initCommands_1__pO__xCommandListener(this, p_cmdListener,    l_cmdListener) {
     l_cmdListener = p_cmdListener
     return 0
     return 0
 }
 function CommandForm__m_open_0(this) {
-    jm_putF_3__hSOS(CommandForm__uget_logUtil(this), jgetf_START(CommandForm__uget_commonStrings(this)), this, jr_str(jr_lit("jls_1c1d7a6e7ed6109b")))
+    jm_putF_3__hSOS__xString_0_String(CommandForm__uget_logUtil(this), jgetf_START(CommandForm__uget_commonStrings(this)), this, jr_str(jr_lit("jls_1c1d7a6e7ed6109b")))
     if ((jexc != 0)) {
         return 0
     }
@@ -126,7 +126,7 @@ function CommandForm__m_open_0(this) {
     return 0
 }
 function CommandForm__m_close_0(this) {
-    jm_putF_3__hSOS(CommandForm__uget_logUtil(this), jgetf_START(CommandForm__uget_commonStrings(this)), this, jgetf_CLOSE(CommandForm__uget_commonStrings(this)))
+    jm_putF_3__hSOS__xString_0_String(CommandForm__uget_logUtil(this), jgetf_START(CommandForm__uget_commonStrings(this)), this, jgetf_CLOSE(CommandForm__uget_commonStrings(this)))
     if ((jexc != 0)) {
         return 0
     }
@@ -146,35 +146,35 @@ function CommandForm__m_getSourceId_0(this) {
     return 0
     return 0
 }
-function CommandForm__m_addCommand_1__pO(this, p_command,    l_command) {
+function CommandForm__m_addCommand_1__pO__xCommand(this, p_command,    l_command) {
     l_command = p_command
-    jm_push_1__hO(CommandForm__uget_commandStack(this), l_command)
+    jm_push_1__hO__xCommand(CommandForm__uget_commandStack(this), l_command)
     if ((jexc != 0)) {
         return 0
     }
-    Form__m_addCommand_1__hO(this, l_command)
+    Form__m_addCommand_1__hO__xCommand(this, l_command)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function CommandForm__m_removeAllCommands_0(this,    l_size, l_index, jfirst_N77903) {
+function CommandForm__m_removeAllCommands_0(this,    l_size, l_index, jfirst_N78666) {
     l_size = jm_size_0(CommandForm__uget_commandStack(this))
     if ((jexc != 0)) {
         return 0
     }
     l_index = 0
-    jfirst_N77903 = 1
+    jfirst_N78666 = 1
     while (1) {
-        if ((!jfirst_N77903)) {
+        if ((!jfirst_N78666)) {
             l_index = ji((l_index + 1))
         }
-        jfirst_N77903 = 0
+        jfirst_N78666 = 0
         if ((!jt(jb((l_index < l_size))))) {
             break
         }
-        Form__m_removeCommand_1__hO(this, jm_pop_0(CommandForm__uget_commandStack(this)))
+        Form__m_removeCommand_1__hO__xCommand(this, jm_pop_0(CommandForm__uget_commandStack(this)))
         if ((jexc != 0)) {
             break
         }

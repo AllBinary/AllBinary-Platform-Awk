@@ -47,7 +47,7 @@ function NoGeographicMapCellPositionFactoryInitVisitor__new_0(    this) {
     return this
     return 0
 }
-function NoGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO(this, p_tiledLayer, p_cellPosition,    l_tiledLayer, l_cellPosition) {
+function NoGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO__xAllBinaryTiledLayer_GeographicMapCellPosition(this, p_tiledLayer, p_cellPosition,    l_tiledLayer, l_cellPosition) {
     l_tiledLayer = p_tiledLayer
     l_cellPosition = p_cellPosition
     return 0

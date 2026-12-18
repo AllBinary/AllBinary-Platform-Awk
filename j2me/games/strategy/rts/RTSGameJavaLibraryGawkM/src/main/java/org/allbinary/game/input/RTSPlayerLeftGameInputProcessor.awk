@@ -49,7 +49,7 @@ function RTSPlayerLeftGameInputProcessor__new_1(p_rtsPlayerGameInput,    this) {
     return this
     return 0
 }
-function RTSPlayerLeftGameInputProcessor__m_processEvent_2__pOO(this, p_allbinaryLayerManager, p_gameKeyEvent,    l_allbinaryLayerManager, l_gameKeyEvent) {
+function RTSPlayerLeftGameInputProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this, p_allbinaryLayerManager, p_gameKeyEvent,    l_allbinaryLayerManager, l_gameKeyEvent) {
     l_allbinaryLayerManager = p_allbinaryLayerManager
     l_gameKeyEvent = p_gameKeyEvent
     jm_left_0(RTSPlayerLeftGameInputProcessor__uget_rtsPlayerGameInput(this))

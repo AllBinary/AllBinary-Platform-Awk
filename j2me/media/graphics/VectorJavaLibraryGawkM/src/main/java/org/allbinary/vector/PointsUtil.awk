@@ -66,7 +66,7 @@ function PointsUtil__s_getInstance_0() {
     return 0
     return 0
 }
-function PointsUtil__m_adjustXY_3__pAII(this, p_points, p_x, p_y,    l_points, l_x, l_y, l_size, l_newPoints, l_index, jfirst_N66026, l_size2, l_index2, jfirst_N66152) {
+function PointsUtil__m_adjustXY_3__pAII__xintAAA_int_int(this, p_points, p_x, p_y,    l_points, l_x, l_y, l_size, l_newPoints, l_index, jfirst_N66026, l_size2, l_index2, jfirst_N66152) {
     l_points = p_points
     l_x = p_x
     l_y = p_y
@@ -134,14 +134,14 @@ function PointsUtil__m_adjustXY_3__pAII(this, p_points, p_x, p_y,    l_points, l
     return 0
     return 0
 }
-function PointsUtil__m_adjust_2__pAI(this, p_points, p_both,    l_points, l_both) {
+function PointsUtil__m_adjust_2__pAI__xintAA_int(this, p_points, p_both,    l_points, l_both) {
     l_points = p_points
     l_both = p_both
-    return jm_adjust_3__hAII(this, l_points, l_both, l_both)
+    return jm_adjust_3__hAII__xintAA_int_int(this, l_points, l_both, l_both)
     return 0
     return 0
 }
-function PointsUtil__m_adjust_3__pAII(this, p_points, p_x, p_y,    l_points, l_x, l_y, l_newPoints, l_index2, jfirst_N67001) {
+function PointsUtil__m_adjust_3__pAII__xintAA_int_int(this, p_points, p_x, p_y,    l_points, l_x, l_y, l_newPoints, l_index2, jfirst_N67001) {
     l_points = p_points
     l_x = p_x
     l_y = p_y

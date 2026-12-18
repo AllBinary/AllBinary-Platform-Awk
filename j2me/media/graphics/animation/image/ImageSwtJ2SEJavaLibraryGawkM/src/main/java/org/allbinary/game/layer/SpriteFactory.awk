@@ -71,7 +71,7 @@ function SpriteFactory__s_getInstance_0() {
     return 0
     return 0
 }
-function SpriteFactory__m_createSprite_3__pOII(this, p_image, p_frameWidth, p_frameHeight,    l_image, l_frameWidth, l_frameHeight) {
+function SpriteFactory__m_createSprite_3__pOII__xImage_int_int(this, p_image, p_frameWidth, p_frameHeight,    l_image, l_frameWidth, l_frameHeight) {
     l_image = p_image
     l_frameWidth = p_frameWidth
     l_frameHeight = p_frameHeight

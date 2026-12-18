@@ -74,32 +74,32 @@ function GameNotificationHud__new_4(p_location, p_direction, p_bufferZone, p_bas
     return this
     return 0
 }
-function GameNotificationHud__m_onEvent_1__pO(this, p_eventObject,    l_eventObject) {
+function GameNotificationHud__m_onEvent_1__pO__xAllBinaryEventObject(this, p_eventObject,    l_eventObject) {
     l_eventObject = p_eventObject
-    ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
+    ForcedLogUtil__s_log_2__hSO__xString_0(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function GameNotificationHud__m_onGameNotificationEvent_1__pO(this, p_gameNotificationEvent,    l_gameNotificationEvent) {
+function GameNotificationHud__m_onGameNotificationEvent_1__pO__xGameNotificationEvent(this, p_gameNotificationEvent,    l_gameNotificationEvent) {
     l_gameNotificationEvent = p_gameNotificationEvent
     if (jt(jb((GameNotificationHud__uget_lastGameNotificationEvent(this) != l_gameNotificationEvent)))) {
         GameNotificationHud__uset_lastGameNotificationEvent(this, l_gameNotificationEvent)
-        jm_putF_3__hSOS(GameNotificationHud__uget_logUtil(this), jm_getString_0(l_gameNotificationEvent), this, GameNotificationHud__uget_METHOD_NAME(this))
+        jm_putF_3__hSOS__xString_0_String(GameNotificationHud__uget_logUtil(this), jm_getString_0(l_gameNotificationEvent), this, GameNotificationHud__uget_METHOD_NAME(this))
         if ((jexc != 0)) {
             return 0
         }
     }
-    jm_add_4__hSUUU(this, jm_getString_0(l_gameNotificationEvent), jm_getSeconds_0(l_gameNotificationEvent), jm_getBasicColorP_0(l_gameNotificationEvent), jm_getPermanent_0(l_gameNotificationEvent))
+    jm_add_4__hSUUU__xString_0_0_0(this, jm_getString_0(l_gameNotificationEvent), jm_getSeconds_0(l_gameNotificationEvent), jm_getBasicColorP_0(l_gameNotificationEvent), jm_getPermanent_0(l_gameNotificationEvent))
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function GameNotificationHud__m_add_4__pSOOO(this, p_string, p_seconds, p_basicColor, p_permanent,    l_string, l_seconds, l_basicColor, l_permanent) {
+function GameNotificationHud__m_add_4__pSOOO__xString_Integer_BasicColor_Boolean(this, p_string, p_seconds, p_basicColor, p_permanent,    l_string, l_seconds, l_basicColor, l_permanent) {
     l_string = p_string
     l_seconds = p_seconds
     l_basicColor = p_basicColor
@@ -111,7 +111,7 @@ function GameNotificationHud__m_processTick_0(this) {
     return 0
     return 0
 }
-function GameNotificationHud__m_paint_1__pO(this, p_graphics,    l_graphics) {
+function GameNotificationHud__m_paint_1__pO__xGraphics(this, p_graphics,    l_graphics) {
     l_graphics = p_graphics
     return 0
     return 0

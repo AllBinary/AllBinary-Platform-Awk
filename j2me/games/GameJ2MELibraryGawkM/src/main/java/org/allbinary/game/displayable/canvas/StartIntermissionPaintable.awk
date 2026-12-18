@@ -86,7 +86,7 @@ function StartIntermissionPaintable__init_4(this, p_gameCanvas, p_stringArray, p
     if ((jexc != 0)) {
         return 0
     }
-    jm_setBasicColorP_1__hO(this, l_basicColor)
+    jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
     if ((jexc != 0)) {
         return 0
     }
@@ -112,7 +112,7 @@ function StartIntermissionPaintable__new_4(p_gameCanvas, p_stringArray, p_basicC
     return this
     return 0
 }
-function StartIntermissionPaintable__m_updateMeasurement_1__pO(this, p_graphics,    l_graphics, l_font) {
+function StartIntermissionPaintable__m_updateMeasurement_1__pO__xGraphics(this, p_graphics,    l_graphics, l_font) {
     l_graphics = p_graphics
     l_font = jm_getFont_0(l_graphics)
     if ((jexc != 0)) {
@@ -129,9 +129,9 @@ function StartIntermissionPaintable__m_updateMeasurement_1__pO(this, p_graphics,
     return 0
     return 0
 }
-function StartIntermissionPaintable__m_paint_1__pO(this, p_graphics,    l_graphics, l_existingFont, l_displayInfo, l_beginWidth, l_index, jfirst_N83722) {
+function StartIntermissionPaintable__m_paint_1__pO__xGraphics(this, p_graphics,    l_graphics, l_existingFont, l_displayInfo, l_beginWidth, l_index, jfirst_N83800) {
     l_graphics = p_graphics
-    jm_process_1__hO(StartIntermissionPaintable__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(StartIntermissionPaintable__uget_myFontProcessor(this), l_graphics)
     if ((jexc != 0)) {
         return 0
     }
@@ -139,7 +139,7 @@ function StartIntermissionPaintable__m_paint_1__pO(this, p_graphics,    l_graphi
     if ((jexc != 0)) {
         return 0
     }
-    jm_setFont_2__hOO(StartIntermissionPaintable__uget_fontDebugFactory(this), StartIntermissionPaintable__uget_font(this), l_graphics)
+    jm_setFont_2__hOO__x0_Graphics(StartIntermissionPaintable__uget_fontDebugFactory(this), StartIntermissionPaintable__uget_font(this), l_graphics)
     if ((jexc != 0)) {
         return 0
     }
@@ -147,18 +147,18 @@ function StartIntermissionPaintable__m_paint_1__pO(this, p_graphics,    l_graphi
     if ((jexc != 0)) {
         return 0
     }
-    jm_setBasicColorP3_3__hOOI(StartIntermissionPaintable__uget_basicSetColorUtil(this), l_graphics, StartIntermissionPaintable__uget_basicColor(this), StartIntermissionPaintable__uget_color(this))
+    jm_setBasicColorP3_3__hOOI__xGraphics_0_int(StartIntermissionPaintable__uget_basicSetColorUtil(this), l_graphics, StartIntermissionPaintable__uget_basicColor(this), StartIntermissionPaintable__uget_color(this))
     if ((jexc != 0)) {
         return 0
     }
     l_beginWidth = 0
     l_index = ji((jr_alen(StartIntermissionPaintable__uget_lineYOffsetArray(this)) - 1))
-    jfirst_N83722 = 1
+    jfirst_N83800 = 1
     while (1) {
-        if ((!jfirst_N83722)) {
+        if ((!jfirst_N83800)) {
             l_index = ji((l_index - 1))
         }
-        jfirst_N83722 = 0
+        jfirst_N83800 = 0
         if ((!jt(jb((l_index >= 0))))) {
             break
         }
@@ -181,14 +181,14 @@ function StartIntermissionPaintable__m_paint_1__pO(this, p_graphics,    l_graphi
         return 0
     }
     StartIntermissionPaintable__uset_hasChanged(this, 0)
-    jm_setFont_2__hOO(StartIntermissionPaintable__uget_fontDebugFactory(this), l_existingFont, l_graphics)
+    jm_setFont_2__hOO__xFont_Graphics(StartIntermissionPaintable__uget_fontDebugFactory(this), l_existingFont, l_graphics)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function StartIntermissionPaintable__m_update_0(this,    l_level, l_index, jfirst_N84468) {
+function StartIntermissionPaintable__m_update_0(this,    l_level, l_index, jfirst_N84546) {
     l_level = jm_getCurrentLevel_0(jm_getGameInfo_0(jm_getLayerManager_0(StartIntermissionPaintable__uget_gameCanvas(this))))
     if ((jexc != 0)) {
         return 0
@@ -198,12 +198,12 @@ function StartIntermissionPaintable__m_update_0(this,    l_level, l_index, jfirs
         return 0
     }
     l_index = ji((jr_alen(StartIntermissionPaintable__uget_stringArray(this)) - 1))
-    jfirst_N84468 = 1
+    jfirst_N84546 = 1
     while (1) {
-        if ((!jfirst_N84468)) {
+        if ((!jfirst_N84546)) {
             l_index = ji((l_index - 1))
         }
-        jfirst_N84468 = 0
+        jfirst_N84546 = 0
         if ((!jt(jb((l_index >= 1))))) {
             break
         }
@@ -218,7 +218,7 @@ function StartIntermissionPaintable__m_update_0(this,    l_level, l_index, jfirs
     return 0
     return 0
 }
-function StartIntermissionPaintable__m_setBasicColorP_1__pO(this, p_basicColor,    l_basicColor) {
+function StartIntermissionPaintable__m_setBasicColorP_1__pO__xBasicColor(this, p_basicColor,    l_basicColor) {
     l_basicColor = p_basicColor
     StartIntermissionPaintable__uset_basicColor(this, l_basicColor)
     return 0

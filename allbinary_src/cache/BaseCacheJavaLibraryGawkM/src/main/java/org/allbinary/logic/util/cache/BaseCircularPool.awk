@@ -69,7 +69,7 @@ function BaseCircularPool__m_getNextInstance_0(this,    l_anyType) {
     return 0
     return 0
 }
-function BaseCircularPool__m_init_1__pO(this, p_allBinaryObjectFactoryInterface,    l_allBinaryObjectFactoryInterface, l_size, l_index, jfirst_N66710) {
+function BaseCircularPool__m_init_1__pO__xAllBinaryObjectFactoryInterface(this, p_allBinaryObjectFactoryInterface,    l_allBinaryObjectFactoryInterface, l_size, l_index, jfirst_N66710) {
     l_allBinaryObjectFactoryInterface = p_allBinaryObjectFactoryInterface
     jm_setIndex_1__hI(BaseCircularPool__uget_circularIndexUtil(this), 0)
     if ((jexc != 0)) {

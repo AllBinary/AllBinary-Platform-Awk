@@ -66,7 +66,7 @@ function PopupMenuInputProcessor__new_4(p_gameKeyEventList, p_playerInputId, p_g
     return this
     return 0
 }
-function PopupMenuInputProcessor__m_init_1__pO(this, p_rectangle,    l_rectangle) {
+function PopupMenuInputProcessor__m_init_1__pO__xRectangle(this, p_rectangle,    l_rectangle) {
     l_rectangle = p_rectangle
     PopupMenuInputProcessor__uset_rectangle(this, l_rectangle)
     return 0
@@ -89,7 +89,7 @@ function PopupMenuInputProcessor__m_processInput_1__pI(this, p_key,    l_key, l_
     return 0
     return 0
 }
-function PopupMenuInputProcessor__m_processInputList_0(this,    l_motionInputsIndex, l_list, l_size, l_key, l_gameKeyEvent, l_index, jfirst_N82819, l_e) {
+function PopupMenuInputProcessor__m_processInputList_0(this,    l_motionInputsIndex, l_list, l_size, l_key, l_gameKeyEvent, l_index, jfirst_N82909, l_e) {
     while (1) {
         l_motionInputsIndex = jm_processMotionInputs_0(this)
         if ((jexc != 0)) {
@@ -106,12 +106,12 @@ function PopupMenuInputProcessor__m_processInputList_0(this,    l_motionInputsIn
         l_key = 0
         l_gameKeyEvent = 0
         l_index = 0
-        jfirst_N82819 = 1
+        jfirst_N82909 = 1
         while (1) {
-            if ((!jfirst_N82819)) {
+            if ((!jfirst_N82909)) {
                 l_index = ji((l_index + 1))
             }
-            jfirst_N82819 = 0
+            jfirst_N82909 = 0
             if ((!jt(jb((l_index < l_size))))) {
                 break
             }
@@ -146,7 +146,7 @@ function PopupMenuInputProcessor__m_processInputList_0(this,    l_motionInputsIn
     if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
         l_e = jexc
         jexc = 0
-        jm_put_4__hSOSU(PopupMenuInputProcessor__uget_logUtil(this), jgetf_EXCEPTION(PopupMenuInputProcessor__uget_commonStrings(this)), this, jgetf_PROCESS_INPUT(GameInputStrings__s_getInstance_0()), l_e)
+        jm_put_4__hSOSU__xString_0_String_0(PopupMenuInputProcessor__uget_logUtil(this), jgetf_EXCEPTION(PopupMenuInputProcessor__uget_commonStrings(this)), this, jgetf_PROCESS_INPUT(GameInputStrings__s_getInstance_0()), l_e)
         if ((jexc != 0)) {
             return 0
         }
@@ -168,7 +168,7 @@ function PopupMenuInputProcessor__m_processMotionInputs_0(this,    l_lastIndex, 
         if ((jexc != 0)) {
             return 0
         }
-        jm_processMotionInput_1__hO(this, l_motionGestureEvent)
+        jm_processMotionInput_1__hO__xMotionGestureEvent(this, l_motionGestureEvent)
         if ((jexc != 0)) {
             return 0
         }
@@ -181,10 +181,10 @@ function PopupMenuInputProcessor__m_processMotionInputs_0(this,    l_lastIndex, 
     return 0
     return 0
 }
-function PopupMenuInputProcessor__m_processMotionInput_1__pO(this, p_motionGestureEvent,    l_motionGestureEvent, l_touchMotionGestureFactory, l_motionGestureInput, l_point, l_rectPoint, l_gameCanvas) {
+function PopupMenuInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent(this, p_motionGestureEvent,    l_motionGestureEvent, l_touchMotionGestureFactory, l_motionGestureInput, l_point, l_rectPoint, l_gameCanvas) {
     l_motionGestureEvent = p_motionGestureEvent
     if (jt(jb((l_motionGestureEvent == 0)))) {
-        jm_putF_3__hSOS(PopupMenuInputProcessor__uget_logUtil(this), jr_str(jr_lit("jls_a55b4b391ed5edec")), this, jgetf_PROCESS_MOTION_INPUT(PopupMenuInputProcessor__uget_gameInputStrings(this)))
+        jm_putF_3__hSOS__xString_0_String(PopupMenuInputProcessor__uget_logUtil(this), jr_str(jr_lit("jls_a55b4b391ed5edec")), this, jgetf_PROCESS_MOTION_INPUT(PopupMenuInputProcessor__uget_gameInputStrings(this)))
         if ((jexc != 0)) {
             return 0
         }

@@ -48,14 +48,14 @@ function Movement__new_0(    this) {
     return this
     return 0
 }
-function Movement__m_init_3__pOII(this, p_speedBasicDecimal, p_angle, p_otherAngle,    l_speedBasicDecimal, l_angle, l_otherAngle) {
+function Movement__m_init_3__pOII__xBasicDecimal_int_int(this, p_speedBasicDecimal, p_angle, p_otherAngle,    l_speedBasicDecimal, l_angle, l_otherAngle) {
     l_speedBasicDecimal = p_speedBasicDecimal
     l_angle = p_angle
     l_otherAngle = p_otherAngle
     return 0
     return 0
 }
-function Movement__m_process_1__pO(this, p_layer,    l_layer) {
+function Movement__m_process_1__pO__xAllBinaryGameLayer(this, p_layer,    l_layer) {
     l_layer = p_layer
     return 0
     return 0

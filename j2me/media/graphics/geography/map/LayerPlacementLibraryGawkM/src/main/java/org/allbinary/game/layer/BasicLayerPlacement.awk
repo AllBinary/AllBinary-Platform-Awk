@@ -70,7 +70,7 @@ function BasicLayerPlacement__m_getLayerType_0(this) {
     return 0
     return 0
 }
-function BasicLayerPlacement__m_setLayerType_1__pO(this, p_layerType,    l_layerType) {
+function BasicLayerPlacement__m_setLayerType_1__pO__xLayerPlacementType(this, p_layerType,    l_layerType) {
     l_layerType = p_layerType
     BasicLayerPlacement__uset_layerType(this, l_layerType)
     return 0

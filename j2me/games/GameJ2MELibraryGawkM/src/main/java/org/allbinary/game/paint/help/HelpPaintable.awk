@@ -78,7 +78,7 @@ function HelpPaintable__new_3(p_title, p_backgroundBasicColor, p_basicColor,    
     return this
     return 0
 }
-function HelpPaintable__m_updateMeasurement_1__pO(this, p_graphics,    l_graphics, l_font, l_size, l_index, jfirst_N70491) {
+function HelpPaintable__m_updateMeasurement_1__pO__xGraphics(this, p_graphics,    l_graphics, l_font, l_size, l_index, jfirst_N70491) {
     l_graphics = p_graphics
     l_font = jm_getFont_0(l_graphics)
     if ((jexc != 0)) {
@@ -118,7 +118,7 @@ function HelpPaintable__m_updateMeasurement_1__pO(this, p_graphics,    l_graphic
     return 0
     return 0
 }
-function HelpPaintable__m_setInputInfoP_1__pA(this, p_inputInfo,    l_inputInfo) {
+function HelpPaintable__m_setInputInfoP_1__pA__xStringA(this, p_inputInfo,    l_inputInfo) {
     l_inputInfo = p_inputInfo
     HelpPaintable__uset_inputInfo(this, l_inputInfo)
     HelpPaintable__uset_beginWidthArray(this, jr_newArray(jr_alen(HelpPaintable__uget_inputInfo(this))))
@@ -129,9 +129,9 @@ function HelpPaintable__m_setInputInfoP_1__pA(this, p_inputInfo,    l_inputInfo)
     return 0
     return 0
 }
-function HelpPaintable__m_paint_1__pO(this, p_graphics,    l_graphics, l_halfWidth, l_size, l_index, jfirst_N71179) {
+function HelpPaintable__m_paint_1__pO__xGraphics(this, p_graphics,    l_graphics, l_halfWidth, l_size, l_index, jfirst_N71179) {
     l_graphics = p_graphics
-    jm_process_1__hO(HelpPaintable__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(HelpPaintable__uget_myFontProcessor(this), l_graphics)
     if ((jexc != 0)) {
         return 0
     }

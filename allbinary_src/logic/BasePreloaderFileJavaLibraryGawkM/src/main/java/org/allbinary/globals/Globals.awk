@@ -72,7 +72,7 @@ function Globals__new_0(    this) {
     return this
     return 0
 }
-function Globals__m_init_2__pOS(this, p_classLoader, p_pathString,    l_classLoader, l_pathString, l_commonStrings, l_appUrlGlobals, l_stringBuffer, l_stringValidationUtil) {
+function Globals__m_init_2__pOS__xClassLoader_String(this, p_classLoader, p_pathString,    l_classLoader, l_pathString, l_commonStrings, l_appUrlGlobals, l_stringBuffer, l_stringValidationUtil) {
     l_classLoader = p_classLoader
     l_pathString = p_pathString
     l_commonStrings = CommonStrings__s_getInstance_0()
@@ -87,11 +87,11 @@ function Globals__m_init_2__pOS(this, p_classLoader, p_pathString,    l_classLoa
     if ((jexc != 0)) {
         return 0
     }
-    URLGLOBALS__s_init_1__hO(l_appUrlGlobals)
+    URLGLOBALS__s_init_1__hO__xAppUrlGlobals(l_appUrlGlobals)
     if ((jexc != 0)) {
         return 0
     }
-    WebappClassLoaderInfo__s_setLoader_1__hO(l_classLoader)
+    WebappClassLoaderInfo__s_setLoader_1__hO__xClassLoader(l_classLoader)
     if ((jexc != 0)) {
         return 0
     }
@@ -115,7 +115,7 @@ function Globals__m_init_2__pOS(this, p_classLoader, p_pathString,    l_classLoa
     if ((jexc != 0)) {
         return 0
     }
-    jm_putF_3__hSOS(Globals__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_INIT(l_commonStrings))
+    jm_putF_3__hSOS__xString_0_String(Globals__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_INIT(l_commonStrings))
     if ((jexc != 0)) {
         return 0
     }
@@ -152,7 +152,7 @@ function Globals__m_init_2__pOS(this, p_classLoader, p_pathString,    l_classLoa
         if ((jexc != 0)) {
             return 0
         }
-        jm_putF_3__hSOS(Globals__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_INIT(l_commonStrings))
+        jm_putF_3__hSOS__xString_0_String(Globals__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_INIT(l_commonStrings))
         if ((jexc != 0)) {
             return 0
         }
@@ -169,7 +169,7 @@ function Globals__m_init_2__pOS(this, p_classLoader, p_pathString,    l_classLoa
     if ((jexc != 0)) {
         return 0
     }
-    jm_putF_3__hSOS(Globals__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_INIT(l_commonStrings))
+    jm_putF_3__hSOS__xString_0_String(Globals__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_INIT(l_commonStrings))
     if ((jexc != 0)) {
         return 0
     }

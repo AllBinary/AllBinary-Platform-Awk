@@ -60,7 +60,7 @@ function PlatformBitmapBaseFactory__new_0(    this) {
     return this
     return 0
 }
-function PlatformBitmapBaseFactory__m_createBitmap_1__pO(this, p_image,    l_image) {
+function PlatformBitmapBaseFactory__m_createBitmap_1__pO__xImage(this, p_image,    l_image) {
     l_image = p_image
     return PlatformBitmapBase__sget_NULL_PLATFORM_BITMAP_BASE()
     return 0

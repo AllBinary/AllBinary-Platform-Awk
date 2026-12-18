@@ -59,9 +59,9 @@ function SecretComposite__new_3(p_secretKey, p_cipher, p_key,    this) {
     return this
     return 0
 }
-function SecretComposite__m_encrypt_1__pA(this, p_array,    l_array) {
+function SecretComposite__m_encrypt_1__pA__xbyteA(this, p_array,    l_array) {
     l_array = p_array
-    l_array = jm_mutilate_1__hA(this, l_array)
+    l_array = jm_mutilate_1__hA__xbyteA(this, l_array)
     if ((jexc != 0)) {
         return 0
     }
@@ -69,21 +69,21 @@ function SecretComposite__m_encrypt_1__pA(this, p_array,    l_array) {
     if ((jexc != 0)) {
         return 0
     }
-    return jm_doFinal_1__hA(SecretComposite__uget_cipher(this), l_array)
+    return jm_doFinal_1__hA__xbyteA(SecretComposite__uget_cipher(this), l_array)
     return 0
     return 0
 }
-function SecretComposite__m_decrypt_1__pA(this, p_array,    l_array) {
+function SecretComposite__m_decrypt_1__pA__xbyteA(this, p_array,    l_array) {
     l_array = p_array
     jm_init_2__hUO(SecretComposite__uget_cipher(this), Cipher__sget_DECRYPT_MODE(), SecretComposite__uget_secretKey(this))
     if ((jexc != 0)) {
         return 0
     }
-    return jm_mutilate_1__hU(this, jm_doFinal_1__hA(SecretComposite__uget_cipher(this), l_array))
+    return jm_mutilate_1__hU(this, jm_doFinal_1__hA__xbyteA(SecretComposite__uget_cipher(this), l_array))
     return 0
     return 0
 }
-function SecretComposite__m_mutilate_1__pA(this, p_array,    l_array, l_index, jfirst_N66844, l_value) {
+function SecretComposite__m_mutilate_1__pA__xbyteA(this, p_array,    l_array, l_index, jfirst_N66844, l_value) {
     l_array = p_array
     l_index = 0
     jfirst_N66844 = 1
@@ -100,7 +100,7 @@ function SecretComposite__m_mutilate_1__pA(this, p_array,    l_array, l_index, j
             break
         }
         if (jt(jb((jt(jb((l_value < 8))) && jt(jb((l_value > 0))))))) {
-            l_array = jm_xorByte_2__hAI(SecretComposite__uget_byteUtil(this), l_array, l_value)
+            l_array = jm_xorByte_2__hAI__xbyteA_int(SecretComposite__uget_byteUtil(this), l_array, l_value)
             if ((jexc != 0)) {
                 break
             }

@@ -89,7 +89,7 @@ function LicenseInitInfoUtil__new_0(    this) {
     return this
     return 0
 }
-function LicenseInitInfoUtil__m_write_1__pO(this, p_initData,    l_initData) {
+function LicenseInitInfoUtil__m_write_1__pO__xLicenseInitInfo(this, p_initData,    l_initData) {
     l_initData = p_initData
     return 0
     return 0

@@ -72,7 +72,7 @@ function HardwareFactory__new_0(    this) {
     return this
     return 0
 }
-function HardwareFactory__m_getInstance_1__pO(this, p_os,    l_os, l_e) {
+function HardwareFactory__m_getInstance_1__pO__xOperatingSystemInterface(this, p_os,    l_os, l_e) {
     l_os = p_os
     while (1) {
         return HardwareFactory__uget_SINGLETON(this)

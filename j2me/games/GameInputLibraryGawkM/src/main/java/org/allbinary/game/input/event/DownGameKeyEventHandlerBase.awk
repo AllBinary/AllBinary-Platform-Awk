@@ -79,10 +79,10 @@ function DownGameKeyEventHandlerBase__new_0(    this) {
     return this
     return 0
 }
-function DownGameKeyEventHandlerBase__m_addListener_1__pO(this, p_playerGameInput,    l_playerGameInput) {
+function DownGameKeyEventHandlerBase__m_addListener_1__pO__xPlayerGameInput(this, p_playerGameInput,    l_playerGameInput) {
     l_playerGameInput = p_playerGameInput
-    if (jt(jnot(jm_contains_1__hO(DownGameKeyEventHandlerBase__uget_list(this), l_playerGameInput)))) {
-        jm_add_1__hO(DownGameKeyEventHandlerBase__uget_list(this), l_playerGameInput)
+    if (jt(jnot(jm_contains_1__hO__xPlayerGameInput(DownGameKeyEventHandlerBase__uget_list(this), l_playerGameInput)))) {
+        jm_add_1__hO__xPlayerGameInput(DownGameKeyEventHandlerBase__uget_list(this), l_playerGameInput)
         if ((jexc != 0)) {
             return 0
         }
@@ -102,33 +102,33 @@ function DownGameKeyEventHandlerBase__m_removeAllListeners_0(this) {
     return 0
     return 0
 }
-function DownGameKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO(this, p_eventListenerInterface,    l_eventListenerInterface) {
+function DownGameKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface(this, p_eventListenerInterface,    l_eventListenerInterface) {
     l_eventListenerInterface = p_eventListenerInterface
-    jm_remove_1__hO(DownGameKeyEventHandlerBase__uget_list(this), l_eventListenerInterface)
+    jm_remove_1__hO__xEventListenerInterface(DownGameKeyEventHandlerBase__uget_list(this), l_eventListenerInterface)
     if ((jexc != 0)) {
         return 0
     }
-    BasicEventHandler__m_removeListenerSingleThreaded_1__hO(this, l_eventListenerInterface)
+    BasicEventHandler__m_removeListenerSingleThreaded_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function DownGameKeyEventHandlerBase__m_removeListener_1__pO(this, p_eventListenerInterface,    l_eventListenerInterface) {
+function DownGameKeyEventHandlerBase__m_removeListener_1__pO__xEventListenerInterface(this, p_eventListenerInterface,    l_eventListenerInterface) {
     l_eventListenerInterface = p_eventListenerInterface
-    jm_remove_1__hO(DownGameKeyEventHandlerBase__uget_list(this), l_eventListenerInterface)
+    jm_remove_1__hO__xEventListenerInterface(DownGameKeyEventHandlerBase__uget_list(this), l_eventListenerInterface)
     if ((jexc != 0)) {
         return 0
     }
-    BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface)
+    BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function DownGameKeyEventHandlerBase__m_fireEvent_1__pO(this, p_eventObject,    l_eventObject, l_index, jfirst_N68254, l_playerGameInput, l_e) {
+function DownGameKeyEventHandlerBase__m_fireEvent_1__pO__xAllBinaryEventObject(this, p_eventObject,    l_eventObject, l_index, jfirst_N68254, l_playerGameInput, l_e) {
     l_eventObject = p_eventObject
     l_index = jm_size_0(DownGameKeyEventHandlerBase__uget_list(this))
     jfirst_N68254 = 1
@@ -142,7 +142,7 @@ function DownGameKeyEventHandlerBase__m_fireEvent_1__pO(this, p_eventObject,    
             if ((jexc != 0)) {
                 break
             }
-            jm_onDownGameKeyEvent_1__hO(l_playerGameInput, l_eventObject)
+            jm_onDownGameKeyEvent_1__hO__xGameKeyEvent(l_playerGameInput, l_eventObject)
             if ((jexc != 0)) {
                 break
             }
@@ -151,7 +151,7 @@ function DownGameKeyEventHandlerBase__m_fireEvent_1__pO(this, p_eventObject,    
         if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
             l_e = jexc
             jexc = 0
-            jm_put_4__hSOSU(DownGameKeyEventHandlerBase__uget_logUtil(this), jgetf_EXCEPTION(DownGameKeyEventHandlerBase__uget_commonStrings(this)), this, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e)
+            jm_put_4__hSOSU__xString_0_String_0(DownGameKeyEventHandlerBase__uget_logUtil(this), jgetf_EXCEPTION(DownGameKeyEventHandlerBase__uget_commonStrings(this)), this, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e)
             if ((jexc != 0)) {
                 break
             }
@@ -163,18 +163,18 @@ function DownGameKeyEventHandlerBase__m_fireEvent_1__pO(this, p_eventObject,    
     if ((jexc != 0)) {
         return 0
     }
-    BasicEventHandler__m_fireEvent_1__hO(this, l_eventObject)
+    BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(this, l_eventObject)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function DownGameKeyEventHandlerBase__m_process_2__pOO(this, p_eventObject, p_eventListenerInterface,    l_eventObject, l_eventListenerInterface, l_downGameKeyEventListenerInterface) {
+function DownGameKeyEventHandlerBase__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface(this, p_eventObject, p_eventListenerInterface,    l_eventObject, l_eventListenerInterface, l_downGameKeyEventListenerInterface) {
     l_eventObject = p_eventObject
     l_eventListenerInterface = p_eventListenerInterface
     l_downGameKeyEventListenerInterface = l_eventListenerInterface
-    jm_onDownGameKeyEvent_1__hO(l_downGameKeyEventListenerInterface, l_eventObject)
+    jm_onDownGameKeyEvent_1__hO__xGameKeyEvent(l_downGameKeyEventListenerInterface, l_eventObject)
     if ((jexc != 0)) {
         return 0
     }
@@ -223,7 +223,7 @@ function DownGameKeyEventHandlerBase__m_toString_0(this,    l_stringBuffer, l_ev
         if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
             l_e = jexc
             jexc = 0
-            jm_put_4__hSOSU(DownGameKeyEventHandlerBase__uget_logUtil(this), jgetf_EXCEPTION(DownGameKeyEventHandlerBase__uget_commonStrings(this)), this, jgetf_TOSTRING(DownGameKeyEventHandlerBase__uget_commonStrings(this)), l_e)
+            jm_put_4__hSOSU__xString_0_String_0(DownGameKeyEventHandlerBase__uget_logUtil(this), jgetf_EXCEPTION(DownGameKeyEventHandlerBase__uget_commonStrings(this)), this, jgetf_TOSTRING(DownGameKeyEventHandlerBase__uget_commonStrings(this)), l_e)
             if ((jexc != 0)) {
                 break
             }

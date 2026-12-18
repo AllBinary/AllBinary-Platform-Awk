@@ -46,7 +46,7 @@ function CustomCustomItem__new_3(p_label, p_backgroundBasicColor, p_foregroundBa
     return this
     return 0
 }
-function CustomCustomItem__m_updateMeasurement_1__pO(this, p_graphics,    l_graphics) {
+function CustomCustomItem__m_updateMeasurement_1__pO__xGraphics(this, p_graphics,    l_graphics) {
     l_graphics = p_graphics
     return 0
     return 0

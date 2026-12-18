@@ -48,7 +48,7 @@ function NoBasicConstantVelocityMovement__new_0(    this) {
     return this
     return 0
 }
-function NoBasicConstantVelocityMovement__m_process_1__pO(this, p_layer,    l_layer) {
+function NoBasicConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer(this, p_layer,    l_layer) {
     l_layer = p_layer
     return 0
     return 0

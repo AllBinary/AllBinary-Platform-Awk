@@ -69,7 +69,7 @@ function BasicTerrainInfo__m_getAngle_0(this) {
     return 0
     return 0
 }
-function BasicTerrainInfo__m_setAngle_1__pO(this, p_angle,    l_angle) {
+function BasicTerrainInfo__m_setAngle_1__pO__xAngle(this, p_angle,    l_angle) {
     l_angle = p_angle
     BasicTerrainInfo__uset_angle(this, l_angle)
     return 0

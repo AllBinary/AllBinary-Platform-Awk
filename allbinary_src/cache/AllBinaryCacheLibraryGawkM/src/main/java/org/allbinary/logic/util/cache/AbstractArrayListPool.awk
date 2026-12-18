@@ -67,7 +67,7 @@ function AbstractArrayListPool__m_clear_0(this) {
     return 0
     return 0
 }
-function AbstractArrayListPool__m_remove_1__pO(this, p_key,    l_key) {
+function AbstractArrayListPool__m_remove_1__pO__xAny(this, p_key,    l_key) {
     l_key = p_key
     jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(AbstractArrayListPool__uget_commonStrings(this))))
     if ((jexc != 0)) {
@@ -76,16 +76,16 @@ function AbstractArrayListPool__m_remove_1__pO(this, p_key,    l_key) {
     return 0
     return 0
 }
-function AbstractArrayListPool__m_add_1__pO(this, p_cacheableInterface,    l_cacheableInterface) {
+function AbstractArrayListPool__m_add_1__pO__xCacheableInterface(this, p_cacheableInterface,    l_cacheableInterface) {
     l_cacheableInterface = p_cacheableInterface
-    jm_add_1__hO(AbstractArrayListPool__uget_buffers(this), l_cacheableInterface)
+    jm_add_1__hO__xCacheableInterface(AbstractArrayListPool__uget_buffers(this), l_cacheableInterface)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function AbstractArrayListPool__m_addArray_1__pA(this, p_cacheableInterfaces,    l_cacheableInterfaces, l_index, jfirst_N67341) {
+function AbstractArrayListPool__m_addArray_1__pA__xCacheableInterfaceA(this, p_cacheableInterfaces,    l_cacheableInterfaces, l_index, jfirst_N67341) {
     l_cacheableInterfaces = p_cacheableInterfaces
     l_index = 0
     jfirst_N67341 = 1

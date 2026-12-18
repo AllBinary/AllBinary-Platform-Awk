@@ -87,14 +87,14 @@ function WeaponLayerArrayLayerCircularStaticPool__s_getInstance_0() {
     return 0
     return 0
 }
-function WeaponLayerArrayLayerCircularStaticPool__m_init_0(this,    l_index, jfirst_N72117) {
+function WeaponLayerArrayLayerCircularStaticPool__m_init_0(this,    l_index, jfirst_N72132) {
     l_index = 0
-    jfirst_N72117 = 1
+    jfirst_N72132 = 1
     while (1) {
-        if ((!jfirst_N72117)) {
+        if ((!jfirst_N72132)) {
             l_index = ji((l_index + 1))
         }
-        jfirst_N72117 = 0
+        jfirst_N72132 = 0
         if ((!jt(jb((l_index < WeaponLayerArrayLayerCircularStaticPool__uget_MAX(this)))))) {
             break
         }

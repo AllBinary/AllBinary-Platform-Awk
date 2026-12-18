@@ -64,12 +64,12 @@ function MultiKeyPressesAI__new_3(p_hashtable, p_ownerLayerInterface, p_gameInpu
     return this
     return 0
 }
-function MultiKeyPressesAI__m_processAI_1__pO(this, p_allBinaryLayerManager,    l_allBinaryLayerManager) {
+function MultiKeyPressesAI__m_processAI_1__pO__xAllBinaryLayerManager(this, p_allBinaryLayerManager,    l_allBinaryLayerManager) {
     l_allBinaryLayerManager = p_allBinaryLayerManager
     return 0
     return 0
 }
-function MultiKeyPressesAI__m_update_0(this,    l_gameInput, l_keys, l_size, l_index, jfirst_N71785, l_key, jfirst_N71564) {
+function MultiKeyPressesAI__m_update_0(this,    l_gameInput, l_keys, l_size, l_index, jfirst_N71843, l_key, jfirst_N71622) {
     l_gameInput = jm_getGameInput_0(this)
     if ((jexc != 0)) {
         return 0
@@ -78,12 +78,12 @@ function MultiKeyPressesAI__m_update_0(this,    l_gameInput, l_keys, l_size, l_i
     l_size = jr_alen(l_keys)
     if (jt(jm_isOn_0(this))) {
         l_index = 0
-        jfirst_N71785 = 1
+        jfirst_N71843 = 1
         while (1) {
-            if ((!jfirst_N71785)) {
+            if ((!jfirst_N71843)) {
                 l_index = ji((l_index + 1))
             }
-            jfirst_N71785 = 0
+            jfirst_N71843 = 0
             if ((!jt(jb((l_index < l_size))))) {
                 break
             }
@@ -92,7 +92,7 @@ function MultiKeyPressesAI__m_update_0(this,    l_gameInput, l_keys, l_size, l_i
                 break
             }
             if (jt(jb((l_key != ((-1)))))) {
-                jm_add_1__hU(l_gameInput, jm_getInstanceForKey_2__hOI(MultiKeyPressesAI__uget_gameKeyEventFactory(this), this, l_key))
+                jm_add_1__hU(l_gameInput, jm_getInstanceForKey_2__hOI__x0_int(MultiKeyPressesAI__uget_gameKeyEventFactory(this), this, l_key))
                 if ((jexc != 0)) {
                     break
                 }
@@ -103,12 +103,12 @@ function MultiKeyPressesAI__m_update_0(this,    l_gameInput, l_keys, l_size, l_i
         }
     } else {
         l_index = 0
-        jfirst_N71564 = 1
+        jfirst_N71622 = 1
         while (1) {
-            if ((!jfirst_N71564)) {
+            if ((!jfirst_N71622)) {
                 l_index = ji((l_index + 1))
             }
-            jfirst_N71564 = 0
+            jfirst_N71622 = 0
             if ((!jt(jb((l_index < l_size))))) {
                 break
             }
@@ -117,7 +117,7 @@ function MultiKeyPressesAI__m_update_0(this,    l_gameInput, l_keys, l_size, l_i
                 break
             }
             if (jt(jb((l_key != ((-1)))))) {
-                jm_addForRemoval_1__hU(l_gameInput, jm_getInstanceForKey_2__hOI(MultiKeyPressesAI__uget_gameKeyEventFactory(this), this, l_key))
+                jm_addForRemoval_1__hU(l_gameInput, jm_getInstanceForKey_2__hOI__x0_int(MultiKeyPressesAI__uget_gameKeyEventFactory(this), this, l_key))
                 if ((jexc != 0)) {
                     break
                 }

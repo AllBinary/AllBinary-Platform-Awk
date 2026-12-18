@@ -65,7 +65,7 @@ function GameInitializationUtil__new_0(    this) {
     return this
     return 0
 }
-function GameInitializationUtil__m_initDemo_3__pOOO(this, p_abeClientInformation, p_canvas, p_gameInitializationInterfaceFactoryInterface,    l_abeClientInformation, l_canvas, l_gameInitializationInterfaceFactoryInterface, l_mainFeatureFactory, l_gameInitializationInterface, l_features, l_resourceLoadingLevelFactory) {
+function GameInitializationUtil__m_initDemo_3__pOOO__xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory(this, p_abeClientInformation, p_canvas, p_gameInitializationInterfaceFactoryInterface,    l_abeClientInformation, l_canvas, l_gameInitializationInterfaceFactoryInterface, l_mainFeatureFactory, l_gameInitializationInterface, l_features, l_resourceLoadingLevelFactory) {
     l_abeClientInformation = p_abeClientInformation
     l_canvas = p_canvas
     l_gameInitializationInterfaceFactoryInterface = p_gameInitializationInterfaceFactoryInterface
@@ -83,7 +83,7 @@ function GameInitializationUtil__m_initDemo_3__pOOO(this, p_abeClientInformation
             return 0
         }
         if (jt(jm_isFeature_1__hU(l_features, jgetf_LOAD_ALL(l_mainFeatureFactory)))) {
-            jm_initGame_3__hOOO(this, l_abeClientInformation, l_canvas, l_gameInitializationInterfaceFactoryInterface)
+            jm_initGame_3__hOOO__xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory(this, l_abeClientInformation, l_canvas, l_gameInitializationInterfaceFactoryInterface)
             if ((jexc != 0)) {
                 return 0
             }
@@ -92,7 +92,7 @@ function GameInitializationUtil__m_initDemo_3__pOOO(this, p_abeClientInformation
             if ((jexc != 0)) {
                 return 0
             }
-            jm_init_3__hOUI(l_gameInitializationInterface, l_abeClientInformation, jm_getCustomCommandListener_0(l_canvas), jm_getLevel_0(jgetf_LOAD_EARLY(l_resourceLoadingLevelFactory)))
+            jm_init_3__hOUI__xAbeClientInformationInterface_0_int(l_gameInitializationInterface, l_abeClientInformation, jm_getCustomCommandListener_0(l_canvas), jm_getLevel_0(jgetf_LOAD_EARLY(l_resourceLoadingLevelFactory)))
             if ((jexc != 0)) {
                 return 0
             }
@@ -114,7 +114,7 @@ function GameInitializationUtil__m_initDemo_3__pOOO(this, p_abeClientInformation
     return 0
     return 0
 }
-function GameInitializationUtil__m_initGame_3__pOOO(this, p_abeClientInformation, p_canvas, p_gameInitializationInterfaceFactoryInterface,    l_abeClientInformation, l_canvas, l_gameInitializationInterfaceFactoryInterface, l_gameInitializationInterface, l_resourceLoadingLevelFactory) {
+function GameInitializationUtil__m_initGame_3__pOOO__xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory(this, p_abeClientInformation, p_canvas, p_gameInitializationInterfaceFactoryInterface,    l_abeClientInformation, l_canvas, l_gameInitializationInterfaceFactoryInterface, l_gameInitializationInterface, l_resourceLoadingLevelFactory) {
     l_abeClientInformation = p_abeClientInformation
     l_canvas = p_canvas
     l_gameInitializationInterfaceFactoryInterface = p_gameInitializationInterfaceFactoryInterface
@@ -127,7 +127,7 @@ function GameInitializationUtil__m_initGame_3__pOOO(this, p_abeClientInformation
         if ((jexc != 0)) {
             return 0
         }
-        jm_init_3__hOUI(l_gameInitializationInterface, l_abeClientInformation, jm_getCustomCommandListener_0(l_canvas), jm_getLevel_0(jgetf_LOAD_ALL(l_resourceLoadingLevelFactory)))
+        jm_init_3__hOUI__xAbeClientInformationInterface_0_int(l_gameInitializationInterface, l_abeClientInformation, jm_getCustomCommandListener_0(l_canvas), jm_getLevel_0(jgetf_LOAD_ALL(l_resourceLoadingLevelFactory)))
         if ((jexc != 0)) {
             return 0
         }

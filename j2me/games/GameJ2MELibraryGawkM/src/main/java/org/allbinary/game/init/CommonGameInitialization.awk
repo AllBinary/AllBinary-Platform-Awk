@@ -55,11 +55,11 @@ function CommonGameInitialization__new_2(p_resourceInitializationArray, p_portio
     return this
     return 0
 }
-function CommonGameInitialization__m_init_3__pOOI(this, p_abeClientInformation, p_commandListener, p_level,    l_abeClientInformation, l_commandListener, l_level, l_resourceLoadingLevelFactory, l_progressCanvas) {
+function CommonGameInitialization__m_init_3__pOOI__xAbeClientInformationInterface_CommandListener_int(this, p_abeClientInformation, p_commandListener, p_level,    l_abeClientInformation, l_commandListener, l_level, l_resourceLoadingLevelFactory, l_progressCanvas) {
     l_abeClientInformation = p_abeClientInformation
     l_commandListener = p_commandListener
     l_level = p_level
-    BaseGameInitialization__m_init_3__hOOI(this, l_abeClientInformation, l_commandListener, l_level)
+    BaseGameInitialization__m_init_3__hOOI__xAbeClientInformationInterface_CommandListener_int(this, l_abeClientInformation, l_commandListener, l_level)
     if ((jexc != 0)) {
         return 0
     }

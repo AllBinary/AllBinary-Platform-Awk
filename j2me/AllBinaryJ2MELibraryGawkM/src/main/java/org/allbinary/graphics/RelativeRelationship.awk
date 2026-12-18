@@ -97,7 +97,7 @@ function RelativeRelationship__m_getTypesAllowedList_0(this) {
     return 0
     return 0
 }
-function RelativeRelationship__m_setTypesAllowedList_1__pO(this, p_typesAllowedList,    l_typesAllowedList) {
+function RelativeRelationship__m_setTypesAllowedList_1__pO__xBasicArrayList(this, p_typesAllowedList,    l_typesAllowedList) {
     l_typesAllowedList = p_typesAllowedList
     RelativeRelationship__uset_typesAllowedList(this, l_typesAllowedList)
     return 0

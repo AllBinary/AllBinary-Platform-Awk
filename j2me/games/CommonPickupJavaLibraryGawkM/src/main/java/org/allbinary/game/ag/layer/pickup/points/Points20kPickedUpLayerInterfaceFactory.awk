@@ -57,7 +57,7 @@ function Points20kPickedUpLayerInterfaceFactory__s_init_0() {
     return 0
 }
 function Points20kPickedUpLayerInterfaceFactory__init_0(this) {
-    PickedUpLayerInterfaceFactory__init_3(this, jgetf_POINTS(PickedUpLayerTypeFactory__s_getInstance_0()), IconLayerFactory__s_getInstance_3__hUII(jm_getInstance_1__hI(jm_get_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_RESOURCE_2(PointsResources__s_getInstance_0())), 0), 10, 10), jm_getInstance_1__hI(jm_get_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_RESOURCE_2(PointsResources__s_getInstance_0())), 0))
+    PickedUpLayerInterfaceFactory__init_3(this, jgetf_POINTS(PickedUpLayerTypeFactory__s_getInstance_0()), IconLayerFactory__s_getInstance_3__hUII__x0_int_int(jm_getInstance_1__hI(jm_get_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_RESOURCE_2(PointsResources__s_getInstance_0())), 0), 10, 10), jm_getInstance_1__hI(jm_get_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_RESOURCE_2(PointsResources__s_getInstance_0())), 0))
     if ((jexc != 0)) {
         return 0
     }
@@ -86,9 +86,9 @@ function Points20kPickedUpLayerInterfaceFactory__s_getInstance_0() {
     return 0
     return 0
 }
-function Points20kPickedUpLayerInterfaceFactory__m_process_1__pO(this, p_sourceLayerInterface,    l_sourceLayerInterface) {
+function Points20kPickedUpLayerInterfaceFactory__m_process_1__pO__xAllBinaryLayer(this, p_sourceLayerInterface,    l_sourceLayerInterface) {
     l_sourceLayerInterface = p_sourceLayerInterface
-    jm_visit_1__hO(Points20kPickedUpLayerInterfaceFactory__uget_pool(this), l_sourceLayerInterface)
+    jm_visit_1__hO__xAllBinaryLayer(Points20kPickedUpLayerInterfaceFactory__uget_pool(this), l_sourceLayerInterface)
     if ((jexc != 0)) {
         return 0
     }

@@ -72,22 +72,22 @@ function DestroyEventCircularStaticPool__new_0(    this) {
     return this
     return 0
 }
-function DestroyEventCircularStaticPool__m_init_1__pO(this, p_combatGameCanvas,    l_combatGameCanvas) {
+function DestroyEventCircularStaticPool__m_init_1__pO__xAllBinaryGameCanvas(this, p_combatGameCanvas,    l_combatGameCanvas) {
     l_combatGameCanvas = p_combatGameCanvas
-    jm_initAllBinaryEventCircularPool_1__hO(DestroyEventCircularStaticPool__uget_EVENT_POOL(this), DestroyEventFactory__new_1(l_combatGameCanvas))
+    jm_initAllBinaryEventCircularPool_1__hO__xDestroyEventFactory(DestroyEventCircularStaticPool__uget_EVENT_POOL(this), DestroyEventFactory__new_1(l_combatGameCanvas))
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function DestroyEventCircularStaticPool__m_getInstanceForLayer_1__pO(this, p_layerInterface,    l_layerInterface, l_destroyedEvent) {
+function DestroyEventCircularStaticPool__m_getInstanceForLayer_1__pO__xAllBinaryLayer(this, p_layerInterface,    l_layerInterface, l_destroyedEvent) {
     l_layerInterface = p_layerInterface
     l_destroyedEvent = jm_getNextInstance_0(DestroyEventCircularStaticPool__uget_EVENT_POOL(this))
     if ((jexc != 0)) {
         return 0
     }
-    jm_setLayerInterfaceForCircularStaticPool_1__hO(l_destroyedEvent, l_layerInterface)
+    jm_setLayerInterfaceForCircularStaticPool_1__hO__xAllBinaryLayer(l_destroyedEvent, l_layerInterface)
     if ((jexc != 0)) {
         return 0
     }

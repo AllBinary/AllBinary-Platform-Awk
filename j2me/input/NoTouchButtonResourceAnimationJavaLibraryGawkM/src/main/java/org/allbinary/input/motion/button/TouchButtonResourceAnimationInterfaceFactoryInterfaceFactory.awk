@@ -57,14 +57,14 @@ function TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__new_1(p_n
 }
 function TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_init_1__pI(this, p_level,    l_level) {
     l_level = p_level
-    jm_initImageCache_2__hUI(this, ImageCacheFactory__s_getInstance_0(), l_level)
+    jm_initImageCache_2__hUI__x0_int(this, ImageCacheFactory__s_getInstance_0(), l_level)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI(this, p_imageCache, p_level,    l_imageCache, l_level) {
+function TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI__xImageCache_int(this, p_imageCache, p_level,    l_imageCache, l_level) {
     l_imageCache = p_imageCache
     l_level = p_level
     if (jt(jm_isInitialized_0(this))) {

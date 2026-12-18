@@ -60,13 +60,13 @@ function BaseSecretComposite__new_0(    this) {
     return this
     return 0
 }
-function BaseSecretComposite__m_encrypt_1__pA(this, p_array,    l_array) {
+function BaseSecretComposite__m_encrypt_1__pA__xbyteA(this, p_array,    l_array) {
     l_array = p_array
     return jgetf_NULL_BYTE_ARRAY(NullUtil__s_getInstance_0())
     return 0
     return 0
 }
-function BaseSecretComposite__m_decrypt_1__pA(this, p_array,    l_array) {
+function BaseSecretComposite__m_decrypt_1__pA__xbyteA(this, p_array,    l_array) {
     l_array = p_array
     return jgetf_NULL_BYTE_ARRAY(NullUtil__s_getInstance_0())
     return 0

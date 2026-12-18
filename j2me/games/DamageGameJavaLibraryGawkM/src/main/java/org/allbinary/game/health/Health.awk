@@ -174,7 +174,7 @@ function Health__m_damage_1__pI(this, p_ahealth,    l_ahealth, l_stringBuffer, l
         if ((jexc != 0)) {
             return 0
         }
-        ForcedLogUtil__s_log_2__hSO(jm_toString_0(l_stringBuffer), this)
+        ForcedLogUtil__s_log_2__hSO__xString_0(jm_toString_0(l_stringBuffer), this)
         if ((jexc != 0)) {
             return 0
         }
@@ -237,7 +237,7 @@ function Health__m_getHealth_0(this) {
     return 0
     return 0
 }
-function Health__m_addListener_1__pO(this, p_healthGraphic,    l_healthGraphic) {
+function Health__m_addListener_1__pO__xHealthListenerInterface(this, p_healthGraphic,    l_healthGraphic) {
     l_healthGraphic = p_healthGraphic
     Health__uset_healthListenerInterface(this, l_healthGraphic)
     return 0

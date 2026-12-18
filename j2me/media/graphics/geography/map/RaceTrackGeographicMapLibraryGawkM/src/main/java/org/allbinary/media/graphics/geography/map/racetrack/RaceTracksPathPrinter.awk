@@ -47,7 +47,7 @@ function RaceTracksPathPrinter__new_0(    this) {
     return this
     return 0
 }
-function RaceTracksPathPrinter__m_printPath_1__pO(this, p_list,    l_list, l_size, l_index, jfirst_N67053, l_anyType) {
+function RaceTracksPathPrinter__m_printPath_1__pO__xBasicArrayList(this, p_list,    l_list, l_size, l_index, jfirst_N67053, l_anyType) {
     l_list = p_list
     l_size = jm_size_0(l_list)
     if ((jexc != 0)) {
@@ -67,7 +67,7 @@ function RaceTracksPathPrinter__m_printPath_1__pO(this, p_list,    l_list, l_siz
         if ((jexc != 0)) {
             break
         }
-        PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_5d05dcd03e4c3565"))), jm_toString_0(l_anyType)), jr_str(jr_lit("jls_f1e38229d4a6ebbb")))), this, jr_str(jr_lit("jls_8f0f04e6cb3ba745")))
+        PreLogUtil__s_put_3__hSOS__xString_0_String(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_5d05dcd03e4c3565"))), jm_toString_0(l_anyType)), jr_str(jr_lit("jls_f1e38229d4a6ebbb")))), this, jr_str(jr_lit("jls_8f0f04e6cb3ba745")))
         if ((jexc != 0)) {
             break
         }
@@ -78,7 +78,7 @@ function RaceTracksPathPrinter__m_printPath_1__pO(this, p_list,    l_list, l_siz
     return 0
     return 0
 }
-function RaceTracksPathPrinter__m_printPaths_1__pO(this, p_list,    l_list, l_size, l_index, jfirst_N67383) {
+function RaceTracksPathPrinter__m_printPaths_1__pO__xBasicArrayList(this, p_list,    l_list, l_size, l_index, jfirst_N67383) {
     l_list = p_list
     l_size = jm_size_0(l_list)
     if ((jexc != 0)) {
@@ -98,7 +98,7 @@ function RaceTracksPathPrinter__m_printPaths_1__pO(this, p_list,    l_list, l_si
         if ((jexc != 0)) {
             break
         }
-        jm_printPath_1__hO(this, jm_get_1__hI(l_list, l_index))
+        jm_printPath_1__hO__xBasicArrayList(this, jm_get_1__hI(l_list, l_index))
         if ((jexc != 0)) {
             break
         }

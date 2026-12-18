@@ -265,7 +265,7 @@ function AllBinaryGameCanvas__initFields(this) {
     if ((jexc != 0)) {
         return 0
     }
-    AllBinaryGameCanvas__uset_colorFillPaintable(this, jm_getInstance_2__hUZ(ColorFillPaintableFactory__s_getInstance_0(), jgetf_BLACK(AllBinaryGameCanvas__uget_basicColorFactory(this)), 1))
+    AllBinaryGameCanvas__uset_colorFillPaintable(this, jm_getInstance_2__hUZ__x0_boolean(ColorFillPaintableFactory__s_getInstance_0(), jgetf_BLACK(AllBinaryGameCanvas__uget_basicColorFactory(this)), 1))
     if ((jexc != 0)) {
         return 0
     }
@@ -344,7 +344,7 @@ function AllBinaryGameCanvas__init_5(this, p_commandListener, p_gameLayerManager
         return 0
     }
     AllBinaryGameCanvas__uset_gameInitializationInterfaceFactoryInterface(this, l_gameInitializationInterfaceFactoryInterface)
-    jm_init_2__hOZ(this, l_gameLayerManager, l_buffered)
+    jm_init_2__hOZ__xAllBinaryGameLayerManager_boolean(this, l_gameLayerManager, l_buffered)
     if ((jexc != 0)) {
         return 0
     }
@@ -397,14 +397,14 @@ function AllBinaryGameCanvas__new_5(p_commandListener, p_gameLayerManager, p_hig
     return this
     return 0
 }
-function AllBinaryGameCanvas__m_updateMeasurement_1__pO(this, p_graphics,    l_graphics, l_font, l_popupMenuRectangle, l_basicPopupMenuPaintable, l_popupMenuInputProcessor, l_e) {
+function AllBinaryGameCanvas__m_updateMeasurement_1__pO__xGraphics(this, p_graphics,    l_graphics, l_font, l_popupMenuRectangle, l_basicPopupMenuPaintable, l_popupMenuInputProcessor, l_e) {
     l_graphics = p_graphics
     while (1) {
         l_font = jm_getFont_0(l_graphics)
         if ((jexc != 0)) {
             break
         }
-        jm_putF_3__hSOS(AllBinaryGameCanvas__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START(AllBinaryGameCanvas__uget_commonStrings(this))), jgetf_FD_WIDTH(AllBinaryGameCanvas__uget_canvasStrings(this))), MyFontProcessor__s_defaultCharWidth_1__hO(l_font)), jgetf_FD_HEIGHT(AllBinaryGameCanvas__uget_canvasStrings(this))), jm_getHeight_0(l_font))), this, jgetf_UPDATE_MEASUREMENT(AllBinaryGameCanvas__uget_canvasStrings(this)))
+        jm_putF_3__hSOS__xString_0_String(AllBinaryGameCanvas__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START(AllBinaryGameCanvas__uget_commonStrings(this))), jgetf_FD_WIDTH(AllBinaryGameCanvas__uget_canvasStrings(this))), MyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font)), jgetf_FD_HEIGHT(AllBinaryGameCanvas__uget_canvasStrings(this))), jm_getHeight_0(l_font))), this, jgetf_UPDATE_MEASUREMENT(AllBinaryGameCanvas__uget_canvasStrings(this)))
         if ((jexc != 0)) {
             break
         }
@@ -412,7 +412,7 @@ function AllBinaryGameCanvas__m_updateMeasurement_1__pO(this, p_graphics,    l_g
         if ((jexc != 0)) {
             break
         }
-        jm_updateMeasurement_1__hO(AllBinaryGameCanvas__uget_myFormUtil(this), l_graphics)
+        jm_updateMeasurement_1__hO__xGraphics(AllBinaryGameCanvas__uget_myFormUtil(this), l_graphics)
         if ((jexc != 0)) {
             break
         }
@@ -424,7 +424,7 @@ function AllBinaryGameCanvas__m_updateMeasurement_1__pO(this, p_graphics,    l_g
         if ((jexc != 0)) {
             break
         }
-        jm_init_1__hO(l_basicPopupMenuPaintable, l_popupMenuRectangle)
+        jm_init_1__hO__xRectangle(l_basicPopupMenuPaintable, l_popupMenuRectangle)
         if ((jexc != 0)) {
             break
         }
@@ -433,7 +433,7 @@ function AllBinaryGameCanvas__m_updateMeasurement_1__pO(this, p_graphics,    l_g
             if ((jexc != 0)) {
                 break
             }
-            jm_init_1__hO(l_popupMenuInputProcessor, l_popupMenuRectangle)
+            jm_init_1__hO__xRectangle(l_popupMenuInputProcessor, l_popupMenuRectangle)
             if ((jexc != 0)) {
                 break
             }
@@ -447,7 +447,7 @@ function AllBinaryGameCanvas__m_updateMeasurement_1__pO(this, p_graphics,    l_g
     if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
         l_e = jexc
         jexc = 0
-        jm_put_4__hSOSU(AllBinaryGameCanvas__uget_logUtil(this), jgetf_EXCEPTION(AllBinaryGameCanvas__uget_commonStrings(this)), this, jgetf_ON_DISPLAY_CHANGE_EVENT(AllBinaryGameCanvas__uget_canvasStrings(this)), l_e)
+        jm_put_4__hSOSU__xString_0_String_0(AllBinaryGameCanvas__uget_logUtil(this), jgetf_EXCEPTION(AllBinaryGameCanvas__uget_commonStrings(this)), this, jgetf_ON_DISPLAY_CHANGE_EVENT(AllBinaryGameCanvas__uget_canvasStrings(this)), l_e)
         if ((jexc != 0)) {
             return 0
         }
@@ -478,24 +478,24 @@ function AllBinaryGameCanvas__m_setCurrentThread_0(this) {
     return 0
     return 0
 }
-function AllBinaryGameCanvas__m_onEvent_1__pO(this, p_eventObject,    l_eventObject) {
+function AllBinaryGameCanvas__m_onEvent_1__pO__xAllBinaryEventObject(this, p_eventObject,    l_eventObject) {
     l_eventObject = p_eventObject
-    ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
+    ForcedLogUtil__s_log_2__hSO__xString_0(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function AllBinaryGameCanvas__m_onDisplayChangeEvent_1__pO(this, p_displayChangeEvent,    l_displayChangeEvent, l_e) {
+function AllBinaryGameCanvas__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent(this, p_displayChangeEvent,    l_displayChangeEvent, l_e) {
     l_displayChangeEvent = p_displayChangeEvent
     while (1) {
-        jm_putF_3__hSOS(AllBinaryGameCanvas__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START(AllBinaryGameCanvas__uget_commonStrings(this))), jm_toString_0(DisplayInfoSingleton__s_getInstance_0()))), this, jgetf_UPDATE_MEASUREMENT(AllBinaryGameCanvas__uget_canvasStrings(this)))
+        jm_putF_3__hSOS__xString_0_String(AllBinaryGameCanvas__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START(AllBinaryGameCanvas__uget_commonStrings(this))), jm_toString_0(DisplayInfoSingleton__s_getInstance_0()))), this, jgetf_UPDATE_MEASUREMENT(AllBinaryGameCanvas__uget_canvasStrings(this)))
         if ((jexc != 0)) {
             break
         }
         AllBinaryGameCanvas__uset_myFontProcessor(this, AllBinaryGameCanvas__uget_updateMyFontProcessor(this))
-        jm_onDisplayChangeEvent_2__hOO(AllBinaryGameCanvas__uget_menuBehavior(this), this, l_displayChangeEvent)
+        jm_onDisplayChangeEvent_2__hOO__x0_DisplayChangeEvent(AllBinaryGameCanvas__uget_menuBehavior(this), this, l_displayChangeEvent)
         if ((jexc != 0)) {
             break
         }
@@ -504,7 +504,7 @@ function AllBinaryGameCanvas__m_onDisplayChangeEvent_1__pO(this, p_displayChange
     if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
         l_e = jexc
         jexc = 0
-        jm_put_4__hSOSU(AllBinaryGameCanvas__uget_logUtil(this), jgetf_EXCEPTION(AllBinaryGameCanvas__uget_commonStrings(this)), this, jgetf_ON_DISPLAY_CHANGE_EVENT(AllBinaryGameCanvas__uget_canvasStrings(this)), l_e)
+        jm_put_4__hSOSU__xString_0_String_0(AllBinaryGameCanvas__uget_logUtil(this), jgetf_EXCEPTION(AllBinaryGameCanvas__uget_commonStrings(this)), this, jgetf_ON_DISPLAY_CHANGE_EVENT(AllBinaryGameCanvas__uget_canvasStrings(this)), l_e)
         if ((jexc != 0)) {
             return 0
         }
@@ -515,7 +515,7 @@ function AllBinaryGameCanvas__m_onDisplayChangeEvent_1__pO(this, p_displayChange
     return 0
     return 0
 }
-function AllBinaryGameCanvas__m_updateMenuFromEvent_1__pO(this, p_displayChangeEvent,    l_displayChangeEvent, l_formType, l_rectangle) {
+function AllBinaryGameCanvas__m_updateMenuFromEvent_1__pO__xDisplayChangeEvent(this, p_displayChangeEvent,    l_displayChangeEvent, l_formType, l_rectangle) {
     l_displayChangeEvent = p_displayChangeEvent
     l_formType = jm_getFormType_0(FormTypeFactory__s_getInstance_0())
     if ((jexc != 0)) {
@@ -525,12 +525,12 @@ function AllBinaryGameCanvas__m_updateMenuFromEvent_1__pO(this, p_displayChangeE
     if ((jexc != 0)) {
         return 0
     }
-    jm_init_2__hOO(AllBinaryGameCanvas__uget_menuForm(this), l_rectangle, l_formType)
+    jm_init_2__hOO__xRectangle_FormType(AllBinaryGameCanvas__uget_menuForm(this), l_rectangle, l_formType)
     if ((jexc != 0)) {
         return 0
     }
     if (jt(jb((AllBinaryGameCanvas__uget_currentTouchInputFactory(this) != NoButtonsTouchInputFactory__s_getInstance_0())))) {
-        jm_toggle_2__hZU(AllBinaryGameCanvas__uget_touchButtonFactory(this), jm_isPaused_0(this), jm_getList_0(AllBinaryGameCanvas__uget_currentTouchInputFactory(this)))
+        jm_toggle_2__hZU__xboolean_0(AllBinaryGameCanvas__uget_touchButtonFactory(this), jm_isPaused_0(this), jm_getList_0(AllBinaryGameCanvas__uget_currentTouchInputFactory(this)))
         if ((jexc != 0)) {
             return 0
         }
@@ -572,11 +572,11 @@ function AllBinaryGameCanvas__m_initPopupMenu_0(this,    l_features, l_popupMenu
             return 0
         }
         if (jt(jm_isFeature_1__hU(l_features, jgetf_TOUCH_ENABLED(AllBinaryGameCanvas__uget_touchFeatureFactory(this))))) {
-            jm_setOpenMenuPaintable_1__hO(this, BasicPopupMenuPaintable__new_3(l_popupMenuRectangle, jm_getBackgroundBasicColor_0(AllBinaryGameCanvas__uget_gameLayerManager(this)), jm_getForegroundBasicColor_0(AllBinaryGameCanvas__uget_gameLayerManager(this))))
+            jm_setOpenMenuPaintable_1__hO__xBasicPopupMenuPaintable(this, BasicPopupMenuPaintable__new_3(l_popupMenuRectangle, jm_getBackgroundBasicColor_0(AllBinaryGameCanvas__uget_gameLayerManager(this)), jm_getForegroundBasicColor_0(AllBinaryGameCanvas__uget_gameLayerManager(this))))
             if ((jexc != 0)) {
                 return 0
             }
-            jm_setPopupMenuInputProcessor_1__hO(this, PopupMenuInputProcessor__new_4(BasicArrayListD__new_0(), ((-1)), this, l_popupMenuRectangle))
+            jm_setPopupMenuInputProcessor_1__hO__xPopupMenuInputProcessor(this, PopupMenuInputProcessor__new_4(BasicArrayListD__new_0(), ((-1)), this, l_popupMenuRectangle))
             if ((jexc != 0)) {
                 return 0
             }
@@ -597,7 +597,7 @@ function AllBinaryGameCanvas__m_initMenu_0(this,    l_e) {
     if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
         l_e = jexc
         jexc = 0
-        jm_put_4__hSOSU(AllBinaryGameCanvas__uget_logUtil(this), jgetf_EXCEPTION(AllBinaryGameCanvas__uget_commonStrings(this)), this, jr_str(jr_lit("jls_9a9b3a98085ee1ca")), l_e)
+        jm_put_4__hSOSU__xString_0_String_0(AllBinaryGameCanvas__uget_logUtil(this), jgetf_EXCEPTION(AllBinaryGameCanvas__uget_commonStrings(this)), this, jr_str(jr_lit("jls_9a9b3a98085ee1ca")), l_e)
         if ((jexc != 0)) {
             return 0
         }
@@ -633,7 +633,7 @@ function AllBinaryGameCanvas__m_initMenu2_0(this,    l_formType, l_gameLimitedCo
     if ((jexc != 0)) {
         return 0
     }
-    jm_setMenuForm_1__hU(this, CommandCurrentSelectionFormFactory__s_getInstance_8__hSAOOIZUU(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), l_items, l_rectangle, l_formType, 25, 0, jm_getBackgroundBasicColor_0(AllBinaryGameCanvas__uget_gameLayerManager(this)), jm_getForegroundBasicColor_0(AllBinaryGameCanvas__uget_gameLayerManager(this))))
+    jm_setMenuForm_1__hU(this, CommandCurrentSelectionFormFactory__s_getInstance_8__hSAOOIZUU__xString_ABCustomItemA_Rectangle_FormType_int_boolean_0_0(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), l_items, l_rectangle, l_formType, 25, 0, jm_getBackgroundBasicColor_0(AllBinaryGameCanvas__uget_gameLayerManager(this)), jm_getForegroundBasicColor_0(AllBinaryGameCanvas__uget_gameLayerManager(this))))
     if ((jexc != 0)) {
         return 0
     }
@@ -657,7 +657,7 @@ function AllBinaryGameCanvas__m_initMenu2_0(this,    l_formType, l_gameLimitedCo
         return 0
     }
     if (jt(jb((l_scrollSelectionForm != ScrollSelectionFormNoneFactory__s_getInstance_0())))) {
-        jm_setFormPaintable_1__hO(this, FormPaintable__new_1(l_scrollSelectionForm))
+        jm_setFormPaintable_1__hO__xFormPaintable(this, FormPaintable__new_1(l_scrollSelectionForm))
         if ((jexc != 0)) {
             return 0
         }
@@ -681,7 +681,7 @@ function AllBinaryGameCanvas__m_updateMenu_0(this,    l_e) {
     if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
         l_e = jexc
         jexc = 0
-        jm_put_4__hSOSU(AllBinaryGameCanvas__uget_logUtil(this), jgetf_EXCEPTION(AllBinaryGameCanvas__uget_commonStrings(this)), this, jr_str(jr_lit("jls_9a9b3a98085ee1ca")), l_e)
+        jm_put_4__hSOSU__xString_0_String_0(AllBinaryGameCanvas__uget_logUtil(this), jgetf_EXCEPTION(AllBinaryGameCanvas__uget_commonStrings(this)), this, jr_str(jr_lit("jls_9a9b3a98085ee1ca")), l_e)
         if ((jexc != 0)) {
             return 0
         }
@@ -692,7 +692,7 @@ function AllBinaryGameCanvas__m_updateMenu_0(this,    l_e) {
     return 0
     return 0
 }
-function AllBinaryGameCanvas__m_updateMenu2_0(this,    l_scrollSelectionForm, l_gameLimitedCommandTextItemArrayFactory, l_commandTextItemArrayFactory, l_items, l_size, l_index, jfirst_N112075, l_formType, l_rectangle) {
+function AllBinaryGameCanvas__m_updateMenu2_0(this,    l_scrollSelectionForm, l_gameLimitedCommandTextItemArrayFactory, l_commandTextItemArrayFactory, l_items, l_size, l_index, jfirst_N112161, l_formType, l_rectangle) {
     l_scrollSelectionForm = jm_getMenuForm_0(this)
     if ((jexc != 0)) {
         return 0
@@ -715,12 +715,12 @@ function AllBinaryGameCanvas__m_updateMenu2_0(this,    l_scrollSelectionForm, l_
     }
     l_size = jr_alen(l_items)
     l_index = 0
-    jfirst_N112075 = 1
+    jfirst_N112161 = 1
     while (1) {
-        if ((!jfirst_N112075)) {
+        if ((!jfirst_N112161)) {
             l_index = ji((l_index + 1))
         }
-        jfirst_N112075 = 0
+        jfirst_N112161 = 0
         if ((!jt(jb((l_index < l_size))))) {
             break
         }
@@ -740,7 +740,7 @@ function AllBinaryGameCanvas__m_updateMenu2_0(this,    l_scrollSelectionForm, l_
     if ((jexc != 0)) {
         return 0
     }
-    jm_init_2__hOO(l_scrollSelectionForm, l_rectangle, l_formType)
+    jm_init_2__hOO__xRectangle_FormType(l_scrollSelectionForm, l_rectangle, l_formType)
     if ((jexc != 0)) {
         return 0
     }
@@ -760,7 +760,7 @@ function AllBinaryGameCanvas__m_pause_0(this) {
     if ((jexc != 0)) {
         return 0
     }
-    jm_toggle_2__hZU(AllBinaryGameCanvas__uget_touchButtonFactory(this), jm_isPaused_0(this), jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0()))
+    jm_toggle_2__hZU__xboolean_0(AllBinaryGameCanvas__uget_touchButtonFactory(this), jm_isPaused_0(this), jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0()))
     if ((jexc != 0)) {
         return 0
     }
@@ -772,7 +772,7 @@ function AllBinaryGameCanvas__m_pause_0(this) {
     return 0
 }
 function AllBinaryGameCanvas__m_unPause_0(this) {
-    jm_putF_3__hSOS(AllBinaryGameCanvas__uget_logUtil(this), jgetf_START(AllBinaryGameCanvas__uget_commonStrings(this)), this, jgetf_UNPAUSE(AllBinaryGameCanvas__uget_gameStrings(this)))
+    jm_putF_3__hSOS__xString_0_String(AllBinaryGameCanvas__uget_logUtil(this), jgetf_START(AllBinaryGameCanvas__uget_commonStrings(this)), this, jgetf_UNPAUSE(AllBinaryGameCanvas__uget_gameStrings(this)))
     if ((jexc != 0)) {
         return 0
     }
@@ -788,7 +788,7 @@ function AllBinaryGameCanvas__m_unPause_0(this) {
     if ((jexc != 0)) {
         return 0
     }
-    jm_toggle_2__hZU(AllBinaryGameCanvas__uget_touchButtonFactory(this), jm_isPaused_0(this), jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0()))
+    jm_toggle_2__hZU__xboolean_0(AllBinaryGameCanvas__uget_touchButtonFactory(this), jm_isPaused_0(this), jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0()))
     if ((jexc != 0)) {
         return 0
     }
@@ -841,7 +841,7 @@ function AllBinaryGameCanvas__m_popupMenu2_0(this) {
     return 0
 }
 function AllBinaryGameCanvas__m_toggleMenu_0(this) {
-    jm_putF_3__hSOS(AllBinaryGameCanvas__uget_logUtil(this), jgetf_START(AllBinaryGameCanvas__uget_commonStrings(this)), this, jgetf_TOGGLE_MENU(AllBinaryGameCanvas__uget_gameStrings(this)))
+    jm_putF_3__hSOS__xString_0_String(AllBinaryGameCanvas__uget_logUtil(this), jgetf_START(AllBinaryGameCanvas__uget_commonStrings(this)), this, jgetf_TOGGLE_MENU(AllBinaryGameCanvas__uget_gameStrings(this)))
     if ((jexc != 0)) {
         return 0
     }
@@ -944,7 +944,7 @@ function AllBinaryGameCanvas__m_processorInit_0(this) {
     return 0
 }
 function AllBinaryGameCanvas__m_setProcessGameProcessorInit_0(this) {
-    jm_setProcessGameProcessor_1__hO(this, GameProcessor__new_1(this))
+    jm_setProcessGameProcessor_1__hO__xGameProcessor(this, GameProcessor__new_1(this))
     if ((jexc != 0)) {
         return 0
     }
@@ -959,7 +959,7 @@ function AllBinaryGameCanvas__m_initSpecialPaint_0(this) {
     return 0
     return 0
 }
-function AllBinaryGameCanvas__m_init_2__pOZ(this, p_gameLayerManager, p_buffered,    l_gameLayerManager, l_buffered, l_BUFF_MESSAGE, l_features) {
+function AllBinaryGameCanvas__m_init_2__pOZ__xAllBinaryGameLayerManager_boolean(this, p_gameLayerManager, p_buffered,    l_gameLayerManager, l_buffered, l_BUFF_MESSAGE, l_features) {
     l_gameLayerManager = p_gameLayerManager
     l_buffered = p_buffered
     jm_setStartTimeTNT_0(AllBinaryGameCanvas__uget_gameStateTimeHelper(this))
@@ -970,13 +970,13 @@ function AllBinaryGameCanvas__m_init_2__pOZ(this, p_gameLayerManager, p_buffered
     if ((jexc != 0)) {
         return 0
     }
-    jm_setLayerManager_1__hO(this, l_gameLayerManager)
+    jm_setLayerManager_1__hO__xAllBinaryGameLayerManager(this, l_gameLayerManager)
     if ((jexc != 0)) {
         return 0
     }
     if (jt(jnot(l_buffered))) {
         l_BUFF_MESSAGE = jr_str(jr_lit("jls_662b20119190b292"))
-        jm_putF_3__hSOS(AllBinaryGameCanvas__uget_logUtil(this), l_BUFF_MESSAGE, this, jgetf_CONSTRUCTOR(AllBinaryGameCanvas__uget_commonStrings(this)))
+        jm_putF_3__hSOS__xString_0_String(AllBinaryGameCanvas__uget_logUtil(this), l_BUFF_MESSAGE, this, jgetf_CONSTRUCTOR(AllBinaryGameCanvas__uget_commonStrings(this)))
         if ((jexc != 0)) {
             return 0
         }
@@ -1027,7 +1027,7 @@ function AllBinaryGameCanvas__m_init_2__pOZ(this, p_gameLayerManager, p_buffered
     if ((jexc != 0)) {
         return 0
     }
-    jm_setEndGameStatePaintable_1__hO(this, EndGamePaintable__new_1(this))
+    jm_setEndGameStatePaintable_1__hO__xEndGamePaintable(this, EndGamePaintable__new_1(this))
     if ((jexc != 0)) {
         return 0
     }
@@ -1071,14 +1071,14 @@ function AllBinaryGameCanvas__m_notifyIntermission_1__pZ(this, p_enable,    l_en
     return 0
 }
 function AllBinaryGameCanvas__m_mediaInit_0(this) {
-    ForcedLogUtil__s_log_2__hSO(jgetf_NOT_IMPLEMENTED(AllBinaryGameCanvas__uget_commonStrings(this)), this)
+    ForcedLogUtil__s_log_2__hSO__xString_0(jgetf_NOT_IMPLEMENTED(AllBinaryGameCanvas__uget_commonStrings(this)), this)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function AllBinaryGameCanvas__m_initConfigurable_1__pO(this, p_abeClientInformation,    l_abeClientInformation, l_progressCanvas, l_gameFeatureFactory, l_changedGameFeatureListener, l_features, l_sensorFeatureFactory, l_resourceLoadingLevelFactory) {
+function AllBinaryGameCanvas__m_initConfigurable_1__pO__xAbeClientInformationInterface(this, p_abeClientInformation,    l_abeClientInformation, l_progressCanvas, l_gameFeatureFactory, l_changedGameFeatureListener, l_features, l_sensorFeatureFactory, l_resourceLoadingLevelFactory) {
     l_abeClientInformation = p_abeClientInformation
     l_progressCanvas = ProgressCanvasFactory__s_getInstance_0()
     if ((jexc != 0)) {
@@ -1088,7 +1088,7 @@ function AllBinaryGameCanvas__m_initConfigurable_1__pO(this, p_abeClientInformat
     if ((jexc != 0)) {
         return 0
     }
-    jm_initGame_3__hOOO(GameInitializationUtil__s_getInstance_0(), l_abeClientInformation, this, AllBinaryGameCanvas__uget_gameInitializationInterfaceFactoryInterface(this))
+    jm_initGame_3__hOOO__xAbeClientInformationInterface_0_0(GameInitializationUtil__s_getInstance_0(), l_abeClientInformation, this, AllBinaryGameCanvas__uget_gameInitializationInterfaceFactoryInterface(this))
     if ((jexc != 0)) {
         return 0
     }
@@ -1105,7 +1105,7 @@ function AllBinaryGameCanvas__m_initConfigurable_1__pO(this, p_abeClientInformat
         if ((jexc != 0)) {
             return 0
         }
-        jm_putF_3__hSOS(AllBinaryGameCanvas__uget_logUtil(this), jm_toString_0(jm_appendboolean_1__hZ(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_920c1dc16f662cf3"))), jm_isFeature_1__hU(l_features, jgetf_SOUND(l_gameFeatureFactory)))), this, jr_str(jr_lit("jls_4a582f902df49c8b")))
+        jm_putF_3__hSOS__xString_0_String(AllBinaryGameCanvas__uget_logUtil(this), jm_toString_0(jm_appendboolean_1__hZ(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_920c1dc16f662cf3"))), jm_isFeature_1__hU(l_features, jgetf_SOUND(l_gameFeatureFactory)))), this, jr_str(jr_lit("jls_4a582f902df49c8b")))
         if ((jexc != 0)) {
             return 0
         }
@@ -1147,9 +1147,9 @@ function AllBinaryGameCanvas__m_initConfigurable_1__pO(this, p_abeClientInformat
     return 0
     return 0
 }
-function AllBinaryGameCanvas__m_initApp_1__pO(this, p_abeClientInformation,    l_abeClientInformation) {
+function AllBinaryGameCanvas__m_initApp_1__pO__xAbeClientInformationInterface(this, p_abeClientInformation,    l_abeClientInformation) {
     l_abeClientInformation = p_abeClientInformation
-    jm_initConfigurable_1__hO(this, l_abeClientInformation)
+    jm_initConfigurable_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation)
     if ((jexc != 0)) {
         return 0
     }
@@ -1185,7 +1185,7 @@ function AllBinaryGameCanvas__m_initTouch_0(this,    l_gameInitializedEvent, l_r
     if ((jexc != 0)) {
         return 0
     }
-    jm_fireEvent_1__hO(GameInitializedEventHandler__s_getInstance_0(), l_gameInitializedEvent)
+    jm_fireEvent_1__hO__xGameInitializedEvent(GameInitializedEventHandler__s_getInstance_0(), l_gameInitializedEvent)
     if ((jexc != 0)) {
         return 0
     }
@@ -1204,15 +1204,15 @@ function AllBinaryGameCanvas__m_initTouch_0(this,    l_gameInitializedEvent, l_r
     return 0
     return 0
 }
-function AllBinaryGameCanvas__m_updateCurrentTouchInputFactory_1__pO(this, p_nextTouchInput,    l_nextTouchInput) {
+function AllBinaryGameCanvas__m_updateCurrentTouchInputFactory_1__pO__xBaseTouchInput(this, p_nextTouchInput,    l_nextTouchInput) {
     l_nextTouchInput = p_nextTouchInput
     if (jt(jb((l_nextTouchInput != AllBinaryGameCanvas__uget_currentTouchInputFactory(this))))) {
         AllBinaryGameCanvas__uset_currentTouchInputFactory(this, l_nextTouchInput)
-        PreLogUtil__s_put_3__hSOS(jm_toString_0(AllBinaryGameCanvas__uget_currentTouchInputFactory(this)), this, jgetf_UDPATE_CURRENT_TOUCH_INPUT_FACTORY(AllBinaryGameCanvas__uget_gameInputStrings(this)))
+        PreLogUtil__s_put_3__hSOS__xString_0_String(jm_toString_0(AllBinaryGameCanvas__uget_currentTouchInputFactory(this)), this, jgetf_UDPATE_CURRENT_TOUCH_INPUT_FACTORY(AllBinaryGameCanvas__uget_gameInputStrings(this)))
         if ((jexc != 0)) {
             return 0
         }
-        jm_toggle_2__hZU(AllBinaryGameCanvas__uget_touchButtonFactory(this), jm_isPaused_0(this), jm_getList_0(AllBinaryGameCanvas__uget_currentTouchInputFactory(this)))
+        jm_toggle_2__hZU__xboolean_0(AllBinaryGameCanvas__uget_touchButtonFactory(this), jm_isPaused_0(this), jm_getList_0(AllBinaryGameCanvas__uget_currentTouchInputFactory(this)))
         if ((jexc != 0)) {
             return 0
         }
@@ -1256,7 +1256,7 @@ function AllBinaryGameCanvas__m_postInitTouch_0(this) {
     return 0
     return 0
 }
-function AllBinaryGameCanvas__m_initCommands_1__pO(this, p_cmdListener,    l_cmdListener) {
+function AllBinaryGameCanvas__m_initCommands_1__pO__xCommandListener(this, p_cmdListener,    l_cmdListener) {
     l_cmdListener = p_cmdListener
     jm_removeAllCommands_0(this)
     if ((jexc != 0)) {
@@ -1266,7 +1266,7 @@ function AllBinaryGameCanvas__m_initCommands_1__pO(this, p_cmdListener,    l_cmd
     if ((jexc != 0)) {
         return 0
     }
-    jm_setCommandListener_1__hO(this, l_cmdListener)
+    jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener)
     if ((jexc != 0)) {
         return 0
     }
@@ -1325,14 +1325,14 @@ function AllBinaryGameCanvas__m_addCommands_0(this,    l_gameCommandsFactory, l_
     return 0
     return 0
 }
-function AllBinaryGameCanvas__m_itemStateChanged_1__pO(this, p_item,    l_item, l_itemLabel, l_gameFeatureUtil, l_e) {
+function AllBinaryGameCanvas__m_itemStateChanged_1__pO__xLcduiItem(this, p_item,    l_item, l_itemLabel, l_gameFeatureUtil, l_e) {
     l_item = p_item
     while (1) {
         l_itemLabel = jm_getLabel_0(l_item)
         if ((jexc != 0)) {
             break
         }
-        jm_putF_3__hSOS(AllBinaryGameCanvas__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_ITEM_LABEL(AllBinaryGameCanvas__uget_commonLabels(this))), l_itemLabel)), this, jr_str(jr_lit("jls_7d018ff03cd4a5d2")))
+        jm_putF_3__hSOS__xString_0_String(AllBinaryGameCanvas__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_ITEM_LABEL(AllBinaryGameCanvas__uget_commonLabels(this))), l_itemLabel)), this, jr_str(jr_lit("jls_7d018ff03cd4a5d2")))
         if ((jexc != 0)) {
             break
         }
@@ -1342,12 +1342,12 @@ function AllBinaryGameCanvas__m_itemStateChanged_1__pO(this, p_item,    l_item, 
                 break
             }
             if (jt(jm_isExclusive_1__hS(l_gameFeatureUtil, l_itemLabel))) {
-                jm_updateExclusiveForChoiceGroup_1__hO(l_gameFeatureUtil, l_item)
+                jm_updateExclusiveForChoiceGroup_1__hO__xChoiceGroup(l_gameFeatureUtil, l_item)
                 if ((jexc != 0)) {
                     break
                 }
             } else {
-                jm_updateMultiple_1__hO(l_gameFeatureUtil, l_item)
+                jm_updateMultiple_1__hO__xChoiceGroup(l_gameFeatureUtil, l_item)
                 if ((jexc != 0)) {
                     break
                 }
@@ -1374,7 +1374,7 @@ function AllBinaryGameCanvas__m_itemStateChanged_1__pO(this, p_item,    l_item, 
     if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
         l_e = jexc
         jexc = 0
-        jm_put_4__hSOSU(AllBinaryGameCanvas__uget_logUtil(this), jgetf_EXCEPTION(AllBinaryGameCanvas__uget_commonStrings(this)), this, jr_str(jr_lit("jls_7d018ff03cd4a5d2")), l_e)
+        jm_put_4__hSOSU__xString_0_String_0(AllBinaryGameCanvas__uget_logUtil(this), jgetf_EXCEPTION(AllBinaryGameCanvas__uget_commonStrings(this)), this, jr_str(jr_lit("jls_7d018ff03cd4a5d2")), l_e)
         if ((jexc != 0)) {
             return 0
         }
@@ -1431,7 +1431,7 @@ function AllBinaryGameCanvas__m_getLayerManager_0(this) {
     return 0
     return 0
 }
-function AllBinaryGameCanvas__m_setLayerManager_1__pO(this, p_layerManager,    l_layerManager) {
+function AllBinaryGameCanvas__m_setLayerManager_1__pO__xAllBinaryGameLayerManager(this, p_layerManager,    l_layerManager) {
     l_layerManager = p_layerManager
     AllBinaryGameCanvas__uset_gameLayerManager(this, l_layerManager)
     return 0
@@ -1449,7 +1449,7 @@ function AllBinaryGameCanvas__m_setGameOver_1__pZ(this, p_gameOver,    l_gameOve
     return 0
 }
 function AllBinaryGameCanvas__m_processGameOver_0(this) {
-    PreLogUtil__s_put_3__hSOS(jgetf_START(AllBinaryGameCanvas__uget_commonStrings(this)), this, jgetf_SET_GAME_OVER(AllBinaryGameCanvas__uget_gameStrings(this)))
+    PreLogUtil__s_put_3__hSOS__xString_0_String(jgetf_START(AllBinaryGameCanvas__uget_commonStrings(this)), this, jgetf_SET_GAME_OVER(AllBinaryGameCanvas__uget_gameStrings(this)))
     if ((jexc != 0)) {
         return 0
     }
@@ -1486,7 +1486,7 @@ function AllBinaryGameCanvas__m_setHighScoreSubmitted_1__pZ(this, p_highScoreSub
             return 0
         }
     }
-    jm_putF_3__hSOS(AllBinaryGameCanvas__uget_logUtil(this), jm_toString_0(jm_appendboolean_1__hZ(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_2bb994e8ee71fc97"))), l_highScoreSubmitted)), this, jr_str(jr_lit("jls_df3afb569d2b1ad4")))
+    jm_putF_3__hSOS__xString_0_String(AllBinaryGameCanvas__uget_logUtil(this), jm_toString_0(jm_appendboolean_1__hZ(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_2bb994e8ee71fc97"))), l_highScoreSubmitted)), this, jr_str(jr_lit("jls_df3afb569d2b1ad4")))
     if ((jexc != 0)) {
         return 0
     }
@@ -1498,9 +1498,9 @@ function AllBinaryGameCanvas__m_getGameState_0(this) {
     return 0
     return 0
 }
-function AllBinaryGameCanvas__m_setGameState_1__pO(this, p_gameState,    l_gameState) {
+function AllBinaryGameCanvas__m_setGameState_1__pO__xGameState(this, p_gameState,    l_gameState) {
     l_gameState = p_gameState
-    jm_putF_3__hSOS(AllBinaryGameCanvas__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_GAME_STATE(AllBinaryGameCanvas__uget_gameStrings(this))), jm_toString_1__hO(AllBinaryGameCanvas__uget_stringUtil(this), l_gameState))), this, jgetf_SET_GAME_STATE(AllBinaryGameCanvas__uget_gameStrings(this)))
+    jm_putF_3__hSOS__xString_0_String(AllBinaryGameCanvas__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_GAME_STATE(AllBinaryGameCanvas__uget_gameStrings(this))), jm_toString_1__hO__xGameState(AllBinaryGameCanvas__uget_stringUtil(this), l_gameState))), this, jgetf_SET_GAME_STATE(AllBinaryGameCanvas__uget_gameStrings(this)))
     if ((jexc != 0)) {
         return 0
     }
@@ -1565,18 +1565,18 @@ function AllBinaryGameCanvas__m_removeAllGameKeyInputListeners_0(this) {
     return 0
     return 0
 }
-function AllBinaryGameCanvas__m_removeAllGameKeyInputListeners2_0(this,    l_index, jfirst_N120916, l_playerGameInput) {
-    jm_putF_3__hSOS(AllBinaryGameCanvas__uget_logUtil(this), jr_str(jr_lit("jls_45ec409956035912")), this, jr_str(jr_lit("jls_b7633a2b25d1df9b")))
+function AllBinaryGameCanvas__m_removeAllGameKeyInputListeners2_0(this,    l_index, jfirst_N121002, l_playerGameInput) {
+    jm_putF_3__hSOS__xString_0_String(AllBinaryGameCanvas__uget_logUtil(this), jr_str(jr_lit("jls_45ec409956035912")), this, jr_str(jr_lit("jls_b7633a2b25d1df9b")))
     if ((jexc != 0)) {
         return 0
     }
     l_index = ji((jm_size_0(AllBinaryGameCanvas__uget_localPlayerGameInputList(this)) - 1))
-    jfirst_N120916 = 1
+    jfirst_N121002 = 1
     while (1) {
-        if ((!jfirst_N120916)) {
+        if ((!jfirst_N121002)) {
             l_index = ji((l_index - 1))
         }
-        jfirst_N120916 = 0
+        jfirst_N121002 = 0
         if ((!jt(jb((l_index >= 0))))) {
             break
         }
@@ -1584,7 +1584,7 @@ function AllBinaryGameCanvas__m_removeAllGameKeyInputListeners2_0(this,    l_ind
         if ((jexc != 0)) {
             break
         }
-        jm_removeKeyInputListener_1__hO(this, l_playerGameInput)
+        jm_removeKeyInputListener_1__hO__xPlayerGameInput(this, l_playerGameInput)
         if ((jexc != 0)) {
             break
         }
@@ -1599,9 +1599,9 @@ function AllBinaryGameCanvas__m_removeAllGameKeyInputListeners2_0(this,    l_ind
     return 0
     return 0
 }
-function AllBinaryGameCanvas__m_removeKeyInputListener_1__pO(this, p_playerGameInput,    l_playerGameInput) {
+function AllBinaryGameCanvas__m_removeKeyInputListener_1__pO__xPlayerGameInput(this, p_playerGameInput,    l_playerGameInput) {
     l_playerGameInput = p_playerGameInput
-    jm_removeListener_1__hO(AllBinaryGameCanvas__uget_gameKeyEventHandler(this), l_playerGameInput)
+    jm_removeListener_1__hO__xPlayerGameInput(AllBinaryGameCanvas__uget_gameKeyEventHandler(this), l_playerGameInput)
     if ((jexc != 0)) {
         return 0
     }
@@ -1637,7 +1637,7 @@ function AllBinaryGameCanvas__m_buildGameInit_1__pZ(this, p_isPortion,    l_isPo
     return 0
 }
 function AllBinaryGameCanvas__m_cleanupGame_0(this,    l_progressCanvas) {
-    jm_putF_3__hSOS(AllBinaryGameCanvas__uget_logUtil(this), jgetf_START(AllBinaryGameCanvas__uget_commonStrings(this)), this, jgetf_CLEANUP(AllBinaryGameCanvas__uget_commonStrings(this)))
+    jm_putF_3__hSOS__xString_0_String(AllBinaryGameCanvas__uget_logUtil(this), jgetf_START(AllBinaryGameCanvas__uget_commonStrings(this)), this, jgetf_CLEANUP(AllBinaryGameCanvas__uget_commonStrings(this)))
     if ((jexc != 0)) {
         return 0
     }
@@ -1664,17 +1664,17 @@ function AllBinaryGameCanvas__m_cleanupGame_0(this,    l_progressCanvas) {
     return 0
     return 0
 }
-function AllBinaryGameCanvas__m_loadResourceLoadingLevel_1__pO(this, p_resourceLoadingLevel,    l_resourceLoadingLevel, l_gameInitializedEvent) {
+function AllBinaryGameCanvas__m_loadResourceLoadingLevel_1__pO__xResourceLoadingLevel(this, p_resourceLoadingLevel,    l_resourceLoadingLevel, l_gameInitializedEvent) {
     l_resourceLoadingLevel = p_resourceLoadingLevel
     l_gameInitializedEvent = jgetf_EVENT(GameInitializationUtil__s_getInstance_0())
     if ((jexc != 0)) {
         return 0
     }
-    jm_setResourceLoadingLevel_1__hO(l_gameInitializedEvent, l_resourceLoadingLevel)
+    jm_setResourceLoadingLevel_1__hO__xResourceLoadingLevel(l_gameInitializedEvent, l_resourceLoadingLevel)
     if ((jexc != 0)) {
         return 0
     }
-    jm_fireEvent_1__hO(GameInitializedEventHandler__s_getInstance_0(), l_gameInitializedEvent)
+    jm_fireEvent_1__hO__xGameInitializedEvent(GameInitializedEventHandler__s_getInstance_0(), l_gameInitializedEvent)
     if ((jexc != 0)) {
         return 0
     }
@@ -1691,7 +1691,7 @@ function AllBinaryGameCanvas__m_loadResources_1__pI(this, p_level,    l_level, l
     if ((jexc != 0)) {
         return 0
     }
-    jm_fireEvent_1__hO(GameInitializedEventHandler__s_getInstance_0(), l_gameInitializedEvent)
+    jm_fireEvent_1__hO__xGameInitializedEvent(GameInitializedEventHandler__s_getInstance_0(), l_gameInitializedEvent)
     if ((jexc != 0)) {
         return 0
     }
@@ -1799,7 +1799,7 @@ function AllBinaryGameCanvas__m_buildGame_1__pI(this, p_portion,    l_portion, l
         }
     }
     if (jt(jb((jm_getCustomCommandListener_0(this) == NullCommandListener__sget_NULL_COMMAND_LISTENER())))) {
-        jm_putF_3__hSOS(AllBinaryGameCanvas__uget_logUtil(this), jr_str(jr_lit("jls_584bb76d2b493d00")), this, AllBinaryGameCanvas__uget_BUILD_GAME(this))
+        jm_putF_3__hSOS__xString_0_String(AllBinaryGameCanvas__uget_logUtil(this), jr_str(jr_lit("jls_584bb76d2b493d00")), this, AllBinaryGameCanvas__uget_BUILD_GAME(this))
         if ((jexc != 0)) {
             return 0
         }
@@ -1808,7 +1808,7 @@ function AllBinaryGameCanvas__m_buildGame_1__pI(this, p_portion,    l_portion, l
             return 0
         }
     } else {
-        jm_putF_3__hSOS(AllBinaryGameCanvas__uget_logUtil(this), jr_str(jr_lit("jls_cb8b16349052f630")), this, AllBinaryGameCanvas__uget_BUILD_GAME(this))
+        jm_putF_3__hSOS__xString_0_String(AllBinaryGameCanvas__uget_logUtil(this), jr_str(jr_lit("jls_cb8b16349052f630")), this, AllBinaryGameCanvas__uget_BUILD_GAME(this))
         if ((jexc != 0)) {
             return 0
         }
@@ -1824,19 +1824,19 @@ function AllBinaryGameCanvas__m_buildGame_1__pI(this, p_portion,    l_portion, l
     return 0
     return 0
 }
-function AllBinaryGameCanvas__m_buildGame2_0(this,    l_playerGameInput, l_index, jfirst_N123512) {
-    PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_ENABLE_PLAYER_GAME_INPUTS(AllBinaryGameCanvas__uget_gameInputStrings(this))), jm_size_0(AllBinaryGameCanvas__uget_localPlayerGameInputList(this)))), this, AllBinaryGameCanvas__uget_BUILD_GAME(this))
+function AllBinaryGameCanvas__m_buildGame2_0(this,    l_playerGameInput, l_index, jfirst_N123598) {
+    PreLogUtil__s_put_3__hSOS__xString_0_String(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_ENABLE_PLAYER_GAME_INPUTS(AllBinaryGameCanvas__uget_gameInputStrings(this))), jm_size_0(AllBinaryGameCanvas__uget_localPlayerGameInputList(this)))), this, AllBinaryGameCanvas__uget_BUILD_GAME(this))
     if ((jexc != 0)) {
         return 0
     }
     l_playerGameInput = 0
     l_index = ji((jm_size_0(AllBinaryGameCanvas__uget_localPlayerGameInputList(this)) - 1))
-    jfirst_N123512 = 1
+    jfirst_N123598 = 1
     while (1) {
-        if ((!jfirst_N123512)) {
+        if ((!jfirst_N123598)) {
             l_index = ji((l_index - 1))
         }
-        jfirst_N123512 = 0
+        jfirst_N123598 = 0
         if ((!jt(jb((l_index >= 0))))) {
             break
         }
@@ -1844,7 +1844,7 @@ function AllBinaryGameCanvas__m_buildGame2_0(this,    l_playerGameInput, l_index
         if ((jexc != 0)) {
             break
         }
-        PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_ENABLE_PLAYER_GAME_INPUT(AllBinaryGameCanvas__uget_gameInputStrings(this))), jm_toString_0(l_playerGameInput))), this, AllBinaryGameCanvas__uget_BUILD_GAME(this))
+        PreLogUtil__s_put_3__hSOS__xString_0_String(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_ENABLE_PLAYER_GAME_INPUT(AllBinaryGameCanvas__uget_gameInputStrings(this))), jm_toString_0(l_playerGameInput))), this, AllBinaryGameCanvas__uget_BUILD_GAME(this))
         if ((jexc != 0)) {
             break
         }
@@ -1852,7 +1852,7 @@ function AllBinaryGameCanvas__m_buildGame2_0(this,    l_playerGameInput, l_index
         if ((jexc != 0)) {
             break
         }
-        jm_addKeyInputListener_1__hO(this, l_playerGameInput)
+        jm_addKeyInputListener_1__hO__xPlayerGameInput(this, l_playerGameInput)
         if ((jexc != 0)) {
             break
         }
@@ -1863,23 +1863,23 @@ function AllBinaryGameCanvas__m_buildGame2_0(this,    l_playerGameInput, l_index
     return 0
     return 0
 }
-function AllBinaryGameCanvas__m_addKeyInputListener_1__pO(this, p_playerGameInput,    l_playerGameInput) {
+function AllBinaryGameCanvas__m_addKeyInputListener_1__pO__xPlayerGameInput(this, p_playerGameInput,    l_playerGameInput) {
     l_playerGameInput = p_playerGameInput
-    jm_addListenerForPlayer_2__hOI(GameKeyEventHandler__s_getInstance_0(), l_playerGameInput, jm_getPlayerInputId_0(l_playerGameInput))
+    jm_addListenerForPlayer_2__hOI__xPlayerGameInput_int(GameKeyEventHandler__s_getInstance_0(), l_playerGameInput, jm_getPlayerInputId_0(l_playerGameInput))
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function AllBinaryGameCanvas__m_setGameCanvasStartListener_1__pO(this, p_gameCanvasStartListener,    l_gameCanvasStartListener) {
+function AllBinaryGameCanvas__m_setGameCanvasStartListener_1__pO__xDemoPaintableInterface(this, p_gameCanvasStartListener,    l_gameCanvasStartListener) {
     l_gameCanvasStartListener = p_gameCanvasStartListener
     AllBinaryGameCanvas__uset_gameCanvasStartListener(this, l_gameCanvasStartListener)
     return 0
     return 0
 }
 function AllBinaryGameCanvas__m_loadState_0(this,    l_hashtable, l_levelAsString, l_level, l_gameInfo) {
-    jm_putF_3__hSOS(AllBinaryGameCanvas__uget_logUtil(this), jgetf_START(AllBinaryGameCanvas__uget_commonStrings(this)), this, jgetf_LOAD(AllBinaryGameCanvas__uget_commonStrings(this)))
+    jm_putF_3__hSOS__xString_0_String(AllBinaryGameCanvas__uget_logUtil(this), jgetf_START(AllBinaryGameCanvas__uget_commonStrings(this)), this, jgetf_LOAD(AllBinaryGameCanvas__uget_commonStrings(this)))
     if ((jexc != 0)) {
         return 0
     }
@@ -1888,7 +1888,7 @@ function AllBinaryGameCanvas__m_loadState_0(this,    l_hashtable, l_levelAsStrin
         return 0
     }
     if (jt(jb((jt(jb((l_hashtable != 0))) && jt(jb((jm_size_0(l_hashtable) > 0))))))) {
-        l_levelAsString = jm_get_1__hO(l_hashtable, GameInfo__sget_LEVEL_NAME())
+        l_levelAsString = jm_get_1__hO__xAny(l_hashtable, GameInfo__sget_LEVEL_NAME())
         if ((jexc != 0)) {
             return 0
         }
@@ -1909,7 +1909,7 @@ function AllBinaryGameCanvas__m_loadState_0(this,    l_hashtable, l_levelAsStrin
     return 0
 }
 function AllBinaryGameCanvas__m_getLoadStateHashtable_0(this) {
-    jm_putF_3__hSOS(AllBinaryGameCanvas__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(AllBinaryGameCanvas__uget_commonLabels(this))), jm_toString_1__hO(AllBinaryGameCanvas__uget_stringUtil(this), AllBinaryGameCanvas__uget_hashtable(this)))), this, jr_str(jr_lit("jls_e6aa585d5c4896c6")))
+    jm_putF_3__hSOS__xString_0_String(AllBinaryGameCanvas__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(AllBinaryGameCanvas__uget_commonLabels(this))), jm_toString_1__hO(AllBinaryGameCanvas__uget_stringUtil(this), AllBinaryGameCanvas__uget_hashtable(this)))), this, jr_str(jr_lit("jls_e6aa585d5c4896c6")))
     if ((jexc != 0)) {
         return 0
     }
@@ -1917,9 +1917,9 @@ function AllBinaryGameCanvas__m_getLoadStateHashtable_0(this) {
     return 0
     return 0
 }
-function AllBinaryGameCanvas__m_setLoadStateHashtable_1__pO(this, p_hashtable,    l_hashtable) {
+function AllBinaryGameCanvas__m_setLoadStateHashtable_1__pO__xABHashtable(this, p_hashtable,    l_hashtable) {
     l_hashtable = p_hashtable
-    jm_putF_3__hSOS(AllBinaryGameCanvas__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(AllBinaryGameCanvas__uget_commonLabels(this))), jm_toString_1__hO(AllBinaryGameCanvas__uget_stringUtil(this), l_hashtable))), this, jr_str(jr_lit("jls_e48f269ad7358895")))
+    jm_putF_3__hSOS__xString_0_String(AllBinaryGameCanvas__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(AllBinaryGameCanvas__uget_commonLabels(this))), jm_toString_1__hO__xABHashtable(AllBinaryGameCanvas__uget_stringUtil(this), l_hashtable))), this, jr_str(jr_lit("jls_e48f269ad7358895")))
     if ((jexc != 0)) {
         return 0
     }
@@ -1940,7 +1940,7 @@ function AllBinaryGameCanvas__m_getCurrentStateHashtable_0(this,    l_hashtable,
     if ((jexc != 0)) {
         return 0
     }
-    jm_putF_3__hSOS(AllBinaryGameCanvas__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_1ea65a061fba19a8"))), jm_toString_1__hO(AllBinaryGameCanvas__uget_stringUtil(this), l_hashtable))), this, jr_str(jr_lit("jls_c945a774a27a7f75")))
+    jm_putF_3__hSOS__xString_0_String(AllBinaryGameCanvas__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_1ea65a061fba19a8"))), jm_toString_1__hO__xABHashtable(AllBinaryGameCanvas__uget_stringUtil(this), l_hashtable))), this, jr_str(jr_lit("jls_c945a774a27a7f75")))
     if ((jexc != 0)) {
         return 0
     }
@@ -1948,44 +1948,44 @@ function AllBinaryGameCanvas__m_getCurrentStateHashtable_0(this,    l_hashtable,
     return 0
     return 0
 }
-function AllBinaryGameCanvas__m_paintGameOver_1__pO(this, p_graphics,    l_graphics) {
+function AllBinaryGameCanvas__m_paintGameOver_1__pO__xGraphics(this, p_graphics,    l_graphics) {
     l_graphics = p_graphics
-    ForcedLogUtil__s_log_2__hSO(jgetf_NOT_IMPLEMENTED(AllBinaryGameCanvas__uget_commonStrings(this)), this)
+    ForcedLogUtil__s_log_2__hSO__xString_0(jgetf_NOT_IMPLEMENTED(AllBinaryGameCanvas__uget_commonStrings(this)), this)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function AllBinaryGameCanvas__m_draw_1__pO(this, p_graphics,    l_graphics) {
+function AllBinaryGameCanvas__m_draw_1__pO__xGraphics(this, p_graphics,    l_graphics) {
     l_graphics = p_graphics
-    jm_paint_1__hO(AllBinaryGameCanvas__uget_colorFillPaintable(this), l_graphics)
+    jm_paint_1__hO__xGraphics(AllBinaryGameCanvas__uget_colorFillPaintable(this), l_graphics)
     if ((jexc != 0)) {
         return 0
     }
-    jm_setBasicColorP_2__hOU(AllBinaryGameCanvas__uget_basicSetColorUtil(this), l_graphics, jm_getForegroundBasicColor_0(AllBinaryGameCanvas__uget_gameLayerManager(this)))
+    jm_setBasicColorP_2__hOU__xGraphics_0(AllBinaryGameCanvas__uget_basicSetColorUtil(this), l_graphics, jm_getForegroundBasicColor_0(AllBinaryGameCanvas__uget_gameLayerManager(this)))
     if ((jexc != 0)) {
         return 0
     }
-    jm_paint_1__hO(AllBinaryGameCanvas__uget_gameSpecificPaintable(this), l_graphics)
+    jm_paint_1__hO__xGraphics(AllBinaryGameCanvas__uget_gameSpecificPaintable(this), l_graphics)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function AllBinaryGameCanvas__m_clear_1__pO(this, p_graphics,    l_graphics) {
+function AllBinaryGameCanvas__m_clear_1__pO__xGraphics(this, p_graphics,    l_graphics) {
     l_graphics = p_graphics
-    jm_paint_1__hO(AllBinaryGameCanvas__uget_colorFillPaintable(this), l_graphics)
+    jm_paint_1__hO__xGraphics(AllBinaryGameCanvas__uget_colorFillPaintable(this), l_graphics)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function AllBinaryGameCanvas__m_paint_1__pO(this, p_graphics,    l_graphics) {
+function AllBinaryGameCanvas__m_paint_1__pO__xGraphics(this, p_graphics,    l_graphics) {
     l_graphics = p_graphics
-    jm_process_1__hO(AllBinaryGameCanvas__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(AllBinaryGameCanvas__uget_myFontProcessor(this), l_graphics)
     if ((jexc != 0)) {
         return 0
     }
@@ -1993,22 +1993,22 @@ function AllBinaryGameCanvas__m_paint_1__pO(this, p_graphics,    l_graphics) {
     if ((jexc != 0)) {
         return 0
     }
-    jm_draw_1__hO(this, l_graphics)
+    jm_draw_1__hO__xGraphics(this, l_graphics)
     if ((jexc != 0)) {
         return 0
     }
-    jm_paint_1__hO(AllBinaryGameCanvas__uget_menuPaintable(this), l_graphics)
+    jm_paint_1__hO__xGraphics(AllBinaryGameCanvas__uget_menuPaintable(this), l_graphics)
     if ((jexc != 0)) {
         return 0
     }
-    jm_paint_1__hO(AllBinaryGameCanvas__uget_progressPaintable(this), l_graphics)
+    jm_paint_1__hO__xGraphics(AllBinaryGameCanvas__uget_progressPaintable(this), l_graphics)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function AllBinaryGameCanvas__m_paintThreed_1__pO(this, p_graphics,    l_graphics) {
+function AllBinaryGameCanvas__m_paintThreed_1__pO__xGraphics(this, p_graphics,    l_graphics) {
     l_graphics = p_graphics
     return 0
     return 0
@@ -2017,28 +2017,28 @@ function AllBinaryGameCanvas__m_processEndLevelIntermissionGameState_0(this) {
     return 0
     return 0
 }
-function AllBinaryGameCanvas__m_nonBotPaint_1__pO(this, p_graphics,    l_graphics) {
+function AllBinaryGameCanvas__m_nonBotPaint_1__pO__xGraphics(this, p_graphics,    l_graphics) {
     l_graphics = p_graphics
-    jm_paint_1__hO(AllBinaryGameCanvas__uget_endGamePaintable(this), l_graphics)
+    jm_paint_1__hO__xGraphics(AllBinaryGameCanvas__uget_endGamePaintable(this), l_graphics)
     if ((jexc != 0)) {
         return 0
     }
-    jm_paint_1__hO(AllBinaryGameCanvas__uget_intermissionPaintable(this), l_graphics)
+    jm_paint_1__hO__xGraphics(AllBinaryGameCanvas__uget_intermissionPaintable(this), l_graphics)
     if ((jexc != 0)) {
         return 0
     }
-    jm_paintIntermission_1__hO(this, l_graphics)
+    jm_paintIntermission_1__hO__xGraphics(this, l_graphics)
     if ((jexc != 0)) {
         return 0
     }
-    jm_paint_1__hO(AllBinaryGameCanvas__uget_touchPaintable(this), l_graphics)
+    jm_paint_1__hO__xGraphics(AllBinaryGameCanvas__uget_touchPaintable(this), l_graphics)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function AllBinaryGameCanvas__m_paintIntermission_1__pO(this, p_graphics,    l_graphics) {
+function AllBinaryGameCanvas__m_paintIntermission_1__pO__xGraphics(this, p_graphics,    l_graphics) {
     l_graphics = p_graphics
     return 0
     return 0
@@ -2095,7 +2095,7 @@ function AllBinaryGameCanvas__m_keyRepeatedByDevice_2__pII(this, p_keyCode, p_de
 function AllBinaryGameCanvas__m_keyReleasedByDevice_2__pII(this, p_keyCode, p_deviceId,    l_keyCode, l_deviceId) {
     l_keyCode = p_keyCode
     l_deviceId = p_deviceId
-    jm_keyReleasedByDevice_3__hOII(AllBinaryGameCanvas__uget_inputProcessor(this), this, l_keyCode, l_deviceId)
+    jm_keyReleasedByDevice_3__hOII__x0_int_int(AllBinaryGameCanvas__uget_inputProcessor(this), this, l_keyCode, l_deviceId)
     if ((jexc != 0)) {
         return 0
     }
@@ -2125,7 +2125,7 @@ function AllBinaryGameCanvas__m_endProgress_1__pZ(this, p_isProgress,    l_isPro
         if ((jexc != 0)) {
             return 0
         }
-        jm_commandAction_2__hUO(jm_getCustomCommandListener_0(this), jgetf_SET_DISPLAYABLE(l_myCommandsFactory), l_progressCanvas)
+        jm_commandAction_2__hUO__x0_ProgressCanvas(jm_getCustomCommandListener_0(this), jgetf_SET_DISPLAYABLE(l_myCommandsFactory), l_progressCanvas)
         if ((jexc != 0)) {
             return 0
         }
@@ -2232,7 +2232,7 @@ function AllBinaryGameCanvas__m_shouldWait_0(this,    l_features, l_openGLImageS
 }
 function AllBinaryGameCanvas__m_run_0(this,    l_progressCanvas, l_gameAdState, l_e) {
     while (1) {
-        jm_putF_3__hSOS(AllBinaryGameCanvas__uget_logUtil(this), jgetf_START_RUNNABLE(AllBinaryGameCanvas__uget_commonStrings(this)), this, jgetf_RUN(AllBinaryGameCanvas__uget_commonStrings(this)))
+        jm_putF_3__hSOS__xString_0_String(AllBinaryGameCanvas__uget_logUtil(this), jgetf_START_RUNNABLE(AllBinaryGameCanvas__uget_commonStrings(this)), this, jgetf_RUN(AllBinaryGameCanvas__uget_commonStrings(this)))
         if ((jexc != 0)) {
             break
         }
@@ -2292,7 +2292,7 @@ function AllBinaryGameCanvas__m_run_0(this,    l_progressCanvas, l_gameAdState, 
         if ((jexc != 0)) {
             break
         }
-        jm_putF_3__hSOS(AllBinaryGameCanvas__uget_logUtil(this), jgetf_END_RUNNABLE(AllBinaryGameCanvas__uget_commonStrings(this)), this, jgetf_RUN(AllBinaryGameCanvas__uget_commonStrings(this)))
+        jm_putF_3__hSOS__xString_0_String(AllBinaryGameCanvas__uget_logUtil(this), jgetf_END_RUNNABLE(AllBinaryGameCanvas__uget_commonStrings(this)), this, jgetf_RUN(AllBinaryGameCanvas__uget_commonStrings(this)))
         if ((jexc != 0)) {
             break
         }
@@ -2301,7 +2301,7 @@ function AllBinaryGameCanvas__m_run_0(this,    l_progressCanvas, l_gameAdState, 
     if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
         l_e = jexc
         jexc = 0
-        jm_put_4__hSOSU(AllBinaryGameCanvas__uget_logUtil(this), jgetf_EXCEPTION(AllBinaryGameCanvas__uget_commonStrings(this)), this, jgetf_RUN(AllBinaryGameCanvas__uget_commonStrings(this)), l_e)
+        jm_put_4__hSOSU__xString_0_String_0(AllBinaryGameCanvas__uget_logUtil(this), jgetf_EXCEPTION(AllBinaryGameCanvas__uget_commonStrings(this)), this, jgetf_RUN(AllBinaryGameCanvas__uget_commonStrings(this)), l_e)
         if ((jexc != 0)) {
             return 0
         }
@@ -2319,13 +2319,13 @@ function AllBinaryGameCanvas__m_run2_0(this,    l_features, l_currentDisplayable
     }
     if (jt(jb((jt(jm_isDefault_1__hU(l_features, jgetf_OPENGL_AS_GAME_THREAD(AllBinaryGameCanvas__uget_openGLFeatureFactory(this)))) || jt(J2MEUtil__s_isHTML_0()))))) {
         if (jt(jm_isDefault_1__hU(l_features, jgetf_OPENGL_AS_GAME_THREAD(AllBinaryGameCanvas__uget_openGLFeatureFactory(this))))) {
-            jm_putF_3__hSOS(AllBinaryGameCanvas__uget_logUtil(this), jm_getName_0(jgetf_OPENGL_AS_GAME_THREAD(AllBinaryGameCanvas__uget_openGLFeatureFactory(this))), this, jgetf_RUN(AllBinaryGameCanvas__uget_commonStrings(this)))
+            jm_putF_3__hSOS__xString_0_String(AllBinaryGameCanvas__uget_logUtil(this), jm_getName_0(jgetf_OPENGL_AS_GAME_THREAD(AllBinaryGameCanvas__uget_openGLFeatureFactory(this))), this, jgetf_RUN(AllBinaryGameCanvas__uget_commonStrings(this)))
             if ((jexc != 0)) {
                 return 0
             }
         }
         if (jt(J2MEUtil__s_isHTML_0())) {
-            jm_putF_3__hSOS(AllBinaryGameCanvas__uget_logUtil(this), jgetf_HTML(GraphicsStrings__s_getInstance_0()), this, jgetf_RUN(AllBinaryGameCanvas__uget_commonStrings(this)))
+            jm_putF_3__hSOS__xString_0_String(AllBinaryGameCanvas__uget_logUtil(this), jgetf_HTML(GraphicsStrings__s_getInstance_0()), this, jgetf_RUN(AllBinaryGameCanvas__uget_commonStrings(this)))
             if ((jexc != 0)) {
                 return 0
             }
@@ -2347,7 +2347,7 @@ function AllBinaryGameCanvas__m_run2_0(this,    l_features, l_currentDisplayable
             return 0
         }
     } else if (jt(jm_isDefault_1__hU(l_features, jgetf_OPENGL_AND_GAME_HAVE_DIFFERENT_THREADS(AllBinaryGameCanvas__uget_openGLFeatureFactory(this))))) {
-        jm_putF_3__hSOS(AllBinaryGameCanvas__uget_logUtil(this), jm_getName_0(jgetf_OPENGL_AND_GAME_HAVE_DIFFERENT_THREADS(AllBinaryGameCanvas__uget_openGLFeatureFactory(this))), this, jgetf_RUN(AllBinaryGameCanvas__uget_commonStrings(this)))
+        jm_putF_3__hSOS__xString_0_String(AllBinaryGameCanvas__uget_logUtil(this), jm_getName_0(jgetf_OPENGL_AND_GAME_HAVE_DIFFERENT_THREADS(AllBinaryGameCanvas__uget_openGLFeatureFactory(this))), this, jgetf_RUN(AllBinaryGameCanvas__uget_commonStrings(this)))
         if ((jexc != 0)) {
             return 0
         }
@@ -2369,7 +2369,7 @@ function AllBinaryGameCanvas__m_run2_0(this,    l_features, l_currentDisplayable
             return 0
         }
     } else {
-        jm_putF_3__hSOS(AllBinaryGameCanvas__uget_logUtil(this), jr_str(jr_lit("jls_0360e7caa81cba3f")), this, jgetf_RUN(AllBinaryGameCanvas__uget_commonStrings(this)))
+        jm_putF_3__hSOS__xString_0_String(AllBinaryGameCanvas__uget_logUtil(this), jr_str(jr_lit("jls_0360e7caa81cba3f")), this, jgetf_RUN(AllBinaryGameCanvas__uget_commonStrings(this)))
         if ((jexc != 0)) {
             return 0
         }
@@ -2445,7 +2445,7 @@ function AllBinaryGameCanvas__m_setRunning_1__pZ(this, p_running,    l_running, 
     if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
         l_e = jexc
         jexc = 0
-        jm_put_4__hSOUU(AllBinaryGameCanvas__uget_logUtil(this), jgetf_EXCEPTION(AllBinaryGameCanvas__uget_commonStrings(this)), this, AllBinaryGameCanvas__uget_SET_RUNNING(this), l_e)
+        jm_put_4__hSOUU__xString_0_0_0(AllBinaryGameCanvas__uget_logUtil(this), jgetf_EXCEPTION(AllBinaryGameCanvas__uget_commonStrings(this)), this, AllBinaryGameCanvas__uget_SET_RUNNING(this), l_e)
         if ((jexc != 0)) {
             return 0
         }
@@ -2518,20 +2518,20 @@ function AllBinaryGameCanvas__m_createHighScore_1__pL(this, p_score,    l_score,
     return 0
     return 0
 }
-function AllBinaryGameCanvas__m_setHighScore_5__pOSLZZ(this, p_abeClientInformation, p_name, p_score, p_autoSubmit, p_isLast,    l_abeClientInformation, l_name, l_score, l_autoSubmit, l_isLast) {
+function AllBinaryGameCanvas__m_setHighScore_5__pOSLZZ__xAbeClientInformationInterface_String_long_boolean_boolean(this, p_abeClientInformation, p_name, p_score, p_autoSubmit, p_isLast,    l_abeClientInformation, l_name, l_score, l_autoSubmit, l_isLast) {
     l_abeClientInformation = p_abeClientInformation
     l_name = p_name
     l_score = p_score
     l_autoSubmit = p_autoSubmit
     l_isLast = p_isLast
-    jm_setHighScore_6__hOOSLZZ(AllBinaryGameCanvas__uget_gameBehavior(this), l_abeClientInformation, this, l_name, l_score, l_autoSubmit, l_isLast)
+    jm_setHighScore_6__hOOSLZZ__xAbeClientInformationInterface_0_String_long_boolean_boolean(AllBinaryGameCanvas__uget_gameBehavior(this), l_abeClientInformation, this, l_name, l_score, l_autoSubmit, l_isLast)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function AllBinaryGameCanvas__m_setHighScore2_5__pOSLZZ(this, p_abeClientInformation, p_name, p_score, p_autoSubmit, p_isLast,    l_abeClientInformation, l_name, l_score, l_autoSubmit, l_isLast, l_highScore, l_textBox) {
+function AllBinaryGameCanvas__m_setHighScore2_5__pOSLZZ__xAbeClientInformationInterface_String_long_boolean_boolean(this, p_abeClientInformation, p_name, p_score, p_autoSubmit, p_isLast,    l_abeClientInformation, l_name, l_score, l_autoSubmit, l_isLast, l_highScore, l_textBox) {
     l_abeClientInformation = p_abeClientInformation
     l_name = p_name
     l_score = p_score
@@ -2546,13 +2546,13 @@ function AllBinaryGameCanvas__m_setHighScore2_5__pOSLZZ(this, p_abeClientInforma
         return 0
     }
     if (jt(l_isLast)) {
-        jm_commandAction_2__hUO(jm_getCustomCommandListener_0(this), jgetf_SET_MENU_DISPLAYABLE(GameCommandsFactory__s_getInstance_0()), l_textBox)
+        jm_commandAction_2__hUO__x0_HighScoreTextBox(jm_getCustomCommandListener_0(this), jgetf_SET_MENU_DISPLAYABLE(GameCommandsFactory__s_getInstance_0()), l_textBox)
         if ((jexc != 0)) {
             return 0
         }
     }
     if (jt(l_autoSubmit)) {
-        jm_runTask_1__hO(SecondaryThreadPool__s_getInstance_0(), SaveHighScoreRunnable__new_2(l_isLast, l_textBox))
+        jm_runTask_1__hO__xSaveHighScoreRunnable(SecondaryThreadPool__s_getInstance_0(), SaveHighScoreRunnable__new_2(l_isLast, l_textBox))
         if ((jexc != 0)) {
             return 0
         }
@@ -2581,7 +2581,7 @@ function AllBinaryGameCanvas__m_getSourceId_0(this) {
     return 0
     return 0
 }
-function AllBinaryGameCanvas__m_setProgressPaintable_1__pO(this, p_paintable,    l_paintable) {
+function AllBinaryGameCanvas__m_setProgressPaintable_1__pO__xPaintableInterface(this, p_paintable,    l_paintable) {
     l_paintable = p_paintable
     AllBinaryGameCanvas__uset_progressPaintable(this, l_paintable)
     return 0
@@ -2597,7 +2597,7 @@ function AllBinaryGameCanvas__m_getEndLevelIntermissionInterface_0(this) {
     return 0
     return 0
 }
-function AllBinaryGameCanvas__m_setTouchPaintableP_1__pO(this, p_paintable,    l_paintable) {
+function AllBinaryGameCanvas__m_setTouchPaintableP_1__pO__xPaintable(this, p_paintable,    l_paintable) {
     l_paintable = p_paintable
     AllBinaryGameCanvas__uset_touchPaintable(this, l_paintable)
     return 0
@@ -2608,7 +2608,7 @@ function AllBinaryGameCanvas__m_getTouchPaintableP_0(this) {
     return 0
     return 0
 }
-function AllBinaryGameCanvas__m_setEndGamePaintable_1__pO(this, p_endGamePaintable,    l_endGamePaintable) {
+function AllBinaryGameCanvas__m_setEndGamePaintable_1__pO__xPaintable(this, p_endGamePaintable,    l_endGamePaintable) {
     l_endGamePaintable = p_endGamePaintable
     AllBinaryGameCanvas__uset_endGamePaintable(this, l_endGamePaintable)
     return 0
@@ -2619,7 +2619,7 @@ function AllBinaryGameCanvas__m_getEndGamePaintable_0(this) {
     return 0
     return 0
 }
-function AllBinaryGameCanvas__m_setIntermissionPaintable_1__pO(this, p_intermissionPaintable,    l_intermissionPaintable) {
+function AllBinaryGameCanvas__m_setIntermissionPaintable_1__pO__xPaintable(this, p_intermissionPaintable,    l_intermissionPaintable) {
     l_intermissionPaintable = p_intermissionPaintable
     AllBinaryGameCanvas__uset_intermissionPaintable(this, l_intermissionPaintable)
     return 0
@@ -2635,7 +2635,7 @@ function AllBinaryGameCanvas__m_getEndGameInfoP_0(this) {
     return 0
     return 0
 }
-function AllBinaryGameCanvas__m_setHighScoresPaintable_1__pO(this, p_highScoresPaintable,    l_highScoresPaintable) {
+function AllBinaryGameCanvas__m_setHighScoresPaintable_1__pO__xPaintable(this, p_highScoresPaintable,    l_highScoresPaintable) {
     l_highScoresPaintable = p_highScoresPaintable
     AllBinaryGameCanvas__uset_highScoresPaintable(this, l_highScoresPaintable)
     return 0
@@ -2651,15 +2651,15 @@ function AllBinaryGameCanvas__m_getRealHighScoresPaintable_0(this) {
     return 0
     return 0
 }
-function AllBinaryGameCanvas__m_clearPlayerGameInputList_0(this,    l_playerGameInput, l_index, jfirst_N132911) {
+function AllBinaryGameCanvas__m_clearPlayerGameInputList_0(this,    l_playerGameInput, l_index, jfirst_N132997) {
     l_playerGameInput = 0
     l_index = ji((jm_size_0(AllBinaryGameCanvas__uget_localPlayerGameInputList(this)) - 1))
-    jfirst_N132911 = 1
+    jfirst_N132997 = 1
     while (1) {
-        if ((!jfirst_N132911)) {
+        if ((!jfirst_N132997)) {
             l_index = ji((l_index - 1))
         }
-        jfirst_N132911 = 0
+        jfirst_N132997 = 0
         if ((!jt(jb((l_index >= 0))))) {
             break
         }
@@ -2667,7 +2667,7 @@ function AllBinaryGameCanvas__m_clearPlayerGameInputList_0(this,    l_playerGame
         if ((jexc != 0)) {
             break
         }
-        jm_removeListener_1__hO(AllBinaryGameCanvas__uget_gameKeyEventHandler(this), l_playerGameInput)
+        jm_removeListener_1__hO__xPlayerGameInput(AllBinaryGameCanvas__uget_gameKeyEventHandler(this), l_playerGameInput)
         if ((jexc != 0)) {
             break
         }
@@ -2682,16 +2682,16 @@ function AllBinaryGameCanvas__m_clearPlayerGameInputList_0(this,    l_playerGame
     return 0
     return 0
 }
-function AllBinaryGameCanvas__m_addPlayerGameInput_1__pO(this, p_playerGameInput,    l_playerGameInput) {
+function AllBinaryGameCanvas__m_addPlayerGameInput_1__pO__xPlayerGameInput(this, p_playerGameInput,    l_playerGameInput) {
     l_playerGameInput = p_playerGameInput
-    jm_add_1__hO(AllBinaryGameCanvas__uget_localPlayerGameInputList(this), l_playerGameInput)
+    jm_add_1__hO__xPlayerGameInput(AllBinaryGameCanvas__uget_localPlayerGameInputList(this), l_playerGameInput)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function AllBinaryGameCanvas__m_setMenuInputProcessor_1__pO(this, p_menuInputProcessor,    l_menuInputProcessor) {
+function AllBinaryGameCanvas__m_setMenuInputProcessor_1__pO__xBasicMenuInputProcessor(this, p_menuInputProcessor,    l_menuInputProcessor) {
     l_menuInputProcessor = p_menuInputProcessor
     AllBinaryGameCanvas__uset_menuInputProcessor(this, l_menuInputProcessor)
     return 0
@@ -2707,7 +2707,7 @@ function AllBinaryGameCanvas__m_getMenuForm_0(this) {
     return 0
     return 0
 }
-function AllBinaryGameCanvas__m_setMenuForm_1__pO(this, p_menuForm,    l_menuForm) {
+function AllBinaryGameCanvas__m_setMenuForm_1__pO__xScrollSelectionForm(this, p_menuForm,    l_menuForm) {
     l_menuForm = p_menuForm
     AllBinaryGameCanvas__uset_menuForm(this, l_menuForm)
     return 0
@@ -2724,7 +2724,7 @@ function AllBinaryGameCanvas__m_setStartLevel_1__pI(this, p_startLevel,    l_sta
     return 0
     return 0
 }
-function AllBinaryGameCanvas__m_setTouchButtonsPaintable_1__pO(this, p_touchButtonsPaintable,    l_touchButtonsPaintable) {
+function AllBinaryGameCanvas__m_setTouchButtonsPaintable_1__pO__xPaintable(this, p_touchButtonsPaintable,    l_touchButtonsPaintable) {
     l_touchButtonsPaintable = p_touchButtonsPaintable
     AllBinaryGameCanvas__uset_touchButtonsPaintable(this, l_touchButtonsPaintable)
     return 0
@@ -2735,7 +2735,7 @@ function AllBinaryGameCanvas__m_getTouchButtonsPaintable_0(this) {
     return 0
     return 0
 }
-function AllBinaryGameCanvas__m_setGameInputProcessor_1__pO(this, p_gameInputProcessor,    l_gameInputProcessor) {
+function AllBinaryGameCanvas__m_setGameInputProcessor_1__pO__xProcessor(this, p_gameInputProcessor,    l_gameInputProcessor) {
     l_gameInputProcessor = p_gameInputProcessor
     AllBinaryGameCanvas__uset_gameInputProcessor(this, l_gameInputProcessor)
     return 0
@@ -2746,7 +2746,7 @@ function AllBinaryGameCanvas__m_getGameInputProcessor_0(this) {
     return 0
     return 0
 }
-function AllBinaryGameCanvas__m_setEndGameProcessor_1__pO(this, p_endGameProcessor,    l_endGameProcessor) {
+function AllBinaryGameCanvas__m_setEndGameProcessor_1__pO__xProcessor(this, p_endGameProcessor,    l_endGameProcessor) {
     l_endGameProcessor = p_endGameProcessor
     AllBinaryGameCanvas__uset_endGameProcessor(this, l_endGameProcessor)
     return 0
@@ -2757,7 +2757,7 @@ function AllBinaryGameCanvas__m_getEndGameProcessor_0(this) {
     return 0
     return 0
 }
-function AllBinaryGameCanvas__m_setEndGameStatePaintable_1__pO(this, p_endGameStatePaintable,    l_endGameStatePaintable) {
+function AllBinaryGameCanvas__m_setEndGameStatePaintable_1__pO__xPaintable(this, p_endGameStatePaintable,    l_endGameStatePaintable) {
     l_endGameStatePaintable = p_endGameStatePaintable
     AllBinaryGameCanvas__uset_endGameStatePaintable(this, l_endGameStatePaintable)
     return 0
@@ -2768,7 +2768,7 @@ function AllBinaryGameCanvas__m_getEndGameStatePaintable_0(this) {
     return 0
     return 0
 }
-function AllBinaryGameCanvas__m_setNonBotPaintableP_1__pO(this, p_nonBotPaintable,    l_nonBotPaintable) {
+function AllBinaryGameCanvas__m_setNonBotPaintableP_1__pO__xPaintable(this, p_nonBotPaintable,    l_nonBotPaintable) {
     l_nonBotPaintable = p_nonBotPaintable
     AllBinaryGameCanvas__uset_nonBotPaintable(this, l_nonBotPaintable)
     return 0
@@ -2779,7 +2779,7 @@ function AllBinaryGameCanvas__m_getNonBotPaintableP_0(this) {
     return 0
     return 0
 }
-function AllBinaryGameCanvas__m_setStartIntermissionPaintable_1__pO(this, p_startIntermissionPaintable,    l_startIntermissionPaintable) {
+function AllBinaryGameCanvas__m_setStartIntermissionPaintable_1__pO__xInitUpdatePaintable(this, p_startIntermissionPaintable,    l_startIntermissionPaintable) {
     l_startIntermissionPaintable = p_startIntermissionPaintable
     AllBinaryGameCanvas__uset_startIntermissionPaintable(this, l_startIntermissionPaintable)
     return 0
@@ -2790,7 +2790,7 @@ function AllBinaryGameCanvas__m_getStartIntermissionPaintable_0(this) {
     return 0
     return 0
 }
-function AllBinaryGameCanvas__m_setMainStateProcessor_1__pO(this, p_mainStateProcessor,    l_mainStateProcessor) {
+function AllBinaryGameCanvas__m_setMainStateProcessor_1__pO__xProcessor(this, p_mainStateProcessor,    l_mainStateProcessor) {
     l_mainStateProcessor = p_mainStateProcessor
     AllBinaryGameCanvas__uset_mainStateProcessor(this, l_mainStateProcessor)
     return 0
@@ -2801,7 +2801,7 @@ function AllBinaryGameCanvas__m_getMainStateProcessor_0(this) {
     return 0
     return 0
 }
-function AllBinaryGameCanvas__m_setProcessGameProcessor_1__pO(this, p_processGameProcessor,    l_processGameProcessor) {
+function AllBinaryGameCanvas__m_setProcessGameProcessor_1__pO__xProcessor(this, p_processGameProcessor,    l_processGameProcessor) {
     l_processGameProcessor = p_processGameProcessor
     AllBinaryGameCanvas__uset_processGameProcessor(this, l_processGameProcessor)
     return 0
@@ -2812,7 +2812,7 @@ function AllBinaryGameCanvas__m_getProcessGameProcessor_0(this) {
     return 0
     return 0
 }
-function AllBinaryGameCanvas__m_setOpenMenuPaintable_1__pO(this, p_openMenuPaintable,    l_openMenuPaintable) {
+function AllBinaryGameCanvas__m_setOpenMenuPaintable_1__pO__xPaintable(this, p_openMenuPaintable,    l_openMenuPaintable) {
     l_openMenuPaintable = p_openMenuPaintable
     AllBinaryGameCanvas__uset_openMenuPaintable(this, l_openMenuPaintable)
     return 0
@@ -2823,7 +2823,7 @@ function AllBinaryGameCanvas__m_getOpenMenuPaintable_0(this) {
     return 0
     return 0
 }
-function AllBinaryGameCanvas__m_setPopupMenuInputProcessor_1__pO(this, p_popupMenuInputProcessor,    l_popupMenuInputProcessor) {
+function AllBinaryGameCanvas__m_setPopupMenuInputProcessor_1__pO__xBasicMenuInputProcessor(this, p_popupMenuInputProcessor,    l_popupMenuInputProcessor) {
     l_popupMenuInputProcessor = p_popupMenuInputProcessor
     AllBinaryGameCanvas__uset_popupMenuInputProcessor(this, l_popupMenuInputProcessor)
     return 0
@@ -2849,7 +2849,7 @@ function AllBinaryGameCanvas__m_getRawInputProcessor_0(this) {
     return 0
     return 0
 }
-function AllBinaryGameCanvas__m_setInputProcessor_1__pO(this, p_inputProcessor,    l_inputProcessor) {
+function AllBinaryGameCanvas__m_setInputProcessor_1__pO__xInputProcessor(this, p_inputProcessor,    l_inputProcessor) {
     l_inputProcessor = p_inputProcessor
     AllBinaryGameCanvas__uset_inputProcessor(this, l_inputProcessor)
     return 0
@@ -2860,7 +2860,7 @@ function AllBinaryGameCanvas__m_getInputProcessor_0(this) {
     return 0
     return 0
 }
-function AllBinaryGameCanvas__m_setMenuPaintable_1__pO(this, p_menuPaintable,    l_menuPaintable) {
+function AllBinaryGameCanvas__m_setMenuPaintable_1__pO__xPaintable(this, p_menuPaintable,    l_menuPaintable) {
     l_menuPaintable = p_menuPaintable
     AllBinaryGameCanvas__uset_menuPaintable(this, l_menuPaintable)
     return 0
@@ -2871,7 +2871,7 @@ function AllBinaryGameCanvas__m_getMenuPaintable_0(this) {
     return 0
     return 0
 }
-function AllBinaryGameCanvas__m_setFormPaintable_1__pO(this, p_formPaintable,    l_formPaintable) {
+function AllBinaryGameCanvas__m_setFormPaintable_1__pO__xPaintable(this, p_formPaintable,    l_formPaintable) {
     l_formPaintable = p_formPaintable
     AllBinaryGameCanvas__uset_formPaintable(this, l_formPaintable)
     return 0
@@ -2882,7 +2882,7 @@ function AllBinaryGameCanvas__m_getFormPaintable_0(this) {
     return 0
     return 0
 }
-function AllBinaryGameCanvas__m_setGameSpecificPaintableP_1__pO(this, p_gameSpecificPaintable,    l_gameSpecificPaintable) {
+function AllBinaryGameCanvas__m_setGameSpecificPaintableP_1__pO__xPaintable(this, p_gameSpecificPaintable,    l_gameSpecificPaintable) {
     l_gameSpecificPaintable = p_gameSpecificPaintable
     AllBinaryGameCanvas__uset_gameSpecificPaintable(this, l_gameSpecificPaintable)
     return 0

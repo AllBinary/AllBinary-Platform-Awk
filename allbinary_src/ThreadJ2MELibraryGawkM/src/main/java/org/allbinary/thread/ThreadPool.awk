@@ -155,7 +155,7 @@ function ThreadPool__m_runAPriorityTask_0(this) {
     return 0
     return 0
 }
-function ThreadPool__m_runTaskWithPriority_1__pO(this, p_task,    l_task, l_size, l_runnable, l_lowerPriorityRunnable, l_index, jfirst_N71167) {
+function ThreadPool__m_runTaskWithPriority_1__pO__xPriorityRunnable(this, p_task,    l_task, l_size, l_runnable, l_lowerPriorityRunnable, l_index, jfirst_N71167) {
     l_task = p_task
     if (jt(jnot(ThreadPool__uget_isAlive(this)))) {
         jm_init_0(this)
@@ -193,16 +193,16 @@ function ThreadPool__m_runTaskWithPriority_1__pO(this, p_task,    l_task, l_size
             return 0
         }
         if (jt(jb((l_lowerPriorityRunnable == jgetf_NULL_PRIORITY_RUNNABLE(ThreadPool__uget_threadObjectUtil(this)))))) {
-            jm_add_1__hO(ThreadPool__uget_taskQueue(this), l_task)
+            jm_add_1__hO__xPriorityRunnable(ThreadPool__uget_taskQueue(this), l_task)
             if ((jexc != 0)) {
                 return 0
             }
         } else {
-            l_index = jm_indexOf_1__hO(ThreadPool__uget_taskQueue(this), l_lowerPriorityRunnable)
+            l_index = jm_indexOf_1__hO__xPriorityRunnable(ThreadPool__uget_taskQueue(this), l_lowerPriorityRunnable)
             if ((jexc != 0)) {
                 return 0
             }
-            jm_addAt_2__hIO(ThreadPool__uget_taskQueue(this), l_index, l_task)
+            jm_addAt_2__hIO__xint_PriorityRunnable(ThreadPool__uget_taskQueue(this), l_index, l_task)
             if ((jexc != 0)) {
                 return 0
             }
@@ -215,7 +215,7 @@ function ThreadPool__m_runTaskWithPriority_1__pO(this, p_task,    l_task, l_size
     return 0
     return 0
 }
-function ThreadPool__m_runTask_1__pO(this, p_task,    l_task) {
+function ThreadPool__m_runTask_1__pO__xRunnable(this, p_task,    l_task) {
     l_task = p_task
     if (jt(jnot(ThreadPool__uget_isAlive(this)))) {
         jm_init_0(this)
@@ -224,7 +224,7 @@ function ThreadPool__m_runTask_1__pO(this, p_task,    l_task) {
         }
     }
     if (jt(jb((l_task != 0)))) {
-        jm_add_1__hO(ThreadPool__uget_taskQueue(this), l_task)
+        jm_add_1__hO__xRunnable(ThreadPool__uget_taskQueue(this), l_task)
         if ((jexc != 0)) {
             return 0
         }
@@ -320,12 +320,12 @@ function ThreadPool__m_threadStopped_0(this) {
     return 0
     return 0
 }
-function ThreadPool__m_startTask_1__pO(this, p_task,    l_task) {
+function ThreadPool__m_startTask_1__pO__xRunnable(this, p_task,    l_task) {
     l_task = p_task
     return 0
     return 0
 }
-function ThreadPool__m_completedTask_1__pO(this, p_task,    l_task) {
+function ThreadPool__m_completedTask_1__pO__xRunnable(this, p_task,    l_task) {
     l_task = p_task
     return 0
     return 0

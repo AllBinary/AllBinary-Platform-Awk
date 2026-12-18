@@ -85,7 +85,7 @@ function GeographicMapCellPosition__m_getMidPoint_0(this) {
     return 0
     return 0
 }
-function GeographicMapCellPosition__m_setMidPoint_1__pO(this, p_midPoint,    l_midPoint) {
+function GeographicMapCellPosition__m_setMidPoint_1__pO__xGPoint(this, p_midPoint,    l_midPoint) {
     l_midPoint = p_midPoint
     GeographicMapCellPosition__uset_midPoint(this, l_midPoint)
     return 0

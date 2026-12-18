@@ -45,7 +45,7 @@ function CircleAnimation__init_3(this, p_width, p_height, p_basicColor,    l_wid
     CircleAnimation__initFields(this)
     CircleAnimation__uset_width(this, l_width)
     CircleAnimation__uset_height(this, l_height)
-    jm_setBasicColorP_1__hO(this, l_basicColor)
+    jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
     if ((jexc != 0)) {
         return 0
     }
@@ -66,11 +66,11 @@ function CircleAnimation__m_nextFrame_0(this) {
     return 0
     return 0
 }
-function CircleAnimation__m_paintXY_3__pOII(this, p_graphics, p_x, p_y,    l_graphics, l_x, l_y) {
+function CircleAnimation__m_paintXY_3__pOII__xGraphics_int_int(this, p_graphics, p_x, p_y,    l_graphics, l_x, l_y) {
     l_graphics = p_graphics
     l_x = p_x
     l_y = p_y
-    jm_setBasicColorP3_3__hOOI(CircleAnimation__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this), jm_getColor_0(this))
+    jm_setBasicColorP3_3__hOOI__xGraphics_0_int(CircleAnimation__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this), jm_getColor_0(this))
     if ((jexc != 0)) {
         return 0
     }
@@ -86,9 +86,9 @@ function CircleAnimation__m_getBasicColorP_0(this) {
     return 0
     return 0
 }
-function CircleAnimation__m_setBasicColorP_1__pO(this, p_basicColor,    l_basicColor) {
+function CircleAnimation__m_setBasicColorP_1__pO__xBasicColor(this, p_basicColor,    l_basicColor) {
     l_basicColor = p_basicColor
-    Animation__m_setBasicColorP_1__hO(this, l_basicColor)
+    Animation__m_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
     if ((jexc != 0)) {
         return 0
     }

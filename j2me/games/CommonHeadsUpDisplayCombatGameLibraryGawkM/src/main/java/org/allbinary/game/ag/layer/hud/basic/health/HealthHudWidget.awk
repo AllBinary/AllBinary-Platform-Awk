@@ -156,9 +156,9 @@ function HealthHudWidget__m_onHealthChange_0(this) {
     return 0
     return 0
 }
-function HealthHudWidget__m_paint_1__pO(this, p_graphics,    l_graphics, l_index, jfirst_N71174) {
+function HealthHudWidget__m_paint_1__pO__xGraphics(this, p_graphics,    l_graphics, l_index, jfirst_N71174) {
     l_graphics = p_graphics
-    jm_process_1__hO(HealthHudWidget__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(HealthHudWidget__uget_myFontProcessor(this), l_graphics)
     if ((jexc != 0)) {
         return 0
     }
@@ -173,7 +173,7 @@ function HealthHudWidget__m_paint_1__pO(this, p_graphics,    l_graphics, l_index
             break
         }
         if (jt(jm_isTime_1__hL(HealthHudWidget__uget_timeDelayHelper(this), jgetf_startTime(HealthHudWidget__uget_gameTickTimeDelayHelper(this))))) {
-            jm_paintXY_3__hOII(HealthHudWidget__uget_animationInterface(this), l_graphics, jr_aget(HealthHudWidget__uget_xArray(this), l_index), jm_getY_0(this))
+            jm_paintXY_3__hOII__xGraphics_int_int(HealthHudWidget__uget_animationInterface(this), l_graphics, jr_aget(HealthHudWidget__uget_xArray(this), l_index), jm_getY_0(this))
             if ((jexc != 0)) {
                 break
             }
@@ -185,7 +185,7 @@ function HealthHudWidget__m_paint_1__pO(this, p_graphics,    l_graphics, l_index
     return 0
     return 0
 }
-function HealthHudWidget__m_paintThreed_1__pO(this, p_graphics,    l_graphics) {
+function HealthHudWidget__m_paintThreed_1__pO__xGraphics(this, p_graphics,    l_graphics) {
     l_graphics = p_graphics
     return 0
     return 0

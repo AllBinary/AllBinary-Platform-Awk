@@ -70,7 +70,7 @@ function RunnableCanvasSingleThreadStartRunnable__m_run_0(this,    l_e, l_common
         if ((jexc != 0)) {
             return 0
         }
-        jm_put_4__hSOSU(RunnableCanvasSingleThreadStartRunnable__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e)
+        jm_put_4__hSOSU__xString_0_String_0(RunnableCanvasSingleThreadStartRunnable__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e)
         if ((jexc != 0)) {
             return 0
         }

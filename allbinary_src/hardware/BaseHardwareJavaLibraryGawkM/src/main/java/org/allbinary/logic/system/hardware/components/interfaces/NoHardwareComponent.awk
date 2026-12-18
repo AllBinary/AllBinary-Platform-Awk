@@ -66,7 +66,7 @@ function NoHardwareComponent__s_getInstance_0() {
     return 0
     return 0
 }
-function NoHardwareComponent__m_compareTo_1__pO(this, p_componentInterface,    l_componentInterface) {
+function NoHardwareComponent__m_compareTo_1__pO__xHardwareComponentInterface(this, p_componentInterface,    l_componentInterface) {
     l_componentInterface = p_componentInterface
     if (jt(jb((this == l_componentInterface)))) {
         return 1

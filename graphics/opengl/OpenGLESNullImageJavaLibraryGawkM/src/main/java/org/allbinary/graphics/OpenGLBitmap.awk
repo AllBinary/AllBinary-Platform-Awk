@@ -37,7 +37,7 @@ function OpenGLBitmap__new_1(p_bitmap,    this) {
     return this
     return 0
 }
-function OpenGLBitmap__m_getPixels_7__pAIIIIII(this, p_pixels, p_offset, p_stride, p_x, p_y, p_width, p_height,    l_pixels, l_offset, l_stride, l_x, l_y, l_width, l_height) {
+function OpenGLBitmap__m_getPixels_7__pAIIIIII__xintA_int_int_int_int_int_int(this, p_pixels, p_offset, p_stride, p_x, p_y, p_width, p_height,    l_pixels, l_offset, l_stride, l_x, l_y, l_width, l_height) {
     l_pixels = p_pixels
     l_offset = p_offset
     l_stride = p_stride
@@ -48,7 +48,7 @@ function OpenGLBitmap__m_getPixels_7__pAIIIIII(this, p_pixels, p_offset, p_strid
     return 0
     return 0
 }
-function OpenGLBitmap__m_setPixels_7__pAIIIIII(this, p_pixels, p_offset, p_stride, p_x, p_y, p_width, p_height,    l_pixels, l_offset, l_stride, l_x, l_y, l_width, l_height) {
+function OpenGLBitmap__m_setPixels_7__pAIIIIII__xintA_int_int_int_int_int_int(this, p_pixels, p_offset, p_stride, p_x, p_y, p_width, p_height,    l_pixels, l_offset, l_stride, l_x, l_y, l_width, l_height) {
     l_pixels = p_pixels
     l_offset = p_offset
     l_stride = p_stride

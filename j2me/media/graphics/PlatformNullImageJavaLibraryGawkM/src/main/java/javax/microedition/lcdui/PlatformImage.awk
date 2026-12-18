@@ -47,41 +47,41 @@ function PlatformImage__new_0(    this) {
     return this
     return 0
 }
-function PlatformImage__m_getImage_1__pO(this, p_graphicsSurface2,    l_graphicsSurface2) {
+function PlatformImage__m_getImage_1__pO__xAny(this, p_graphicsSurface2,    l_graphicsSurface2) {
     l_graphicsSurface2 = p_graphicsSurface2
     return NullImage__sget_NULL_IMAGE()
     return 0
     return 0
 }
-function PlatformImage__m_getSurfaceWidth_2__pOI(this, p_graphicsSurface2, p_width,    l_graphicsSurface2, l_width) {
+function PlatformImage__m_getSurfaceWidth_2__pOI__xAny_int(this, p_graphicsSurface2, p_width,    l_graphicsSurface2, l_width) {
     l_graphicsSurface2 = p_graphicsSurface2
     l_width = p_width
     return l_width
     return 0
     return 0
 }
-function PlatformImage__m_getSurfaceHeight_2__pOI(this, p_graphicsSurface2, p_height,    l_graphicsSurface2, l_height) {
+function PlatformImage__m_getSurfaceHeight_2__pOI__xAny_int(this, p_graphicsSurface2, p_height,    l_graphicsSurface2, l_height) {
     l_graphicsSurface2 = p_graphicsSurface2
     l_height = p_height
     return l_height
     return 0
     return 0
 }
-function PlatformImage__m_getWidth_2__pOI(this, p_image, p_width,    l_image, l_width) {
+function PlatformImage__m_getWidth_2__pOI__xImage_int(this, p_image, p_width,    l_image, l_width) {
     l_image = p_image
     l_width = p_width
     return l_width
     return 0
     return 0
 }
-function PlatformImage__m_getHeight_2__pOI(this, p_image, p_height,    l_image, l_height) {
+function PlatformImage__m_getHeight_2__pOI__xImage_int(this, p_image, p_height,    l_image, l_height) {
     l_image = p_image
     l_height = p_height
     return l_height
     return 0
     return 0
 }
-function PlatformImage__m_getGraphics_4__pOIIO(this, p_graphicsSurface, p_width, p_height, p_image,    l_graphicsSurface, l_width, l_height, l_image) {
+function PlatformImage__m_getGraphics_4__pOIIO__xAny_int_int_Image(this, p_graphicsSurface, p_width, p_height, p_image,    l_graphicsSurface, l_width, l_height, l_image) {
     l_graphicsSurface = p_graphicsSurface
     l_width = p_width
     l_height = p_height
@@ -93,7 +93,7 @@ function PlatformImage__m_getGraphics_4__pOIIO(this, p_graphicsSurface, p_width,
     return 0
     return 0
 }
-function PlatformImage__m_drawImage_6__pOIIIOO(this, p_image, p_x, p_y, p_anchor, p_g2, p_g,    l_image, l_x, l_y, l_anchor, l_g2, l_g) {
+function PlatformImage__m_drawImage_6__pOIIIOO__xImage_int_int_int_Graphics_Any(this, p_image, p_x, p_y, p_anchor, p_g2, p_g,    l_image, l_x, l_y, l_anchor, l_g2, l_g) {
     l_image = p_image
     l_x = p_x
     l_y = p_y
@@ -103,7 +103,7 @@ function PlatformImage__m_drawImage_6__pOIIIOO(this, p_image, p_x, p_y, p_anchor
     return 0
     return 0
 }
-function PlatformImage__m_drawRegion_10__pOIIIIIIIIO(this, p_image, p_x_src, p_y_src, p_width, p_height, p_transform, p_x_dst, p_y_dst, p_anchor, p_g,    l_image, l_x_src, l_y_src, l_width, l_height, l_transform, l_x_dst, l_y_dst, l_anchor, l_g) {
+function PlatformImage__m_drawRegion_10__pOIIIIIIIIO__xImage_int_int_int_int_int_int_int_int_Graphics(this, p_image, p_x_src, p_y_src, p_width, p_height, p_transform, p_x_dst, p_y_dst, p_anchor, p_g,    l_image, l_x_src, l_y_src, l_width, l_height, l_transform, l_x_dst, l_y_dst, l_anchor, l_g) {
     l_image = p_image
     l_x_src = p_x_src
     l_y_src = p_y_src
@@ -117,7 +117,7 @@ function PlatformImage__m_drawRegion_10__pOIIIIIIIIO(this, p_image, p_x_src, p_y
     return 0
     return 0
 }
-function PlatformImage__m_getRGB_8__pAIIIIIIO(this, p_argb, p_offset, p_scanlength, p_x, p_y, p_width, p_height, p_image,    l_argb, l_offset, l_scanlength, l_x, l_y, l_width, l_height, l_image) {
+function PlatformImage__m_getRGB_8__pAIIIIIIO__xintA_int_int_int_int_int_int_Image(this, p_argb, p_offset, p_scanlength, p_x, p_y, p_width, p_height, p_image,    l_argb, l_offset, l_scanlength, l_x, l_y, l_width, l_height, l_image) {
     l_argb = p_argb
     l_offset = p_offset
     l_scanlength = p_scanlength
@@ -129,7 +129,7 @@ function PlatformImage__m_getRGB_8__pAIIIIIIO(this, p_argb, p_offset, p_scanleng
     return 0
     return 0
 }
-function PlatformImage__m_setRGB_8__pAIIIIIIO(this, p_argb, p_offset, p_scanlength, p_x, p_y, p_width, p_height, p_image,    l_argb, l_offset, l_scanlength, l_x, l_y, l_width, l_height, l_image) {
+function PlatformImage__m_setRGB_8__pAIIIIIIO__xintA_int_int_int_int_int_int_Image(this, p_argb, p_offset, p_scanlength, p_x, p_y, p_width, p_height, p_image,    l_argb, l_offset, l_scanlength, l_x, l_y, l_width, l_height, l_image) {
     l_argb = p_argb
     l_offset = p_offset
     l_scanlength = p_scanlength
@@ -141,7 +141,7 @@ function PlatformImage__m_setRGB_8__pAIIIIIIO(this, p_argb, p_offset, p_scanleng
     return 0
     return 0
 }
-function PlatformImage__m_getData_1__pO(this, p_image,    l_image) {
+function PlatformImage__m_getData_1__pO__xImage(this, p_image,    l_image) {
     l_image = p_image
     return jgetf_NULL_INT_ARRAY(NullUtil__s_getInstance_0())
     return 0

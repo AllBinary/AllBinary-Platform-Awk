@@ -76,9 +76,9 @@ function RTSLayerHudPaintable__new_0(    this) {
     return this
     return 0
 }
-function RTSLayerHudPaintable__m_updateMeasurement_1__pO(this, p_graphics,    l_graphics, l_font) {
+function RTSLayerHudPaintable__m_updateMeasurement_1__pO__xGraphics(this, p_graphics,    l_graphics, l_font) {
     l_graphics = p_graphics
-    SelectionHudPaintable__m_updateMeasurement_1__hO(this, l_graphics)
+    SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics(this, l_graphics)
     if ((jexc != 0)) {
         return 0
     }
@@ -116,24 +116,24 @@ function RTSLayerHudPaintable__m_updateSelectionInfo_0(this,    l_partInterface)
     return 0
     return 0
 }
-function RTSLayerHudPaintable__m_paint_1__pO(this, p_graphics,    l_graphics, l_size, l_index, jfirst_N77858) {
+function RTSLayerHudPaintable__m_paint_1__pO__xGraphics(this, p_graphics,    l_graphics, l_size, l_index, jfirst_N77873) {
     l_graphics = p_graphics
-    SelectionHudPaintable__m_paint_1__hO(this, l_graphics)
+    SelectionHudPaintable__m_paint_1__hO__xGraphics(this, l_graphics)
     if ((jexc != 0)) {
         return 0
     }
     l_size = jr_alen(RTSLayerHudPaintable__uget_weaponProperties(this))
     l_index = 0
-    jfirst_N77858 = 1
+    jfirst_N77873 = 1
     while (1) {
-        if ((!jfirst_N77858)) {
+        if ((!jfirst_N77873)) {
             l_index = ji((l_index + 1))
         }
-        jfirst_N77858 = 0
+        jfirst_N77873 = 0
         if ((!jt(jb((l_index < l_size))))) {
             break
         }
-        jm_drawString_4__hSUUI(l_graphics, jr_aget(RTSLayerHudPaintable__uget_weaponProperties(this), l_index), RTSLayerHudPaintable__uget_textX(this), ji((RTSLayerHudPaintable__uget_y(this) + (ji(((ji((l_index + 1))) * RTSLayerHudPaintable__uget_fontHeight(this)))))), 0)
+        jm_drawString_4__hSUUI__xString_0_0_int(l_graphics, jr_aget(RTSLayerHudPaintable__uget_weaponProperties(this), l_index), RTSLayerHudPaintable__uget_textX(this), ji((RTSLayerHudPaintable__uget_y(this) + (ji(((ji((l_index + 1))) * RTSLayerHudPaintable__uget_fontHeight(this)))))), 0)
         if ((jexc != 0)) {
             break
         }
@@ -144,7 +144,7 @@ function RTSLayerHudPaintable__m_paint_1__pO(this, p_graphics,    l_graphics, l_
     return 0
     return 0
 }
-function RTSLayerHudPaintable__m_setRtsLayer_1__pO(this, p_rtsLayer,    l_rtsLayer) {
+function RTSLayerHudPaintable__m_setRtsLayer_1__pO__xRTSLayer(this, p_rtsLayer,    l_rtsLayer) {
     l_rtsLayer = p_rtsLayer
     RTSLayerHudPaintable__uset_rtsLayer(this, l_rtsLayer)
     return 0

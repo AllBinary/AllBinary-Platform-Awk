@@ -52,9 +52,9 @@ function ImmutableBasicArrayList__new_2(p_name, p_size,    this) {
     return this
     return 0
 }
-function ImmutableBasicArrayList__m_add_1__pO(this, p_e,    l_e) {
+function ImmutableBasicArrayList__m_add_1__pO__xAny(this, p_e,    l_e) {
     l_e = p_e
-    ForcedLogUtil__s_log_2__hSO(ImmutableBasicArrayList__uget_name(this), this)
+    ForcedLogUtil__s_log_2__hSO__xString_0(ImmutableBasicArrayList__uget_name(this), this)
     if ((jexc != 0)) {
         return 0
     }
@@ -62,10 +62,10 @@ function ImmutableBasicArrayList__m_add_1__pO(this, p_e,    l_e) {
     return 0
     return 0
 }
-function ImmutableBasicArrayList__m_addAt_2__pIO(this, p_index, p_element,    l_index, l_element) {
+function ImmutableBasicArrayList__m_addAt_2__pIO__xint_Any(this, p_index, p_element,    l_index, l_element) {
     l_index = p_index
     l_element = p_element
-    ForcedLogUtil__s_log_2__hSO(ImmutableBasicArrayList__uget_name(this), this)
+    ForcedLogUtil__s_log_2__hSO__xString_0(ImmutableBasicArrayList__uget_name(this), this)
     if ((jexc != 0)) {
         return 0
     }

@@ -76,25 +76,25 @@ function PathUtil__new_0(    this) {
     return this
     return 0
 }
-function PathUtil__m_getExtensionWithAbFilePath_1__pO(this, p_abFilePath,    l_abFilePath) {
+function PathUtil__m_getExtensionWithAbFilePath_1__pO__xAbFilePath(this, p_abFilePath,    l_abFilePath) {
     l_abFilePath = p_abFilePath
     return jm_getExtension_1__hS(PathUtil__uget_abPathData(this), jm_toString_0(l_abFilePath))
     return 0
     return 0
 }
-function PathUtil__m_getExtensionWithAbPath_1__pO(this, p_abPath,    l_abPath) {
+function PathUtil__m_getExtensionWithAbPath_1__pO__xAbPath(this, p_abPath,    l_abPath) {
     l_abPath = p_abPath
     return jm_getExtension_1__hS(PathUtil__uget_abPathData(this), jm_toString_0(l_abPath))
     return 0
     return 0
 }
-function PathUtil__m_getWithoutExtensionWithAbFilePath_1__pO(this, p_abFilePath,    l_abFilePath) {
+function PathUtil__m_getWithoutExtensionWithAbFilePath_1__pO__xAbFilePath(this, p_abFilePath,    l_abFilePath) {
     l_abFilePath = p_abFilePath
     return jm_getWithoutExtension_1__hS(this, jm_toString_0(l_abFilePath))
     return 0
     return 0
 }
-function PathUtil__m_getWithoutExtensionWithAbPath_1__pO(this, p_abPath,    l_abPath) {
+function PathUtil__m_getWithoutExtensionWithAbPath_1__pO__xAbPath(this, p_abPath,    l_abPath) {
     l_abPath = p_abPath
     return jm_getWithoutExtension_1__hS(this, jm_toString_0(l_abPath))
     return 0

@@ -72,10 +72,10 @@ function GeographicMapEventHandler__new_0(    this) {
     return this
     return 0
 }
-function GeographicMapEventHandler__m_addListener_1__pO(this, p_gameLayer,    l_gameLayer) {
+function GeographicMapEventHandler__m_addListener_1__pO__xAllBinaryGameLayer(this, p_gameLayer,    l_gameLayer) {
     l_gameLayer = p_gameLayer
-    if (jt(jnot(jm_contains_1__hO(GeographicMapEventHandler__uget_list(this), l_gameLayer)))) {
-        jm_add_1__hO(GeographicMapEventHandler__uget_list(this), l_gameLayer)
+    if (jt(jnot(jm_contains_1__hO__xAllBinaryGameLayer(GeographicMapEventHandler__uget_list(this), l_gameLayer)))) {
+        jm_add_1__hO__xAllBinaryGameLayer(GeographicMapEventHandler__uget_list(this), l_gameLayer)
         if ((jexc != 0)) {
             return 0
         }
@@ -95,24 +95,24 @@ function GeographicMapEventHandler__m_removeAllListeners_0(this) {
     return 0
     return 0
 }
-function GeographicMapEventHandler__m_removeListener_1__pO(this, p_eventListenerInterface,    l_eventListenerInterface) {
+function GeographicMapEventHandler__m_removeListener_1__pO__xEventListenerInterface(this, p_eventListenerInterface,    l_eventListenerInterface) {
     l_eventListenerInterface = p_eventListenerInterface
-    jm_remove_1__hO(GeographicMapEventHandler__uget_list(this), l_eventListenerInterface)
+    jm_remove_1__hO__xEventListenerInterface(GeographicMapEventHandler__uget_list(this), l_eventListenerInterface)
     if ((jexc != 0)) {
         return 0
     }
-    BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface)
+    BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function GeographicMapEventHandler__m_fireEvent_0(this,    l_index, jfirst_N69961, l_gameLayer, l_e) {
+function GeographicMapEventHandler__m_fireEvent_0(this,    l_index, jfirst_N69976, l_gameLayer, l_e) {
     l_index = jm_size_0(GeographicMapEventHandler__uget_list(this))
-    jfirst_N69961 = 1
+    jfirst_N69976 = 1
     while (1) {
-        jfirst_N69961 = 0
+        jfirst_N69976 = 0
         if ((!jt(jb(((l_index = ji(l_index - 1)) >= 0))))) {
             break
         }
@@ -130,7 +130,7 @@ function GeographicMapEventHandler__m_fireEvent_0(this,    l_index, jfirst_N6996
         if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
             l_e = jexc
             jexc = 0
-            jm_put_4__hSOSU(GeographicMapEventHandler__uget_logUtil(this), jgetf_EXCEPTION(GeographicMapEventHandler__uget_commonStrings(this)), this, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e)
+            jm_put_4__hSOSU__xString_0_String_0(GeographicMapEventHandler__uget_logUtil(this), jgetf_EXCEPTION(GeographicMapEventHandler__uget_commonStrings(this)), this, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e)
             if ((jexc != 0)) {
                 break
             }

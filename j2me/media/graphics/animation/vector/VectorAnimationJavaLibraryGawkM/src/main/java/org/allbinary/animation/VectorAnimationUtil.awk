@@ -67,7 +67,7 @@ function VectorAnimationUtil__new_0(    this) {
     return this
     return 0
 }
-function VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__pOI(this, p_vector, p_pointsPerFrame,    l_vector, l_pointsPerFrame, l_size, l_points, l_nextBasicArrayList, l_framePoints, l_index, jfirst_N66680, l_pointIndex, jfirst_N66784) {
+function VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__pOI__xBasicArrayList_int(this, p_vector, p_pointsPerFrame,    l_vector, l_pointsPerFrame, l_size, l_points, l_nextBasicArrayList, l_framePoints, l_index, jfirst_N66680, l_pointIndex, jfirst_N66784) {
     l_vector = p_vector
     l_pointsPerFrame = p_pointsPerFrame
     l_size = jm_size_0(l_vector)
@@ -94,7 +94,7 @@ function VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPer
         if ((jexc != 0)) {
             break
         }
-        l_framePoints = jm_toFrameArrayFromPointBasicArrayList_1__hO(this, l_nextBasicArrayList)
+        l_framePoints = jm_toFrameArrayFromPointBasicArrayList_1__hO__xBasicArrayList(this, l_nextBasicArrayList)
         if ((jexc != 0)) {
             break
         }
@@ -128,7 +128,7 @@ function VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPer
     return 0
     return 0
 }
-function VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO(this, p_vector,    l_vector, l_size, l_points, l_nextBasicArrayList, l_framePoints, l_index, jfirst_N67376, l_pointIndex, jfirst_N67548) {
+function VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO__xBasicArrayList(this, p_vector,    l_vector, l_size, l_points, l_nextBasicArrayList, l_framePoints, l_index, jfirst_N67376, l_pointIndex, jfirst_N67548) {
     l_vector = p_vector
     l_size = jm_size_0(l_vector)
     if ((jexc != 0)) {
@@ -154,7 +154,7 @@ function VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO(this, 
         if ((jexc != 0)) {
             break
         }
-        l_framePoints = jm_toFrameArrayFromPointBasicArrayList_1__hO(this, l_nextBasicArrayList)
+        l_framePoints = jm_toFrameArrayFromPointBasicArrayList_1__hO__xBasicArrayList(this, l_nextBasicArrayList)
         if ((jexc != 0)) {
             break
         }
@@ -192,7 +192,7 @@ function VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO(this, 
     return 0
     return 0
 }
-function VectorAnimationUtil__m_toFrameArrayFromPointBasicArrayList_1__pO(this, p_list,    l_list, l_points, l_size, l_index, jfirst_N68045, l_nextPoint) {
+function VectorAnimationUtil__m_toFrameArrayFromPointBasicArrayList_1__pO__xBasicArrayList(this, p_list,    l_list, l_points, l_size, l_index, jfirst_N68045, l_nextPoint) {
     l_list = p_list
     l_points = jr_newArray2(jm_size_0(l_list), 2)
     if ((jexc != 0)) {

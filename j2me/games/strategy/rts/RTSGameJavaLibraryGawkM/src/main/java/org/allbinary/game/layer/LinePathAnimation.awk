@@ -66,7 +66,7 @@ function LinePathAnimation__s_getInstance_0() {
     return 0
     return 0
 }
-function LinePathAnimation__m_paint_4__pOOOO(this, p_graphics, p_point, p_nextPoint, p_tiledLayer,    l_graphics, l_point, l_nextPoint, l_tiledLayer) {
+function LinePathAnimation__m_paint_4__pOOOO__xGraphics_GPoint_GPoint_Layer(this, p_graphics, p_point, p_nextPoint, p_tiledLayer,    l_graphics, l_point, l_nextPoint, l_tiledLayer) {
     l_graphics = p_graphics
     l_point = p_point
     l_nextPoint = p_nextPoint

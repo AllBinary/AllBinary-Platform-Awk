@@ -78,7 +78,7 @@ function CanvasDrawLineString__new_2(p_x, p_y,    this) {
     return this
     return 0
 }
-function CanvasDrawLineString__m_updateMeasurement_1__pO(this, p_graphics,    l_graphics, l_font) {
+function CanvasDrawLineString__m_updateMeasurement_1__pO__xGraphics(this, p_graphics,    l_graphics, l_font) {
     l_graphics = p_graphics
     l_font = jm_getFont_0(l_graphics)
     if ((jexc != 0)) {
@@ -95,15 +95,15 @@ function CanvasDrawLineString__m_updateMeasurement_1__pO(this, p_graphics,    l_
     return 0
     return 0
 }
-function CanvasDrawLineString__m_paint_3__pOSI(this, p_graphics, p_string, p_line,    l_graphics, l_string, l_line) {
+function CanvasDrawLineString__m_paint_3__pOSI__xGraphics_String_int(this, p_graphics, p_string, p_line,    l_graphics, l_string, l_line) {
     l_graphics = p_graphics
     l_string = p_string
     l_line = p_line
-    jm_process_1__hO(CanvasDrawLineString__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(CanvasDrawLineString__uget_myFontProcessor(this), l_graphics)
     if ((jexc != 0)) {
         return 0
     }
-    jm_drawCenterString_6__hOSIIII(CanvasDrawLineString__uget_drawStringUtil(this), l_graphics, l_string, 0, jm_length_0(l_string), CanvasDrawLineString__uget_x(this), ji((CanvasDrawLineString__uget_y(this) + (ji((l_line * CanvasDrawLineString__uget_fontHeight(this)))))))
+    jm_drawCenterString_6__hOSIIII__xGraphics_String_int_int_int_int(CanvasDrawLineString__uget_drawStringUtil(this), l_graphics, l_string, 0, jm_length_0(l_string), CanvasDrawLineString__uget_x(this), ji((CanvasDrawLineString__uget_y(this) + (ji((l_line * CanvasDrawLineString__uget_fontHeight(this)))))))
     if ((jexc != 0)) {
         return 0
     }

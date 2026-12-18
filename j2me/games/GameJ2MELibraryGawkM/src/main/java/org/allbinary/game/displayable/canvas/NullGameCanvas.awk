@@ -82,7 +82,7 @@ function NullGameCanvas__s_createNull_0(    l_e) {
     if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
         l_e = jexc
         jexc = 0
-        jm_put_4__hSSSU(LogUtil__s_getInstance_0(), jgetf_EXCEPTION(CommonStrings__s_getInstance_0()), jr_str(jr_lit("jls_5b7e462e3a1b527a")), jgetf_GET_INSTANCE(CommonStrings__s_getInstance_0()), l_e)
+        jm_put_4__hSSSU__xString_String_String_0(LogUtil__s_getInstance_0(), jgetf_EXCEPTION(CommonStrings__s_getInstance_0()), jr_str(jr_lit("jls_5b7e462e3a1b527a")), jgetf_GET_INSTANCE(CommonStrings__s_getInstance_0()), l_e)
         if ((jexc != 0)) {
             return 0
         }
@@ -184,13 +184,13 @@ function NullGameCanvas__m_unPause_0(this) {
     return 0
     return 0
 }
-function NullGameCanvas__m_initCommands_1__pO(this, p_cmdListener,    l_cmdListener) {
+function NullGameCanvas__m_initCommands_1__pO__xCommandListener(this, p_cmdListener,    l_cmdListener) {
     l_cmdListener = p_cmdListener
     jm_removeAllCommands_0(this)
     if ((jexc != 0)) {
         return 0
     }
-    jm_setCommandListener_1__hO(this, l_cmdListener)
+    jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener)
     if ((jexc != 0)) {
         return 0
     }
@@ -202,18 +202,18 @@ function NullGameCanvas__m_buildGameInit_1__pZ(this, p_isProgress,    l_isProgre
     return 0
     return 0
 }
-function NullGameCanvas__m_draw_1__pO(this, p_graphics,    l_graphics) {
+function NullGameCanvas__m_draw_1__pO__xGraphics(this, p_graphics,    l_graphics) {
     l_graphics = p_graphics
     return 0
     return 0
 }
 function NullGameCanvas__m_run_0(this,    l_e) {
     while (1) {
-        jm_putF_3__hSOS(NullGameCanvas__uget_logUtil(this), jgetf_START_RUNNABLE(NullGameCanvas__uget_commonStrings(this)), this, jgetf_RUN(NullGameCanvas__uget_commonStrings(this)))
+        jm_putF_3__hSOS__xString_0_String(NullGameCanvas__uget_logUtil(this), jgetf_START_RUNNABLE(NullGameCanvas__uget_commonStrings(this)), this, jgetf_RUN(NullGameCanvas__uget_commonStrings(this)))
         if ((jexc != 0)) {
             break
         }
-        jm_putF_3__hSOS(NullGameCanvas__uget_logUtil(this), jgetf_END_RUNNABLE(NullGameCanvas__uget_commonStrings(this)), this, jgetf_RUN(NullGameCanvas__uget_commonStrings(this)))
+        jm_putF_3__hSOS__xString_0_String(NullGameCanvas__uget_logUtil(this), jgetf_END_RUNNABLE(NullGameCanvas__uget_commonStrings(this)), this, jgetf_RUN(NullGameCanvas__uget_commonStrings(this)))
         if ((jexc != 0)) {
             break
         }
@@ -222,7 +222,7 @@ function NullGameCanvas__m_run_0(this,    l_e) {
     if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
         l_e = jexc
         jexc = 0
-        jm_put_4__hSOSU(NullGameCanvas__uget_logUtil(this), jgetf_EXCEPTION(NullGameCanvas__uget_commonStrings(this)), this, jgetf_RUN(NullGameCanvas__uget_commonStrings(this)), l_e)
+        jm_put_4__hSOSU__xString_0_String_0(NullGameCanvas__uget_logUtil(this), jgetf_EXCEPTION(NullGameCanvas__uget_commonStrings(this)), this, jgetf_RUN(NullGameCanvas__uget_commonStrings(this)), l_e)
         if ((jexc != 0)) {
             return 0
         }

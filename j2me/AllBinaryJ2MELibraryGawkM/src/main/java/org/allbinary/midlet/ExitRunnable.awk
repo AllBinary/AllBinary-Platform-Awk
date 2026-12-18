@@ -65,7 +65,7 @@ function ExitRunnable__new_3(p_midlet, p_processor, p_isProgress,    this) {
 }
 function ExitRunnable__m_run_0(this,    l_e, l_e2) {
     while (1) {
-        jm_putF_3__hSOS(ExitRunnable__uget_logUtil(this), jgetf_START_RUNNABLE(ExitRunnable__uget_commonStrings(this)), this, jgetf_RUN(ExitRunnable__uget_commonStrings(this)))
+        jm_putF_3__hSOS__xString_0_String(ExitRunnable__uget_logUtil(this), jgetf_START_RUNNABLE(ExitRunnable__uget_commonStrings(this)), this, jgetf_RUN(ExitRunnable__uget_commonStrings(this)))
         if ((jexc != 0)) {
             break
         }
@@ -81,7 +81,7 @@ function ExitRunnable__m_run_0(this,    l_e, l_e2) {
         if ((jexc != 0)) {
             break
         }
-        jm_putF_3__hSOS(ExitRunnable__uget_logUtil(this), jgetf_END_RUNNABLE(ExitRunnable__uget_commonStrings(this)), this, jgetf_RUN(ExitRunnable__uget_commonStrings(this)))
+        jm_putF_3__hSOS__xString_0_String(ExitRunnable__uget_logUtil(this), jgetf_END_RUNNABLE(ExitRunnable__uget_commonStrings(this)), this, jgetf_RUN(ExitRunnable__uget_commonStrings(this)))
         if ((jexc != 0)) {
             break
         }
@@ -94,7 +94,7 @@ function ExitRunnable__m_run_0(this,    l_e, l_e2) {
     if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
         l_e = jexc
         jexc = 0
-        jm_put_4__hSOSU(ExitRunnable__uget_logUtil(this), jgetf_EXCEPTION(ExitRunnable__uget_commonStrings(this)), this, jgetf_RUN(ExitRunnable__uget_commonStrings(this)), l_e)
+        jm_put_4__hSOSU__xString_0_String_0(ExitRunnable__uget_logUtil(this), jgetf_EXCEPTION(ExitRunnable__uget_commonStrings(this)), this, jgetf_RUN(ExitRunnable__uget_commonStrings(this)), l_e)
         if ((jexc != 0)) {
             return 0
         }
@@ -108,7 +108,7 @@ function ExitRunnable__m_run_0(this,    l_e, l_e2) {
         if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
             l_e2 = jexc
             jexc = 0
-            jm_put_4__hSOSU(ExitRunnable__uget_logUtil(this), jgetf_EXCEPTION(ExitRunnable__uget_commonStrings(this)), this, jgetf_RUN(ExitRunnable__uget_commonStrings(this)), l_e)
+            jm_put_4__hSOSU__xString_0_String_0(ExitRunnable__uget_logUtil(this), jgetf_EXCEPTION(ExitRunnable__uget_commonStrings(this)), this, jgetf_RUN(ExitRunnable__uget_commonStrings(this)), l_e)
             if ((jexc != 0)) {
                 return 0
             }

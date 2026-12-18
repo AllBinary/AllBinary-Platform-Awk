@@ -47,23 +47,23 @@ function LayerManagerLoggingBase__new_0(    this) {
     return this
     return 0
 }
-function LayerManagerLoggingBase__m_append_1__pO(this, p_layerInterface,    l_layerInterface) {
+function LayerManagerLoggingBase__m_append_1__pO__xAllBinaryLayer(this, p_layerInterface,    l_layerInterface) {
     l_layerInterface = p_layerInterface
     return 0
     return 0
 }
-function LayerManagerLoggingBase__m_appendAt_2__pOI(this, p_layerInterface, p_index,    l_layerInterface, l_index) {
+function LayerManagerLoggingBase__m_appendAt_2__pOI__xAllBinaryLayer_int(this, p_layerInterface, p_index,    l_layerInterface, l_index) {
     l_layerInterface = p_layerInterface
     l_index = p_index
     return 0
     return 0
 }
-function LayerManagerLoggingBase__m_remove_1__pO(this, p_layerInterface,    l_layerInterface) {
+function LayerManagerLoggingBase__m_remove_1__pO__xAllBinaryLayer(this, p_layerInterface,    l_layerInterface) {
     l_layerInterface = p_layerInterface
     return 0
     return 0
 }
-function LayerManagerLoggingBase__m_removeResult_3__pOOZ(this, p_layerManager, p_layerInterface, p_result,    l_layerManager, l_layerInterface, l_result) {
+function LayerManagerLoggingBase__m_removeResult_3__pOOZ__xLayerManager_AllBinaryLayer_boolean(this, p_layerManager, p_layerInterface, p_result,    l_layerManager, l_layerInterface, l_result) {
     l_layerManager = p_layerManager
     l_layerInterface = p_layerInterface
     l_result = p_result

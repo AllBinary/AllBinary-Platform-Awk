@@ -112,7 +112,7 @@ function IndexedAnimation__m_isLastFrame_0(this) {
     return 0
     return 0
 }
-function IndexedAnimation__m_setSequence_1__pA(this, p_sequence,    l_sequence) {
+function IndexedAnimation__m_setSequence_1__pA__xintA(this, p_sequence,    l_sequence) {
     l_sequence = p_sequence
     return 0
     return 0
@@ -122,7 +122,7 @@ function IndexedAnimation__m_getSequence_0(this) {
     return 0
     return 0
 }
-function IndexedAnimation__m_setState_1__pO(this, p_indexedAnimation,    l_indexedAnimation) {
+function IndexedAnimation__m_setState_1__pO__xIndexedAnimation(this, p_indexedAnimation,    l_indexedAnimation) {
     l_indexedAnimation = p_indexedAnimation
     jm_setFrame_1__hI(this, jm_getFrame_0(l_indexedAnimation))
     if ((jexc != 0)) {

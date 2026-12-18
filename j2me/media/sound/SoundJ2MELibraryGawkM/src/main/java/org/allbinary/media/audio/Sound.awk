@@ -65,7 +65,7 @@ function Sound__m_getPlayerP_0(this) {
     return 0
     return 0
 }
-function Sound__m_setPlayerP_1__pO(this, p_player,    l_player) {
+function Sound__m_setPlayerP_1__pO__xPlayer(this, p_player,    l_player) {
     l_player = p_player
     Sound__uset_player(this, l_player)
     return 0
@@ -95,7 +95,7 @@ function Sound__m_run_0(this,    l_e, l_commonStrings) {
         if ((jexc != 0)) {
             return 0
         }
-        PreLogUtil__s_put_3__hSOS(jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings))
+        PreLogUtil__s_put_3__hSOS__xString_0_String(jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings))
         if ((jexc != 0)) {
             return 0
         }

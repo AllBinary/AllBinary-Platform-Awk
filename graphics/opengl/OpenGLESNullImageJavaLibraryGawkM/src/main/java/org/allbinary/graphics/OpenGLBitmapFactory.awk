@@ -57,7 +57,7 @@ function OpenGLBitmapFactory__s_getInstance_0() {
     return 0
     return 0
 }
-function OpenGLBitmapFactory__m_createBitmap_3__pIIO(this, p_width, p_height, p_config,    l_width, l_height, l_config) {
+function OpenGLBitmapFactory__m_createBitmap_3__pIIO__xint_int_OpenGLBitmapConfig(this, p_width, p_height, p_config,    l_width, l_height, l_config) {
     l_width = p_width
     l_height = p_height
     l_config = p_config
@@ -65,13 +65,13 @@ function OpenGLBitmapFactory__m_createBitmap_3__pIIO(this, p_width, p_height, p_
     return 0
     return 0
 }
-function OpenGLBitmapFactory__m_decodeStream_1__pO(this, p_inputStream,    l_inputStream) {
+function OpenGLBitmapFactory__m_decodeStream_1__pO__xInputStream(this, p_inputStream,    l_inputStream) {
     l_inputStream = p_inputStream
     return OpenGLBitmap__new_1(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))
     return 0
     return 0
 }
-function OpenGLBitmapFactory__m_createBitmap_1__pO(this, p_image,    l_image) {
+function OpenGLBitmapFactory__m_createBitmap_1__pO__xImage(this, p_image,    l_image) {
     l_image = p_image
     return OpenGLBitmap__new_1(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))
     return 0

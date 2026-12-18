@@ -67,17 +67,17 @@ function NoMenuInputProcessor__new_0(    this) {
     return this
     return 0
 }
-function NoMenuInputProcessor__m_onDownGameKeyEvent_1__pO(this, p_gameKeyEvent,    l_gameKeyEvent) {
+function NoMenuInputProcessor__m_onDownGameKeyEvent_1__pO__xGameKeyEvent(this, p_gameKeyEvent,    l_gameKeyEvent) {
     l_gameKeyEvent = p_gameKeyEvent
     return 0
     return 0
 }
-function NoMenuInputProcessor__m_onUpGameKeyEvent_1__pO(this, p_gameKeyEvent,    l_gameKeyEvent) {
+function NoMenuInputProcessor__m_onUpGameKeyEvent_1__pO__xGameKeyEvent(this, p_gameKeyEvent,    l_gameKeyEvent) {
     l_gameKeyEvent = p_gameKeyEvent
     return 0
     return 0
 }
-function NoMenuInputProcessor__m_onMotionGestureEvent_1__pO(this, p_motionGestureEvent,    l_motionGestureEvent) {
+function NoMenuInputProcessor__m_onMotionGestureEvent_1__pO__xMotionGestureEvent(this, p_motionGestureEvent,    l_motionGestureEvent) {
     l_motionGestureEvent = p_motionGestureEvent
     return 0
     return 0

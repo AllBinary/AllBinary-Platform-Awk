@@ -39,11 +39,11 @@ function ARectangleFilledAnimation__m_nextFrame_0(this) {
     return 0
     return 0
 }
-function ARectangleFilledAnimation__m_paintXY_3__pOII(this, p_graphics, p_unusedX, p_unusedY,    l_graphics, l_unusedX, l_unusedY) {
+function ARectangleFilledAnimation__m_paintXY_3__pOII__xGraphics_int_int(this, p_graphics, p_unusedX, p_unusedY,    l_graphics, l_unusedX, l_unusedY) {
     l_graphics = p_graphics
     l_unusedX = p_unusedX
     l_unusedY = p_unusedY
-    RectangleFilledAnimation__m_paintXY_3__hOII(this, l_graphics, ARectangleFilledAnimation__uget_x(this), ARectangleFilledAnimation__uget_y(this))
+    RectangleFilledAnimation__m_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, ARectangleFilledAnimation__uget_x(this), ARectangleFilledAnimation__uget_y(this))
     if ((jexc != 0)) {
         return 0
     }

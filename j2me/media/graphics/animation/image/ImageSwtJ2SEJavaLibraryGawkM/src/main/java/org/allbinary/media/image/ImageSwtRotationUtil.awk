@@ -92,11 +92,11 @@ function ImageSwtRotationUtil__new_0(    this) {
     return this
     return 0
 }
-function ImageSwtRotationUtil__m_getRotatedImage_2__pOI(this, p_bufferedImage, p_totalAngle,    l_bufferedImage, l_totalAngle) {
+function ImageSwtRotationUtil__m_getRotatedImage_2__pOI__xSwtGraphicsImage_int(this, p_bufferedImage, p_totalAngle,    l_bufferedImage, l_totalAngle) {
     l_bufferedImage = p_bufferedImage
     l_totalAngle = p_totalAngle
     if (jt(jnot(jm_isFeature_1__hU(ImageSwtRotationUtil__uget_features(this), jgetf_POST_IMAGE_LOADING_MODIFICATION(ImageSwtRotationUtil__uget_gameFeatureFactory(this)))))) {
-        jm_putF_3__hSOS(ImageSwtRotationUtil__uget_logUtil(this), ImageSwtRotationUtil__uget_NO_COPY(this), this, jgetf_CONSTRUCTOR(ImageSwtRotationUtil__uget_commonStrings(this)))
+        jm_putF_3__hSOS__xString_0_String(ImageSwtRotationUtil__uget_logUtil(this), ImageSwtRotationUtil__uget_NO_COPY(this), this, jgetf_CONSTRUCTOR(ImageSwtRotationUtil__uget_commonStrings(this)))
         if ((jexc != 0)) {
             return 0
         }
@@ -106,13 +106,13 @@ function ImageSwtRotationUtil__m_getRotatedImage_2__pOI(this, p_bufferedImage, p
     return 0
     return 0
 }
-function ImageSwtRotationUtil__m_getRotatedImage2_4__pOOOD(this, p_bufferedImage, p_newBufferedImage, p_gc, p_angle,    l_bufferedImage, l_newBufferedImage, l_gc, l_angle) {
+function ImageSwtRotationUtil__m_getRotatedImage2_4__pOOOD__xSwtGraphicsImage_SwtGraphicsImage_GC_float(this, p_bufferedImage, p_newBufferedImage, p_gc, p_angle,    l_bufferedImage, l_newBufferedImage, l_gc, l_angle) {
     l_bufferedImage = p_bufferedImage
     l_newBufferedImage = p_newBufferedImage
     l_gc = p_gc
     l_angle = p_angle
     if (jt(jnot(jm_isFeature_1__hU(ImageSwtRotationUtil__uget_features(this), jgetf_POST_IMAGE_LOADING_MODIFICATION(ImageSwtRotationUtil__uget_gameFeatureFactory(this)))))) {
-        jm_putF_3__hSOS(ImageSwtRotationUtil__uget_logUtil(this), ImageSwtRotationUtil__uget_NO_COPY(this), this, jgetf_CONSTRUCTOR(ImageSwtRotationUtil__uget_commonStrings(this)))
+        jm_putF_3__hSOS__xString_0_String(ImageSwtRotationUtil__uget_logUtil(this), ImageSwtRotationUtil__uget_NO_COPY(this), this, jgetf_CONSTRUCTOR(ImageSwtRotationUtil__uget_commonStrings(this)))
         if ((jexc != 0)) {
             return 0
         }
@@ -122,25 +122,25 @@ function ImageSwtRotationUtil__m_getRotatedImage2_4__pOOOD(this, p_bufferedImage
     return 0
     return 0
 }
-function ImageSwtRotationUtil__m_rotateImage_4__pOOOI(this, p_originalSwtImage, p_newSwtImage, p_gc, p_totalAngle,    l_originalSwtImage, l_newSwtImage, l_gc, l_totalAngle) {
+function ImageSwtRotationUtil__m_rotateImage_4__pOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int(this, p_originalSwtImage, p_newSwtImage, p_gc, p_totalAngle,    l_originalSwtImage, l_newSwtImage, l_gc, l_totalAngle) {
     l_originalSwtImage = p_originalSwtImage
     l_newSwtImage = p_newSwtImage
     l_gc = p_gc
     l_totalAngle = p_totalAngle
-    return jm_getRotatedImage2_4__hOOOI(this, l_originalSwtImage, l_newSwtImage, l_gc, l_totalAngle)
+    return jm_getRotatedImage2_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int(this, l_originalSwtImage, l_newSwtImage, l_gc, l_totalAngle)
     return 0
     return 0
 }
-function ImageSwtRotationUtil__m_getRotatedImageSWT_4__pOOOI(this, p_bufferedImage, p_newSwtImage, p_gc, p_totalAngle,    l_bufferedImage, l_newSwtImage, l_gc, l_totalAngle) {
+function ImageSwtRotationUtil__m_getRotatedImageSWT_4__pOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int(this, p_bufferedImage, p_newSwtImage, p_gc, p_totalAngle,    l_bufferedImage, l_newSwtImage, l_gc, l_totalAngle) {
     l_bufferedImage = p_bufferedImage
     l_newSwtImage = p_newSwtImage
     l_gc = p_gc
     l_totalAngle = p_totalAngle
-    return jm_getRotatedImage2_4__hOOOI(this, l_bufferedImage, l_newSwtImage, l_gc, l_totalAngle)
+    return jm_getRotatedImage2_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int(this, l_bufferedImage, l_newSwtImage, l_gc, l_totalAngle)
     return 0
     return 0
 }
-function ImageSwtRotationUtil__m_getRotatedImages_3__pOII(this, p_bufferedImage, p_numberOfFrames, p_totalAngle,    l_bufferedImage, l_numberOfFrames, l_totalAngle, l_bufferedImageArray, l_angle, l_size, l_index, jfirst_N76485) {
+function ImageSwtRotationUtil__m_getRotatedImages_3__pOII__xSwtGraphicsImage_int_int(this, p_bufferedImage, p_numberOfFrames, p_totalAngle,    l_bufferedImage, l_numberOfFrames, l_totalAngle, l_bufferedImageArray, l_angle, l_size, l_index, jfirst_N76429) {
     l_bufferedImage = p_bufferedImage
     l_numberOfFrames = p_numberOfFrames
     l_totalAngle = p_totalAngle
@@ -151,17 +151,17 @@ function ImageSwtRotationUtil__m_getRotatedImages_3__pOII(this, p_bufferedImage,
     l_angle = 0
     l_size = jr_alen(l_bufferedImageArray)
     l_index = 0
-    jfirst_N76485 = 1
+    jfirst_N76429 = 1
     while (1) {
-        if ((!jfirst_N76485)) {
+        if ((!jfirst_N76429)) {
             l_index = ji((l_index + 1))
         }
-        jfirst_N76485 = 0
+        jfirst_N76429 = 0
         if ((!jt(jb((l_index < l_size))))) {
             break
         }
         l_angle = ji(((jidiv(l_totalAngle, l_size)) * l_index))
-        jr_aset(l_bufferedImageArray, l_index, jm_getRotatedImage_2__hOI(this, l_bufferedImage, l_angle))
+        jr_aset(l_bufferedImageArray, l_index, jm_getRotatedImage_2__hOI__xSwtGraphicsImage_int(this, l_bufferedImage, l_angle))
         if ((jexc != 0)) {
             break
         }
@@ -173,7 +173,7 @@ function ImageSwtRotationUtil__m_getRotatedImages_3__pOII(this, p_bufferedImage,
     return 0
     return 0
 }
-function ImageSwtRotationUtil__m_createSpriteImage_1__pA(this, p_bufferedImageArray,    l_bufferedImageArray, l_columns, l_rows, l_size, l_firstBufferedImage, l_imageData, l_bufferedImage, l_gc, l_columnIndex, l_rowIndex, l_nextBufferedImage, l_index, jfirst_N77475) {
+function ImageSwtRotationUtil__m_createSpriteImage_1__pA__xSwtGraphicsImageA(this, p_bufferedImageArray,    l_bufferedImageArray, l_columns, l_rows, l_size, l_firstBufferedImage, l_imageData, l_bufferedImage, l_gc, l_columnIndex, l_rowIndex, l_nextBufferedImage, l_index, jfirst_N77419) {
     l_bufferedImageArray = p_bufferedImageArray
     l_columns = 9
     l_rows = 0
@@ -213,12 +213,12 @@ function ImageSwtRotationUtil__m_createSpriteImage_1__pA(this, p_bufferedImageAr
     l_rowIndex = 0
     l_nextBufferedImage = 0
     l_index = 0
-    jfirst_N77475 = 1
+    jfirst_N77419 = 1
     while (1) {
-        if ((!jfirst_N77475)) {
+        if ((!jfirst_N77419)) {
             l_index = ji((l_index + 1))
         }
-        jfirst_N77475 = 0
+        jfirst_N77419 = 0
         if ((!jt(jb((l_index < l_size))))) {
             break
         }
@@ -234,7 +234,7 @@ function ImageSwtRotationUtil__m_createSpriteImage_1__pA(this, p_bufferedImageAr
         if ((jexc != 0)) {
             break
         }
-        jm_drawImage_9__hOIIUIIIII(l_gc, l_bufferedImage, 0, 0, jgetf_width(jm_getBounds_0(l_bufferedImage)), jgetf_height(jm_getBounds_0(l_bufferedImage)), ji((jgetf_width(l_imageData) * l_columnIndex)), ji((jgetf_height(l_imageData) * l_rowIndex)), jgetf_width(l_imageData), jgetf_height(l_imageData))
+        jm_drawImage_9__hOIIUIIIII__xSwtGraphicsImage_int_int_0_int_int_int_int_int(l_gc, l_bufferedImage, 0, 0, jgetf_width(jm_getBounds_0(l_bufferedImage)), jgetf_height(jm_getBounds_0(l_bufferedImage)), ji((jgetf_width(l_imageData) * l_columnIndex)), ji((jgetf_height(l_imageData) * l_rowIndex)), jgetf_width(l_imageData), jgetf_height(l_imageData))
         if ((jexc != 0)) {
             break
         }

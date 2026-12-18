@@ -76,12 +76,12 @@ function ABTextFieldItem__m_getFontHeight_0(this) {
     return 0
     return 0
 }
-function ABTextFieldItem__m_setBackgroundBasicColorP_1__pO(this, p_basicColor,    l_basicColor) {
+function ABTextFieldItem__m_setBackgroundBasicColorP_1__pO__xBasicColor(this, p_basicColor,    l_basicColor) {
     l_basicColor = p_basicColor
     return 0
     return 0
 }
-function ABTextFieldItem__m_setForegroundBasicColorP_1__pO(this, p_basicColor,    l_basicColor) {
+function ABTextFieldItem__m_setForegroundBasicColorP_1__pO__xBasicColor(this, p_basicColor,    l_basicColor) {
     l_basicColor = p_basicColor
     return 0
     return 0

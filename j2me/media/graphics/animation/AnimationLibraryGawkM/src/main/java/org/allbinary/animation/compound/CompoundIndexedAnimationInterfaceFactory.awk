@@ -56,7 +56,7 @@ function CompoundIndexedAnimationInterfaceFactory__m_createArray_1__pI(this, p_s
     return 0
     return 0
 }
-function CompoundIndexedAnimationInterfaceFactory__m_createAnimation_1__pA(this, p_animationArray,    l_animationArray) {
+function CompoundIndexedAnimationInterfaceFactory__m_createAnimation_1__pA__xAnimationA(this, p_animationArray,    l_animationArray) {
     l_animationArray = p_animationArray
     return CompoundIndexedAnimation__new_2(l_animationArray, jm_getOrCreateInstance_0(CompoundIndexedAnimationInterfaceFactory__uget_animationBehaviorFactory(this)))
     return 0

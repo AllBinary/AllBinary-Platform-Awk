@@ -61,7 +61,7 @@ function ForcedLogUtil__s_log_2__pSO(p_message, p_anyType,    l_message, l_anyTy
     if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
         l_e = jexc
         jexc = 0
-        PreLogUtil__s_putOE_4__hSOSU(jgetf_EXCEPTION(CommonStrings__s_getInstance_0()), l_anyType, jr_str(jr_lit("jls_1e40a02eb4fde725")), l_e)
+        PreLogUtil__s_putOE_4__hSOSU__xString_Any_String_0(jgetf_EXCEPTION(CommonStrings__s_getInstance_0()), l_anyType, jr_str(jr_lit("jls_1e40a02eb4fde725")), l_e)
         if ((jexc != 0)) {
             return 0
         }

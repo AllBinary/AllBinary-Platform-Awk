@@ -89,7 +89,7 @@ function AllBinaryMidlet__init_0(this) {
         return 0
     }
     AllBinaryMidlet__initFields(this)
-    jm_putF_3__hSOS(AllBinaryMidlet__uget_logUtil(this), jgetf_CONSTRUCTOR(AllBinaryMidlet__uget_commonStrings(this)), this, jr_str(jr_lit("jls_bcdddfb143274001")))
+    jm_putF_3__hSOS__xString_0_String(AllBinaryMidlet__uget_logUtil(this), jgetf_CONSTRUCTOR(AllBinaryMidlet__uget_commonStrings(this)), this, jr_str(jr_lit("jls_bcdddfb143274001")))
     if ((jexc != 0)) {
         return 0
     }
@@ -106,7 +106,7 @@ function AllBinaryMidlet__new_0(    this) {
     return this
     return 0
 }
-function AllBinaryMidlet__m_setDisplay_1__pO(this, p_newDisplay,    l_newDisplay, l_title, l_display) {
+function AllBinaryMidlet__m_setDisplay_1__pO__xDisplayable(this, p_newDisplay,    l_newDisplay, l_title, l_display) {
     l_newDisplay = p_newDisplay
     l_title = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
     if ((jexc != 0)) {
@@ -117,7 +117,7 @@ function AllBinaryMidlet__m_setDisplay_1__pO(this, p_newDisplay,    l_newDisplay
         if ((jexc != 0)) {
             return 0
         }
-        jm_putF_3__hSOS(AllBinaryMidlet__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), AllBinaryMidlet__uget_SETTING_(this)), l_title), AllBinaryMidlet__uget__DISPLAY_(this)), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_newDisplay))), this, AllBinaryMidlet__uget_SET_DISPLAY(this))
+        jm_putF_3__hSOS__xString_0_String(AllBinaryMidlet__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), AllBinaryMidlet__uget_SETTING_(this)), l_title), AllBinaryMidlet__uget__DISPLAY_(this)), jm_toString_1__hO__xDisplayable(StringUtil__s_getInstance_0(), l_newDisplay))), this, AllBinaryMidlet__uget_SET_DISPLAY(this))
         if ((jexc != 0)) {
             return 0
         }
@@ -126,7 +126,7 @@ function AllBinaryMidlet__m_setDisplay_1__pO(this, p_newDisplay,    l_newDisplay
     if ((jexc != 0)) {
         return 0
     }
-    jm_setCurrent_1__hO(l_display, l_newDisplay)
+    jm_setCurrent_1__hO__xDisplayable(l_display, l_newDisplay)
     if ((jexc != 0)) {
         return 0
     }
@@ -155,7 +155,7 @@ function AllBinaryMidlet__m_isDestroyed_0(this) {
     return 0
 }
 function AllBinaryMidlet__m_startApp_0(this) {
-    ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
+    ForcedLogUtil__s_log_2__hSO__xString_0(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
     if ((jexc != 0)) {
         return 0
     }
@@ -163,7 +163,7 @@ function AllBinaryMidlet__m_startApp_0(this) {
     return 0
 }
 function AllBinaryMidlet__m_pauseApp_0(this) {
-    ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
+    ForcedLogUtil__s_log_2__hSO__xString_0(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
     if ((jexc != 0)) {
         return 0
     }
@@ -180,11 +180,11 @@ function AllBinaryMidlet__m_destroyApp_1__pZ(this, p_unconditional,    l_uncondi
     l_unconditional = p_unconditional
     l_METHOD_NAME = jr_str(jr_lit("jls_54ea4c65046cc8e6"))
     while (1) {
-        jm_putF_3__hSOS(AllBinaryMidlet__uget_logUtil(this), jgetf_START(AllBinaryMidlet__uget_commonStrings(this)), this, l_METHOD_NAME)
+        jm_putF_3__hSOS__xString_0_String(AllBinaryMidlet__uget_logUtil(this), jgetf_START(AllBinaryMidlet__uget_commonStrings(this)), this, l_METHOD_NAME)
         if ((jexc != 0)) {
             break
         }
-        PreLogUtil__s_put_3__hSOS(Memory__s_getInfo_0(), this, l_METHOD_NAME)
+        PreLogUtil__s_put_3__hSOS__xString_0_String(Memory__s_getInfo_0(), this, l_METHOD_NAME)
         if ((jexc != 0)) {
             break
         }
@@ -197,7 +197,7 @@ function AllBinaryMidlet__m_destroyApp_1__pZ(this, p_unconditional,    l_uncondi
     if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
         l_e = jexc
         jexc = 0
-        jm_put_4__hSOSU(AllBinaryMidlet__uget_logUtil(this), jgetf_EXCEPTION(AllBinaryMidlet__uget_commonStrings(this)), this, l_METHOD_NAME, l_e)
+        jm_put_4__hSOSU__xString_0_String_0(AllBinaryMidlet__uget_logUtil(this), jgetf_EXCEPTION(AllBinaryMidlet__uget_commonStrings(this)), this, l_METHOD_NAME, l_e)
         if ((jexc != 0)) {
             return 0
         }
@@ -208,9 +208,9 @@ function AllBinaryMidlet__m_destroyApp_1__pZ(this, p_unconditional,    l_uncondi
     return 0
     return 0
 }
-function AllBinaryMidlet__m_setStartStateHashtable_1__pO(this, p_hashtable,    l_hashtable) {
+function AllBinaryMidlet__m_setStartStateHashtable_1__pO__xABHashtable(this, p_hashtable,    l_hashtable) {
     l_hashtable = p_hashtable
-    jm_putF_3__hSOS(AllBinaryMidlet__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_hashtable))), this, jr_str(jr_lit("jls_f66077772872247b")))
+    jm_putF_3__hSOS__xString_0_String(AllBinaryMidlet__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_1__hO__xABHashtable(StringUtil__s_getInstance_0(), l_hashtable))), this, jr_str(jr_lit("jls_f66077772872247b")))
     if ((jexc != 0)) {
         return 0
     }
@@ -219,7 +219,7 @@ function AllBinaryMidlet__m_setStartStateHashtable_1__pO(this, p_hashtable,    l
     return 0
 }
 function AllBinaryMidlet__m_getStartStateHashtable_0(this) {
-    jm_putF_3__hSOS(AllBinaryMidlet__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_1__hO(StringUtil__s_getInstance_0(), AllBinaryMidlet__uget_hashtable(this)))), this, jr_str(jr_lit("jls_9dc7ba6aba6c10d8")))
+    jm_putF_3__hSOS__xString_0_String(AllBinaryMidlet__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_1__hO(StringUtil__s_getInstance_0(), AllBinaryMidlet__uget_hashtable(this)))), this, jr_str(jr_lit("jls_9dc7ba6aba6c10d8")))
     if ((jexc != 0)) {
         return 0
     }
@@ -228,7 +228,7 @@ function AllBinaryMidlet__m_getStartStateHashtable_0(this) {
     return 0
 }
 function AllBinaryMidlet__m_getCurrentStateHashtable_0(this) {
-    jm_putF_3__hSOS(AllBinaryMidlet__uget_logUtil(this), jgetf_START(AllBinaryMidlet__uget_commonStrings(this)), this, jr_str(jr_lit("jls_b6b8d606cdb93512")))
+    jm_putF_3__hSOS__xString_0_String(AllBinaryMidlet__uget_logUtil(this), jgetf_START(AllBinaryMidlet__uget_commonStrings(this)), this, jr_str(jr_lit("jls_b6b8d606cdb93512")))
     if ((jexc != 0)) {
         return 0
     }
@@ -236,7 +236,7 @@ function AllBinaryMidlet__m_getCurrentStateHashtable_0(this) {
     return 0
     return 0
 }
-function AllBinaryMidlet__m_commandAction_2__pOO(this, p_command, p_displayable,    l_command, l_displayable) {
+function AllBinaryMidlet__m_commandAction_2__pOO__xCommand_Displayable(this, p_command, p_displayable,    l_command, l_displayable) {
     l_command = p_command
     l_displayable = p_displayable
     return 0

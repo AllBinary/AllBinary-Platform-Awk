@@ -66,27 +66,27 @@ function OpenGLESImageProcessor__s_getInstance_0() {
     return 0
     return 0
 }
-function OpenGLESImageProcessor__m_translate_3__pODD(this, p_gl, p_translateX, p_translateY,    l_gl, l_translateX, l_translateY) {
+function OpenGLESImageProcessor__m_translate_3__pODD__xGL10_float_float(this, p_gl, p_translateX, p_translateY,    l_gl, l_translateX, l_translateY) {
     l_gl = p_gl
     l_translateX = p_translateX
     l_translateY = p_translateY
     return 0
     return 0
 }
-function OpenGLESImageProcessor__m_rotate_2__pOD(this, p_gl, p_angle,    l_gl, l_angle) {
+function OpenGLESImageProcessor__m_rotate_2__pOD__xGL10_float(this, p_gl, p_angle,    l_gl, l_angle) {
     l_gl = p_gl
     l_angle = p_angle
     return 0
     return 0
 }
-function OpenGLESImageProcessor__m_scale_3__pODD(this, p_gl, p_scaleX, p_scaleY,    l_gl, l_scaleX, l_scaleY) {
+function OpenGLESImageProcessor__m_scale_3__pODD__xGL10_float_float(this, p_gl, p_scaleX, p_scaleY,    l_gl, l_scaleX, l_scaleY) {
     l_gl = p_gl
     l_scaleX = p_scaleX
     l_scaleY = p_scaleY
     return 0
     return 0
 }
-function OpenGLESImageProcessor__m_colorMask_5__pODDDD(this, p_gl, p_red, p_green, p_blue, p_alpha,    l_gl, l_red, l_green, l_blue, l_alpha) {
+function OpenGLESImageProcessor__m_colorMask_5__pODDDD__xGL10_float_float_float_float(this, p_gl, p_red, p_green, p_blue, p_alpha,    l_gl, l_red, l_green, l_blue, l_alpha) {
     l_gl = p_gl
     l_red = p_red
     l_green = p_green

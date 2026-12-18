@@ -77,7 +77,7 @@ function SaveGameForm__init_4(this, p_commandListener, p_title, p_backgrounBasic
         return 0
     }
     SaveGameForm__initFields(this)
-    jm_putF_3__hSOS(SaveGameForm__uget_logUtil(this), jgetf_START(SaveGameForm__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(SaveGameForm__uget_commonStrings(this)))
+    jm_putF_3__hSOS__xString_0_String(SaveGameForm__uget_logUtil(this), jgetf_START(SaveGameForm__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(SaveGameForm__uget_commonStrings(this)))
     if ((jexc != 0)) {
         return 0
     }
@@ -85,11 +85,11 @@ function SaveGameForm__init_4(this, p_commandListener, p_title, p_backgrounBasic
     if ((jexc != 0)) {
         return 0
     }
-    jm_appendItem_2__hOO(SaveGameForm__uget_meUtil(this), this, TextField__new_4(jr_str(jr_lit("jls_5e76f9640107b2bb")), l_timeString, 30, TextField__sget_ANY()))
+    jm_appendItem_2__hOO__x0_TextField(SaveGameForm__uget_meUtil(this), this, TextField__new_4(jr_str(jr_lit("jls_5e76f9640107b2bb")), l_timeString, 30, TextField__sget_ANY()))
     if ((jexc != 0)) {
         return 0
     }
-    jm_initCommands_1__hO(this, l_commandListener)
+    jm_initCommands_1__hO__xCommandListener(this, l_commandListener)
     if ((jexc != 0)) {
         return 0
     }
@@ -106,7 +106,7 @@ function SaveGameForm__new_4(p_commandListener, p_title, p_backgrounBasicColor, 
     return this
     return 0
 }
-function SaveGameForm__m_initCommands_1__pO(this, p_cmdListener,    l_cmdListener, l_gameCommandsFactory) {
+function SaveGameForm__m_initCommands_1__pO__xCommandListener(this, p_cmdListener,    l_cmdListener, l_gameCommandsFactory) {
     l_cmdListener = p_cmdListener
     l_gameCommandsFactory = GameCommandsFactory__s_getInstance_0()
     if ((jexc != 0)) {
@@ -124,7 +124,7 @@ function SaveGameForm__m_initCommands_1__pO(this, p_cmdListener,    l_cmdListene
     if ((jexc != 0)) {
         return 0
     }
-    jm_setCommandListener_1__hO(this, l_cmdListener)
+    jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener)
     if ((jexc != 0)) {
         return 0
     }

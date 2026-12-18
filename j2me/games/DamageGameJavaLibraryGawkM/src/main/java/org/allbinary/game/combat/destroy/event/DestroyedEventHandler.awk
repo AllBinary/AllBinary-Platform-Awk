@@ -72,10 +72,10 @@ function DestroyedEventHandler__new_0(    this) {
     return this
     return 0
 }
-function DestroyedEventHandler__m_addListener_1__pO(this, p_collidableDestroyableDamageableLayer,    l_collidableDestroyableDamageableLayer) {
+function DestroyedEventHandler__m_addListener_1__pO__xCollidableDestroyableDamageableLayer(this, p_collidableDestroyableDamageableLayer,    l_collidableDestroyableDamageableLayer) {
     l_collidableDestroyableDamageableLayer = p_collidableDestroyableDamageableLayer
-    if (jt(jnot(jm_contains_1__hO(DestroyedEventHandler__uget_list(this), l_collidableDestroyableDamageableLayer)))) {
-        jm_add_1__hO(DestroyedEventHandler__uget_list(this), l_collidableDestroyableDamageableLayer)
+    if (jt(jnot(jm_contains_1__hO__xCollidableDestroyableDamageableLayer(DestroyedEventHandler__uget_list(this), l_collidableDestroyableDamageableLayer)))) {
+        jm_add_1__hO__xCollidableDestroyableDamageableLayer(DestroyedEventHandler__uget_list(this), l_collidableDestroyableDamageableLayer)
         if ((jexc != 0)) {
             return 0
         }
@@ -95,25 +95,25 @@ function DestroyedEventHandler__m_removeAllListeners_0(this) {
     return 0
     return 0
 }
-function DestroyedEventHandler__m_removeListener_1__pO(this, p_eventListenerInterface,    l_eventListenerInterface) {
+function DestroyedEventHandler__m_removeListener_1__pO__xEventListenerInterface(this, p_eventListenerInterface,    l_eventListenerInterface) {
     l_eventListenerInterface = p_eventListenerInterface
-    jm_remove_1__hO(DestroyedEventHandler__uget_list(this), l_eventListenerInterface)
+    jm_remove_1__hO__xEventListenerInterface(DestroyedEventHandler__uget_list(this), l_eventListenerInterface)
     if ((jexc != 0)) {
         return 0
     }
-    BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface)
+    BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function DestroyedEventHandler__m_fireEvent_1__pO(this, p_eventObject,    l_eventObject, l_index, jfirst_N74330, l_collidableDestroyableDamageableLayer, l_e) {
+function DestroyedEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject(this, p_eventObject,    l_eventObject, l_index, jfirst_N74345, l_collidableDestroyableDamageableLayer, l_e) {
     l_eventObject = p_eventObject
     l_index = jm_size_0(DestroyedEventHandler__uget_list(this))
-    jfirst_N74330 = 1
+    jfirst_N74345 = 1
     while (1) {
-        jfirst_N74330 = 0
+        jfirst_N74345 = 0
         if ((!jt(jb(((l_index = ji(l_index - 1)) >= 0))))) {
             break
         }
@@ -122,7 +122,7 @@ function DestroyedEventHandler__m_fireEvent_1__pO(this, p_eventObject,    l_even
             if ((jexc != 0)) {
                 break
             }
-            jm_onDestroyed_1__hO(l_collidableDestroyableDamageableLayer, l_eventObject)
+            jm_onDestroyed_1__hO__xDestroyedEvent(l_collidableDestroyableDamageableLayer, l_eventObject)
             if ((jexc != 0)) {
                 break
             }
@@ -131,7 +131,7 @@ function DestroyedEventHandler__m_fireEvent_1__pO(this, p_eventObject,    l_even
         if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
             l_e = jexc
             jexc = 0
-            jm_put_4__hSOSU(DestroyedEventHandler__uget_logUtil(this), jgetf_EXCEPTION(DestroyedEventHandler__uget_commonStrings(this)), this, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e)
+            jm_put_4__hSOSU__xString_0_String_0(DestroyedEventHandler__uget_logUtil(this), jgetf_EXCEPTION(DestroyedEventHandler__uget_commonStrings(this)), this, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e)
             if ((jexc != 0)) {
                 break
             }
@@ -143,18 +143,18 @@ function DestroyedEventHandler__m_fireEvent_1__pO(this, p_eventObject,    l_even
     if ((jexc != 0)) {
         return 0
     }
-    BasicEventHandler__m_fireEvent_1__hO(this, l_eventObject)
+    BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(this, l_eventObject)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function DestroyedEventHandler__m_process_2__pOO(this, p_eventObject, p_eventListenerInterface,    l_eventObject, l_eventListenerInterface, l_destroyedEventListenerInterface) {
+function DestroyedEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface(this, p_eventObject, p_eventListenerInterface,    l_eventObject, l_eventListenerInterface, l_destroyedEventListenerInterface) {
     l_eventObject = p_eventObject
     l_eventListenerInterface = p_eventListenerInterface
     l_destroyedEventListenerInterface = l_eventListenerInterface
-    jm_onDestroyed_1__hO(l_destroyedEventListenerInterface, l_eventObject)
+    jm_onDestroyed_1__hO__xDestroyedEvent(l_destroyedEventListenerInterface, l_eventObject)
     if ((jexc != 0)) {
         return 0
     }

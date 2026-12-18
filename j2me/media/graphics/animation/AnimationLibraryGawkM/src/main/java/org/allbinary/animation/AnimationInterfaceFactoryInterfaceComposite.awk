@@ -62,7 +62,7 @@ function AnimationInterfaceFactoryInterfaceComposite__m_getAnimationInterfaceFac
     return 0
     return 0
 }
-function AnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1__pO(this, p_scaleProperties,    l_scaleProperties) {
+function AnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1__pO__xScaleProperties(this, p_scaleProperties,    l_scaleProperties) {
     l_scaleProperties = p_scaleProperties
     return 0
     return 0

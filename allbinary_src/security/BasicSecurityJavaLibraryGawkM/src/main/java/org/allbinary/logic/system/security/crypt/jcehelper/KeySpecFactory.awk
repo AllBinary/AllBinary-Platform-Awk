@@ -80,7 +80,7 @@ function KeySpecFactory__new_0(    this) {
     return this
     return 0
 }
-function KeySpecFactory__m_getInstance_2__pSA(this, p_algorithm, p_keyData,    l_algorithm, l_keyData, l_tsUtil, l_e, l_commonStrings) {
+function KeySpecFactory__m_getInstance_2__pSA__xString_byteA(this, p_algorithm, p_keyData,    l_algorithm, l_keyData, l_tsUtil, l_e, l_commonStrings) {
     l_algorithm = p_algorithm
     l_keyData = p_keyData
     while (1) {
@@ -107,7 +107,7 @@ function KeySpecFactory__m_getInstance_2__pSA(this, p_algorithm, p_keyData,    l
         if ((jexc != 0)) {
             return 0
         }
-        PreLogUtil__s_putOE_4__hSOSU(jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e)
+        PreLogUtil__s_putOE_4__hSOSU__xString_0_String_0(jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e)
         if ((jexc != 0)) {
             return 0
         }

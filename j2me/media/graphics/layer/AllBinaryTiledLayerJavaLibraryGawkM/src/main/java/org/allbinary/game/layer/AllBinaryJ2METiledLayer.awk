@@ -46,7 +46,7 @@ function AllBinaryJ2METiledLayer__init_4(this, p_dataId, p_tiledLayer, p_mapTwoD
     AllBinaryJ2METiledLayer__initFields(this)
     AllBinaryJ2METiledLayer__uset_tiledLayerP(this, l_tiledLayer)
     AllBinaryJ2METiledLayer__uset_debugColor(this, l_debugColor)
-    jm_setCells_1__hA(this, l_mapTwoDArray)
+    jm_setCells_1__hA__xintAA(this, l_mapTwoDArray)
     if ((jexc != 0)) {
         return 0
     }
@@ -63,16 +63,16 @@ function AllBinaryJ2METiledLayer__new_4(p_dataId, p_tiledLayer, p_mapTwoDArray, 
     return this
     return 0
 }
-function AllBinaryJ2METiledLayer__m_paint_1__pO(this, p_graphics,    l_graphics) {
+function AllBinaryJ2METiledLayer__m_paint_1__pO__xGraphics(this, p_graphics,    l_graphics) {
     l_graphics = p_graphics
-    jm_paint_1__hO(AllBinaryJ2METiledLayer__uget_tiledLayerP(this), l_graphics)
+    jm_paint_1__hO__xGraphics(AllBinaryJ2METiledLayer__uget_tiledLayerP(this), l_graphics)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function AllBinaryJ2METiledLayer__m_paintDebug_1__pO(this, p_graphics,    l_graphics, l_font, l_x, l_y, l_firstColumn, l_firstRow, l_totalColumns, l_totalRows, l_x0, l_tile, l_tileHeight, l_tileWidth, l_commonSeps, l_stringMaker, l_rowIndex, jfirst_N70553, l_columnIndex, jfirst_N70586) {
+function AllBinaryJ2METiledLayer__m_paintDebug_1__pO__xGraphics(this, p_graphics,    l_graphics, l_font, l_x, l_y, l_firstColumn, l_firstRow, l_totalColumns, l_totalRows, l_x0, l_tile, l_tileHeight, l_tileWidth, l_commonSeps, l_stringMaker, l_rowIndex, jfirst_N70553, l_columnIndex, jfirst_N70586) {
     l_graphics = p_graphics
     l_font = jm_getFont_0(l_graphics)
     if ((jexc != 0)) {
@@ -175,7 +175,7 @@ function AllBinaryJ2METiledLayer__m_paintDebug_1__pO(this, p_graphics,    l_grap
     if ((jexc != 0)) {
         return 0
     }
-    jm_setFont_1__hO(l_graphics, l_font)
+    jm_setFont_1__hO__xFont(l_graphics, l_font)
     if ((jexc != 0)) {
         return 0
     }

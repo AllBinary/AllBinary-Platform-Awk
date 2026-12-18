@@ -54,17 +54,17 @@ function CollidableDestroyableDamageableBehavior__new_1(p_collidable,    this) {
     return this
     return 0
 }
-function CollidableDestroyableDamageableBehavior__m_isCollision_2__pOO(this, p_ownerLayer, p_collisionLayer,    l_ownerLayer, l_collisionLayer) {
+function CollidableDestroyableDamageableBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(this, p_ownerLayer, p_collisionLayer,    l_ownerLayer, l_collisionLayer) {
     l_ownerLayer = p_ownerLayer
     l_collisionLayer = p_collisionLayer
     if (jt(jb((jr_aget(jm_getGroupInterface_0(l_ownerLayer), 0) != jr_aget(jm_getGroupInterface_0(l_collisionLayer), 0))))) {
-        return CollidableBaseBehavior__m_isCollision_2__hOO(this, l_ownerLayer, l_collisionLayer)
+        return CollidableBaseBehavior__m_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(this, l_ownerLayer, l_collisionLayer)
     }
     return 0
     return 0
     return 0
 }
-function CollidableDestroyableDamageableBehavior__m_collide_2__pOO(this, p_ownerLayer, p_collidableInterfaceCompositeInterface,    l_ownerLayer, l_collidableInterfaceCompositeInterface, l_ownerCollidableDestroyableDamageableLayer, l_collidableDestroyableDamageableLayer) {
+function CollidableDestroyableDamageableBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(this, p_ownerLayer, p_collidableInterfaceCompositeInterface,    l_ownerLayer, l_collidableInterfaceCompositeInterface, l_ownerCollidableDestroyableDamageableLayer, l_collidableDestroyableDamageableLayer) {
     l_ownerLayer = p_ownerLayer
     l_collidableInterfaceCompositeInterface = p_collidableInterfaceCompositeInterface
     l_ownerCollidableDestroyableDamageableLayer = l_ownerLayer
@@ -76,10 +76,10 @@ function CollidableDestroyableDamageableBehavior__m_collide_2__pOO(this, p_owner
     return 0
     return 0
 }
-function CollidableDestroyableDamageableBehavior__m_isCollisionInterface_2__pOO(this, p_ownerLayer, p_collidableInterfaceCompositeInterface,    l_ownerLayer, l_collidableInterfaceCompositeInterface) {
+function CollidableDestroyableDamageableBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(this, p_ownerLayer, p_collidableInterfaceCompositeInterface,    l_ownerLayer, l_collidableInterfaceCompositeInterface) {
     l_ownerLayer = p_ownerLayer
     l_collidableInterfaceCompositeInterface = p_collidableInterfaceCompositeInterface
-    ForcedLogUtil__s_log_2__hSO(jr_str(jr_lit("jls_156c905bd3ffc8ce")), this)
+    ForcedLogUtil__s_log_2__hSO__xString_0(jr_str(jr_lit("jls_156c905bd3ffc8ce")), this)
     if ((jexc != 0)) {
         return 0
     }
@@ -87,10 +87,10 @@ function CollidableDestroyableDamageableBehavior__m_isCollisionInterface_2__pOO(
     return 0
     return 0
 }
-function CollidableDestroyableDamageableBehavior__m_collideInterface_2__pOO(this, p_ownerLayer, p_collidableInterfaceCompositeInterface,    l_ownerLayer, l_collidableInterfaceCompositeInterface) {
+function CollidableDestroyableDamageableBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(this, p_ownerLayer, p_collidableInterfaceCompositeInterface,    l_ownerLayer, l_collidableInterfaceCompositeInterface) {
     l_ownerLayer = p_ownerLayer
     l_collidableInterfaceCompositeInterface = p_collidableInterfaceCompositeInterface
-    ForcedLogUtil__s_log_2__hSO(jr_str(jr_lit("jls_156c905bd3ffc8ce")), this)
+    ForcedLogUtil__s_log_2__hSO__xString_0(jr_str(jr_lit("jls_156c905bd3ffc8ce")), this)
     if ((jexc != 0)) {
         return 0
     }

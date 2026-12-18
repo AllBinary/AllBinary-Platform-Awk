@@ -83,7 +83,7 @@ function SaveHighScoreRunnable__m_run_0(this,    l_logUtil, l_e, l_commonStrings
         if ((jexc != 0)) {
             return 0
         }
-        jm_put_4__hSOSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit("jls_d972d20c69bbc75d")), l_e)
+        jm_put_4__hSOSU__xString_0_String_0(l_logUtil, jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit("jls_d972d20c69bbc75d")), l_e)
         if ((jexc != 0)) {
             return 0
         }

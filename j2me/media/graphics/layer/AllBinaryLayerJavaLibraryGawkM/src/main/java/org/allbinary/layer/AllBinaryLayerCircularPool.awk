@@ -48,7 +48,7 @@ function AllBinaryLayerCircularPool__new_0(    this) {
     return this
     return 0
 }
-function AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__pOI(this, p_allbinaryLayerFactoryInterface, p_total,    l_allbinaryLayerFactoryInterface, l_total, l_localIndex, jfirst_N66933) {
+function AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__pOI__xAllBinaryLayerFactoryInterface_int(this, p_allbinaryLayerFactoryInterface, p_total,    l_allbinaryLayerFactoryInterface, l_total, l_localIndex, jfirst_N66933) {
     l_allbinaryLayerFactoryInterface = p_allbinaryLayerFactoryInterface
     l_total = p_total
     AllBinaryLayerCircularPool__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstance_1__hI(l_total))

@@ -73,7 +73,7 @@ function MIDPUtil__m_createImageWH_2__pII(this, p_width, p_height,    l_width, l
     return 0
     return 0
 }
-function MIDPUtil__m_createImageFromByteArray_3__pAII(this, p_imageData, p_imageOffset, p_imageLength,    l_imageData, l_imageOffset, l_imageLength) {
+function MIDPUtil__m_createImageFromByteArray_3__pAII__xbyteA_int_int(this, p_imageData, p_imageOffset, p_imageLength,    l_imageData, l_imageOffset, l_imageLength) {
     l_imageData = p_imageData
     l_imageOffset = p_imageOffset
     l_imageLength = p_imageLength
@@ -81,20 +81,20 @@ function MIDPUtil__m_createImageFromByteArray_3__pAII(this, p_imageData, p_image
     return 0
     return 0
 }
-function MIDPUtil__m_createImageFromInputStream_1__pO(this, p_inputStream,    l_inputStream) {
+function MIDPUtil__m_createImageFromInputStream_1__pO__xInputStream(this, p_inputStream,    l_inputStream) {
     l_inputStream = p_inputStream
     return Image__s_createImageFromInputStream_1(l_inputStream)
     return 0
     return 0
 }
-function MIDPUtil__m_createPlayerFromInputStream_2__pOS(this, p_inputStream, p_type,    l_inputStream, l_type) {
+function MIDPUtil__m_createPlayerFromInputStream_2__pOS__xInputStream_String(this, p_inputStream, p_type,    l_inputStream, l_type) {
     l_inputStream = p_inputStream
     l_type = p_type
     return Manager__s_createPlayerFromInputStream_2(l_inputStream, l_type)
     return 0
     return 0
 }
-function MIDPUtil__m_appendItem_2__pOO(this, p_form, p_item,    l_form, l_item) {
+function MIDPUtil__m_appendItem_2__pOO__xForm_LcduiItem(this, p_form, p_item,    l_form, l_item) {
     l_form = p_form
     l_item = p_item
     return jm_appendItem_1(l_form, l_item)

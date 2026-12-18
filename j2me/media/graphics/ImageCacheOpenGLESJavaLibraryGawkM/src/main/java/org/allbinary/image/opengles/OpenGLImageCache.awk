@@ -73,22 +73,22 @@ function OpenGLImageCache__new_0(    this) {
     return this
     return 0
 }
-function OpenGLImageCache__m_addListener_1__pO(this, p_renderer,    l_renderer) {
+function OpenGLImageCache__m_addListener_1__pO__xAny(this, p_renderer,    l_renderer) {
     l_renderer = p_renderer
     OpenGLImageCache__uset_renderer(this, l_renderer)
     return 0
     return 0
 }
-function OpenGLImageCache__m_update_1__pO(this, p_gl,    l_gl, l_index, jfirst_N77471, l_openGLESImage) {
+function OpenGLImageCache__m_update_1__pO__xGL10(this, p_gl,    l_gl, l_index, jfirst_N77576, l_openGLESImage) {
     l_gl = p_gl
     OpenGLImageCache__uset_gl(this, l_gl)
     l_index = ji((jm_size_0(OpenGLImageCache__uget_list(this)) - 1))
-    jfirst_N77471 = 1
+    jfirst_N77576 = 1
     while (1) {
-        if ((!jfirst_N77471)) {
+        if ((!jfirst_N77576)) {
             l_index = ji((l_index - 1))
         }
-        jfirst_N77471 = 0
+        jfirst_N77576 = 0
         if ((!jt(jb((l_index >= 0))))) {
             break
         }
@@ -97,7 +97,7 @@ function OpenGLImageCache__m_update_1__pO(this, p_gl,    l_gl, l_index, jfirst_N
             break
         }
         if (jt(jb((l_openGLESImage != OpenGLESImage__sget_NULL_OPENGL_IMAGE())))) {
-            jm_set_1__hO(l_openGLESImage, l_gl)
+            jm_set_1__hO__xGL10(l_openGLESImage, l_gl)
             if ((jexc != 0)) {
                 break
             }
@@ -126,12 +126,12 @@ function OpenGLImageCache__m_createImage_3__pSII(this, p_caller, p_width, p_heig
     if ((jexc != 0)) {
         return 0
     }
-    l_image = jm_encapsulate_1__hO(OpenGLImageCache__uget_preResourceImageUtil(this), l_image2)
+    l_image = jm_encapsulate_1__hO__xImage(OpenGLImageCache__uget_preResourceImageUtil(this), l_image2)
     if ((jexc != 0)) {
         return 0
     }
     if (jt(jb((l_image != NullImage__sget_NULL_IMAGE())))) {
-        jm_add_1__hO(OpenGLImageCache__uget_list(this), l_image)
+        jm_add_1__hO__xImage(OpenGLImageCache__uget_list(this), l_image)
         if ((jexc != 0)) {
             return 0
         }
@@ -140,19 +140,19 @@ function OpenGLImageCache__m_createImage_3__pSII(this, p_caller, p_width, p_heig
     return 0
     return 0
 }
-function OpenGLImageCache__m_createImageFromInputStream_2__pOO(this, p_key, p_inputStream,    l_key, l_inputStream, l_cachedImage, l_image) {
+function OpenGLImageCache__m_createImageFromInputStream_2__pOO__xAny_InputStream(this, p_key, p_inputStream,    l_key, l_inputStream, l_cachedImage, l_image) {
     l_key = p_key
     l_inputStream = p_inputStream
-    l_cachedImage = jm_getWithKey_1__hO(OpenGLImageCache__uget_imageCache(this), l_key)
+    l_cachedImage = jm_getWithKey_1__hO__xAny(OpenGLImageCache__uget_imageCache(this), l_key)
     if ((jexc != 0)) {
         return 0
     }
-    l_image = jm_encapsulate_1__hO(OpenGLImageCache__uget_preResourceImageUtil(this), l_cachedImage)
+    l_image = jm_encapsulate_1__hO__xImage(OpenGLImageCache__uget_preResourceImageUtil(this), l_cachedImage)
     if ((jexc != 0)) {
         return 0
     }
     if (jt(jb((l_image != NullImage__sget_NULL_IMAGE())))) {
-        jm_add_1__hO(OpenGLImageCache__uget_list(this), l_image)
+        jm_add_1__hO__xImage(OpenGLImageCache__uget_list(this), l_image)
         if ((jexc != 0)) {
             return 0
         }
@@ -166,20 +166,20 @@ function OpenGLImageCache__m_getGlP_0(this) {
     return 0
     return 0
 }
-function OpenGLImageCache__m_init_1__pO(this, p_image,    l_image, l_e) {
+function OpenGLImageCache__m_init_1__pO__xImage(this, p_image,    l_image, l_e) {
     l_image = p_image
     while (1) {
-        if (jt(jm_contains_1__hO(OpenGLImageCache__uget_list(this), l_image))) {
+        if (jt(jm_contains_1__hO__xImage(OpenGLImageCache__uget_list(this), l_image))) {
             jthrow(RuntimeException__new_0())
             if ((jexc != 0)) {
                 break
             }
         }
-        jm_add_1__hO(OpenGLImageCache__uget_list(this), l_image)
+        jm_add_1__hO__xImage(OpenGLImageCache__uget_list(this), l_image)
         if ((jexc != 0)) {
             break
         }
-        jm_add_1__hO(OpenGLImageCache__uget_renderer(this), l_image)
+        jm_add_1__hO__xImage(OpenGLImageCache__uget_renderer(this), l_image)
         if ((jexc != 0)) {
             break
         }
@@ -188,7 +188,7 @@ function OpenGLImageCache__m_init_1__pO(this, p_image,    l_image, l_e) {
     if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
         l_e = jexc
         jexc = 0
-        jm_put_4__hSOSU(OpenGLImageCache__uget_logUtil(this), jgetf_EXCEPTION(OpenGLImageCache__uget_commonStrings(this)), this, jgetf_INIT(OpenGLImageCache__uget_commonStrings(this)), l_e)
+        jm_put_4__hSOSU__xString_0_String_0(OpenGLImageCache__uget_logUtil(this), jgetf_EXCEPTION(OpenGLImageCache__uget_commonStrings(this)), this, jgetf_INIT(OpenGLImageCache__uget_commonStrings(this)), l_e)
         if ((jexc != 0)) {
             return 0
         }

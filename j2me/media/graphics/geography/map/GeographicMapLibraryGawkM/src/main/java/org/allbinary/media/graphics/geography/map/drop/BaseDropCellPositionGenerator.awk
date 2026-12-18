@@ -52,19 +52,19 @@ function BaseDropCellPositionGenerator__m_getName_0(this) {
     return 0
     return 0
 }
-function BaseDropCellPositionGenerator__m_update_2__pOO(this, p_allBinaryGameLayerManager, p_geographicMapInterface,    l_allBinaryGameLayerManager, l_geographicMapInterface) {
+function BaseDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap(this, p_allBinaryGameLayerManager, p_geographicMapInterface,    l_allBinaryGameLayerManager, l_geographicMapInterface) {
     l_allBinaryGameLayerManager = p_allBinaryGameLayerManager
     l_geographicMapInterface = p_geographicMapInterface
     return 0
     return 0
 }
-function BaseDropCellPositionGenerator__m_isDropAllowedAt_1__pO(this, p_geographicMapCellPosition,    l_geographicMapCellPosition) {
+function BaseDropCellPositionGenerator__m_isDropAllowedAt_1__pO__xGeographicMapCellPosition(this, p_geographicMapCellPosition,    l_geographicMapCellPosition) {
     l_geographicMapCellPosition = p_geographicMapCellPosition
     return 1
     return 0
     return 0
 }
-function BaseDropCellPositionGenerator__m_processTick_1__pO(this, p_allBinaryLayerManager,    l_allBinaryLayerManager) {
+function BaseDropCellPositionGenerator__m_processTick_1__pO__xAllBinaryLayerManager(this, p_allBinaryLayerManager,    l_allBinaryLayerManager) {
     l_allBinaryLayerManager = p_allBinaryLayerManager
     return 0
     return 0

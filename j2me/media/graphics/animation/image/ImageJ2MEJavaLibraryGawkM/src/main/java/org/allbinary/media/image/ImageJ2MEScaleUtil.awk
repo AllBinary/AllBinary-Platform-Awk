@@ -67,7 +67,7 @@ function ImageJ2MEScaleUtil__new_0(    this) {
     return this
     return 0
 }
-function ImageJ2MEScaleUtil__m_scaleArray_3__pAII(this, p_images, p_width, p_height,    l_images, l_width, l_height, l_scaledImages, l_index, jfirst_N70315) {
+function ImageJ2MEScaleUtil__m_scaleArray_3__pAII__xImageA_int_int(this, p_images, p_width, p_height,    l_images, l_width, l_height, l_scaledImages, l_index, jfirst_N70342) {
     l_images = p_images
     l_width = p_width
     l_height = p_height
@@ -76,13 +76,13 @@ function ImageJ2MEScaleUtil__m_scaleArray_3__pAII(this, p_images, p_width, p_hei
         return 0
     }
     l_index = jr_alen(l_images)
-    jfirst_N70315 = 1
+    jfirst_N70342 = 1
     while (1) {
-        jfirst_N70315 = 0
+        jfirst_N70342 = 0
         if ((!jt(jb(((l_index = ji(l_index - 1)) >= 0))))) {
             break
         }
-        jr_aset(l_scaledImages, l_index, jm_scale_3__hOII(this, jr_aget(l_images, l_index), l_width, l_height))
+        jr_aset(l_scaledImages, l_index, jm_scale_3__hOII__x0_int_int(this, jr_aget(l_images, l_index), l_width, l_height))
         if ((jexc != 0)) {
             break
         }
@@ -94,7 +94,7 @@ function ImageJ2MEScaleUtil__m_scaleArray_3__pAII(this, p_images, p_width, p_hei
     return 0
     return 0
 }
-function ImageJ2MEScaleUtil__m_scale_3__pOII(this, p_image, p_width, p_height,    l_image, l_width, l_height, l_sourceWidth, l_sourceHeight, l_originalData, l_scaledData, l_heightRatioFactor, l_widthRatioFactor, l_scaledIndex, l_dx, l_dy, l_index, jfirst_N71158, l_index2, jfirst_N71217, l_scaledImage) {
+function ImageJ2MEScaleUtil__m_scale_3__pOII__xImage_int_int(this, p_image, p_width, p_height,    l_image, l_width, l_height, l_sourceWidth, l_sourceHeight, l_originalData, l_scaledData, l_heightRatioFactor, l_widthRatioFactor, l_scaledIndex, l_dx, l_dy, l_index, jfirst_N71185, l_index2, jfirst_N71244, l_scaledImage) {
     l_image = p_image
     l_width = p_width
     l_height = p_height
@@ -110,7 +110,7 @@ function ImageJ2MEScaleUtil__m_scale_3__pOII(this, p_image, p_width, p_height,  
     if ((jexc != 0)) {
         return 0
     }
-    jm_getRGB_7__hAIIIIII(l_image, l_originalData, 0, jm_getWidth_0(l_image), 0, 0, jm_getWidth_0(l_image), jm_getHeight_0(l_image))
+    jm_getRGB_7__hAIIIIII__xintA_int_int_int_int_int_int(l_image, l_originalData, 0, jm_getWidth_0(l_image), 0, 0, jm_getWidth_0(l_image), jm_getHeight_0(l_image))
     if ((jexc != 0)) {
         return 0
     }
@@ -124,17 +124,17 @@ function ImageJ2MEScaleUtil__m_scale_3__pOII(this, p_image, p_width, p_height,  
     l_dx = 0
     l_dy = 0
     l_index = l_height
-    jfirst_N71158 = 1
+    jfirst_N71185 = 1
     while (1) {
-        jfirst_N71158 = 0
+        jfirst_N71185 = 0
         if ((!jt(jb(((l_index = ji(l_index - 1)) >= 0))))) {
             break
         }
         l_dy = jishr((ji((l_index * l_heightRatioFactor))), 3)
         l_index2 = l_width
-        jfirst_N71217 = 1
+        jfirst_N71244 = 1
         while (1) {
-            jfirst_N71217 = 0
+            jfirst_N71244 = 0
             if ((!jt(jb(((l_index2 = ji(l_index2 - 1)) >= 0))))) {
                 break
             }
@@ -151,7 +151,7 @@ function ImageJ2MEScaleUtil__m_scale_3__pOII(this, p_image, p_width, p_height,  
     if ((jexc != 0)) {
         return 0
     }
-    l_scaledImage = Image__s_createRGBImage_4__hAIIZ(l_scaledData, l_width, l_height, 1)
+    l_scaledImage = Image__s_createRGBImage_4__hAIIZ__xintA_int_int_boolean(l_scaledData, l_width, l_height, 1)
     if ((jexc != 0)) {
         return 0
     }

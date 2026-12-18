@@ -33,7 +33,7 @@ function CollisionThreedProcessor__new_0(    this) {
     return this
     return 0
 }
-function CollisionThreedProcessor__m_isCollision_2__pOO(this, p_myLayer, p_myLayer2,    l_myLayer, l_myLayer2) {
+function CollisionThreedProcessor__m_isCollision_2__pOO__xAllBinaryLayer_AllBinaryLayer(this, p_myLayer, p_myLayer2,    l_myLayer, l_myLayer2) {
     l_myLayer = p_myLayer
     l_myLayer2 = p_myLayer2
     if (jt(jb((jt(jb((jt(jb((jt(jb((jt(jb((jt(jb((jm_getXP_0(l_myLayer2) >= jm_getX2_0(l_myLayer)))) || jt(jb((jm_getYP_0(l_myLayer2) >= jm_getY2_0(l_myLayer))))))) || jt(jb((jm_getX2_0(l_myLayer2) <= jm_getXP_0(l_myLayer))))))) || jt(jb((jm_getY2_0(l_myLayer2) <= jm_getYP_0(l_myLayer))))))) || jt(jb((jm_getZP_0(l_myLayer2) < jm_getZ2_0(l_myLayer))))))) || jt(jb((jm_getZ2_0(l_myLayer2) > jm_getZP_0(l_myLayer)))))))) {

@@ -75,22 +75,22 @@ function DemoGameBehavior__m_init_0(this) {
     return 0
     return 0
 }
-function DemoGameBehavior__m_pause_1__pO(this, p_allBinaryGameCanvas,    l_allBinaryGameCanvas) {
+function DemoGameBehavior__m_pause_1__pO__xAllBinaryGameCanvas(this, p_allBinaryGameCanvas,    l_allBinaryGameCanvas) {
     l_allBinaryGameCanvas = p_allBinaryGameCanvas
     return 0
     return 0
 }
-function DemoGameBehavior__m_unPause_1__pO(this, p_allBinaryGameCanvas,    l_allBinaryGameCanvas) {
+function DemoGameBehavior__m_unPause_1__pO__xAllBinaryGameCanvas(this, p_allBinaryGameCanvas,    l_allBinaryGameCanvas) {
     l_allBinaryGameCanvas = p_allBinaryGameCanvas
     return 0
     return 0
 }
-function DemoGameBehavior__m_updateTouch_1__pO(this, p_allBinaryGameCanvas,    l_allBinaryGameCanvas) {
+function DemoGameBehavior__m_updateTouch_1__pO__xAllBinaryGameCanvas(this, p_allBinaryGameCanvas,    l_allBinaryGameCanvas) {
     l_allBinaryGameCanvas = p_allBinaryGameCanvas
     return 0
     return 0
 }
-function DemoGameBehavior__m_updateScreenButtonPaintable_1__pO(this, p_allBinaryGameCanvas,    l_allBinaryGameCanvas) {
+function DemoGameBehavior__m_updateScreenButtonPaintable_1__pO__xAllBinaryGameCanvas(this, p_allBinaryGameCanvas,    l_allBinaryGameCanvas) {
     l_allBinaryGameCanvas = p_allBinaryGameCanvas
     jm_setTouchPaintableP_1__hU(l_allBinaryGameCanvas, NullPaintable__s_getInstance_0())
     if ((jexc != 0)) {
@@ -99,40 +99,40 @@ function DemoGameBehavior__m_updateScreenButtonPaintable_1__pO(this, p_allBinary
     return 0
     return 0
 }
-function DemoGameBehavior__m_setGameState_1__pO(this, p_allBinaryGameCanvas,    l_allBinaryGameCanvas) {
+function DemoGameBehavior__m_setGameState_1__pO__xAllBinaryGameCanvas(this, p_allBinaryGameCanvas,    l_allBinaryGameCanvas) {
     l_allBinaryGameCanvas = p_allBinaryGameCanvas
     return 0
     return 0
 }
-function DemoGameBehavior__m_removeAllGameKeyInputListeners_1__pO(this, p_allBinaryGameCanvas,    l_allBinaryGameCanvas) {
+function DemoGameBehavior__m_removeAllGameKeyInputListeners_1__pO__xAllBinaryGameCanvas(this, p_allBinaryGameCanvas,    l_allBinaryGameCanvas) {
     l_allBinaryGameCanvas = p_allBinaryGameCanvas
     return 0
     return 0
 }
-function DemoGameBehavior__m_updateEndGameProcessor_1__pO(this, p_allBinaryGameCanvas,    l_allBinaryGameCanvas) {
+function DemoGameBehavior__m_updateEndGameProcessor_1__pO__xAllBinaryGameCanvas(this, p_allBinaryGameCanvas,    l_allBinaryGameCanvas) {
     l_allBinaryGameCanvas = p_allBinaryGameCanvas
     return 0
     return 0
 }
-function DemoGameBehavior__m_buildGame_1__pO(this, p_allBinaryGameCanvas,    l_allBinaryGameCanvas) {
+function DemoGameBehavior__m_buildGame_1__pO__xAllBinaryGameCanvas(this, p_allBinaryGameCanvas,    l_allBinaryGameCanvas) {
     l_allBinaryGameCanvas = p_allBinaryGameCanvas
     return 0
     return 0
 }
-function DemoGameBehavior__m_run_1__pO(this, p_allBinaryGameCanvas,    l_allBinaryGameCanvas, l_commonStrings) {
+function DemoGameBehavior__m_run_1__pO__xAllBinaryGameCanvas(this, p_allBinaryGameCanvas,    l_allBinaryGameCanvas, l_commonStrings) {
     l_allBinaryGameCanvas = p_allBinaryGameCanvas
     l_commonStrings = CommonStrings__s_getInstance_0()
     if ((jexc != 0)) {
         return 0
     }
-    jm_putF_3__hSOS(DemoGameBehavior__uget_logUtil(this), jm_toString_0(jgetf_BOT(GameTypeFactory__s_getInstance_0())), this, jgetf_RUN(l_commonStrings))
+    jm_putF_3__hSOS__xString_0_String(DemoGameBehavior__uget_logUtil(this), jm_toString_0(jgetf_BOT(GameTypeFactory__s_getInstance_0())), this, jgetf_RUN(l_commonStrings))
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function DemoGameBehavior__m_setHighScore_6__pOOSLZZ(this, p_abeClientInformation, p_allBinaryGameCanvas, p_name, p_score, p_autoSubmit, p_isLast,    l_abeClientInformation, l_allBinaryGameCanvas, l_name, l_score, l_autoSubmit, l_isLast) {
+function DemoGameBehavior__m_setHighScore_6__pOOSLZZ__xAbeClientInformationInterface_AllBinaryGameCanvas_String_long_boolean_boolean(this, p_abeClientInformation, p_allBinaryGameCanvas, p_name, p_score, p_autoSubmit, p_isLast,    l_abeClientInformation, l_allBinaryGameCanvas, l_name, l_score, l_autoSubmit, l_isLast) {
     l_abeClientInformation = p_abeClientInformation
     l_allBinaryGameCanvas = p_allBinaryGameCanvas
     l_name = p_name

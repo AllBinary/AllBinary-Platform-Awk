@@ -92,7 +92,7 @@ function HighScoreTextBox__new_9(p_highScoresFactoryInterface, p_highScoresHelpe
     return this
     return 0
 }
-function HighScoreTextBox__m_initCommands_1__pO(this, p_cmdListener,    l_cmdListener) {
+function HighScoreTextBox__m_initCommands_1__pO__xCommandListener(this, p_cmdListener,    l_cmdListener) {
     l_cmdListener = p_cmdListener
     jm_removeAllCommands_0(this)
     if ((jexc != 0)) {
@@ -106,7 +106,7 @@ function HighScoreTextBox__m_initCommands_1__pO(this, p_cmdListener,    l_cmdLis
     if ((jexc != 0)) {
         return 0
     }
-    jm_setCommandListener_1__hO(this, l_cmdListener)
+    jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener)
     if ((jexc != 0)) {
         return 0
     }
@@ -185,13 +185,13 @@ function HighScoreTextBox__m_update_0(this,    l_name) {
     return 0
     return 0
 }
-function HighScoreTextBox__m_paint_1__pO(this, p_graphics,    l_graphics) {
+function HighScoreTextBox__m_paint_1__pO__xGraphics(this, p_graphics,    l_graphics) {
     l_graphics = p_graphics
-    CustomTextBox__m_paint_1__hO(this, l_graphics)
+    CustomTextBox__m_paint_1__hO__xGraphics(this, l_graphics)
     if ((jexc != 0)) {
         return 0
     }
-    jm_paint_1__hO(HighScoreTextBox__uget_paintable(this), l_graphics)
+    jm_paint_1__hO__xGraphics(HighScoreTextBox__uget_paintable(this), l_graphics)
     if ((jexc != 0)) {
         return 0
     }

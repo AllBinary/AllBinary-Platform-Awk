@@ -53,9 +53,9 @@ function PreGameScrollSelectionForm__new_5(p_title, p_items, p_formPaintableFact
     return this
     return 0
 }
-function PreGameScrollSelectionForm__m_init_1__pO(this, p_rectangle,    l_rectangle) {
+function PreGameScrollSelectionForm__m_init_1__pO__xRectangle(this, p_rectangle,    l_rectangle) {
     l_rectangle = p_rectangle
-    ScrollCurrentSelectionForm__m_init_2__hOU(this, l_rectangle, jgetf_TEMP_HORIZONTAL_FORM(FormTypeFactory__s_getInstance_0()))
+    ScrollCurrentSelectionForm__m_init_2__hOU__xRectangle_0(this, l_rectangle, jgetf_TEMP_HORIZONTAL_FORM(FormTypeFactory__s_getInstance_0()))
     if ((jexc != 0)) {
         return 0
     }

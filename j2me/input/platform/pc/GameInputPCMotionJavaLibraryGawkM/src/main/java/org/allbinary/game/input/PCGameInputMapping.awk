@@ -48,9 +48,9 @@ function PCGameInputMapping__new_0(    this) {
     return this
     return 0
 }
-function PCGameInputMapping__m_init_1__pO(this, p_abeClientInformation,    l_abeClientInformation) {
+function PCGameInputMapping__m_init_1__pO__xAbeClientInformationInterface(this, p_abeClientInformation,    l_abeClientInformation) {
     l_abeClientInformation = p_abeClientInformation
-    jm_putF_3__hSOS(PCGameInputMapping__uget_logUtil(this), jgetf_START(PCGameInputMapping__uget_commonStrings(this)), this, jgetf_INIT(PCGameInputMapping__uget_commonStrings(this)))
+    jm_putF_3__hSOS__xString_0_String(PCGameInputMapping__uget_logUtil(this), jgetf_START(PCGameInputMapping__uget_commonStrings(this)), this, jgetf_INIT(PCGameInputMapping__uget_commonStrings(this)))
     if ((jexc != 0)) {
         return 0
     }
@@ -70,7 +70,7 @@ function PCGameInputMapping__m_init_1__pO(this, p_abeClientInformation,    l_abe
     if ((jexc != 0)) {
         return 0
     }
-    PersistentInputMapping__m_init_1__hO(this, l_abeClientInformation)
+    PersistentInputMapping__m_init_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation)
     if ((jexc != 0)) {
         return 0
     }
@@ -79,7 +79,7 @@ function PCGameInputMapping__m_init_1__pO(this, p_abeClientInformation,    l_abe
         if ((jexc != 0)) {
             return 0
         }
-        jm_save_1__hO(this, l_abeClientInformation)
+        jm_save_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation)
         if ((jexc != 0)) {
             return 0
         }
@@ -87,7 +87,7 @@ function PCGameInputMapping__m_init_1__pO(this, p_abeClientInformation,    l_abe
     return 0
     return 0
 }
-function PCGameInputMapping__m_isDelete_1__pO(this, p_input,    l_input) {
+function PCGameInputMapping__m_isDelete_1__pO__xInput(this, p_input,    l_input) {
     l_input = p_input
     if (jt(jb((l_input == jgetf_DEL(PCKeyFactory__s_getInstance_0()))))) {
         return 1
@@ -97,7 +97,7 @@ function PCGameInputMapping__m_isDelete_1__pO(this, p_input,    l_input) {
     return 0
     return 0
 }
-function PCGameInputMapping__m_isSystemInput_1__pO(this, p_input,    l_input) {
+function PCGameInputMapping__m_isSystemInput_1__pO__xInput(this, p_input,    l_input) {
     l_input = p_input
     return 0
     return 0

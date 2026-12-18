@@ -75,12 +75,12 @@ function RepaintBehavior__s_getInstance_0() {
     return 0
     return 0
 }
-function RepaintBehavior__m_repaint_1__pO(this, p_canvas,    l_canvas) {
+function RepaintBehavior__m_repaint_1__pO__xCanvas(this, p_canvas,    l_canvas) {
     l_canvas = p_canvas
     return 0
     return 0
 }
-function RepaintBehavior__m_onChangeRepaint_1__pO(this, p_canvas,    l_canvas, l_features, l_openGLFeatureFactory, l_thread) {
+function RepaintBehavior__m_onChangeRepaint_1__pO__xCanvas(this, p_canvas,    l_canvas, l_features, l_openGLFeatureFactory, l_thread) {
     l_canvas = p_canvas
     l_features = Features__s_getInstance_0()
     if ((jexc != 0)) {

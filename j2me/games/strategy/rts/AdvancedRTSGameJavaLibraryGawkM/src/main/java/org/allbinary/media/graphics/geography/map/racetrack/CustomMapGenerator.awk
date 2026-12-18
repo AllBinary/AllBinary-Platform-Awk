@@ -77,7 +77,7 @@ function CustomMapGenerator__new_1(p_raceTrackGeographicMap,    this) {
     return this
     return 0
 }
-function CustomMapGenerator__m_copyMapIntoCustomMap_0(this,    l_mapArray, l_startIndex2, l_index, jfirst_N77438, l_index2, jfirst_N77446) {
+function CustomMapGenerator__m_copyMapIntoCustomMap_0(this,    l_mapArray, l_startIndex2, l_index, jfirst_N77453, l_index2, jfirst_N77461) {
     l_mapArray = jm_getMapArray_0(jm_getRaceTrackData_0(CustomMapGenerator__uget_raceTrackGeographicMap(this)))
     if ((jexc != 0)) {
         return 0
@@ -87,26 +87,26 @@ function CustomMapGenerator__m_copyMapIntoCustomMap_0(this,    l_mapArray, l_sta
         return 0
     }
     l_index = ji((jr_alen(l_mapArray) - 1))
-    jfirst_N77438 = 1
+    jfirst_N77453 = 1
     while (1) {
-        if ((!jfirst_N77438)) {
+        if ((!jfirst_N77453)) {
             l_index = ji((l_index - 1))
         }
-        jfirst_N77438 = 0
+        jfirst_N77453 = 0
         if ((!jt(jb((l_index >= 0))))) {
             break
         }
         l_index2 = l_startIndex2
-        jfirst_N77446 = 1
+        jfirst_N77461 = 1
         while (1) {
-            if ((!jfirst_N77446)) {
+            if ((!jfirst_N77461)) {
                 l_index2 = ji((l_index2 - 1))
             }
-            jfirst_N77446 = 0
+            jfirst_N77461 = 0
             if ((!jt(jb((l_index2 >= 0))))) {
                 break
             }
-            jr_aset(jr_aget(CustomMapGenerator__uget_customMapArray(this), l_index), l_index2, jm_getCustomType_3__hIIU(this, l_index2, l_index, jr_aget(jr_aget(l_mapArray, l_index), l_index2)))
+            jr_aset(jr_aget(CustomMapGenerator__uget_customMapArray(this), l_index), l_index2, jm_getCustomType_3__hIIU__xint_int_0(this, l_index2, l_index, jr_aget(jr_aget(l_mapArray, l_index), l_index2)))
             if ((jexc != 0)) {
                 break
             }
@@ -137,8 +137,8 @@ function CustomMapGenerator__m_getCustomType_3__pIII(this, p_column, p_row, p_cu
     if ((jexc != 0)) {
         return 0
     }
-    if (jt(jm_isCellPositionWithDrop_1__hO(CustomMapGenerator__uget_dropCellPositionHistory(this), l_cellPosition))) {
-        l_layer = jm_getLayerInterface_1__hO(CustomMapGenerator__uget_dropCellPositionHistory(this), l_cellPosition)
+    if (jt(jm_isCellPositionWithDrop_1__hO__xCellPosition(CustomMapGenerator__uget_dropCellPositionHistory(this), l_cellPosition))) {
+        l_layer = jm_getLayerInterface_1__hO__xCellPosition(CustomMapGenerator__uget_dropCellPositionHistory(this), l_cellPosition)
         if ((jexc != 0)) {
             return 0
         }

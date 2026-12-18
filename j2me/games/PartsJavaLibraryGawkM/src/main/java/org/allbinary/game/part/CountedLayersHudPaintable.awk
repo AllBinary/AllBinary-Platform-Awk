@@ -80,7 +80,7 @@ function CountedLayersHudPaintable__new_5(p_partInterfaceArray, p_dropSize, p_st
     return this
     return 0
 }
-function CountedLayersHudPaintable__m_updateMeasurement_1__pO(this, p_graphics,    l_graphics, l_font, l_XXString) {
+function CountedLayersHudPaintable__m_updateMeasurement_1__pO__xGraphics(this, p_graphics,    l_graphics, l_font, l_XXString) {
     l_graphics = p_graphics
     l_font = jm_getFont_0(l_graphics)
     if ((jexc != 0)) {
@@ -107,9 +107,9 @@ function CountedLayersHudPaintable__m_updateMeasurement_1__pO(this, p_graphics, 
     return 0
     return 0
 }
-function CountedLayersHudPaintable__m_paint_1__pO(this, p_graphics,    l_graphics, l_lastWidth, l_widthEdge, l_size, l_count, l_y, l_countedLayerInterfaceFactory, l_pickedUpLayerInterfaceFactoryInterface, l_layerInterface, l_charArray, l_index, jfirst_N73070) {
+function CountedLayersHudPaintable__m_paint_1__pO__xGraphics(this, p_graphics,    l_graphics, l_lastWidth, l_widthEdge, l_size, l_count, l_y, l_countedLayerInterfaceFactory, l_pickedUpLayerInterfaceFactoryInterface, l_layerInterface, l_charArray, l_index, jfirst_N73085) {
     l_graphics = p_graphics
-    jm_process_1__hO(CountedLayersHudPaintable__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(CountedLayersHudPaintable__uget_myFontProcessor(this), l_graphics)
     if ((jexc != 0)) {
         return 0
     }
@@ -126,12 +126,12 @@ function CountedLayersHudPaintable__m_paint_1__pO(this, p_graphics,    l_graphic
     l_layerInterface = 0
     l_charArray = 0
     l_index = CountedLayersHudPaintable__uget_startIndex(this)
-    jfirst_N73070 = 1
+    jfirst_N73085 = 1
     while (1) {
-        if ((!jfirst_N73070)) {
+        if ((!jfirst_N73085)) {
             l_index = ji((l_index + 1))
         }
-        jfirst_N73070 = 0
+        jfirst_N73085 = 0
         if ((!jt(jb((l_index < l_size))))) {
             break
         }
@@ -153,7 +153,7 @@ function CountedLayersHudPaintable__m_paint_1__pO(this, p_graphics,    l_graphic
             if ((jexc != 0)) {
                 break
             }
-            jm_paint_1__hO(l_layerInterface, l_graphics)
+            jm_paint_1__hO__xGraphics(l_layerInterface, l_graphics)
             if ((jexc != 0)) {
                 break
             }
@@ -161,7 +161,7 @@ function CountedLayersHudPaintable__m_paint_1__pO(this, p_graphics,    l_graphic
             if ((jexc != 0)) {
                 break
             }
-            jm_paint_1__hO(l_countedLayerInterfaceFactory, l_graphics)
+            jm_paint_1__hO__xGraphics(l_countedLayerInterfaceFactory, l_graphics)
             if ((jexc != 0)) {
                 break
             }
@@ -169,7 +169,7 @@ function CountedLayersHudPaintable__m_paint_1__pO(this, p_graphics,    l_graphic
             if ((jexc != 0)) {
                 break
             }
-            jm_drawChars_6__hAIIIII(l_graphics, l_charArray, 0, jr_alen(l_charArray), ji((l_widthEdge - jm_getXOffset_0(l_countedLayerInterfaceFactory))), l_y, 0)
+            jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(l_graphics, l_charArray, 0, jr_alen(l_charArray), ji((l_widthEdge - jm_getXOffset_0(l_countedLayerInterfaceFactory))), l_y, 0)
             if ((jexc != 0)) {
                 break
             }
@@ -192,7 +192,7 @@ function CountedLayersHudPaintable__m_paint_1__pO(this, p_graphics,    l_graphic
     return 0
     return 0
 }
-function CountedLayersHudPaintable__m_paintThreed_1__pO(this, p_graphics,    l_graphics) {
+function CountedLayersHudPaintable__m_paintThreed_1__pO__xGraphics(this, p_graphics,    l_graphics) {
     l_graphics = p_graphics
     return 0
     return 0

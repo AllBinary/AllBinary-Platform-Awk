@@ -91,9 +91,9 @@ function GameKeyEvent__new_6(p_anyType, p_sourceId, p_originalKey, p_gameActionK
     return this
     return 0
 }
-function GameKeyEvent__m_init_1__pO(this, p_anyType,    l_anyType) {
+function GameKeyEvent__m_init_1__pO__xAny(this, p_anyType,    l_anyType) {
     l_anyType = p_anyType
-    jm_setSource_1__hO(this, l_anyType)
+    jm_setSource_1__hO__xAny(this, l_anyType)
     if ((jexc != 0)) {
         return 0
     }

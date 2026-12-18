@@ -93,7 +93,7 @@ function PartnerIdentifierFileUtil__m_get_0(this,    l_resourceUtil, l_inputStre
         if ((jexc != 0)) {
             break
         }
-        l_size = jm_read_1__hA(l_inputStreamReader, l_chars)
+        l_size = jm_read_1__hA__xcharA(l_inputStreamReader, l_chars)
         if ((jexc != 0)) {
             break
         }
@@ -121,7 +121,7 @@ function PartnerIdentifierFileUtil__m_get_0(this,    l_resourceUtil, l_inputStre
         if ((jexc != 0)) {
             return 0
         }
-        jm_put_4__hSOSU(PartnerIdentifierFileUtil__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET(l_commonStrings), l_e)
+        jm_put_4__hSOSU__xString_0_String_0(PartnerIdentifierFileUtil__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET(l_commonStrings), l_e)
         if ((jexc != 0)) {
             return 0
         }

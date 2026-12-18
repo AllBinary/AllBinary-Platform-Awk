@@ -43,11 +43,11 @@ function Line__init_2(this, p_p1, p_p2,    l_p1, l_p2) {
         return 0
     }
     Line__uset_p2(this, Line__uget_p1(this))
-    jm_setP1_1__hO(this, l_p1)
+    jm_setP1_1__hO__xGPoint(this, l_p1)
     if ((jexc != 0)) {
         return 0
     }
-    jm_setP2_1__hO(this, l_p2)
+    jm_setP2_1__hO__xGPoint(this, l_p2)
     if ((jexc != 0)) {
         return 0
     }
@@ -101,7 +101,7 @@ function Line__m_getP2_0(this) {
     return 0
     return 0
 }
-function Line__m_setP1_1__pO(this, p_p1,    l_p1) {
+function Line__m_setP1_1__pO__xGPoint(this, p_p1,    l_p1) {
     l_p1 = p_p1
     Line__uset_p1(this, l_p1)
     jm_update_0(this)
@@ -111,7 +111,7 @@ function Line__m_setP1_1__pO(this, p_p1,    l_p1) {
     return 0
     return 0
 }
-function Line__m_setP2_1__pO(this, p_p2,    l_p2) {
+function Line__m_setP2_1__pO__xGPoint(this, p_p2,    l_p2) {
     l_p2 = p_p2
     Line__uset_p2(this, l_p2)
     jm_update_0(this)

@@ -110,7 +110,7 @@ function HorizontaRotationManeuverAI__m_transition_0(this,    l_rotationAnimatio
     return 0
     return 0
 }
-function HorizontaRotationManeuverAI__m_processAI_1__pO(this, p_allBinaryLayerManager,    l_allBinaryLayerManager, l_rotationAnimationInterface, l_angleIncrementInfo, l_frame, l_ownerLayerInterface, l_displayInfo, l_index) {
+function HorizontaRotationManeuverAI__m_processAI_1__pO__xAllBinaryLayerManager(this, p_allBinaryLayerManager,    l_allBinaryLayerManager, l_rotationAnimationInterface, l_angleIncrementInfo, l_frame, l_ownerLayerInterface, l_displayInfo, l_index) {
     l_allBinaryLayerManager = p_allBinaryLayerManager
     l_rotationAnimationInterface = (HorizontaRotationManeuverAI__uget_rotationAnimationInterface(this))
     l_angleIncrementInfo = jm_getAngleIncrementInfo_0(jm_getAngleInfoP_0(l_rotationAnimationInterface))

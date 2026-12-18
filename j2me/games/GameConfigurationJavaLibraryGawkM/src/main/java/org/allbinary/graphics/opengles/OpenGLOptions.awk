@@ -61,7 +61,7 @@ function OpenGLOptions__m_init_0(this,    l_openGLFeatureFactory, l_openGLMultip
         if ((jexc != 0)) {
             return 0
         }
-        jm_add_2__hSO(GameFeatureChoiceGroups__s_getMultipleInstance_0(), jr_str(jr_lit("jls_992823317bf8666a")), l_openGLMultipleList)
+        jm_add_2__hSO__xString_BasicArrayList(GameFeatureChoiceGroups__s_getMultipleInstance_0(), jr_str(jr_lit("jls_992823317bf8666a")), l_openGLMultipleList)
         if ((jexc != 0)) {
             return 0
         }
@@ -77,7 +77,7 @@ function OpenGLOptions__m_init_0(this,    l_openGLFeatureFactory, l_openGLMultip
         if ((jexc != 0)) {
             return 0
         }
-        jm_add_2__hSO(GameFeatureChoiceGroups__s_getExclusiveInstance_0(), jr_str(jr_lit("jls_943142479ae25f41")), l_openGLVersionSelectorMultipleList)
+        jm_add_2__hSO__xString_BasicArrayList(GameFeatureChoiceGroups__s_getExclusiveInstance_0(), jr_str(jr_lit("jls_943142479ae25f41")), l_openGLVersionSelectorMultipleList)
         if ((jexc != 0)) {
             return 0
         }
@@ -93,7 +93,7 @@ function OpenGLOptions__m_init_0(this,    l_openGLFeatureFactory, l_openGLMultip
         if ((jexc != 0)) {
             return 0
         }
-        jm_add_2__hSO(GameFeatureChoiceGroups__s_getExclusiveInstance_0(), jr_str(jr_lit("jls_2577da45bbc28354")), l_openGLImageColorMultipleList)
+        jm_add_2__hSO__xString_BasicArrayList(GameFeatureChoiceGroups__s_getExclusiveInstance_0(), jr_str(jr_lit("jls_2577da45bbc28354")), l_openGLImageColorMultipleList)
         if ((jexc != 0)) {
             return 0
         }

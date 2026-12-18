@@ -65,7 +65,7 @@ function NullReader__m_read_0(this) {
     return 0
     return 0
 }
-function NullReader__m_read_3__pAII(this, p_cbuf, p_off, p_len,    l_cbuf, l_off, l_len) {
+function NullReader__m_read_3__pAII__xcharA_int_int(this, p_cbuf, p_off, p_len,    l_cbuf, l_off, l_len) {
     l_cbuf = p_cbuf
     l_off = p_off
     l_len = p_len

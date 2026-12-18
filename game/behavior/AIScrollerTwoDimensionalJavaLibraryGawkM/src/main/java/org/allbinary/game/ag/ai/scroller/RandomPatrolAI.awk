@@ -68,7 +68,7 @@ function RandomPatrolAI__m_updateRandomDistance_0(this) {
     return 0
     return 0
 }
-function RandomPatrolAI__m_processAI_1__pO(this, p_allBinaryLayerManager,    l_allBinaryLayerManager) {
+function RandomPatrolAI__m_processAI_1__pO__xAllBinaryLayerManager(this, p_allBinaryLayerManager,    l_allBinaryLayerManager) {
     l_allBinaryLayerManager = p_allBinaryLayerManager
     BasePatrolAI__m_update_0(this)
     if ((jexc != 0)) {

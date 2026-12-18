@@ -57,13 +57,13 @@ function SingletonAnimationInterfaceFactory__m_getInstance_1__pI(this, p_instanc
     return 0
     return 0
 }
-function SingletonAnimationInterfaceFactory__m_getInstanceAnimation_1__pO(this, p_animationInterface,    l_animationInterface) {
+function SingletonAnimationInterfaceFactory__m_getInstanceAnimation_1__pO__xAnimation(this, p_animationInterface,    l_animationInterface) {
     l_animationInterface = p_animationInterface
     return SingletonAnimationInterfaceFactory__uget_animationInterface(this)
     return 0
     return 0
 }
-function SingletonAnimationInterfaceFactory__m_setInitialScale_1__pO(this, p_scaleProperties,    l_scaleProperties) {
+function SingletonAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties(this, p_scaleProperties,    l_scaleProperties) {
     l_scaleProperties = p_scaleProperties
     return 0
     return 0

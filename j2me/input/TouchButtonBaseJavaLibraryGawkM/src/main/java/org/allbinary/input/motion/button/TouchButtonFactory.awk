@@ -86,14 +86,14 @@ function TouchButtonFactory__new_0(    this) {
 }
 function TouchButtonFactory__m_defaultList_0(this) {
     TouchButtonFactory__uset_list(this, TouchButtonFactory__uget_LIST(this))
-    jm_toggle_2__hZO(this, 0, TouchButtonFactory__uget_LIST(this))
+    jm_toggle_2__hZO__xboolean_0(this, 0, TouchButtonFactory__uget_LIST(this))
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function TouchButtonFactory__m_toggle_2__pZO(this, p_save, p_list,    l_save, l_list) {
+function TouchButtonFactory__m_toggle_2__pZO__xboolean_BasicArrayList(this, p_save, p_list,    l_save, l_list) {
     l_save = p_save
     l_list = p_list
     if (jt(jb((l_list != jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0()))))) {
@@ -117,7 +117,7 @@ function TouchButtonFactory__m_toggle_2__pZO(this, p_save, p_list,    l_save, l_
     return 0
     return 0
 }
-function TouchButtonFactory__m_setList_1__pO(this, p_list,    l_list) {
+function TouchButtonFactory__m_setList_1__pO__xBasicArrayList(this, p_list,    l_list) {
     l_list = p_list
     if (jt(jb((l_list == 0)))) {
         jthrow(Exception__new_1(jr_str(jr_lit("jls_122d466c6edd16de"))))

@@ -65,7 +65,7 @@ function NullOutputStream__m_write_1__pI(this, p_b,    l_b) {
     return 0
     return 0
 }
-function NullOutputStream__m_write_3__pAII(this, p_b, p_off, p_len,    l_b, l_off, l_len) {
+function NullOutputStream__m_write_3__pAII__xbyteA_int_int(this, p_b, p_off, p_len,    l_b, l_off, l_len) {
     l_b = p_b
     l_off = p_off
     l_len = p_len

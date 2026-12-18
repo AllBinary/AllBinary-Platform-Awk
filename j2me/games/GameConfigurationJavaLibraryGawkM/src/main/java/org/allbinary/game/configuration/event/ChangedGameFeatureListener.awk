@@ -66,9 +66,9 @@ function ChangedGameFeatureListener__s_getInstance_0() {
     return 0
     return 0
 }
-function ChangedGameFeatureListener__m_isChangedGameConfiguration_1__pO(this, p_gameConfiguration,    l_gameConfiguration) {
+function ChangedGameFeatureListener__m_isChangedGameConfiguration_1__pO__xGameConfiguration(this, p_gameConfiguration,    l_gameConfiguration) {
     l_gameConfiguration = p_gameConfiguration
-    return jm_contains_1__hO(ChangedGameFeatureListener__uget_list(this), l_gameConfiguration)
+    return jm_contains_1__hO__xGameConfiguration(ChangedGameFeatureListener__uget_list(this), l_gameConfiguration)
     return 0
     return 0
 }

@@ -47,7 +47,7 @@ function DemoSetup__new_0(    this) {
     return this
     return 0
 }
-function DemoSetup__m_init_1__pO(this, p_gameMidlet,    l_gameMidlet) {
+function DemoSetup__m_init_1__pO__xGameMidlet(this, p_gameMidlet,    l_gameMidlet) {
     l_gameMidlet = p_gameMidlet
     return 0
     return 0

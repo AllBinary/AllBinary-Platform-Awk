@@ -67,7 +67,7 @@ function LogFormatUtil__new_0(    this) {
     return this
     return 0
 }
-function LogFormatUtil__m_get_4__pSSSO(this, p_className, p_functionName, p_specialMessage, p_exception,    l_className, l_functionName, l_specialMessage, l_exception) {
+function LogFormatUtil__m_get_4__pSSSO__xString_String_String_Any(this, p_className, p_functionName, p_specialMessage, p_exception,    l_className, l_functionName, l_specialMessage, l_exception) {
     l_className = p_className
     l_functionName = p_functionName
     l_specialMessage = p_specialMessage
@@ -90,7 +90,7 @@ function LogFormatUtil__m_getS_3__pSSS(this, p_className, p_functionName, p_spec
     return 0
     return 0
 }
-function LogFormatUtil__m_getO_1__pO(this, p_exception,    l_exception) {
+function LogFormatUtil__m_getO_1__pO__xAny(this, p_exception,    l_exception) {
     l_exception = p_exception
     jthrow(RuntimeException__new_0())
     if ((jexc != 0)) {

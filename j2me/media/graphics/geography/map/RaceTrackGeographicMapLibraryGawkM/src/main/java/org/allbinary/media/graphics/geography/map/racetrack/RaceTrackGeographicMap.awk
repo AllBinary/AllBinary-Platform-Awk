@@ -38,7 +38,7 @@ function RaceTrackGeographicMap__init_7(this, p_raceTrackInfo, p_raceTrackData, 
     l_geographicMapCellPositionBaseFactory = p_geographicMapCellPositionBaseFactory
     l_geographicMapCellTypeFactory = p_geographicMapCellTypeFactory
     l_customMapGeneratorBaseFactory = p_customMapGeneratorBaseFactory
-    BaseRaceTrackGeographicMap__init_7(this, l_raceTrackInfo, l_raceTrackData, jm_getInstance_2__hOO(l_tiledLayerFactoryInterface, l_raceTrackInfo, l_raceTrackData), jm_getInstance_5__hOOOOO(BasicGeographicMapFactory__new_0(), l_raceTrackInfo, l_raceTrackData, l_tiledLayerFactoryInterface, l_geographicMapCellPositionFactoryInterface, l_geographicMapCellTypeFactory), l_geographicMapCellPositionFactoryInterface, l_geographicMapCellPositionBaseFactory, l_geographicMapCellTypeFactory)
+    BaseRaceTrackGeographicMap__init_7(this, l_raceTrackInfo, l_raceTrackData, jm_getInstance_2__hOO__xRaceTrackInfo_RaceTrackData(l_tiledLayerFactoryInterface, l_raceTrackInfo, l_raceTrackData), jm_getInstance_5__hOOOOO__xRaceTrackInfo_RaceTrackData_AllBinaryTiledLayerFactoryInterface_GeographicMapCellPositionFactoryInterface_GeographicMapCellTypeFactory(BasicGeographicMapFactory__new_0(), l_raceTrackInfo, l_raceTrackData, l_tiledLayerFactoryInterface, l_geographicMapCellPositionFactoryInterface, l_geographicMapCellTypeFactory), l_geographicMapCellPositionFactoryInterface, l_geographicMapCellPositionBaseFactory, l_geographicMapCellTypeFactory)
     if ((jexc != 0)) {
         return 0
     }
@@ -65,7 +65,7 @@ function RaceTrackGeographicMap__m_getCustomMapGenerator_0(this) {
     return 0
     return 0
 }
-function RaceTrackGeographicMap__m_isValid_1__pO(this, p_geographicMapCellPosition,    l_geographicMapCellPosition, l_customMapArray, l_stringBuffer) {
+function RaceTrackGeographicMap__m_isValid_1__pO__xGeographicMapCellPosition(this, p_geographicMapCellPosition,    l_geographicMapCellPosition, l_customMapArray, l_stringBuffer) {
     l_geographicMapCellPosition = p_geographicMapCellPosition
     l_customMapArray = jm_getCustomMapArray_0(RaceTrackGeographicMap__uget_customMapGenerator(this))
     if ((jexc != 0)) {
@@ -92,7 +92,7 @@ function RaceTrackGeographicMap__m_isValid_1__pO(this, p_geographicMapCellPositi
         if ((jexc != 0)) {
             return 0
         }
-        jm_putF_3__hSOS(RaceTrackGeographicMap__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_IS_VALID(RaceTrackGeographicMap__uget_commonStrings(this)))
+        jm_putF_3__hSOS__xString_0_String(RaceTrackGeographicMap__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_IS_VALID(RaceTrackGeographicMap__uget_commonStrings(this)))
         if ((jexc != 0)) {
             return 0
         }
@@ -122,7 +122,7 @@ function RaceTrackGeographicMap__m_isValid_1__pO(this, p_geographicMapCellPositi
         if ((jexc != 0)) {
             return 0
         }
-        jm_putF_3__hSOS(RaceTrackGeographicMap__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_IS_VALID(RaceTrackGeographicMap__uget_commonStrings(this)))
+        jm_putF_3__hSOS__xString_0_String(RaceTrackGeographicMap__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_IS_VALID(RaceTrackGeographicMap__uget_commonStrings(this)))
         if ((jexc != 0)) {
             return 0
         }

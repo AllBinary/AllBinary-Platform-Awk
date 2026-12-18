@@ -88,7 +88,7 @@ function ResourceUtil__m_setLoadingPaths_2__pSS(this, p_path, p_ext,    l_path, 
     return 0
     return 0
 }
-function ResourceUtil__m_setClassLoader_1__pO(this, p_classLoader,    l_classLoader) {
+function ResourceUtil__m_setClassLoader_1__pO__xClassLoader(this, p_classLoader,    l_classLoader) {
     l_classLoader = p_classLoader
     return 0
     return 0
@@ -127,7 +127,7 @@ function ResourceUtil__m_getResourceAsStreamAtStart_2__pSI(this, p_resource, p_s
         if ((jexc != 0)) {
             return 0
         }
-        jm_getByteArray_3__hOOA(StreamUtil__s_getInstance_0(), l_inputStream, ByteArrayOutputStream__new_0(), l_byteArray)
+        jm_getByteArray_3__hOOA__xInputStream_ByteArrayOutputStream_byteA(StreamUtil__s_getInstance_0(), l_inputStream, ByteArrayOutputStream__new_0(), l_byteArray)
         if ((jexc != 0)) {
             return 0
         }
@@ -137,7 +137,7 @@ function ResourceUtil__m_getResourceAsStreamAtStart_2__pSI(this, p_resource, p_s
     return 0
     return 0
 }
-function ResourceUtil__m_addResource_2__pSO(this, p_resource, p_value,    l_resource, l_value) {
+function ResourceUtil__m_addResource_2__pSO__xString_Integer(this, p_resource, p_value,    l_resource, l_value) {
     l_resource = p_resource
     l_value = p_value
     return 0

@@ -66,7 +66,7 @@ function OpenGLESImageDraw__s_getInstance_0() {
     return 0
     return 0
 }
-function OpenGLESImageDraw__m_drawRegion_9__pOIDDDDIII(this, p_gl, p_viewHeight, p_x_src, p_y_src, p_width, p_height, p_x, p_y, p_z,    l_gl, l_viewHeight, l_x_src, l_y_src, l_width, l_height, l_x, l_y, l_z) {
+function OpenGLESImageDraw__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int(this, p_gl, p_viewHeight, p_x_src, p_y_src, p_width, p_height, p_x, p_y, p_z,    l_gl, l_viewHeight, l_x_src, l_y_src, l_width, l_height, l_x, l_y, l_z) {
     l_gl = p_gl
     l_viewHeight = p_viewHeight
     l_x_src = p_x_src
@@ -79,7 +79,7 @@ function OpenGLESImageDraw__m_drawRegion_9__pOIDDDDIII(this, p_gl, p_viewHeight,
     return 0
     return 0
 }
-function OpenGLESImageDraw__m_draw_4__pOIII(this, p_gl, p_x, p_y, p_z,    l_gl, l_x, l_y, l_z) {
+function OpenGLESImageDraw__m_draw_4__pOIII__xGL10_int_int_int(this, p_gl, p_x, p_y, p_z,    l_gl, l_x, l_y, l_z) {
     l_gl = p_gl
     l_x = p_x
     l_y = p_y

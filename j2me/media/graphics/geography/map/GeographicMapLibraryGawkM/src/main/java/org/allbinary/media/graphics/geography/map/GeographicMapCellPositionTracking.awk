@@ -65,11 +65,11 @@ function GeographicMapCellPositionTracking__new_0(    this) {
     return this
     return 0
 }
-function GeographicMapCellPositionTracking__m_getCurrentOverCellType_1__pO(this, p_geographicMap,    l_geographicMap, l_geographicMapCellPosition) {
+function GeographicMapCellPositionTracking__m_getCurrentOverCellType_1__pO__xBasicGeographicMap(this, p_geographicMap,    l_geographicMap, l_geographicMapCellPosition) {
     l_geographicMap = p_geographicMap
     l_geographicMapCellPosition = GeographicMapCellPositionTracking__uget_currentGeographicMapCellPosition(this)
     if (jt(jb((l_geographicMapCellPosition != GeographicMapCellPositionTracking__uget_previousGeographicMapCellPosition(this))))) {
-        GeographicMapCellPositionTracking__uset_currentCellType(this, jm_getCellTypeAt_1__hO(l_geographicMap, l_geographicMapCellPosition))
+        GeographicMapCellPositionTracking__uset_currentCellType(this, jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(l_geographicMap, l_geographicMapCellPosition))
         if ((jexc != 0)) {
             return 0
         }
@@ -78,7 +78,7 @@ function GeographicMapCellPositionTracking__m_getCurrentOverCellType_1__pO(this,
     return 0
     return 0
 }
-function GeographicMapCellPositionTracking__m_updateStart_2__pOO(this, p_gameCanvasInterface, p_layer,    l_gameCanvasInterface, l_layer, l_geographicMapCompositeInterface, l_geographicMapInterface) {
+function GeographicMapCellPositionTracking__m_updateStart_2__pOO__xAllBinaryGameCanvasInterface_AllBinaryLayer(this, p_gameCanvasInterface, p_layer,    l_gameCanvasInterface, l_layer, l_geographicMapCompositeInterface, l_geographicMapInterface) {
     l_gameCanvasInterface = p_gameCanvasInterface
     l_layer = p_layer
     if (jt(jb((l_gameCanvasInterface != SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION())))) {

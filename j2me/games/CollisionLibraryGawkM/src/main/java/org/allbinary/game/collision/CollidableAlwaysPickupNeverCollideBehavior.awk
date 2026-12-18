@@ -48,7 +48,7 @@ function CollidableAlwaysPickupNeverCollideBehavior__new_0(    this) {
     return this
     return 0
 }
-function CollidableAlwaysPickupNeverCollideBehavior__m_getCollisionTypeWith_1__pO(this, p_layerInterface,    l_layerInterface) {
+function CollidableAlwaysPickupNeverCollideBehavior__m_getCollisionTypeWith_1__pO__xAllBinaryLayer(this, p_layerInterface,    l_layerInterface) {
     l_layerInterface = p_layerInterface
     return jgetf_PICKUP(CollisionTypeFactory__s_getInstance_0())
     return 0

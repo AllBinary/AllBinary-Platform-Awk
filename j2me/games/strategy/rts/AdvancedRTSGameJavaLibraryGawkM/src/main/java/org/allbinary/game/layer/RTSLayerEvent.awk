@@ -79,7 +79,7 @@ function RTSLayerEvent__m_getRtsLayer_0(this) {
     return 0
     return 0
 }
-function RTSLayerEvent__m_setRtsLayer_1__pO(this, p_rtsLayer,    l_rtsLayer) {
+function RTSLayerEvent__m_setRtsLayer_1__pO__xPathFindingLayerInterface(this, p_rtsLayer,    l_rtsLayer) {
     l_rtsLayer = p_rtsLayer
     RTSLayerEvent__uset_rtsLayer(this, l_rtsLayer)
     return 0

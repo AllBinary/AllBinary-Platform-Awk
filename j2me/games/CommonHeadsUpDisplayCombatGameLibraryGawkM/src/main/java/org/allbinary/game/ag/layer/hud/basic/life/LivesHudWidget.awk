@@ -68,9 +68,9 @@ function LivesHudWidget__new_4(p_animationInterface, p_lifeInterface, p_location
     return this
     return 0
 }
-function LivesHudWidget__m_updateMeasurement_1__pO(this, p_graphics,    l_graphics, l_maxLives, l_index, jfirst_N69809) {
+function LivesHudWidget__m_updateMeasurement_1__pO__xGraphics(this, p_graphics,    l_graphics, l_maxLives, l_index, jfirst_N69809) {
     l_graphics = p_graphics
-    BasicHud__m_updateMeasurement_1__hO(this, l_graphics)
+    BasicHud__m_updateMeasurement_1__hO__xGraphics(this, l_graphics)
     if ((jexc != 0)) {
         return 0
     }
@@ -99,9 +99,9 @@ function LivesHudWidget__m_updateMeasurement_1__pO(this, p_graphics,    l_graphi
     return 0
     return 0
 }
-function LivesHudWidget__m_onDisplayChangeEvent_1__pO(this, p_displayChangeEvent,    l_displayChangeEvent) {
+function LivesHudWidget__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent(this, p_displayChangeEvent,    l_displayChangeEvent) {
     l_displayChangeEvent = p_displayChangeEvent
-    BasicHud__m_onDisplayChangeEvent_1__hO(this, l_displayChangeEvent)
+    BasicHud__m_onDisplayChangeEvent_1__hO__xDisplayChangeEvent(this, l_displayChangeEvent)
     if ((jexc != 0)) {
         return 0
     }
@@ -119,9 +119,9 @@ function LivesHudWidget__m_setX_1__pI(this, p_x,    l_x) {
     return 0
     return 0
 }
-function LivesHudWidget__m_paint_1__pO(this, p_graphics,    l_graphics, l_index, jfirst_N70275) {
+function LivesHudWidget__m_paint_1__pO__xGraphics(this, p_graphics,    l_graphics, l_index, jfirst_N70275) {
     l_graphics = p_graphics
-    jm_process_1__hO(LivesHudWidget__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(LivesHudWidget__uget_myFontProcessor(this), l_graphics)
     if ((jexc != 0)) {
         return 0
     }
@@ -132,7 +132,7 @@ function LivesHudWidget__m_paint_1__pO(this, p_graphics,    l_graphics, l_index,
         if ((!jt(jb(((l_index = ji(l_index - 1)) >= 0))))) {
             break
         }
-        jm_paintXY_3__hOII(LivesHudWidget__uget_animationInterface(this), l_graphics, jr_aget(LivesHudWidget__uget_xArray(this), l_index), jm_getY_0(this))
+        jm_paintXY_3__hOII__xGraphics_int_int(LivesHudWidget__uget_animationInterface(this), l_graphics, jr_aget(LivesHudWidget__uget_xArray(this), l_index), jm_getY_0(this))
         if ((jexc != 0)) {
             break
         }
@@ -143,7 +143,7 @@ function LivesHudWidget__m_paint_1__pO(this, p_graphics,    l_graphics, l_index,
     return 0
     return 0
 }
-function LivesHudWidget__m_paintThreed_1__pO(this, p_graphics,    l_graphics) {
+function LivesHudWidget__m_paintThreed_1__pO__xGraphics(this, p_graphics,    l_graphics) {
     l_graphics = p_graphics
     return 0
     return 0

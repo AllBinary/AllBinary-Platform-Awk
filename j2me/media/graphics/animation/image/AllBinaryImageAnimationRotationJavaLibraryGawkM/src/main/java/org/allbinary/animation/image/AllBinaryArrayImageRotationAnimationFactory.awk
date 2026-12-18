@@ -99,7 +99,7 @@ function AllBinaryArrayImageRotationAnimationFactory__new_5(p_image, p_width, p_
     return 0
 }
 function AllBinaryArrayImageRotationAnimationFactory__m_init_0(this) {
-    jm_setImageArray_1__hU(this, jm_generate_3__hUII(ImageToRotationImageArrayUtil__s_getInstance_0(), jm_getImage_0(this), jm_getAngleIncrement_0(this), jgetf_TOTAL_ANGLE(AngleFactory__s_getInstance_0())))
+    jm_setImageArray_1__hU(this, jm_generate_3__hUII__x0_int_int(ImageToRotationImageArrayUtil__s_getInstance_0(), jm_getImage_0(this), jm_getAngleIncrement_0(this), jgetf_TOTAL_ANGLE(AngleFactory__s_getInstance_0())))
     if ((jexc != 0)) {
         return 0
     }
@@ -116,7 +116,7 @@ function AllBinaryArrayImageRotationAnimationFactory__m_initDXY_2__pII(this, p_d
     return 0
     return 0
 }
-function AllBinaryArrayImageRotationAnimationFactory__m_getInstance_1__pI(this, p_instanceId,    l_instanceId, l_scaledImageArray, l_size, l_image, l_index, jfirst_N74391) {
+function AllBinaryArrayImageRotationAnimationFactory__m_getInstance_1__pI(this, p_instanceId,    l_instanceId, l_scaledImageArray, l_size, l_image, l_index, jfirst_N74418) {
     l_instanceId = p_instanceId
     l_scaledImageArray = jr_newArray(jr_alen(AllBinaryArrayImageRotationAnimationFactory__uget_imageArray(this)))
     if ((jexc != 0)) {
@@ -128,16 +128,16 @@ function AllBinaryArrayImageRotationAnimationFactory__m_getInstance_1__pI(this, 
         return 0
     }
     l_index = 0
-    jfirst_N74391 = 1
+    jfirst_N74418 = 1
     while (1) {
-        if ((!jfirst_N74391)) {
+        if ((!jfirst_N74418)) {
             l_index = ji((l_index + 1))
         }
-        jfirst_N74391 = 0
+        jfirst_N74418 = 0
         if ((!jt(jb((l_index < l_size))))) {
             break
         }
-        jr_aset(l_scaledImageArray, l_index, jm_createImage_5__hOIIII(AllBinaryArrayImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil(this), l_image, jm_getWidth_0(l_image), jm_getHeight_0(l_image), jgetf_scaleWidth(AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties(this)), jgetf_scaleHeight(AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties(this))))
+        jr_aset(l_scaledImageArray, l_index, jm_createImage_5__hOIIII__xImage_int_int_int_int(AllBinaryArrayImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil(this), l_image, jm_getWidth_0(l_image), jm_getHeight_0(l_image), jgetf_scaleWidth(AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties(this)), jgetf_scaleHeight(AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties(this))))
         if ((jexc != 0)) {
             break
         }
@@ -157,7 +157,7 @@ function AllBinaryArrayImageRotationAnimationFactory__m_getInstance_1__pI(this, 
     return 0
     return 0
 }
-function AllBinaryArrayImageRotationAnimationFactory__m_setImageArray_1__pA(this, p_imageArray,    l_imageArray) {
+function AllBinaryArrayImageRotationAnimationFactory__m_setImageArray_1__pA__xImageA(this, p_imageArray,    l_imageArray) {
     l_imageArray = p_imageArray
     AllBinaryArrayImageRotationAnimationFactory__uset_imageArray(this, l_imageArray)
     return 0

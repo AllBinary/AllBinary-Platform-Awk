@@ -53,13 +53,13 @@ function MainGameDemoStatePaintable__new_2(p_ownershipPaintableInterface, p_menu
     return this
     return 0
 }
-function MainGameDemoStatePaintable__m_paint_1__pO(this, p_graphics,    l_graphics) {
+function MainGameDemoStatePaintable__m_paint_1__pO__xGraphics(this, p_graphics,    l_graphics) {
     l_graphics = p_graphics
-    jm_paint_1__hO(MainGameDemoStatePaintable__uget_menuPaintableInterface(this), l_graphics)
+    jm_paint_1__hO__xGraphics(MainGameDemoStatePaintable__uget_menuPaintableInterface(this), l_graphics)
     if ((jexc != 0)) {
         return 0
     }
-    jm_paint_1__hO(MainGameDemoStatePaintable__uget_ownershipPaintableInterface(this), l_graphics)
+    jm_paint_1__hO__xGraphics(MainGameDemoStatePaintable__uget_ownershipPaintableInterface(this), l_graphics)
     if ((jexc != 0)) {
         return 0
     }

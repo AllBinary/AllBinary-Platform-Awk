@@ -66,12 +66,12 @@ function WaypointRunnableLogHelper__s_getInstance_0() {
     return 0
     return 0
 }
-function WaypointRunnableLogHelper__m_start_1__pO(this, p_pathFindingLayerInterface,    l_pathFindingLayerInterface) {
+function WaypointRunnableLogHelper__m_start_1__pO__xPathFindingLayerInterface(this, p_pathFindingLayerInterface,    l_pathFindingLayerInterface) {
     l_pathFindingLayerInterface = p_pathFindingLayerInterface
     return 0
     return 0
 }
-function WaypointRunnableLogHelper__m_end_1__pO(this, p_pathFindingLayerInterface,    l_pathFindingLayerInterface) {
+function WaypointRunnableLogHelper__m_end_1__pO__xPathFindingLayerInterface(this, p_pathFindingLayerInterface,    l_pathFindingLayerInterface) {
     l_pathFindingLayerInterface = p_pathFindingLayerInterface
     return 0
     return 0

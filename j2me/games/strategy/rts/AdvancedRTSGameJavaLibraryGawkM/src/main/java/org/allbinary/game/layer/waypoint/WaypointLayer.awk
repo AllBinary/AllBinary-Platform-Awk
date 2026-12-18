@@ -45,11 +45,11 @@ function WaypointLayer__init_10(this, p_remoteInfo, p_parentLayer, p_groupInterf
         return 0
     }
     WaypointLayer__initFields(this)
-    jm_setCollidableInferface_1__hO(this, CollidableWaypointBehavior__new_1(1))
+    jm_setCollidableInferface_1__hO__xCollidableWaypointBehavior(this, CollidableWaypointBehavior__new_1(1))
     if ((jexc != 0)) {
         return 0
     }
-    jm_setWaypoint_1__hO(jm_getWaypointBehavior_0(this), Waypoint__new_2(this, AttackSound__s_getInstance_0()))
+    jm_setWaypoint_1__hO__xWaypoint(jm_getWaypointBehavior_0(this), Waypoint__new_2(this, AttackSound__s_getInstance_0()))
     if ((jexc != 0)) {
         return 0
     }
@@ -70,20 +70,20 @@ function WaypointLayer__new_10(p_remoteInfo, p_parentLayer, p_groupInterface, p_
     return this
     return 0
 }
-function WaypointLayer__m_construct_1__pO(this, p_rtsPlayerLayerInterface,    l_rtsPlayerLayerInterface) {
+function WaypointLayer__m_construct_1__pO__xRTSPlayerLayerInterface(this, p_rtsPlayerLayerInterface,    l_rtsPlayerLayerInterface) {
     l_rtsPlayerLayerInterface = p_rtsPlayerLayerInterface
     WaypointLayer__uset_percentCompleteP(this, 100)
-    jm_initVisibility_1__hO(this, l_rtsPlayerLayerInterface)
+    jm_initVisibility_1__hO__xRTSPlayerLayerInterface(this, l_rtsPlayerLayerInterface)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function WaypointLayer__m_paint_1__pO(this, p_graphics,    l_graphics) {
+function WaypointLayer__m_paint_1__pO__xGraphics(this, p_graphics,    l_graphics) {
     l_graphics = p_graphics
     if (jt(jm_isVisible_0(this))) {
-        AdvancedRTSGameLayer__m_paint_1__hO(this, l_graphics)
+        AdvancedRTSGameLayer__m_paint_1__hO__xGraphics(this, l_graphics)
         if ((jexc != 0)) {
             return 0
         }
@@ -91,7 +91,7 @@ function WaypointLayer__m_paint_1__pO(this, p_graphics,    l_graphics) {
     return 0
     return 0
 }
-function WaypointLayer__m_processTick_1__pO(this, p_allBinaryLayerManager,    l_allBinaryLayerManager, l_e) {
+function WaypointLayer__m_processTick_1__pO__xAllBinaryLayerManager(this, p_allBinaryLayerManager,    l_allBinaryLayerManager, l_e) {
     l_allBinaryLayerManager = p_allBinaryLayerManager
     while (1) {
         jm_nextFrame_0(WaypointLayer__uget_indexedButShouldBeRotationAnimationInterface(this))
@@ -103,7 +103,7 @@ function WaypointLayer__m_processTick_1__pO(this, p_allBinaryLayerManager,    l_
     if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
         l_e = jexc
         jexc = 0
-        jm_put_4__hSOSU(WaypointLayer__uget_logUtil(this), jgetf_EXCEPTION(WaypointLayer__uget_commonStrings(this)), this, jr_str(jr_lit("jls_7aa250d1cde0b946")), l_e)
+        jm_put_4__hSOSU__xString_0_String_0(WaypointLayer__uget_logUtil(this), jgetf_EXCEPTION(WaypointLayer__uget_commonStrings(this)), this, jr_str(jr_lit("jls_7aa250d1cde0b946")), l_e)
         if ((jexc != 0)) {
             return 0
         }

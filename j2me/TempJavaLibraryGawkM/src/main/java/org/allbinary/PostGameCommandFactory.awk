@@ -69,7 +69,7 @@ function PostGameCommandFactory__s_getInstance_0() {
     return 0
     return 0
 }
-function PostGameCommandFactory__m_addCommands_1__pO(this, p_canvas,    l_canvas) {
+function PostGameCommandFactory__m_addCommands_1__pO__xCanvas(this, p_canvas,    l_canvas) {
     l_canvas = p_canvas
     return 0
     return 0

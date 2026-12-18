@@ -66,11 +66,11 @@ function MyCanvas__init_2(this, p_name, p_childNameList,    l_name, l_childNameL
         return 0
     }
     MyCanvas__initFields(this)
-    jm_putF_3__hSOS(MyCanvas__uget_logUtil(this), jgetf_CONSTRUCTOR(MyCanvas__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(MyCanvas__uget_commonStrings(this)))
+    jm_putF_3__hSOS__xString_0_String(MyCanvas__uget_logUtil(this), jgetf_CONSTRUCTOR(MyCanvas__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(MyCanvas__uget_commonStrings(this)))
     if ((jexc != 0)) {
         return 0
     }
-    jm_update_2__hOS(MyCanvas__uget_displayInfo(this), this, jgetf_CONSTRUCTOR(MyCanvas__uget_canvasStrings(this)))
+    jm_update_2__hOS__x0_String(MyCanvas__uget_displayInfo(this), this, jgetf_CONSTRUCTOR(MyCanvas__uget_canvasStrings(this)))
     if ((jexc != 0)) {
         return 0
     }
@@ -109,7 +109,7 @@ function MyCanvas__m_setFullScreenMode_1__pZ(this, p_mode,    l_mode) {
     if ((jexc != 0)) {
         return 0
     }
-    jm_update_2__hOS(MyCanvas__uget_displayInfo(this), this, jgetf_SET_FULL_SCREEN_MODE(MyCanvas__uget_canvasStrings(this)))
+    jm_update_2__hOS__x0_String(MyCanvas__uget_displayInfo(this), this, jgetf_SET_FULL_SCREEN_MODE(MyCanvas__uget_canvasStrings(this)))
     if ((jexc != 0)) {
         return 0
     }
@@ -119,7 +119,7 @@ function MyCanvas__m_setFullScreenMode_1__pZ(this, p_mode,    l_mode) {
 function MyCanvas__m_sizeChanged_2__pII(this, p_w, p_h,    l_w, l_h) {
     l_w = p_w
     l_h = p_h
-    jm_update_2__hOS(MyCanvas__uget_displayInfo(this), this, jgetf_SIZE_CHANGED(MyCanvas__uget_canvasStrings(this)))
+    jm_update_2__hOS__x0_String(MyCanvas__uget_displayInfo(this), this, jgetf_SIZE_CHANGED(MyCanvas__uget_canvasStrings(this)))
     if ((jexc != 0)) {
         return 0
     }
@@ -131,20 +131,20 @@ function MyCanvas__m_getCommandStack_0(this) {
     return 0
     return 0
 }
-function MyCanvas__m_isCommand_1__pO(this, p_command,    l_command) {
+function MyCanvas__m_isCommand_1__pO__xCommand(this, p_command,    l_command) {
     l_command = p_command
-    return jm_contains_1__hO(MyCanvas__uget_commandStack(this), l_command)
+    return jm_contains_1__hO__xCommand(MyCanvas__uget_commandStack(this), l_command)
     return 0
     return 0
 }
-function MyCanvas__m_addCommand_1__pO(this, p_command,    l_command) {
+function MyCanvas__m_addCommand_1__pO__xCommand(this, p_command,    l_command) {
     l_command = p_command
-    if (jt(jnot(jm_contains_1__hO(MyCanvas__uget_commandStack(this), l_command)))) {
-        jm_push_1__hO(MyCanvas__uget_commandStack(this), l_command)
+    if (jt(jnot(jm_contains_1__hO__xCommand(MyCanvas__uget_commandStack(this), l_command)))) {
+        jm_push_1__hO__xCommand(MyCanvas__uget_commandStack(this), l_command)
         if ((jexc != 0)) {
             return 0
         }
-        Canvas__m_addCommand_1__hO(this, l_command)
+        Canvas__m_addCommand_1__hO__xCommand(this, l_command)
         if ((jexc != 0)) {
             return 0
         }
@@ -152,35 +152,35 @@ function MyCanvas__m_addCommand_1__pO(this, p_command,    l_command) {
     return 0
     return 0
 }
-function MyCanvas__m_removeCommand_1__pO(this, p_command,    l_command) {
+function MyCanvas__m_removeCommand_1__pO__xCommand(this, p_command,    l_command) {
     l_command = p_command
-    jm_removeElement_1__hO(MyCanvas__uget_commandStack(this), l_command)
+    jm_removeElement_1__hO__xCommand(MyCanvas__uget_commandStack(this), l_command)
     if ((jexc != 0)) {
         return 0
     }
-    Canvas__m_removeCommand_1__hO(this, l_command)
+    Canvas__m_removeCommand_1__hO__xCommand(this, l_command)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function MyCanvas__m_removeAllCommands_0(this,    l_size, l_index, jfirst_N80596) {
+function MyCanvas__m_removeAllCommands_0(this,    l_size, l_index, jfirst_N80708) {
     l_size = jm_size_0(MyCanvas__uget_commandStack(this))
     if ((jexc != 0)) {
         return 0
     }
     l_index = 0
-    jfirst_N80596 = 1
+    jfirst_N80708 = 1
     while (1) {
-        if ((!jfirst_N80596)) {
+        if ((!jfirst_N80708)) {
             l_index = ji((l_index + 1))
         }
-        jfirst_N80596 = 0
+        jfirst_N80708 = 0
         if ((!jt(jb((l_index < l_size))))) {
             break
         }
-        Canvas__m_removeCommand_1__hO(this, jm_pop_0(MyCanvas__uget_commandStack(this)))
+        Canvas__m_removeCommand_1__hO__xCommand(this, jm_pop_0(MyCanvas__uget_commandStack(this)))
         if ((jexc != 0)) {
             break
         }
@@ -191,9 +191,9 @@ function MyCanvas__m_removeAllCommands_0(this,    l_size, l_index, jfirst_N80596
     return 0
     return 0
 }
-function MyCanvas__m_setCommandListener_1__pO(this, p_l,    l_l) {
+function MyCanvas__m_setCommandListener_1__pO__xCommandListener(this, p_l,    l_l) {
     l_l = p_l
-    Canvas__m_setCommandListener_1__hO(this, l_l)
+    Canvas__m_setCommandListener_1__hO__xCommandListener(this, l_l)
     if ((jexc != 0)) {
         return 0
     }
@@ -220,7 +220,7 @@ function MyCanvas__m_removePauseCommand_0(this) {
     return 0
 }
 function MyCanvas__m_pause_0(this) {
-    jm_putF_3__hSOS(MyCanvas__uget_logUtil(this), jgetf_START(MyCanvas__uget_commonStrings(this)), this, jgetf_PAUSE(MyCanvas__uget_canvasStrings(this)))
+    jm_putF_3__hSOS__xString_0_String(MyCanvas__uget_logUtil(this), jgetf_START(MyCanvas__uget_commonStrings(this)), this, jgetf_PAUSE(MyCanvas__uget_canvasStrings(this)))
     if ((jexc != 0)) {
         return 0
     }
@@ -240,7 +240,7 @@ function MyCanvas__m_pause_0(this) {
     return 0
 }
 function MyCanvas__m_unPause_0(this) {
-    jm_putF_3__hSOS(MyCanvas__uget_logUtil(this), jgetf_START(MyCanvas__uget_commonStrings(this)), this, jgetf_UN_PAUSE(MyCanvas__uget_canvasStrings(this)))
+    jm_putF_3__hSOS__xString_0_String(MyCanvas__uget_logUtil(this), jgetf_START(MyCanvas__uget_commonStrings(this)), this, jgetf_UN_PAUSE(MyCanvas__uget_canvasStrings(this)))
     if ((jexc != 0)) {
         return 0
     }
@@ -267,24 +267,24 @@ function MyCanvas__m_process_0(this) {
     return 0
     return 0
 }
-function MyCanvas__m_paint_1__pO(this, p_graphics,    l_graphics) {
+function MyCanvas__m_paint_1__pO__xGraphics(this, p_graphics,    l_graphics) {
     l_graphics = p_graphics
     return 0
     return 0
 }
-function MyCanvas__m_draw_1__pO(this, p_graphics,    l_graphics) {
+function MyCanvas__m_draw_1__pO__xGraphics(this, p_graphics,    l_graphics) {
     l_graphics = p_graphics
     return 0
     return 0
 }
-function MyCanvas__m_hasChild_1__pO(this, p_displayable,    l_displayable) {
+function MyCanvas__m_hasChild_1__pO__xMyCanvas(this, p_displayable,    l_displayable) {
     l_displayable = p_displayable
     return jm_contains_1__hS(MyCanvas__uget_childNameList(this), jgetf_name(l_displayable))
     return 0
     return 0
 }
 function MyCanvas__m_destroy_0(this) {
-    jm_putF_3__hSOS(MyCanvas__uget_logUtil(this), jr_str(jr_lit("jls_fb1249e4d232fbf1")), this, jr_str(jr_lit("jls_8aa1bb0a85ca7bab")))
+    jm_putF_3__hSOS__xString_0_String(MyCanvas__uget_logUtil(this), jr_str(jr_lit("jls_fb1249e4d232fbf1")), this, jr_str(jr_lit("jls_8aa1bb0a85ca7bab")))
     if ((jexc != 0)) {
         return 0
     }
@@ -345,7 +345,7 @@ function MyCanvas__m_pointerReleased_2__pII(this, p_x, p_y,    l_x, l_y) {
     return 0
     return 0
 }
-function MyCanvas__m_nextSong_3__pOII(this, p_nextSongSound, p_leftVolume, p_rightVolume,    l_nextSongSound, l_leftVolume, l_rightVolume) {
+function MyCanvas__m_nextSong_3__pOII__xSound_int_int(this, p_nextSongSound, p_leftVolume, p_rightVolume,    l_nextSongSound, l_leftVolume, l_rightVolume) {
     l_nextSongSound = p_nextSongSound
     l_leftVolume = p_leftVolume
     l_rightVolume = p_rightVolume

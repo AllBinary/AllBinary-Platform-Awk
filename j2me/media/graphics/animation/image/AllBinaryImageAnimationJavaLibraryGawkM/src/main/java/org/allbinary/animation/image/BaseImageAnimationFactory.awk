@@ -102,7 +102,7 @@ function BaseImageAnimationFactory__m_getSequenceArray_0(this) {
     return 0
     return 0
 }
-function BaseImageAnimationFactory__m_setInitialScale_1__pO(this, p_scaleProperties,    l_scaleProperties) {
+function BaseImageAnimationFactory__m_setInitialScale_1__pO__xScaleProperties(this, p_scaleProperties,    l_scaleProperties) {
     l_scaleProperties = p_scaleProperties
     BaseImageAnimationFactory__uset_scaleProperties(this, l_scaleProperties)
     if (jt(jgetf_shouldScale(BaseImageAnimationFactory__uget_scaleProperties(this)))) {

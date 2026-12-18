@@ -49,26 +49,26 @@ function CollidableNeverCollideBehavior__new_1(p_isCollidable,    this) {
     return this
     return 0
 }
-function CollidableNeverCollideBehavior__m_isCollision_2__pOO(this, p_ownerLayer, p_allbinaryCollidableLayer,    l_ownerLayer, l_allbinaryCollidableLayer) {
+function CollidableNeverCollideBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(this, p_ownerLayer, p_allbinaryCollidableLayer,    l_ownerLayer, l_allbinaryCollidableLayer) {
     l_ownerLayer = p_ownerLayer
     l_allbinaryCollidableLayer = p_allbinaryCollidableLayer
     return 0
     return 0
     return 0
 }
-function CollidableNeverCollideBehavior__m_collide_2__pOO(this, p_ownerLayer, p_allbinaryCollidableLayer,    l_ownerLayer, l_allbinaryCollidableLayer) {
+function CollidableNeverCollideBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(this, p_ownerLayer, p_allbinaryCollidableLayer,    l_ownerLayer, l_allbinaryCollidableLayer) {
     l_ownerLayer = p_ownerLayer
     l_allbinaryCollidableLayer = p_allbinaryCollidableLayer
     return 0
     return 0
 }
-function CollidableNeverCollideBehavior__m_collideInterface_2__pOO(this, p_ownerLayer, p_collidableInterfaceCompositeInterface,    l_ownerLayer, l_collidableInterfaceCompositeInterface) {
+function CollidableNeverCollideBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(this, p_ownerLayer, p_collidableInterfaceCompositeInterface,    l_ownerLayer, l_collidableInterfaceCompositeInterface) {
     l_ownerLayer = p_ownerLayer
     l_collidableInterfaceCompositeInterface = p_collidableInterfaceCompositeInterface
     return 0
     return 0
 }
-function CollidableNeverCollideBehavior__m_isCollisionInterface_2__pOO(this, p_ownerLayer, p_collidableInterfaceCompositeInterface,    l_ownerLayer, l_collidableInterfaceCompositeInterface) {
+function CollidableNeverCollideBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(this, p_ownerLayer, p_collidableInterfaceCompositeInterface,    l_ownerLayer, l_collidableInterfaceCompositeInterface) {
     l_ownerLayer = p_ownerLayer
     l_collidableInterfaceCompositeInterface = p_collidableInterfaceCompositeInterface
     return 0

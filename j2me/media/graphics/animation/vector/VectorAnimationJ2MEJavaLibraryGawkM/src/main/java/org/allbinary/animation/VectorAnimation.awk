@@ -83,11 +83,11 @@ function VectorAnimation__init_3(this, p_currentPoints, p_basicColor, p_animatio
         return 0
     }
     VectorAnimation__initFields(this)
-    jm_setPoints_1__hA(this, l_currentPoints)
+    jm_setPoints_1__hA__xintAAA(this, l_currentPoints)
     if ((jexc != 0)) {
         return 0
     }
-    jm_setBasicColorP_1__hO(this, l_basicColor)
+    jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
     if ((jexc != 0)) {
         return 0
     }
@@ -104,13 +104,13 @@ function VectorAnimation__new_3(p_currentPoints, p_basicColor, p_animationBehavi
     return this
     return 0
 }
-function VectorAnimation__m_setBasicColorP_1__pO(this, p_basicColor,    l_basicColor, l_changed) {
+function VectorAnimation__m_setBasicColorP_1__pO__xBasicColor(this, p_basicColor,    l_basicColor, l_changed) {
     l_basicColor = p_basicColor
     l_changed = 0
     if (jt(jb((jt(jb((jm_getBasicColorP_0(this) == 0))) || jt(jb((jm_intValue_0(jm_getBasicColorP_0(this)) != jm_intValue_0(l_basicColor)))))))) {
         l_changed = 1
     }
-    IndexedAnimation__m_setBasicColorP_1__hO(this, l_basicColor)
+    IndexedAnimation__m_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
     if ((jexc != 0)) {
         return 0
     }
@@ -123,13 +123,13 @@ function VectorAnimation__m_setBasicColorP_1__pO(this, p_basicColor,    l_basicC
     return 0
     return 0
 }
-function VectorAnimation__m_changeBasicColor_1__pO(this, p_basicColor,    l_basicColor, l_changed) {
+function VectorAnimation__m_changeBasicColor_1__pO__xBasicColor(this, p_basicColor,    l_basicColor, l_changed) {
     l_basicColor = p_basicColor
     l_changed = 0
     if (jt(jb((jt(jb((jm_getChangeBasicColor_0(this) == 0))) || jt(jb((jm_intValue_0(jm_getChangeBasicColor_0(this)) != jm_intValue_0(l_basicColor)))))))) {
         l_changed = 1
     }
-    IndexedAnimation__m_changeBasicColor_1__hO(this, l_basicColor)
+    IndexedAnimation__m_changeBasicColor_1__hO__xBasicColor(this, l_basicColor)
     if ((jexc != 0)) {
         return 0
     }
@@ -187,7 +187,7 @@ function VectorAnimation__m_getSize_0(this) {
     return 0
     return 0
 }
-function VectorAnimation__m_setSequence_1__pA(this, p_sequence,    l_sequence) {
+function VectorAnimation__m_setSequence_1__pA__xintA(this, p_sequence,    l_sequence) {
     l_sequence = p_sequence
     return 0
     return 0
@@ -213,7 +213,7 @@ function VectorAnimation__m_previousFrame_0(this) {
     return 0
     return 0
 }
-function VectorAnimation__m_paintVectors_3__pOII(this, p_graphics, p_x, p_y,    l_graphics, l_x, l_y, l_nextPointX, l_nextPointY, l_nextPoint, l_point, l_currentPointsFrame, l_size, l_index, l_e) {
+function VectorAnimation__m_paintVectors_3__pOII__xGraphics_int_int(this, p_graphics, p_x, p_y,    l_graphics, l_x, l_y, l_nextPointX, l_nextPointY, l_nextPoint, l_point, l_currentPointsFrame, l_size, l_index, l_e) {
     l_graphics = p_graphics
     l_x = p_x
     l_y = p_y
@@ -262,7 +262,7 @@ function VectorAnimation__m_paintVectors_3__pOII(this, p_graphics, p_x, p_y,    
     if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
         l_e = jexc
         jexc = 0
-        jm_put_4__hSOSU(VectorAnimation__uget_logUtil(this), jgetf_EXCEPTION(VectorAnimation__uget_commonStrings(this)), this, jr_str(jr_lit("jls_1364e55f4f22e7a5")), l_e)
+        jm_put_4__hSOSU__xString_0_String_0(VectorAnimation__uget_logUtil(this), jgetf_EXCEPTION(VectorAnimation__uget_commonStrings(this)), this, jr_str(jr_lit("jls_1364e55f4f22e7a5")), l_e)
         if ((jexc != 0)) {
             return 0
         }
@@ -273,15 +273,15 @@ function VectorAnimation__m_paintVectors_3__pOII(this, p_graphics, p_x, p_y,    
     return 0
     return 0
 }
-function VectorAnimation__m_paintXY_3__pOII(this, p_graphics, p_x, p_y,    l_graphics, l_x, l_y) {
+function VectorAnimation__m_paintXY_3__pOII__xGraphics_int_int(this, p_graphics, p_x, p_y,    l_graphics, l_x, l_y) {
     l_graphics = p_graphics
     l_x = p_x
     l_y = p_y
-    jm_setBasicColorP_2__hOU(VectorAnimation__uget_basicSetColorUtil(this), l_graphics, VectorAnimation__uget_basicColor(this))
+    jm_setBasicColorP_2__hOU__xGraphics_0(VectorAnimation__uget_basicSetColorUtil(this), l_graphics, VectorAnimation__uget_basicColor(this))
     if ((jexc != 0)) {
         return 0
     }
-    jm_paintVectors_3__hOII(this, l_graphics, l_x, l_y)
+    jm_paintVectors_3__hOII__xGraphics_int_int(this, l_graphics, l_x, l_y)
     if ((jexc != 0)) {
         return 0
     }
@@ -308,7 +308,7 @@ function VectorAnimation__m_getPoints_1__pI(this, p_frame,    l_frame) {
     return 0
     return 0
 }
-function VectorAnimation__m_setPoints_1__pA(this, p_currentPoints,    l_currentPoints) {
+function VectorAnimation__m_setPoints_1__pA__xintAAA(this, p_currentPoints,    l_currentPoints) {
     l_currentPoints = p_currentPoints
     VectorAnimation__uset_currentPoints(this, l_currentPoints)
     VectorAnimation__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstance_1__hI(jr_alen(l_currentPoints)))

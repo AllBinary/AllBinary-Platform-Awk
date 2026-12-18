@@ -146,7 +146,7 @@ function GameConfigurationCentral__new_0(    this) {
     return this
     return 0
 }
-function GameConfigurationCentral__m_load_1__pO(this, p_abeClientInformation,    l_abeClientInformation, l_commonStrings, l_smallIntegerSingletonFactory, l_keyValuePersistance, l_list, l_hashtable, l_anyType, l_value, l_e) {
+function GameConfigurationCentral__m_load_1__pO__xAbeClientInformationInterface(this, p_abeClientInformation,    l_abeClientInformation, l_commonStrings, l_smallIntegerSingletonFactory, l_keyValuePersistance, l_list, l_hashtable, l_anyType, l_value, l_e) {
     l_abeClientInformation = p_abeClientInformation
     l_commonStrings = CommonStrings__s_getInstance_0()
     if ((jexc != 0)) {
@@ -165,7 +165,7 @@ function GameConfigurationCentral__m_load_1__pO(this, p_abeClientInformation,   
         if ((jexc != 0)) {
             break
         }
-        jm_loadAll_1__hO(l_keyValuePersistance, l_abeClientInformation)
+        jm_loadAll_1__hO__xAbeClientInformationInterface(l_keyValuePersistance, l_abeClientInformation)
         if ((jexc != 0)) {
             break
         }
@@ -182,7 +182,7 @@ function GameConfigurationCentral__m_load_1__pO(this, p_abeClientInformation,   
             if ((jexc != 0)) {
                 break
             }
-            l_value = jm_get_1__hO(l_hashtable, l_anyType)
+            l_value = jm_get_1__hO__xAny(l_hashtable, l_anyType)
             if ((jexc != 0)) {
                 break
             }
@@ -191,7 +191,7 @@ function GameConfigurationCentral__m_load_1__pO(this, p_abeClientInformation,   
                 break
             }
         } else {
-            jm_putF_3__hSOS(GameConfigurationCentral__uget_logUtil(this), jr_str(jr_lit("jls_d379385a34e0d34e")), this, jgetf_LOAD(l_commonStrings))
+            jm_putF_3__hSOS__xString_0_String(GameConfigurationCentral__uget_logUtil(this), jr_str(jr_lit("jls_d379385a34e0d34e")), this, jgetf_LOAD(l_commonStrings))
             if ((jexc != 0)) {
                 break
             }
@@ -201,7 +201,7 @@ function GameConfigurationCentral__m_load_1__pO(this, p_abeClientInformation,   
     if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
         l_e = jexc
         jexc = 0
-        jm_put_4__hSOSU(GameConfigurationCentral__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_LOAD(l_commonStrings), l_e)
+        jm_put_4__hSOSU__xString_0_String_0(GameConfigurationCentral__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_LOAD(l_commonStrings), l_e)
         if ((jexc != 0)) {
             return 0
         }

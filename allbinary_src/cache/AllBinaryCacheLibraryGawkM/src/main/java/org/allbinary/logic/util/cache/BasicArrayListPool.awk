@@ -57,7 +57,7 @@ function BasicArrayListPool__m_clear_0(this) {
     return 0
     return 0
 }
-function BasicArrayListPool__m_remove_1__pO(this, p_key,    l_key, l_size) {
+function BasicArrayListPool__m_remove_1__pO__xAny(this, p_key,    l_key, l_size) {
     l_key = p_key
     l_size = jm_size_0(BasicArrayListPool__uget_buffers(this))
     if ((jexc != 0)) {
@@ -66,12 +66,12 @@ function BasicArrayListPool__m_remove_1__pO(this, p_key,    l_key, l_size) {
     if (jt(jb((l_size > 0)))) {
         return jm_removeAt_1__hI(BasicArrayListPool__uget_buffers(this), ji((l_size - 1)))
     } else {
-        return jm_getInstance_1__hO(BasicArrayListPool__uget_cacheableInterfaceFactoryInterface(this), l_key)
+        return jm_getInstance_1__hO__xAny(BasicArrayListPool__uget_cacheableInterfaceFactoryInterface(this), l_key)
     }
     return 0
     return 0
 }
-function BasicArrayListPool__m_addAll_1__pO(this, p_usedList,    l_usedList, l_index, jfirst_N67181, l_anyType) {
+function BasicArrayListPool__m_addAll_1__pO__xBasicArrayList(this, p_usedList,    l_usedList, l_index, jfirst_N67181, l_anyType) {
     l_usedList = p_usedList
     l_index = jm_size_0(l_usedList)
     jfirst_N67181 = 1
@@ -84,7 +84,7 @@ function BasicArrayListPool__m_addAll_1__pO(this, p_usedList,    l_usedList, l_i
         if ((jexc != 0)) {
             break
         }
-        jm_add_1__hO(this, l_anyType)
+        jm_add_1__hO__xCacheableInterface(this, l_anyType)
         if ((jexc != 0)) {
             break
         }
@@ -99,7 +99,7 @@ function BasicArrayListPool__m_addAll_1__pO(this, p_usedList,    l_usedList, l_i
     return 0
     return 0
 }
-function BasicArrayListPool__m_releaseUsedBackToPool_1__pO(this, p_usedList,    l_usedList, l_index, jfirst_N67421, l_list) {
+function BasicArrayListPool__m_releaseUsedBackToPool_1__pO__xBasicArrayList(this, p_usedList,    l_usedList, l_index, jfirst_N67421, l_list) {
     l_usedList = p_usedList
     l_index = jm_size_0(l_usedList)
     jfirst_N67421 = 1
@@ -117,7 +117,7 @@ function BasicArrayListPool__m_releaseUsedBackToPool_1__pO(this, p_usedList,    
             if ((jexc != 0)) {
                 break
             }
-            jm_add_1__hO(this, l_list)
+            jm_add_1__hO__xBasicArrayListCacheable(this, l_list)
             if ((jexc != 0)) {
                 break
             }

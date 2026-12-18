@@ -49,7 +49,7 @@ function StringMaker__m_append_1__pS(this, p_string,    l_string, l_stringLength
     if ((jexc != 0)) {
         return 0
     }
-    jm_getChars_4__hIIAI(l_string, 0, l_stringLength, StringMaker__uget_charArray(this), StringMaker__uget_currentLength(this))
+    jm_getChars_4__hIIAI__xint_int_0_int(l_string, 0, l_stringLength, StringMaker__uget_charArray(this), StringMaker__uget_currentLength(this))
     if ((jexc != 0)) {
         return 0
     }
@@ -72,7 +72,7 @@ function StringMaker__m_appendchar_1__pC(this, p_c,    l_c) {
     return 0
     return 0
 }
-function StringMaker__m_appendCharArray_3__pAII(this, p_charArray, p_start, p_end,    l_charArray, l_start, l_end, l_index, jfirst_N67312) {
+function StringMaker__m_appendCharArray_3__pAII__xcharA_int_int(this, p_charArray, p_start, p_end,    l_charArray, l_start, l_end, l_index, jfirst_N67312) {
     l_charArray = p_charArray
     l_start = p_start
     l_end = p_end

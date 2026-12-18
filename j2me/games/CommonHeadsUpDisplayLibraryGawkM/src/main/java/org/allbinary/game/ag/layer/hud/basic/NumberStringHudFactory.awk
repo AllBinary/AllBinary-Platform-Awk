@@ -93,7 +93,7 @@ function NumberStringHudFactory__m_createHud_0(this,    l_e, l_logUtil, l_common
         if ((jexc != 0)) {
             return 0
         }
-        jm_put_4__hSOSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings), l_e)
+        jm_put_4__hSOSU__xString_0_String_0(l_logUtil, jgetf_EXCEPTION(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings), l_e)
         if ((jexc != 0)) {
             return 0
         }

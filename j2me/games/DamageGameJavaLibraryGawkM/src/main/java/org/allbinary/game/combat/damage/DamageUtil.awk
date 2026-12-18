@@ -76,7 +76,7 @@ function DamageUtil__new_0(    this) {
     return this
     return 0
 }
-function DamageUtil__m_process_2__pOO(this, p_damageableInterface, p_damageableInterface2,    l_damageableInterface, l_damageableInterface2) {
+function DamageUtil__m_process_2__pOO__xDamageableInterface_DamageableInterface(this, p_damageableInterface, p_damageableInterface2,    l_damageableInterface, l_damageableInterface2) {
     l_damageableInterface = p_damageableInterface
     l_damageableInterface2 = p_damageableInterface2
     jm_damage_2__hII(l_damageableInterface, jm_getDamage_1__hI(l_damageableInterface2, 0), 0)
@@ -86,7 +86,7 @@ function DamageUtil__m_process_2__pOO(this, p_damageableInterface, p_damageableI
     return 0
     return 0
 }
-function DamageUtil__m_debugDamage_2__pOO(this, p_collidableInterfaceCompositeInterface1, p_collidableInterfaceCompositeInterface,    l_collidableInterfaceCompositeInterface1, l_collidableInterfaceCompositeInterface, l_collidableDestroyableDamageableLayer, l_damage, l_stringBuffer) {
+function DamageUtil__m_debugDamage_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(this, p_collidableInterfaceCompositeInterface1, p_collidableInterfaceCompositeInterface,    l_collidableInterfaceCompositeInterface1, l_collidableInterfaceCompositeInterface, l_collidableDestroyableDamageableLayer, l_damage, l_stringBuffer) {
     l_collidableInterfaceCompositeInterface1 = p_collidableInterfaceCompositeInterface1
     l_collidableInterfaceCompositeInterface = p_collidableInterfaceCompositeInterface
     l_collidableDestroyableDamageableLayer = l_collidableInterfaceCompositeInterface
@@ -123,7 +123,7 @@ function DamageUtil__m_debugDamage_2__pOO(this, p_collidableInterfaceCompositeIn
         if ((jexc != 0)) {
             return 0
         }
-        jm_putF_3__hSOS(DamageUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), l_collidableInterfaceCompositeInterface1, DamageUtil__uget_COLLIDE(this))
+        jm_putF_3__hSOS__xString_CollidableCompositeLayer_String(DamageUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), l_collidableInterfaceCompositeInterface1, DamageUtil__uget_COLLIDE(this))
         if ((jexc != 0)) {
             return 0
         }

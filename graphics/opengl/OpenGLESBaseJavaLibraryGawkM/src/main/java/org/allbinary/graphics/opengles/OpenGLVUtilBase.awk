@@ -47,7 +47,7 @@ function OpenGLVUtilBase__new_0(    this) {
     return this
     return 0
 }
-function OpenGLVUtilBase__m_glTexEnvix_4__pOIII(this, p_gl, p_target, p_pname, p_param,    l_gl, l_target, l_pname, l_param) {
+function OpenGLVUtilBase__m_glTexEnvix_4__pOIII__xGL10_int_int_int(this, p_gl, p_target, p_pname, p_param,    l_gl, l_target, l_pname, l_param) {
     l_gl = p_gl
     l_target = p_target
     l_pname = p_pname
@@ -55,7 +55,7 @@ function OpenGLVUtilBase__m_glTexEnvix_4__pOIII(this, p_gl, p_target, p_pname, p
     return 0
     return 0
 }
-function OpenGLVUtilBase__m_glTexParameterix_4__pOIII(this, p_gl, p_target, p_pname, p_param,    l_gl, l_target, l_pname, l_param) {
+function OpenGLVUtilBase__m_glTexParameterix_4__pOIII__xGL10_int_int_int(this, p_gl, p_target, p_pname, p_param,    l_gl, l_target, l_pname, l_param) {
     l_gl = p_gl
     l_target = p_target
     l_pname = p_pname
@@ -63,7 +63,7 @@ function OpenGLVUtilBase__m_glTexParameterix_4__pOIII(this, p_gl, p_target, p_pn
     return 0
     return 0
 }
-function OpenGLVUtilBase__m_glGenerateMipmap_4__pOIIZ(this, p_gl, p_textureId, p_target, p_generateMipMap,    l_gl, l_textureId, l_target, l_generateMipMap) {
+function OpenGLVUtilBase__m_glGenerateMipmap_4__pOIIZ__xGL10_int_int_boolean(this, p_gl, p_textureId, p_target, p_generateMipMap,    l_gl, l_textureId, l_target, l_generateMipMap) {
     l_gl = p_gl
     l_textureId = p_textureId
     l_target = p_target

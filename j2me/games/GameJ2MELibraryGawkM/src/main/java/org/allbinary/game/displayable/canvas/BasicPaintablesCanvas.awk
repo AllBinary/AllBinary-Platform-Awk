@@ -41,7 +41,7 @@ function BasicPaintablesCanvas__init_4(this, p_cmdListener, p_name, p_allBinaryG
     }
     BasicPaintablesCanvas__initFields(this)
     BasicPaintablesCanvas__uset_paintableArray(this, l_paintableArray)
-    BasicPaintablesCanvas__uset_colorFillPaintable(this, jm_getInstance_2__hUZ(ColorFillPaintableFactory__s_getInstance_0(), jm_getBackgroundBasicColor_0(l_allBinaryGameLayerManager), 0))
+    BasicPaintablesCanvas__uset_colorFillPaintable(this, jm_getInstance_2__hUZ__x0_boolean(ColorFillPaintableFactory__s_getInstance_0(), jm_getBackgroundBasicColor_0(l_allBinaryGameLayerManager), 0))
     if ((jexc != 0)) {
         return 0
     }
@@ -58,9 +58,9 @@ function BasicPaintablesCanvas__new_4(p_cmdListener, p_name, p_allBinaryGameLaye
     return this
     return 0
 }
-function BasicPaintablesCanvas__m_paint_1__pO(this, p_graphics,    l_graphics, l_index, jfirst_N78999) {
+function BasicPaintablesCanvas__m_paint_1__pO__xGraphics(this, p_graphics,    l_graphics, l_index, jfirst_N79104) {
     l_graphics = p_graphics
-    jm_paint_1__hO(BasicPaintablesCanvas__uget_colorFillPaintable(this), l_graphics)
+    jm_paint_1__hO__xGraphics(BasicPaintablesCanvas__uget_colorFillPaintable(this), l_graphics)
     if ((jexc != 0)) {
         return 0
     }
@@ -69,16 +69,16 @@ function BasicPaintablesCanvas__m_paint_1__pO(this, p_graphics,    l_graphics, l
         return 0
     }
     l_index = ji((jr_alen(BasicPaintablesCanvas__uget_paintableArray(this)) - 1))
-    jfirst_N78999 = 1
+    jfirst_N79104 = 1
     while (1) {
-        if ((!jfirst_N78999)) {
+        if ((!jfirst_N79104)) {
             l_index = ji((l_index - 1))
         }
-        jfirst_N78999 = 0
+        jfirst_N79104 = 0
         if ((!jt(jb((l_index >= 0))))) {
             break
         }
-        jm_paint_1__hO(jr_aget(BasicPaintablesCanvas__uget_paintableArray(this), l_index), l_graphics)
+        jm_paint_1__hO__xGraphics(jr_aget(BasicPaintablesCanvas__uget_paintableArray(this), l_index), l_graphics)
         if ((jexc != 0)) {
             break
         }
@@ -86,7 +86,7 @@ function BasicPaintablesCanvas__m_paint_1__pO(this, p_graphics,    l_graphics, l
     if ((jexc != 0)) {
         return 0
     }
-    GameCommandCanvas__m_paint_1__hO(this, l_graphics)
+    GameCommandCanvas__m_paint_1__hO__xGraphics(this, l_graphics)
     if ((jexc != 0)) {
         return 0
     }

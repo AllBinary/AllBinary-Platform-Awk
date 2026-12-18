@@ -65,7 +65,7 @@ function DemoRunnable__new_1(p_demoGameMidlet,    this) {
 }
 function DemoRunnable__m_run_0(this,    l_e) {
     while (1) {
-        jm_putF_3__hSOS(DemoRunnable__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jr_str(jr_lit("jls_bbf8dd7014fa60f2")))), this, jgetf_RUN(DemoRunnable__uget_commonStrings(this)))
+        jm_putF_3__hSOS__xString_0_String(DemoRunnable__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jr_str(jr_lit("jls_bbf8dd7014fa60f2")))), this, jgetf_RUN(DemoRunnable__uget_commonStrings(this)))
         if ((jexc != 0)) {
             break
         }
@@ -93,7 +93,7 @@ function DemoRunnable__m_run_0(this,    l_e) {
         if ((jexc != 0)) {
             break
         }
-        jm_putF_3__hSOS(DemoRunnable__uget_logUtil(this), jgetf_END_RUNNABLE(DemoRunnable__uget_commonStrings(this)), this, jgetf_RUN(DemoRunnable__uget_commonStrings(this)))
+        jm_putF_3__hSOS__xString_0_String(DemoRunnable__uget_logUtil(this), jgetf_END_RUNNABLE(DemoRunnable__uget_commonStrings(this)), this, jgetf_RUN(DemoRunnable__uget_commonStrings(this)))
         if ((jexc != 0)) {
             break
         }
@@ -102,7 +102,7 @@ function DemoRunnable__m_run_0(this,    l_e) {
     if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
         l_e = jexc
         jexc = 0
-        jm_put_4__hSOSU(DemoRunnable__uget_logUtil(this), jgetf_EXCEPTION(DemoRunnable__uget_commonStrings(this)), this, jgetf_RUN(DemoRunnable__uget_commonStrings(this)), l_e)
+        jm_put_4__hSOSU__xString_0_String_0(DemoRunnable__uget_logUtil(this), jgetf_EXCEPTION(DemoRunnable__uget_commonStrings(this)), this, jgetf_RUN(DemoRunnable__uget_commonStrings(this)), l_e)
         if ((jexc != 0)) {
             return 0
         }

@@ -94,9 +94,9 @@ function RaceTrackAdjacentDropLayerFactory__m_getRandomInstance_0(this) {
     return 0
     return 0
 }
-function RaceTrackAdjacentDropLayerFactory__m_add_1__pO(this, p_layerInterfaceFactoryInterface,    l_layerInterfaceFactoryInterface) {
+function RaceTrackAdjacentDropLayerFactory__m_add_1__pO__xLayerInterfaceFactoryInterface(this, p_layerInterfaceFactoryInterface,    l_layerInterfaceFactoryInterface) {
     l_layerInterfaceFactoryInterface = p_layerInterfaceFactoryInterface
-    jm_add_1__hO(RaceTrackAdjacentDropLayerFactory__uget_list(this), l_layerInterfaceFactoryInterface)
+    jm_add_1__hO__xLayerInterfaceFactoryInterface(RaceTrackAdjacentDropLayerFactory__uget_list(this), l_layerInterfaceFactoryInterface)
     if ((jexc != 0)) {
         return 0
     }

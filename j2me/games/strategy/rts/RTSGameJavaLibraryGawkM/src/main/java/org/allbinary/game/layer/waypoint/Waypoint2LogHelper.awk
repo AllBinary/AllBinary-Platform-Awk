@@ -66,14 +66,14 @@ function Waypoint2LogHelper__s_getInstance_0() {
     return 0
     return 0
 }
-function Waypoint2LogHelper__m_initRange_3__pOII(this, p_associatedAdvancedRTSGameLayer, p_closeRange, p_sensorRange,    l_associatedAdvancedRTSGameLayer, l_closeRange, l_sensorRange) {
+function Waypoint2LogHelper__m_initRange_3__pOII__xPathFindingLayerInterface_int_int(this, p_associatedAdvancedRTSGameLayer, p_closeRange, p_sensorRange,    l_associatedAdvancedRTSGameLayer, l_closeRange, l_sensorRange) {
     l_associatedAdvancedRTSGameLayer = p_associatedAdvancedRTSGameLayer
     l_closeRange = p_closeRange
     l_sensorRange = p_sensorRange
     return 0
     return 0
 }
-function Waypoint2LogHelper__m_processPossibleTarget_6__pOOOIZZ(this, p_associatedAdvancedRTSGameLayer, p_unitWaypointBehavior2, p_layerInterface, p_anotherTargetDistance, p_isShorterThanCurrentTargetDistance, p_isCurrentTargetDestroyed,    l_associatedAdvancedRTSGameLayer, l_unitWaypointBehavior2, l_layerInterface, l_anotherTargetDistance, l_isShorterThanCurrentTargetDistance, l_isCurrentTargetDestroyed) {
+function Waypoint2LogHelper__m_processPossibleTarget_6__pOOOIZZ__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int_boolean_boolean(this, p_associatedAdvancedRTSGameLayer, p_unitWaypointBehavior2, p_layerInterface, p_anotherTargetDistance, p_isShorterThanCurrentTargetDistance, p_isCurrentTargetDestroyed,    l_associatedAdvancedRTSGameLayer, l_unitWaypointBehavior2, l_layerInterface, l_anotherTargetDistance, l_isShorterThanCurrentTargetDistance, l_isCurrentTargetDestroyed) {
     l_associatedAdvancedRTSGameLayer = p_associatedAdvancedRTSGameLayer
     l_unitWaypointBehavior2 = p_unitWaypointBehavior2
     l_layerInterface = p_layerInterface
@@ -83,7 +83,7 @@ function Waypoint2LogHelper__m_processPossibleTarget_6__pOOOIZZ(this, p_associat
     return 0
     return 0
 }
-function Waypoint2LogHelper__m_processSetTarget_4__pOOOI(this, p_associatedAdvancedRTSGameLayer, p_unitWaypointBehavior2, p_layerInterface, p_anotherTargetDistance,    l_associatedAdvancedRTSGameLayer, l_unitWaypointBehavior2, l_layerInterface, l_anotherTargetDistance) {
+function Waypoint2LogHelper__m_processSetTarget_4__pOOOI__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int(this, p_associatedAdvancedRTSGameLayer, p_unitWaypointBehavior2, p_layerInterface, p_anotherTargetDistance,    l_associatedAdvancedRTSGameLayer, l_unitWaypointBehavior2, l_layerInterface, l_anotherTargetDistance) {
     l_associatedAdvancedRTSGameLayer = p_associatedAdvancedRTSGameLayer
     l_unitWaypointBehavior2 = p_unitWaypointBehavior2
     l_layerInterface = p_layerInterface
@@ -91,7 +91,7 @@ function Waypoint2LogHelper__m_processSetTarget_4__pOOOI(this, p_associatedAdvan
     return 0
     return 0
 }
-function Waypoint2LogHelper__m_processPossibleTargetCloser_4__pOOOI(this, p_associatedAdvancedRTSGameLayer, p_unitWaypointBehavior2, p_layerInterface, p_anotherTargetDistance,    l_associatedAdvancedRTSGameLayer, l_unitWaypointBehavior2, l_layerInterface, l_anotherTargetDistance) {
+function Waypoint2LogHelper__m_processPossibleTargetCloser_4__pOOOI__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int(this, p_associatedAdvancedRTSGameLayer, p_unitWaypointBehavior2, p_layerInterface, p_anotherTargetDistance,    l_associatedAdvancedRTSGameLayer, l_unitWaypointBehavior2, l_layerInterface, l_anotherTargetDistance) {
     l_associatedAdvancedRTSGameLayer = p_associatedAdvancedRTSGameLayer
     l_unitWaypointBehavior2 = p_unitWaypointBehavior2
     l_layerInterface = p_layerInterface
@@ -99,7 +99,7 @@ function Waypoint2LogHelper__m_processPossibleTargetCloser_4__pOOOI(this, p_asso
     return 0
     return 0
 }
-function Waypoint2LogHelper__m_setTarget_4__pOOOI(this, p_associatedAdvancedRTSGameLayer, p_unitWaypointBehavior2, p_layerInterface, p_anotherTargetDistance,    l_associatedAdvancedRTSGameLayer, l_unitWaypointBehavior2, l_layerInterface, l_anotherTargetDistance) {
+function Waypoint2LogHelper__m_setTarget_4__pOOOI__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int(this, p_associatedAdvancedRTSGameLayer, p_unitWaypointBehavior2, p_layerInterface, p_anotherTargetDistance,    l_associatedAdvancedRTSGameLayer, l_unitWaypointBehavior2, l_layerInterface, l_anotherTargetDistance) {
     l_associatedAdvancedRTSGameLayer = p_associatedAdvancedRTSGameLayer
     l_unitWaypointBehavior2 = p_unitWaypointBehavior2
     l_layerInterface = p_layerInterface
@@ -107,18 +107,18 @@ function Waypoint2LogHelper__m_setTarget_4__pOOOI(this, p_associatedAdvancedRTSG
     return 0
     return 0
 }
-function Waypoint2LogHelper__m_setTargetPath_1__pO(this, p_associatedAdvancedRTSGameLayer,    l_associatedAdvancedRTSGameLayer) {
+function Waypoint2LogHelper__m_setTargetPath_1__pO__xPathFindingLayerInterface(this, p_associatedAdvancedRTSGameLayer,    l_associatedAdvancedRTSGameLayer) {
     l_associatedAdvancedRTSGameLayer = p_associatedAdvancedRTSGameLayer
     return 0
     return 0
 }
-function Waypoint2LogHelper__m_setTargetPathIgnoreNewPath_2__pOO(this, p_associatedAdvancedRTSGameLayer, p_unitWaypointBehavior2,    l_associatedAdvancedRTSGameLayer, l_unitWaypointBehavior2) {
+function Waypoint2LogHelper__m_setTargetPathIgnoreNewPath_2__pOO__xPathFindingLayerInterface_WaypointBehaviorBase(this, p_associatedAdvancedRTSGameLayer, p_unitWaypointBehavior2,    l_associatedAdvancedRTSGameLayer, l_unitWaypointBehavior2) {
     l_associatedAdvancedRTSGameLayer = p_associatedAdvancedRTSGameLayer
     l_unitWaypointBehavior2 = p_unitWaypointBehavior2
     return 0
     return 0
 }
-function Waypoint2LogHelper__m_processWaypoint_4__pOOOI(this, p_associatedAdvancedRTSGameLayer, p_unitWaypointBehavior2, p_targetLayer, p_size,    l_associatedAdvancedRTSGameLayer, l_unitWaypointBehavior2, l_targetLayer, l_size) {
+function Waypoint2LogHelper__m_processWaypoint_4__pOOOI__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int(this, p_associatedAdvancedRTSGameLayer, p_unitWaypointBehavior2, p_targetLayer, p_size,    l_associatedAdvancedRTSGameLayer, l_unitWaypointBehavior2, l_targetLayer, l_size) {
     l_associatedAdvancedRTSGameLayer = p_associatedAdvancedRTSGameLayer
     l_unitWaypointBehavior2 = p_unitWaypointBehavior2
     l_targetLayer = p_targetLayer
@@ -126,49 +126,49 @@ function Waypoint2LogHelper__m_processWaypoint_4__pOOOI(this, p_associatedAdvanc
     return 0
     return 0
 }
-function Waypoint2LogHelper__m_processWaypointTracked_2__pOO(this, p_associatedAdvancedRTSGameLayer, p_unitWaypointBehavior2,    l_associatedAdvancedRTSGameLayer, l_unitWaypointBehavior2) {
+function Waypoint2LogHelper__m_processWaypointTracked_2__pOO__xPathFindingLayerInterface_WaypointBehaviorBase(this, p_associatedAdvancedRTSGameLayer, p_unitWaypointBehavior2,    l_associatedAdvancedRTSGameLayer, l_unitWaypointBehavior2) {
     l_associatedAdvancedRTSGameLayer = p_associatedAdvancedRTSGameLayer
     l_unitWaypointBehavior2 = p_unitWaypointBehavior2
     return 0
     return 0
 }
-function Waypoint2LogHelper__m_processWaypointTrackedVisit_2__pOO(this, p_associatedAdvancedRTSGameLayer, p_geographicMapCellPosition,    l_associatedAdvancedRTSGameLayer, l_geographicMapCellPosition) {
+function Waypoint2LogHelper__m_processWaypointTrackedVisit_2__pOO__xPathFindingLayerInterface_GeographicMapCellPosition(this, p_associatedAdvancedRTSGameLayer, p_geographicMapCellPosition,    l_associatedAdvancedRTSGameLayer, l_geographicMapCellPosition) {
     l_associatedAdvancedRTSGameLayer = p_associatedAdvancedRTSGameLayer
     l_geographicMapCellPosition = p_geographicMapCellPosition
     return 0
     return 0
 }
-function Waypoint2LogHelper__m_processWaypointTrackedWithoutProgress_2__pOS(this, p_associatedAdvancedRTSGameLayer, p_reason,    l_associatedAdvancedRTSGameLayer, l_reason) {
+function Waypoint2LogHelper__m_processWaypointTrackedWithoutProgress_2__pOS__xPathFindingLayerInterface_String(this, p_associatedAdvancedRTSGameLayer, p_reason,    l_associatedAdvancedRTSGameLayer, l_reason) {
     l_associatedAdvancedRTSGameLayer = p_associatedAdvancedRTSGameLayer
     l_reason = p_reason
     return 0
     return 0
 }
-function Waypoint2LogHelper__m_wander_1__pO(this, p_associatedAdvancedRTSGameLayer,    l_associatedAdvancedRTSGameLayer) {
+function Waypoint2LogHelper__m_wander_1__pO__xPathFindingLayerInterface(this, p_associatedAdvancedRTSGameLayer,    l_associatedAdvancedRTSGameLayer) {
     l_associatedAdvancedRTSGameLayer = p_associatedAdvancedRTSGameLayer
     return 0
     return 0
 }
-function Waypoint2LogHelper__m_targetDestroyed_1__pO(this, p_associatedAdvancedRTSGameLayer,    l_associatedAdvancedRTSGameLayer) {
+function Waypoint2LogHelper__m_targetDestroyed_1__pO__xPathFindingLayerInterface(this, p_associatedAdvancedRTSGameLayer,    l_associatedAdvancedRTSGameLayer) {
     l_associatedAdvancedRTSGameLayer = p_associatedAdvancedRTSGameLayer
     return 0
     return 0
 }
-function Waypoint2LogHelper__m_processTargeting_3__pOII(this, p_associatedAdvancedRTSGameLayer, p_dx, p_dy,    l_associatedAdvancedRTSGameLayer, l_dx, l_dy) {
-    l_associatedAdvancedRTSGameLayer = p_associatedAdvancedRTSGameLayer
-    l_dx = p_dx
-    l_dy = p_dy
-    return 0
-    return 0
-}
-function Waypoint2LogHelper__m_processTargetingNonWayPoint_3__pOII(this, p_associatedAdvancedRTSGameLayer, p_dx, p_dy,    l_associatedAdvancedRTSGameLayer, l_dx, l_dy) {
+function Waypoint2LogHelper__m_processTargeting_3__pOII__xPathFindingLayerInterface_int_int(this, p_associatedAdvancedRTSGameLayer, p_dx, p_dy,    l_associatedAdvancedRTSGameLayer, l_dx, l_dy) {
     l_associatedAdvancedRTSGameLayer = p_associatedAdvancedRTSGameLayer
     l_dx = p_dx
     l_dy = p_dy
     return 0
     return 0
 }
-function Waypoint2LogHelper__m_removeWaypoint_4__pOOOS(this, p_associatedAdvancedRTSGameLayer, p_unitWaypointBehavior2, p_waypointLayer, p_reason,    l_associatedAdvancedRTSGameLayer, l_unitWaypointBehavior2, l_waypointLayer, l_reason) {
+function Waypoint2LogHelper__m_processTargetingNonWayPoint_3__pOII__xPathFindingLayerInterface_int_int(this, p_associatedAdvancedRTSGameLayer, p_dx, p_dy,    l_associatedAdvancedRTSGameLayer, l_dx, l_dy) {
+    l_associatedAdvancedRTSGameLayer = p_associatedAdvancedRTSGameLayer
+    l_dx = p_dx
+    l_dy = p_dy
+    return 0
+    return 0
+}
+function Waypoint2LogHelper__m_removeWaypoint_4__pOOOS__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_String(this, p_associatedAdvancedRTSGameLayer, p_unitWaypointBehavior2, p_waypointLayer, p_reason,    l_associatedAdvancedRTSGameLayer, l_unitWaypointBehavior2, l_waypointLayer, l_reason) {
     l_associatedAdvancedRTSGameLayer = p_associatedAdvancedRTSGameLayer
     l_unitWaypointBehavior2 = p_unitWaypointBehavior2
     l_waypointLayer = p_waypointLayer
@@ -176,30 +176,30 @@ function Waypoint2LogHelper__m_removeWaypoint_4__pOOOS(this, p_associatedAdvance
     return 0
     return 0
 }
-function Waypoint2LogHelper__m_removeWaypointList_3__pOOO(this, p_associatedAdvancedRTSGameLayer, p_unitWaypointBehavior2, p_list,    l_associatedAdvancedRTSGameLayer, l_unitWaypointBehavior2, l_list) {
+function Waypoint2LogHelper__m_removeWaypointList_3__pOOO__xPathFindingLayerInterface_WaypointBehaviorBase_BasicArrayList(this, p_associatedAdvancedRTSGameLayer, p_unitWaypointBehavior2, p_list,    l_associatedAdvancedRTSGameLayer, l_unitWaypointBehavior2, l_list) {
     l_associatedAdvancedRTSGameLayer = p_associatedAdvancedRTSGameLayer
     l_unitWaypointBehavior2 = p_unitWaypointBehavior2
     l_list = p_list
     return 0
     return 0
 }
-function Waypoint2LogHelper__m_removeWaypointClear_1__pO(this, p_associatedAdvancedRTSGameLayer,    l_associatedAdvancedRTSGameLayer) {
+function Waypoint2LogHelper__m_removeWaypointClear_1__pO__xPathFindingLayerInterface(this, p_associatedAdvancedRTSGameLayer,    l_associatedAdvancedRTSGameLayer) {
     l_associatedAdvancedRTSGameLayer = p_associatedAdvancedRTSGameLayer
     return 0
     return 0
 }
-function Waypoint2LogHelper__m_clearTarget_1__pO(this, p_associatedAdvancedRTSGameLayer,    l_associatedAdvancedRTSGameLayer) {
+function Waypoint2LogHelper__m_clearTarget_1__pO__xPathFindingLayerInterface(this, p_associatedAdvancedRTSGameLayer,    l_associatedAdvancedRTSGameLayer) {
     l_associatedAdvancedRTSGameLayer = p_associatedAdvancedRTSGameLayer
     return 0
     return 0
 }
-function Waypoint2LogHelper__m_addWaypointFromUser_2__pOO(this, p_associatedAdvancedRTSGameLayer, p_advancedRTSGameLayer,    l_associatedAdvancedRTSGameLayer, l_advancedRTSGameLayer) {
+function Waypoint2LogHelper__m_addWaypointFromUser_2__pOO__xPathFindingLayerInterface_PathFindingLayerInterface(this, p_associatedAdvancedRTSGameLayer, p_advancedRTSGameLayer,    l_associatedAdvancedRTSGameLayer, l_advancedRTSGameLayer) {
     l_associatedAdvancedRTSGameLayer = p_associatedAdvancedRTSGameLayer
     l_advancedRTSGameLayer = p_advancedRTSGameLayer
     return 0
     return 0
 }
-function Waypoint2LogHelper__m_targetMovedSoRetarget_1__pO(this, p_associatedAdvancedRTSGameLayer,    l_associatedAdvancedRTSGameLayer) {
+function Waypoint2LogHelper__m_targetMovedSoRetarget_1__pO__xPathFindingLayerInterface(this, p_associatedAdvancedRTSGameLayer,    l_associatedAdvancedRTSGameLayer) {
     l_associatedAdvancedRTSGameLayer = p_associatedAdvancedRTSGameLayer
     return 0
     return 0

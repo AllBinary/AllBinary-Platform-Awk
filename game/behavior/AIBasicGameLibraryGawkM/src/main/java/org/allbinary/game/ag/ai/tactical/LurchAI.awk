@@ -55,7 +55,7 @@ function LurchAI__new_2(p_ownerLayerInterface, p_gameInput,    this) {
     return this
     return 0
 }
-function LurchAI__m_processAI_1__pO(this, p_allBinaryLayerManager,    l_allBinaryLayerManager, l_ownerLayerInterface, l_x) {
+function LurchAI__m_processAI_1__pO__xAllBinaryLayerManager(this, p_allBinaryLayerManager,    l_allBinaryLayerManager, l_ownerLayerInterface, l_x) {
     l_allBinaryLayerManager = p_allBinaryLayerManager
     if (jt(jb((LurchAI__uget_currentSpeed(this) == ((-1)))))) {
         LurchAI__uset_currentSpeed(this, 5)

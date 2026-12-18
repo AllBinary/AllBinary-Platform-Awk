@@ -47,17 +47,17 @@ function LayerManagerEventListener__new_0(    this) {
     return this
     return 0
 }
-function LayerManagerEventListener__m_onEvent_1__pO(this, p_eventObject,    l_eventObject) {
+function LayerManagerEventListener__m_onEvent_1__pO__xAllBinaryEventObject(this, p_eventObject,    l_eventObject) {
     l_eventObject = p_eventObject
     return 0
     return 0
 }
-function LayerManagerEventListener__m_onCreateLayerManagerEvent_1__pO(this, p_layerManagerEvent,    l_layerManagerEvent) {
+function LayerManagerEventListener__m_onCreateLayerManagerEvent_1__pO__xLayerManagerEvent(this, p_layerManagerEvent,    l_layerManagerEvent) {
     l_layerManagerEvent = p_layerManagerEvent
     return 0
     return 0
 }
-function LayerManagerEventListener__m_onDeleteLayerManagerEvent_1__pO(this, p_layerManagerEvent,    l_layerManagerEvent) {
+function LayerManagerEventListener__m_onDeleteLayerManagerEvent_1__pO__xLayerManagerEvent(this, p_layerManagerEvent,    l_layerManagerEvent) {
     l_layerManagerEvent = p_layerManagerEvent
     return 0
     return 0

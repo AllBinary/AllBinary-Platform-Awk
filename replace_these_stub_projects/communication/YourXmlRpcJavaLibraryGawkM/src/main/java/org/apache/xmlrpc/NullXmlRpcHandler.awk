@@ -60,7 +60,7 @@ function NullXmlRpcHandler__new_0(    this) {
     return this
     return 0
 }
-function NullXmlRpcHandler__m_execute_2__pSO(this, p_method, p_params,    l_method, l_params) {
+function NullXmlRpcHandler__m_execute_2__pSO__xString_BasicArrayList(this, p_method, p_params,    l_method, l_params) {
     l_method = p_method
     l_params = p_params
     return jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())

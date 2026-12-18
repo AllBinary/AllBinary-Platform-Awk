@@ -52,7 +52,7 @@ function ImageArrayBaseRotationAnimation__init_3(this, p_originalImageArray, p_a
     }
     ImageArrayBaseRotationAnimation__initFields(this)
     ImageArrayBaseRotationAnimation__uset_originalImageArray(this, l_originalImageArray)
-    jm_setImageArray_1__hU(this, jm_getImageArray_1__hA(ImageArrayBaseRotationAnimation__uget_imageModifierUtil(this), l_originalImageArray))
+    jm_setImageArray_1__hU(this, jm_getImageArray_1__hA__xImageA(ImageArrayBaseRotationAnimation__uget_imageModifierUtil(this), l_originalImageArray))
     if ((jexc != 0)) {
         return 0
     }
@@ -93,7 +93,7 @@ function ImageArrayBaseRotationAnimation__m_setAlpha_1__pI(this, p_alpha,    l_a
         if ((jexc != 0)) {
             return 0
         }
-        jm_setAlpha_4__hOOIU(ImageArrayBaseRotationAnimation__uget_imageModifierUtil(this), jr_aget(ImageArrayBaseRotationAnimation__uget_originalImageArray(this), l_index), jr_aget(ImageArrayBaseRotationAnimation__uget_imageArray(this), l_index), l_index, ImageArrayBaseRotationAnimation__uget_alphaP(this))
+        jm_setAlpha_4__hOOIU__x0_0_int_0(ImageArrayBaseRotationAnimation__uget_imageModifierUtil(this), jr_aget(ImageArrayBaseRotationAnimation__uget_originalImageArray(this), l_index), jr_aget(ImageArrayBaseRotationAnimation__uget_imageArray(this), l_index), l_index, ImageArrayBaseRotationAnimation__uget_alphaP(this))
         if ((jexc != 0)) {
             return 0
         }
@@ -110,7 +110,7 @@ function ImageArrayBaseRotationAnimation__m_nextRotation_0(this,    l_index) {
     if ((jexc != 0)) {
         return 0
     }
-    jm_setAlpha_4__hOOIU(ImageArrayBaseRotationAnimation__uget_imageModifierUtil(this), jr_aget(ImageArrayBaseRotationAnimation__uget_originalImageArray(this), l_index), jr_aget(ImageArrayBaseRotationAnimation__uget_imageArray(this), l_index), l_index, ImageArrayBaseRotationAnimation__uget_alphaP(this))
+    jm_setAlpha_4__hOOIU__x0_0_int_0(ImageArrayBaseRotationAnimation__uget_imageModifierUtil(this), jr_aget(ImageArrayBaseRotationAnimation__uget_originalImageArray(this), l_index), jr_aget(ImageArrayBaseRotationAnimation__uget_imageArray(this), l_index), l_index, ImageArrayBaseRotationAnimation__uget_alphaP(this))
     if ((jexc != 0)) {
         return 0
     }
@@ -130,7 +130,7 @@ function ImageArrayBaseRotationAnimation__m_previousRotation_0(this,    l_index)
     if ((jexc != 0)) {
         return 0
     }
-    jm_setAlpha_4__hOOIU(ImageArrayBaseRotationAnimation__uget_imageModifierUtil(this), jr_aget(ImageArrayBaseRotationAnimation__uget_originalImageArray(this), l_index), jr_aget(ImageArrayBaseRotationAnimation__uget_imageArray(this), l_index), l_index, ImageArrayBaseRotationAnimation__uget_alphaP(this))
+    jm_setAlpha_4__hOOIU__x0_0_int_0(ImageArrayBaseRotationAnimation__uget_imageModifierUtil(this), jr_aget(ImageArrayBaseRotationAnimation__uget_originalImageArray(this), l_index), jr_aget(ImageArrayBaseRotationAnimation__uget_imageArray(this), l_index), l_index, ImageArrayBaseRotationAnimation__uget_alphaP(this))
     if ((jexc != 0)) {
         return 0
     }
@@ -151,7 +151,7 @@ function ImageArrayBaseRotationAnimation__m_setFrame_1__pI(this, p_index2,    l_
     if ((jexc != 0)) {
         return 0
     }
-    jm_setAlpha_4__hOOIU(ImageArrayBaseRotationAnimation__uget_imageModifierUtil(this), jr_aget(ImageArrayBaseRotationAnimation__uget_originalImageArray(this), l_index), jr_aget(ImageArrayBaseRotationAnimation__uget_imageArray(this), l_index), l_index, ImageArrayBaseRotationAnimation__uget_alphaP(this))
+    jm_setAlpha_4__hOOIU__x0_0_int_0(ImageArrayBaseRotationAnimation__uget_imageModifierUtil(this), jr_aget(ImageArrayBaseRotationAnimation__uget_originalImageArray(this), l_index), jr_aget(ImageArrayBaseRotationAnimation__uget_imageArray(this), l_index), l_index, ImageArrayBaseRotationAnimation__uget_alphaP(this))
     if ((jexc != 0)) {
         return 0
     }
@@ -162,7 +162,7 @@ function ImageArrayBaseRotationAnimation__m_setFrame_1__pI(this, p_index2,    l_
     return 0
     return 0
 }
-function ImageArrayBaseRotationAnimation__m_setSequence_1__pA(this, p_sequence,    l_sequence) {
+function ImageArrayBaseRotationAnimation__m_setSequence_1__pA__xintA(this, p_sequence,    l_sequence) {
     l_sequence = p_sequence
     return 0
     return 0
@@ -172,7 +172,7 @@ function ImageArrayBaseRotationAnimation__m_getSequence_0(this) {
     return 0
     return 0
 }
-function ImageArrayBaseRotationAnimation__m_setImageArray_1__pA(this, p_imageArray,    l_imageArray) {
+function ImageArrayBaseRotationAnimation__m_setImageArray_1__pA__xImageA(this, p_imageArray,    l_imageArray) {
     l_imageArray = p_imageArray
     ImageArrayBaseRotationAnimation__uset_imageArray(this, l_imageArray)
     ImageArrayBaseRotationAnimation__uset_totalFrames(this, jr_alen(l_imageArray))
@@ -183,30 +183,30 @@ function ImageArrayBaseRotationAnimation__m_setImageArray_1__pA(this, p_imageArr
     return 0
     return 0
 }
-function ImageArrayBaseRotationAnimation__m_paintXY_3__pOII(this, p_graphics, p_x, p_y,    l_graphics, l_x, l_y) {
+function ImageArrayBaseRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int(this, p_graphics, p_x, p_y,    l_graphics, l_x, l_y) {
     l_graphics = p_graphics
     l_x = p_x
     l_y = p_y
-    jm_drawImage_4__hOIII(l_graphics, ImageArrayBaseRotationAnimation__uget_currentImage(this), l_x, l_y, ImageArrayBaseRotationAnimation__uget_anchor(this))
+    jm_drawImage_4__hOIII__x0_int_int_int(l_graphics, ImageArrayBaseRotationAnimation__uget_currentImage(this), l_x, l_y, ImageArrayBaseRotationAnimation__uget_anchor(this))
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function ImageArrayBaseRotationAnimation__m_close_0(this,    l_disposalUtil, l_size2, l_index, jfirst_N75155, l_size, jfirst_N75324) {
+function ImageArrayBaseRotationAnimation__m_close_0(this,    l_disposalUtil, l_size2, l_index, jfirst_N75182, l_size, jfirst_N75351) {
     l_disposalUtil = DisposalUtil__s_getInstance_0()
     if ((jexc != 0)) {
         return 0
     }
     l_size2 = jr_alen(ImageArrayBaseRotationAnimation__uget_imageArray(this))
     l_index = 0
-    jfirst_N75155 = 1
+    jfirst_N75182 = 1
     while (1) {
-        if ((!jfirst_N75155)) {
+        if ((!jfirst_N75182)) {
             l_index = ji((l_index + 1))
         }
-        jfirst_N75155 = 0
+        jfirst_N75182 = 0
         if ((!jt(jb((l_index < l_size2))))) {
             break
         }
@@ -220,12 +220,12 @@ function ImageArrayBaseRotationAnimation__m_close_0(this,    l_disposalUtil, l_s
     }
     l_size = jr_alen(ImageArrayBaseRotationAnimation__uget_originalImageArray(this))
     l_index = 0
-    jfirst_N75324 = 1
+    jfirst_N75351 = 1
     while (1) {
-        if ((!jfirst_N75324)) {
+        if ((!jfirst_N75351)) {
             l_index = ji((l_index + 1))
         }
-        jfirst_N75324 = 0
+        jfirst_N75351 = 0
         if ((!jt(jb((l_index < l_size))))) {
             break
         }
@@ -244,19 +244,19 @@ function ImageArrayBaseRotationAnimation__m_close_0(this,    l_disposalUtil, l_s
     return 0
     return 0
 }
-function ImageArrayBaseRotationAnimation__m_finalize_0(this,    l_disposalUtil, l_size2, l_index, jfirst_N75613, l_size, jfirst_N75782) {
+function ImageArrayBaseRotationAnimation__m_finalize_0(this,    l_disposalUtil, l_size2, l_index, jfirst_N75640, l_size, jfirst_N75809) {
     l_disposalUtil = DisposalUtil__s_getInstance_0()
     if ((jexc != 0)) {
         return 0
     }
     l_size2 = jr_alen(ImageArrayBaseRotationAnimation__uget_imageArray(this))
     l_index = 0
-    jfirst_N75613 = 1
+    jfirst_N75640 = 1
     while (1) {
-        if ((!jfirst_N75613)) {
+        if ((!jfirst_N75640)) {
             l_index = ji((l_index + 1))
         }
-        jfirst_N75613 = 0
+        jfirst_N75640 = 0
         if ((!jt(jb((l_index < l_size2))))) {
             break
         }
@@ -270,12 +270,12 @@ function ImageArrayBaseRotationAnimation__m_finalize_0(this,    l_disposalUtil, 
     }
     l_size = jr_alen(ImageArrayBaseRotationAnimation__uget_originalImageArray(this))
     l_index = 0
-    jfirst_N75782 = 1
+    jfirst_N75809 = 1
     while (1) {
-        if ((!jfirst_N75782)) {
+        if ((!jfirst_N75809)) {
             l_index = ji((l_index + 1))
         }
-        jfirst_N75782 = 0
+        jfirst_N75809 = 0
         if ((!jt(jb((l_index < l_size))))) {
             break
         }

@@ -80,7 +80,7 @@ function PaintableForm__new_4(p_title, p_items, p_backgroundBasicColor, p_foregr
     return this
     return 0
 }
-function PaintableForm__m_init_2__pOO(this, p_rectangle, p_formType,    l_rectangle, l_formType, l_point) {
+function PaintableForm__m_init_2__pOO__xRectangle_FormType(this, p_rectangle, p_formType,    l_rectangle, l_formType, l_point) {
     l_rectangle = p_rectangle
     l_formType = p_formType
     PaintableForm__uset_rectangle(this, l_rectangle)

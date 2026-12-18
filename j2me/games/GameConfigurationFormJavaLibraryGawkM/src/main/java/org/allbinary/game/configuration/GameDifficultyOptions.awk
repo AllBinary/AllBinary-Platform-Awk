@@ -45,7 +45,7 @@ function GameDifficultyOptions__init_5(this, p_commandListener, p_title, p_list,
         return 0
     }
     GameDifficultyOptions__initFields(this)
-    jm_putF_3__hSOS(GameDifficultyOptions__uget_logUtil(this), jgetf_START(GameDifficultyOptions__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(GameDifficultyOptions__uget_commonStrings(this)))
+    jm_putF_3__hSOS__xString_0_String(GameDifficultyOptions__uget_logUtil(this), jgetf_START(GameDifficultyOptions__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(GameDifficultyOptions__uget_commonStrings(this)))
     if ((jexc != 0)) {
         return 0
     }
@@ -54,7 +54,7 @@ function GameDifficultyOptions__init_5(this, p_commandListener, p_title, p_list,
     if ((jexc != 0)) {
         return 0
     }
-    jm_initCommands_1__hO(this, l_commandListener)
+    jm_initCommands_1__hO__xCommandListener(this, l_commandListener)
     if ((jexc != 0)) {
         return 0
     }
@@ -111,7 +111,7 @@ function GameDifficultyOptions__m_save_0(this,    l_gameDifficultyFactory) {
     return 0
     return 0
 }
-function GameDifficultyOptions__m_initCommands_1__pO(this, p_cmdListener,    l_cmdListener, l_gameCommandsFactory) {
+function GameDifficultyOptions__m_initCommands_1__pO__xCommandListener(this, p_cmdListener,    l_cmdListener, l_gameCommandsFactory) {
     l_cmdListener = p_cmdListener
     l_gameCommandsFactory = GameCommandsFactory__s_getInstance_0()
     if ((jexc != 0)) {
@@ -125,7 +125,7 @@ function GameDifficultyOptions__m_initCommands_1__pO(this, p_cmdListener,    l_c
     if ((jexc != 0)) {
         return 0
     }
-    jm_setCommandListener_1__hO(this, l_cmdListener)
+    jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener)
     if ((jexc != 0)) {
         return 0
     }
@@ -137,7 +137,7 @@ function GameDifficultyOptions__m_update_0(this) {
     if ((jexc != 0)) {
         return 0
     }
-    jm_add_3__hOSI(this, GameDifficultyOptions__uget_list(this), jr_str(jr_lit("jls_a2377820dadfaff2")), Choice__sget_EXCLUSIVE())
+    jm_add_3__hOSI__x0_String_int(this, GameDifficultyOptions__uget_list(this), jr_str(jr_lit("jls_a2377820dadfaff2")), Choice__sget_EXCLUSIVE())
     if ((jexc != 0)) {
         return 0
     }
@@ -148,11 +148,11 @@ function GameDifficultyOptions__m_update_0(this) {
     return 0
     return 0
 }
-function GameDifficultyOptions__m_add_3__pOSI(this, p_list, p_name, p_option,    l_list, l_name, l_option, l_choiceGroup) {
+function GameDifficultyOptions__m_add_3__pOSI__xBasicArrayList_String_int(this, p_list, p_name, p_option,    l_list, l_name, l_option, l_choiceGroup) {
     l_list = p_list
     l_name = p_name
     l_option = p_option
-    l_choiceGroup = jm_getChoiceGroup_3__hOSI(this, l_list, l_name, l_option)
+    l_choiceGroup = jm_getChoiceGroup_3__hOSI__xBasicArrayList_String_int(this, l_list, l_name, l_option)
     if ((jexc != 0)) {
         return 0
     }
@@ -162,14 +162,14 @@ function GameDifficultyOptions__m_add_3__pOSI(this, p_list, p_name, p_option,   
             return 0
         }
     }
-    jm_appendItem_2__hOO(GameDifficultyOptions__uget_meUtil(this), this, l_choiceGroup)
+    jm_appendItem_2__hOO__x0_ChoiceGroup(GameDifficultyOptions__uget_meUtil(this), this, l_choiceGroup)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function GameDifficultyOptions__m_getChoiceGroup_3__pOSI(this, p_list, p_name, p_option,    l_list, l_name, l_option, l_METHOD_NAME, l_NAME, l_choiceGroup, l_size, l_anyType, l_index, jfirst_N80069) {
+function GameDifficultyOptions__m_getChoiceGroup_3__pOSI__xBasicArrayList_String_int(this, p_list, p_name, p_option,    l_list, l_name, l_option, l_METHOD_NAME, l_NAME, l_choiceGroup, l_size, l_anyType, l_index, jfirst_N80178) {
     l_list = p_list
     l_name = p_name
     l_option = p_option
@@ -185,12 +185,12 @@ function GameDifficultyOptions__m_getChoiceGroup_3__pOSI(this, p_list, p_name, p
     }
     l_anyType = 0
     l_index = 0
-    jfirst_N80069 = 1
+    jfirst_N80178 = 1
     while (1) {
-        if ((!jfirst_N80069)) {
+        if ((!jfirst_N80178)) {
             l_index = ji((l_index + 1))
         }
-        jfirst_N80069 = 0
+        jfirst_N80178 = 0
         if ((!jt(jb((l_index < l_size))))) {
             break
         }
@@ -198,11 +198,11 @@ function GameDifficultyOptions__m_getChoiceGroup_3__pOSI(this, p_list, p_name, p
         if ((jexc != 0)) {
             break
         }
-        jm_putF_3__hSOS(GameDifficultyOptions__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_NAME), jm_toString_0(l_anyType))), this, l_METHOD_NAME)
+        jm_putF_3__hSOS__xString_0_String(GameDifficultyOptions__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_NAME), jm_toString_0(l_anyType))), this, l_METHOD_NAME)
         if ((jexc != 0)) {
             break
         }
-        jm_append_2__hSU(l_choiceGroup, jm_toString_0(l_anyType), NullImage__sget_NULL_IMAGE())
+        jm_append_2__hSU__xString_0(l_choiceGroup, jm_toString_0(l_anyType), NullImage__sget_NULL_IMAGE())
         if ((jexc != 0)) {
             break
         }

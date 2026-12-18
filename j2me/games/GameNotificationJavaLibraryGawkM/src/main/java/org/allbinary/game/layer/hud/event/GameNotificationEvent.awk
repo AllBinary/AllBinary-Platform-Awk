@@ -54,7 +54,7 @@ function GameNotificationEvent__init_5(this, p_anyType, p_string, p_seconds, p_b
         return 0
     }
     GameNotificationEvent__uset_seconds(this, l_seconds)
-    jm_setBasicColorP_1__hO(this, l_basicColor)
+    jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
     if ((jexc != 0)) {
         return 0
     }
@@ -98,7 +98,7 @@ function GameNotificationEvent__m_setString_1__pS(this, p_string,    l_string) {
     return 0
     return 0
 }
-function GameNotificationEvent__m_setBasicColorP_1__pO(this, p_basicColor,    l_basicColor) {
+function GameNotificationEvent__m_setBasicColorP_1__pO__xBasicColor(this, p_basicColor,    l_basicColor) {
     l_basicColor = p_basicColor
     GameNotificationEvent__uset_basicColor(this, l_basicColor)
     return 0

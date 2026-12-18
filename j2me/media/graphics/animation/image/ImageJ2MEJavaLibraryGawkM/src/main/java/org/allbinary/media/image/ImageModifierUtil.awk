@@ -66,7 +66,7 @@ function ImageModifierUtil__s_getInstanceOrCreate_0() {
     return 0
     return 0
 }
-function ImageModifierUtil__m_setColor_4__pOOIO(this, p_unusedOriginalImage, p_image, p_imageIndex, p_basicColor,    l_unusedOriginalImage, l_image, l_imageIndex, l_basicColor) {
+function ImageModifierUtil__m_setColor_4__pOOIO__xImage_Image_int_BasicColor(this, p_unusedOriginalImage, p_image, p_imageIndex, p_basicColor,    l_unusedOriginalImage, l_image, l_imageIndex, l_basicColor) {
     l_unusedOriginalImage = p_unusedOriginalImage
     l_image = p_image
     l_imageIndex = p_imageIndex
@@ -74,7 +74,7 @@ function ImageModifierUtil__m_setColor_4__pOOIO(this, p_unusedOriginalImage, p_i
     return 0
     return 0
 }
-function ImageModifierUtil__m_changeColor_4__pOOIO(this, p_unusedOriginalImage, p_image, p_imageIndex, p_basicColor,    l_unusedOriginalImage, l_image, l_imageIndex, l_basicColor) {
+function ImageModifierUtil__m_changeColor_4__pOOIO__xImage_Image_int_BasicColor(this, p_unusedOriginalImage, p_image, p_imageIndex, p_basicColor,    l_unusedOriginalImage, l_image, l_imageIndex, l_basicColor) {
     l_unusedOriginalImage = p_unusedOriginalImage
     l_image = p_image
     l_imageIndex = p_imageIndex
@@ -82,7 +82,7 @@ function ImageModifierUtil__m_changeColor_4__pOOIO(this, p_unusedOriginalImage, 
     return 0
     return 0
 }
-function ImageModifierUtil__m_setAlpha_4__pOOII(this, p_originalImage, p_image, p_imageIndex, p_alphaInt,    l_originalImage, l_image, l_imageIndex, l_alphaInt) {
+function ImageModifierUtil__m_setAlpha_4__pOOII__xImage_Image_int_int(this, p_originalImage, p_image, p_imageIndex, p_alphaInt,    l_originalImage, l_image, l_imageIndex, l_alphaInt) {
     l_originalImage = p_originalImage
     l_image = p_image
     l_imageIndex = p_imageIndex
@@ -90,13 +90,13 @@ function ImageModifierUtil__m_setAlpha_4__pOOII(this, p_originalImage, p_image, 
     return 0
     return 0
 }
-function ImageModifierUtil__m_getImageArray_1__pA(this, p_originalImageArray,    l_originalImageArray) {
+function ImageModifierUtil__m_getImageArray_1__pA__xImageA(this, p_originalImageArray,    l_originalImageArray) {
     l_originalImageArray = p_originalImageArray
     return l_originalImageArray
     return 0
     return 0
 }
-function ImageModifierUtil__m_handleImage_3__pAIO(this, p_imageArray, p_index, p_image,    l_imageArray, l_index, l_image) {
+function ImageModifierUtil__m_handleImage_3__pAIO__xImageA_int_Image(this, p_imageArray, p_index, p_image,    l_imageArray, l_index, l_image) {
     l_imageArray = p_imageArray
     l_index = p_index
     l_image = p_image

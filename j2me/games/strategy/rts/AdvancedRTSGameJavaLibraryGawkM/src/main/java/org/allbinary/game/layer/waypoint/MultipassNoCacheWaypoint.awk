@@ -56,9 +56,9 @@ function MultipassNoCacheWaypoint__new_2(p_ownerLayer, p_sound,    this) {
     return this
     return 0
 }
-function MultipassNoCacheWaypoint__m_setAllBinaryGameLayerManager_1__pO(this, p_allBinaryGameLayerManager,    l_allBinaryGameLayerManager) {
+function MultipassNoCacheWaypoint__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager(this, p_allBinaryGameLayerManager,    l_allBinaryGameLayerManager) {
     l_allBinaryGameLayerManager = p_allBinaryGameLayerManager
-    WaypointBase__m_setAllBinaryGameLayerManager_1__hO(this, l_allBinaryGameLayerManager)
+    WaypointBase__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this, l_allBinaryGameLayerManager)
     if ((jexc != 0)) {
         return 0
     }
@@ -69,10 +69,10 @@ function MultipassNoCacheWaypoint__m_releaseCachedPaths_0(this) {
     return 0
     return 0
 }
-function MultipassNoCacheWaypoint__m_getPathFindingInfo_1__pO(this, p_geographicMapCellPosition,    l_geographicMapCellPosition, l_startGeographicMapCellPosition, l_endGeographicMapCellPosition, l_geographicMapCompositeInterface, l_geographicMapInterface, l_raceTrackGeographicMap, l_raceTrackGeographicMapCellTypeFactory, l_customMapGenerator, l_customMapArray, l_pathFindingInfo) {
+function MultipassNoCacheWaypoint__m_getPathFindingInfo_1__pO__xGeographicMapCellPosition(this, p_geographicMapCellPosition,    l_geographicMapCellPosition, l_startGeographicMapCellPosition, l_endGeographicMapCellPosition, l_geographicMapCompositeInterface, l_geographicMapInterface, l_raceTrackGeographicMap, l_raceTrackGeographicMapCellTypeFactory, l_customMapGenerator, l_customMapArray, l_pathFindingInfo) {
     l_geographicMapCellPosition = p_geographicMapCellPosition
     l_startGeographicMapCellPosition = l_geographicMapCellPosition
-    l_endGeographicMapCellPosition = jm_getEndGeographicMapCellPosition_1__hO(this, l_startGeographicMapCellPosition)
+    l_endGeographicMapCellPosition = jm_getEndGeographicMapCellPosition_1__hO__xGeographicMapCellPosition(this, l_startGeographicMapCellPosition)
     if ((jexc != 0)) {
         return 0
     }
@@ -119,7 +119,7 @@ function MultipassNoCacheWaypoint__m_getPathFindingInfo_1__pO(this, p_geographic
     if ((jexc != 0)) {
         return 0
     }
-    l_pathFindingInfo = jm_getInstancePathFindingInfo_2__hOA(PathFindingInfoFactory__s_getInstance_0(), l_raceTrackGeographicMap, l_customMapArray)
+    l_pathFindingInfo = jm_getInstancePathFindingInfo_2__hOA__xRaceTrackGeographicMap_intAA(PathFindingInfoFactory__s_getInstance_0(), l_raceTrackGeographicMap, l_customMapArray)
     if ((jexc != 0)) {
         return 0
     }
@@ -127,13 +127,13 @@ function MultipassNoCacheWaypoint__m_getPathFindingInfo_1__pO(this, p_geographic
     return 0
     return 0
 }
-function MultipassNoCacheWaypoint__m_getPathsList_3__pOOO(this, p_geographicMapCellPosition, p_pathFindingInfo, p_multipassState,    l_geographicMapCellPosition, l_pathFindingInfo, l_multipassState, l_geographicMapCompositeInterface, l_geographicMapInterface, l_list, l_e, l_commonStrings) {
+function MultipassNoCacheWaypoint__m_getPathsList_3__pOOO__xGeographicMapCellPosition_PathFindingInfo_MultipassState(this, p_geographicMapCellPosition, p_pathFindingInfo, p_multipassState,    l_geographicMapCellPosition, l_pathFindingInfo, l_multipassState, l_geographicMapCompositeInterface, l_geographicMapInterface, l_list, l_e, l_commonStrings) {
     l_geographicMapCellPosition = p_geographicMapCellPosition
     l_pathFindingInfo = p_pathFindingInfo
     l_multipassState = p_multipassState
     while (1) {
         if (jt(jb((l_pathFindingInfo == 0)))) {
-            jm_putF_3__hSOS(MultipassNoCacheWaypoint__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_00a295ffcb4f2302")), jr_strOf(l_pathFindingInfo)), this, jr_str(jr_lit("jls_00662f2faca10bf8")))
+            jm_putF_3__hSOS__xString_0_String(MultipassNoCacheWaypoint__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_00a295ffcb4f2302")), jr_strOf(l_pathFindingInfo)), this, jr_str(jr_lit("jls_00662f2faca10bf8")))
             if ((jexc != 0)) {
                 break
             }
@@ -144,7 +144,7 @@ function MultipassNoCacheWaypoint__m_getPathsList_3__pOOO(this, p_geographicMapC
         if ((jexc != 0)) {
             break
         }
-        l_list = jm_createN_4__hOOIO(PathGenerator__s_getInstance_0(), l_geographicMapInterface, l_pathFindingInfo, 2, l_multipassState)
+        l_list = jm_createN_4__hOOIO__xBasicGeographicMap_PathFindingInfo_int_MultipassState(PathGenerator__s_getInstance_0(), l_geographicMapInterface, l_pathFindingInfo, 2, l_multipassState)
         if ((jexc != 0)) {
             break
         }
@@ -167,7 +167,7 @@ function MultipassNoCacheWaypoint__m_getPathsList_3__pOOO(this, p_geographicMapC
         if ((jexc != 0)) {
             return 0
         }
-        jm_put_4__hSOSU(MultipassNoCacheWaypoint__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit("jls_00662f2faca10bf8")), l_e)
+        jm_put_4__hSOSU__xString_0_String_0(MultipassNoCacheWaypoint__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit("jls_00662f2faca10bf8")), l_e)
         if ((jexc != 0)) {
             return 0
         }
@@ -179,24 +179,24 @@ function MultipassNoCacheWaypoint__m_getPathsList_3__pOOO(this, p_geographicMapC
     return 0
     return 0
 }
-function MultipassNoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO(this, p_startGeographicMapCellPosition,    l_startGeographicMapCellPosition, l_endList, l_endGeographicMapCellPosition, l_index, jfirst_N82012) {
+function MultipassNoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO__xGeographicMapCellPosition(this, p_startGeographicMapCellPosition,    l_startGeographicMapCellPosition, l_endList, l_endGeographicMapCellPosition, l_index, jfirst_N82027) {
     l_startGeographicMapCellPosition = p_startGeographicMapCellPosition
     l_endList = jm_getEndGeographicMapCellPositionList_0(MultipassNoCacheWaypoint__uget_ownerLayer(this))
     if ((jexc != 0)) {
         return 0
     }
-    l_endGeographicMapCellPosition = jm_getRandom_1__hO(BasicArrayListUtil__s_getInstance_0(), l_endList)
+    l_endGeographicMapCellPosition = jm_getRandom_1__hO__xBasicArrayList(BasicArrayListUtil__s_getInstance_0(), l_endList)
     if ((jexc != 0)) {
         return 0
     }
     if (jt(jb((l_startGeographicMapCellPosition == l_endGeographicMapCellPosition)))) {
         l_index = ji((jm_size_0(l_endList) - 1))
-        jfirst_N82012 = 1
+        jfirst_N82027 = 1
         while (1) {
-            if ((!jfirst_N82012)) {
+            if ((!jfirst_N82027)) {
                 l_index = ji((l_index - 1))
             }
-            jfirst_N82012 = 0
+            jfirst_N82027 = 0
             if ((!jt(jb((l_index >= 0))))) {
                 break
             }
@@ -216,16 +216,16 @@ function MultipassNoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO(this,
     return 0
     return 0
 }
-function MultipassNoCacheWaypoint__m_onEvent_1__pO(this, p_eventObject,    l_eventObject) {
+function MultipassNoCacheWaypoint__m_onEvent_1__pO__xAllBinaryEventObject(this, p_eventObject,    l_eventObject) {
     l_eventObject = p_eventObject
-    ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
+    ForcedLogUtil__s_log_2__hSO__xString_0(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function MultipassNoCacheWaypoint__m_onBuildingEvent_1__pO(this, p_event,    l_event) {
+function MultipassNoCacheWaypoint__m_onBuildingEvent_1__pO__xRTSLayerEvent(this, p_event,    l_event) {
     l_event = p_event
     return 0
     return 0
@@ -238,7 +238,7 @@ function MultipassNoCacheWaypoint__m_reset_0(this) {
     return 0
     return 0
 }
-function MultipassNoCacheWaypoint__m_visit_1__pO(this, p_unitLayer,    l_unitLayer, l_size, l_unitWaypointBehavior, l_rtsLayer) {
+function MultipassNoCacheWaypoint__m_visit_1__pO__xPathFindingLayerInterface(this, p_unitLayer,    l_unitLayer, l_size, l_unitWaypointBehavior, l_rtsLayer) {
     l_unitLayer = p_unitLayer
     if (jt(jb((jr_aget(jm_getGroupInterface_0(l_unitLayer), 0) != jr_aget(jm_getGroupInterface_0(MultipassNoCacheWaypoint__uget_ownerLayer(this)), 0))))) {
         return 0
@@ -258,7 +258,7 @@ function MultipassNoCacheWaypoint__m_visit_1__pO(this, p_unitLayer,    l_unitLay
                 break
             }
             if (jt(jm_isDestroyed_0(l_rtsLayer))) {
-                jm_remove_1__hO(jm_getConnectedWaypointList_0(this), l_rtsLayer)
+                jm_remove_1__hO__xCollidableDestroyableDamageableLayer(jm_getConnectedWaypointList_0(this), l_rtsLayer)
                 if ((jexc != 0)) {
                     break
                 }
@@ -267,7 +267,7 @@ function MultipassNoCacheWaypoint__m_visit_1__pO(this, p_unitLayer,    l_unitLay
                 if ((jexc != 0)) {
                     break
                 }
-                jm_insertWaypoint_2__hIO(l_unitWaypointBehavior, 0, l_rtsLayer)
+                jm_insertWaypoint_2__hIO__xint_CollidableDestroyableDamageableLayer(l_unitWaypointBehavior, 0, l_rtsLayer)
                 if ((jexc != 0)) {
                     break
                 }

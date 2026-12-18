@@ -81,7 +81,7 @@ function AllBinaryGameLayer__new_3(p_name, p_layerInfo, p_viewPosition,    this)
     return this
     return 0
 }
-function AllBinaryGameLayer__m_set_1__pO(this, p_gl,    l_gl) {
+function AllBinaryGameLayer__m_set_1__pO__xGL(this, p_gl,    l_gl) {
     l_gl = p_gl
     jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(AllBinaryGameLayer__uget_commonStrings(this))))
     if ((jexc != 0)) {
@@ -99,7 +99,7 @@ function AllBinaryGameLayer__m_getGameKeyEventList_0(this) {
     return 0
     return 0
 }
-function AllBinaryGameLayer__m_processInput_1__pO(this, p_allBinaryLayerManager,    l_allBinaryLayerManager) {
+function AllBinaryGameLayer__m_processInput_1__pO__xAllBinaryLayerManager(this, p_allBinaryLayerManager,    l_allBinaryLayerManager) {
     l_allBinaryLayerManager = p_allBinaryLayerManager
     jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(AllBinaryGameLayer__uget_commonStrings(this))))
     if ((jexc != 0)) {
@@ -108,7 +108,7 @@ function AllBinaryGameLayer__m_processInput_1__pO(this, p_allBinaryLayerManager,
     return 0
     return 0
 }
-function AllBinaryGameLayer__m_processTick_1__pO(this, p_allBinaryLayerManager,    l_allBinaryLayerManager) {
+function AllBinaryGameLayer__m_processTick_1__pO__xAllBinaryLayerManager(this, p_allBinaryLayerManager,    l_allBinaryLayerManager) {
     l_allBinaryLayerManager = p_allBinaryLayerManager
     jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(AllBinaryGameLayer__uget_commonStrings(this))))
     if ((jexc != 0)) {
@@ -117,9 +117,9 @@ function AllBinaryGameLayer__m_processTick_1__pO(this, p_allBinaryLayerManager, 
     return 0
     return 0
 }
-function AllBinaryGameLayer__m_onEvent_1__pO(this, p_eventObject,    l_eventObject) {
+function AllBinaryGameLayer__m_onEvent_1__pO__xAllBinaryEventObject(this, p_eventObject,    l_eventObject) {
     l_eventObject = p_eventObject
-    ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
+    ForcedLogUtil__s_log_2__hSO__xString_0(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
     if ((jexc != 0)) {
         return 0
     }
@@ -134,7 +134,7 @@ function AllBinaryGameLayer__m_onViewPositionChangeEvent_0(this) {
     return 0
     return 0
 }
-function AllBinaryGameLayer__m_onChangeEvent_1__pO(this, p_layerManagerEvent,    l_layerManagerEvent) {
+function AllBinaryGameLayer__m_onChangeEvent_1__pO__xViewPositionEvent(this, p_layerManagerEvent,    l_layerManagerEvent) {
     l_layerManagerEvent = p_layerManagerEvent
     if (jt(GameLayerUtil__s_isOnScreen_1__hO(this))) {
         jm_setVisible_1__hZ(this, 1)
@@ -150,16 +150,16 @@ function AllBinaryGameLayer__m_onChangeEvent_1__pO(this, p_layerManagerEvent,   
     return 0
     return 0
 }
-function AllBinaryGameLayer__m_paintFirst_1__pO(this, p_graphics,    l_graphics) {
+function AllBinaryGameLayer__m_paintFirst_1__pO__xGraphics(this, p_graphics,    l_graphics) {
     l_graphics = p_graphics
-    jm_paint_1__hO(AllBinaryGameLayer__uget_paintable(this), l_graphics)
+    jm_paint_1__hO__xGraphics(AllBinaryGameLayer__uget_paintable(this), l_graphics)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function AllBinaryGameLayer__m_paintDebug_1__pO(this, p_graphics,    l_graphics, l_viewPosition, l_viewX, l_viewY) {
+function AllBinaryGameLayer__m_paintDebug_1__pO__xGraphics(this, p_graphics,    l_graphics, l_viewPosition, l_viewX, l_viewY) {
     l_graphics = p_graphics
     l_viewPosition = jm_getViewPosition_0(this)
     if ((jexc != 0)) {
@@ -173,7 +173,7 @@ function AllBinaryGameLayer__m_paintDebug_1__pO(this, p_graphics,    l_graphics,
     if ((jexc != 0)) {
         return 0
     }
-    jm_setBasicColorP_2__hOO(AllBinaryGameLayer__uget_basicSetColorUtil(this), l_graphics, AllBinaryGameLayer__uget_RED(this))
+    jm_setBasicColorP_2__hOO__xGraphics_0(AllBinaryGameLayer__uget_basicSetColorUtil(this), l_graphics, AllBinaryGameLayer__uget_RED(this))
     if ((jexc != 0)) {
         return 0
     }

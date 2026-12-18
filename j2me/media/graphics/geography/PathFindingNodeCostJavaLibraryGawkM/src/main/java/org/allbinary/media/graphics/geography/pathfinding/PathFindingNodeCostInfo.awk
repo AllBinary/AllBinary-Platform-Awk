@@ -96,7 +96,7 @@ function PathFindingNodeCostInfo__m_addCostFromStart_1__pL(this, p_cost,    l_co
     return 0
     return 0
 }
-function PathFindingNodeCostInfo__m_compareTo_1__pO(this, p_pathFindingNodeCostInfo,    l_pathFindingNodeCostInfo) {
+function PathFindingNodeCostInfo__m_compareTo_1__pO__xPathFindingNodeCostInfo(this, p_pathFindingNodeCostInfo,    l_pathFindingNodeCostInfo) {
     l_pathFindingNodeCostInfo = p_pathFindingNodeCostInfo
     if (jt(jb((PathFindingNodeCostInfo__uget_totalCostP(this) < jgetf_totalCostP(l_pathFindingNodeCostInfo))))) {
         return ((-1))

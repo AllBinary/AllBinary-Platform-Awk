@@ -161,13 +161,13 @@ function LinuxHardware__m_toString_0(this) {
     return 0
     return 0
 }
-function LinuxHardware__m_compareTo_1__pO(this, p_hardwareInterface,    l_hardwareInterface) {
+function LinuxHardware__m_compareTo_1__pO__xHardwareInterface(this, p_hardwareInterface,    l_hardwareInterface) {
     l_hardwareInterface = p_hardwareInterface
     return 1
     return 0
     return 0
 }
-function LinuxHardware__m_difference_1__pO(this, p_hardwareInterface,    l_hardwareInterface) {
+function LinuxHardware__m_difference_1__pO__xHardwareInterface(this, p_hardwareInterface,    l_hardwareInterface) {
     l_hardwareInterface = p_hardwareInterface
     return jgetf_NULL_TABLE(StdUtil__s_getInstance_0())
     return 0

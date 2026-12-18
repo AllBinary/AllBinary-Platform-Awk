@@ -110,7 +110,7 @@ function RawKeyEventHandler__m_removeAllListeners_0(this) {
     return 0
     return 0
 }
-function RawKeyEventHandler__m_addListeners_1__pO(this, p_vector,    l_vector, l_eventListenerInterface, l_size, l_index, jfirst_N68223) {
+function RawKeyEventHandler__m_addListeners_1__pO__xBasicArrayList(this, p_vector,    l_vector, l_eventListenerInterface, l_size, l_index, jfirst_N68223) {
     l_vector = p_vector
     l_eventListenerInterface = 0
     l_size = jm_size_0(l_vector)
@@ -131,7 +131,7 @@ function RawKeyEventHandler__m_addListeners_1__pO(this, p_vector,    l_vector, l
         if ((jexc != 0)) {
             break
         }
-        jm_addListener_1__hO(this, l_eventListenerInterface)
+        jm_addListener_1__hO__xRawKeyEventListener(this, l_eventListenerInterface)
         if ((jexc != 0)) {
             break
         }
@@ -142,10 +142,10 @@ function RawKeyEventHandler__m_addListeners_1__pO(this, p_vector,    l_vector, l
     return 0
     return 0
 }
-function RawKeyEventHandler__m_addListenerSingleThreaded_1__pO(this, p_eventListenerInterface,    l_eventListenerInterface) {
+function RawKeyEventHandler__m_addListenerSingleThreaded_1__pO__xRawKeyEventListener(this, p_eventListenerInterface,    l_eventListenerInterface) {
     l_eventListenerInterface = p_eventListenerInterface
-    if (jt(jnot(jm_contains_1__hO(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)))) {
-        jm_add_1__hO(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
+    if (jt(jnot(jm_contains_1__hO__xRawKeyEventListener(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)))) {
+        jm_add_1__hO__xRawKeyEventListener(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
         if ((jexc != 0)) {
             return 0
         }
@@ -153,10 +153,10 @@ function RawKeyEventHandler__m_addListenerSingleThreaded_1__pO(this, p_eventList
     return 0
     return 0
 }
-function RawKeyEventHandler__m_addListener_1__pO(this, p_eventListenerInterface,    l_eventListenerInterface) {
+function RawKeyEventHandler__m_addListener_1__pO__xRawKeyEventListener(this, p_eventListenerInterface,    l_eventListenerInterface) {
     l_eventListenerInterface = p_eventListenerInterface
-    if (jt(jnot(jm_contains_1__hO(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)))) {
-        jm_add_1__hO(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
+    if (jt(jnot(jm_contains_1__hO__xRawKeyEventListener(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)))) {
+        jm_add_1__hO__xRawKeyEventListener(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
         if ((jexc != 0)) {
             return 0
         }
@@ -164,18 +164,18 @@ function RawKeyEventHandler__m_addListener_1__pO(this, p_eventListenerInterface,
     return 0
     return 0
 }
-function RawKeyEventHandler__m_removeListenerSingleThreaded_1__pO(this, p_eventListenerInterface,    l_eventListenerInterface) {
+function RawKeyEventHandler__m_removeListenerSingleThreaded_1__pO__xRawKeyEventListener(this, p_eventListenerInterface,    l_eventListenerInterface) {
     l_eventListenerInterface = p_eventListenerInterface
-    jm_remove_1__hO(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
+    jm_remove_1__hO__xRawKeyEventListener(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function RawKeyEventHandler__m_removeListener_1__pO(this, p_eventListenerInterface,    l_eventListenerInterface) {
+function RawKeyEventHandler__m_removeListener_1__pO__xRawKeyEventListener(this, p_eventListenerInterface,    l_eventListenerInterface) {
     l_eventListenerInterface = p_eventListenerInterface
-    jm_remove_1__hO(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
+    jm_remove_1__hO__xRawKeyEventListener(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
     if ((jexc != 0)) {
         return 0
     }
@@ -194,7 +194,7 @@ function RawKeyEventHandler__m_fireEvent_3__pIIZ(this, p_keyCode, p_deviceId, p_
             if ((jexc != 0)) {
                 break
             }
-            jm_process_4__hIIZO(this, l_keyCode, l_deviceId, l_repeated, l_eventListenerInterface)
+            jm_process_4__hIIZO__xint_int_boolean_RawKeyEventListener(this, l_keyCode, l_deviceId, l_repeated, l_eventListenerInterface)
             if ((jexc != 0)) {
                 break
             }
@@ -207,7 +207,7 @@ function RawKeyEventHandler__m_fireEvent_3__pIIZ(this, p_keyCode, p_deviceId, p_
             if ((jexc != 0)) {
                 break
             }
-            jm_put_4__hSOSU(RawKeyEventHandler__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e)
+            jm_put_4__hSOSU__xString_0_String_0(RawKeyEventHandler__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e)
             if ((jexc != 0)) {
                 break
             }
@@ -223,7 +223,7 @@ function RawKeyEventHandler__m_fireEvent_3__pIIZ(this, p_keyCode, p_deviceId, p_
     return 0
     return 0
 }
-function RawKeyEventHandler__m_process_4__pIIZO(this, p_keyCode, p_deviceId, p_repeated, p_eventListenerInterface,    l_keyCode, l_deviceId, l_repeated, l_eventListenerInterface) {
+function RawKeyEventHandler__m_process_4__pIIZO__xint_int_boolean_RawKeyEventListener(this, p_keyCode, p_deviceId, p_repeated, p_eventListenerInterface,    l_keyCode, l_deviceId, l_repeated, l_eventListenerInterface) {
     l_keyCode = p_keyCode
     l_deviceId = p_deviceId
     l_repeated = p_repeated
@@ -278,7 +278,7 @@ function RawKeyEventHandler__m_toString_0(this,    l_stringBuffer, l_eventListen
             if ((jexc != 0)) {
                 break
             }
-            jm_put_4__hSOSU(RawKeyEventHandler__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_TOSTRING(l_commonStrings), l_e)
+            jm_put_4__hSOSU__xString_0_String_0(RawKeyEventHandler__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_TOSTRING(l_commonStrings), l_e)
             if ((jexc != 0)) {
                 break
             }

@@ -49,7 +49,7 @@ function SpecialUpGameInputInterfaceProcessor__new_1(p_collidableDestroyableDama
     return this
     return 0
 }
-function SpecialUpGameInputInterfaceProcessor__m_processEvent_2__pOO(this, p_allbinaryLayerManager, p_gameKeyEvent,    l_allbinaryLayerManager, l_gameKeyEvent) {
+function SpecialUpGameInputInterfaceProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this, p_allbinaryLayerManager, p_gameKeyEvent,    l_allbinaryLayerManager, l_gameKeyEvent) {
     l_allbinaryLayerManager = p_allbinaryLayerManager
     l_gameKeyEvent = p_gameKeyEvent
     jm_up_0(SpecialUpGameInputInterfaceProcessor__uget_specialGameInputInterface(this))

@@ -67,7 +67,7 @@ function UpDownVectorAI__new_2(p_ownerLayerInterface, p_gameInput,    this) {
     return this
     return 0
 }
-function UpDownVectorAI__m_processAI_1__pO(this, p_allBinaryLayerManager,    l_allBinaryLayerManager, l_y, l_basicDecimal) {
+function UpDownVectorAI__m_processAI_1__pO__xAllBinaryLayerManager(this, p_allBinaryLayerManager,    l_allBinaryLayerManager, l_y, l_basicDecimal) {
     l_allBinaryLayerManager = p_allBinaryLayerManager
     l_y = ji((jm_getHeight_0(jm_getOwnerLayerInterface_0(this)) * 270))
     if ((jexc != 0)) {
@@ -103,7 +103,7 @@ function UpDownVectorAI__m_processAI_1__pO(this, p_allBinaryLayerManager,    l_a
         UpDownVectorAI__uset_index(this, ji((UpDownVectorAI__uget_index(this) + 1)))
     } else {
         UpDownVectorAI__uset_index(this, 0)
-        jm_processAI_1__hO(this, l_allBinaryLayerManager)
+        jm_processAI_1__hO__xAllBinaryLayerManager(this, l_allBinaryLayerManager)
         if ((jexc != 0)) {
             return 0
         }

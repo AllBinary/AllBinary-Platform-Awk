@@ -58,7 +58,7 @@ function TouchButtonInput__init_2(this, p_id, p_name,    l_id, l_name, l_inputFa
     if ((jexc != 0)) {
         return 0
     }
-    jm_add_2__hIO(l_inputFactory, jm_getId_0(this), this)
+    jm_add_2__hIO__xint_0(l_inputFactory, jm_getId_0(this), this)
     if ((jexc != 0)) {
         return 0
     }
@@ -75,14 +75,14 @@ function TouchButtonInput__new_2(p_id, p_name,    this) {
     return this
     return 0
 }
-function TouchButtonInput__m_update_1__pO(this, p_inputToGameKeyMapping,    l_inputToGameKeyMapping, l_gameKey, l_e, l_commonStrings) {
+function TouchButtonInput__m_update_1__pO__xInputToGameKeyMapping(this, p_inputToGameKeyMapping,    l_inputToGameKeyMapping, l_gameKey, l_e, l_commonStrings) {
     l_inputToGameKeyMapping = p_inputToGameKeyMapping
     while (1) {
         l_gameKey = jm_getInstance_1__hI(l_inputToGameKeyMapping, jm_getId_0(this))
         if ((jexc != 0)) {
             break
         }
-        TouchButtonInput__uset_gameKeyEvent(this, jm_getInstanceForInput_2__hOO(TouchButtonInput__uget_gameKeyEventFactory(this), this, l_gameKey))
+        TouchButtonInput__uset_gameKeyEvent(this, jm_getInstanceForInput_2__hOO__x0_GameKey(TouchButtonInput__uget_gameKeyEventFactory(this), this, l_gameKey))
         if ((jexc != 0)) {
             break
         }
@@ -95,7 +95,7 @@ function TouchButtonInput__m_update_1__pO(this, p_inputToGameKeyMapping,    l_in
         if ((jexc != 0)) {
             return 0
         }
-        jm_put_4__hSOSU(TouchButtonInput__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_UPDATE(l_commonStrings), l_e)
+        jm_put_4__hSOSU__xString_0_String_0(TouchButtonInput__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_UPDATE(l_commonStrings), l_e)
         if ((jexc != 0)) {
             return 0
         }

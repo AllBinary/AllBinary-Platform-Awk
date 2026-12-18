@@ -74,12 +74,12 @@ function TestInputExample__m_strafeRight_0(this) {
     return 0
     return 0
 }
-function TestInputExample__m_paint_1__pO(this, p_graphics,    l_graphics) {
+function TestInputExample__m_paint_1__pO__xGraphics(this, p_graphics,    l_graphics) {
     l_graphics = p_graphics
     return 0
     return 0
 }
-function TestInputExample__m_paintThreed_1__pO(this, p_graphics,    l_graphics) {
+function TestInputExample__m_paintThreed_1__pO__xGraphics(this, p_graphics,    l_graphics) {
     l_graphics = p_graphics
     return 0
     return 0

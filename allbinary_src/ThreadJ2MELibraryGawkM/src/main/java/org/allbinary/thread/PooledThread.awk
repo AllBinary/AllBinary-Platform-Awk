@@ -53,7 +53,7 @@ function PooledThread__init_1(this, p_threadPool,    l_threadPool) {
         return 0
     }
     PooledThread__initFields(this)
-    jm_putF_3__hSOS(PooledThread__uget_logUtil(this), jgetf_CONSTRUCTOR(PooledThread__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(PooledThread__uget_commonStrings(this)))
+    jm_putF_3__hSOS__xString_0_String(PooledThread__uget_logUtil(this), jgetf_CONSTRUCTOR(PooledThread__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(PooledThread__uget_commonStrings(this)))
     if ((jexc != 0)) {
         return 0
     }
@@ -84,7 +84,7 @@ function PooledThread__m_run_0(this,    l_task2, l_ex, l_logUtil, l_e) {
                 break
             }
             jsetf_runningTask(PooledThread__uget_threadPool(this), 1)
-            jm_startTask_1__hO(PooledThread__uget_threadPool(this), l_task2)
+            jm_startTask_1__hO__xRunnable(PooledThread__uget_threadPool(this), l_task2)
             if ((jexc != 0)) {
                 break
             }
@@ -97,7 +97,7 @@ function PooledThread__m_run_0(this,    l_task2, l_ex, l_logUtil, l_e) {
             if ((jexc != 0)) {
                 break
             }
-            jm_putF_3__hSOS(l_logUtil, PooledThread__uget_INTERRUPT_EXCEPTION(this), this, jgetf_RUN(PooledThread__uget_commonStrings(this)))
+            jm_putF_3__hSOS__xString_0_String(l_logUtil, PooledThread__uget_INTERRUPT_EXCEPTION(this), this, jgetf_RUN(PooledThread__uget_commonStrings(this)))
             if ((jexc != 0)) {
                 break
             }
@@ -114,7 +114,7 @@ function PooledThread__m_run_0(this,    l_task2, l_ex, l_logUtil, l_e) {
             if ((jexc != 0)) {
                 break
             }
-            jm_completedTask_1__hO(PooledThread__uget_threadPool(this), l_task2)
+            jm_completedTask_1__hO__xRunnable(PooledThread__uget_threadPool(this), l_task2)
             if ((jexc != 0)) {
                 break
             }
@@ -128,7 +128,7 @@ function PooledThread__m_run_0(this,    l_task2, l_ex, l_logUtil, l_e) {
             if ((jexc != 0)) {
                 break
             }
-            jm_put_4__hSOSU(l_logUtil, jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_EXCEPTION_LABEL(PooledThread__uget_commonStrings(this))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_task2))), this, jgetf_RUN(PooledThread__uget_commonStrings(this)), l_e)
+            jm_put_4__hSOSU__xString_0_String_0(l_logUtil, jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_EXCEPTION_LABEL(PooledThread__uget_commonStrings(this))), jm_toString_1__hO__xRunnable(StringUtil__s_getInstance_0(), l_task2))), this, jgetf_RUN(PooledThread__uget_commonStrings(this)), l_e)
             if ((jexc != 0)) {
                 break
             }

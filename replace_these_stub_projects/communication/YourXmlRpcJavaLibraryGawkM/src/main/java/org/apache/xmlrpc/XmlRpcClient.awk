@@ -51,14 +51,14 @@ function XmlRpcClient__m_setBasicAuthentication_2__pSS(this, p_user, p_password,
     return 0
     return 0
 }
-function XmlRpcClient__m_execute_2__pSO(this, p_method, p_params,    l_method, l_params) {
+function XmlRpcClient__m_execute_2__pSO__xString_BasicArrayList(this, p_method, p_params,    l_method, l_params) {
     l_method = p_method
     l_params = p_params
     return jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())
     return 0
     return 0
 }
-function XmlRpcClient__m_executeWithCrypt_3__pSOO(this, p_method, p_params, p_cryptInterface,    l_method, l_params, l_cryptInterface) {
+function XmlRpcClient__m_executeWithCrypt_3__pSOO__xString_BasicArrayList_CryptInterface(this, p_method, p_params, p_cryptInterface,    l_method, l_params, l_cryptInterface) {
     l_method = p_method
     l_params = p_params
     l_cryptInterface = p_cryptInterface

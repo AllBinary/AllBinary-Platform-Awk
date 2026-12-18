@@ -80,7 +80,7 @@ function CustomTextBoxIndexedAnimationFactory__m_getInstance_1__pI(this, p_insta
     return 0
     return 0
 }
-function CustomTextBoxIndexedAnimationFactory__m_setInitialScale_1__pO(this, p_scaleProperties,    l_scaleProperties, l_fontSize) {
+function CustomTextBoxIndexedAnimationFactory__m_setInitialScale_1__pO__xScaleProperties(this, p_scaleProperties,    l_scaleProperties, l_fontSize) {
     l_scaleProperties = p_scaleProperties
     l_fontSize = jgetf_scaleHeight(CustomTextBoxIndexedAnimationFactory__uget_scaleProperties(this))
     CustomTextBoxIndexedAnimationFactory__uset_scaleProperties(this, l_scaleProperties)

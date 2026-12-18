@@ -102,7 +102,7 @@ function BasicUserRole__m_getSessionInactivityTimeout_0(this) {
     return 0
     return 0
 }
-function BasicUserRole__m_equals_1__pO(this, p_basicUserRole,    l_basicUserRole) {
+function BasicUserRole__m_equals_1__pO__xBasicUserRole(this, p_basicUserRole,    l_basicUserRole) {
     l_basicUserRole = p_basicUserRole
     if (jt(jb((jm_getRoleId_0(this) == jm_getRoleId_0(l_basicUserRole))))) {
         return 1

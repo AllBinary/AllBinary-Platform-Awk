@@ -67,7 +67,7 @@ function SWTRunnableProcessor__new_0(    this) {
     return this
     return 0
 }
-function SWTRunnableProcessor__m_process_1__pO(this, p_display,    l_display) {
+function SWTRunnableProcessor__m_process_1__pO__xEclipseDisplay(this, p_display,    l_display) {
     l_display = p_display
     jm_run_0(SWTRunnableProcessor__uget_runnable(this))
     if ((jexc != 0)) {

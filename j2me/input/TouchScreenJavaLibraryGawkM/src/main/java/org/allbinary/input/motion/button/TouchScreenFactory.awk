@@ -75,7 +75,7 @@ function TouchScreenFactory__init_0(this,    l_e, l_commonStrings) {
         if ((jexc != 0)) {
             return 0
         }
-        jm_put_4__hSOSU(TouchScreenFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), TouchScreenFactory__sget_SINGLETON(), jgetf_GET_INSTANCE(l_commonStrings), l_e)
+        jm_put_4__hSOSU__xString_0_String_0(TouchScreenFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), TouchScreenFactory__sget_SINGLETON(), jgetf_GET_INSTANCE(l_commonStrings), l_e)
         if ((jexc != 0)) {
             return 0
         }
@@ -135,7 +135,7 @@ function TouchScreenFactory__m_isMultiTouchDistinct_0(this) {
     return 0
     return 0
 }
-function TouchScreenFactory__m_setTouchScreenType_1__pO(this, p_touchScreenType,    l_touchScreenType) {
+function TouchScreenFactory__m_setTouchScreenType_1__pO__xTouchScreenType(this, p_touchScreenType,    l_touchScreenType) {
     l_touchScreenType = p_touchScreenType
     TouchScreenFactory__uset_touchScreenType(this, l_touchScreenType)
     return 0

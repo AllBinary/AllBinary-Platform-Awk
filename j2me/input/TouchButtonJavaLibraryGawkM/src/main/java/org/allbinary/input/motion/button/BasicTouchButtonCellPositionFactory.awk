@@ -44,7 +44,7 @@ function BasicTouchButtonCellPositionFactory__init_0(this,    l_touchButtonLocat
         return 0
     }
     BasicTouchButtonCellPositionFactory__initFields(this)
-    jm_putF_3__hSOS(BasicTouchButtonCellPositionFactory__uget_logUtil(this), jgetf_START(BasicTouchButtonCellPositionFactory__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(BasicTouchButtonCellPositionFactory__uget_commonStrings(this)))
+    jm_putF_3__hSOS__xString_0_String(BasicTouchButtonCellPositionFactory__uget_logUtil(this), jgetf_START(BasicTouchButtonCellPositionFactory__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(BasicTouchButtonCellPositionFactory__uget_commonStrings(this)))
     if ((jexc != 0)) {
         return 0
     }

@@ -68,7 +68,7 @@ function AllBinaryVisualDebugVibration__new_0(    this) {
     return this
     return 0
 }
-function AllBinaryVisualDebugVibration__m_updateMeasurement_1__pO(this, p_graphics,    l_graphics, l_font) {
+function AllBinaryVisualDebugVibration__m_updateMeasurement_1__pO__xGraphics(this, p_graphics,    l_graphics, l_font) {
     l_graphics = p_graphics
     l_font = jm_getFont_0(l_graphics)
     if ((jexc != 0)) {
@@ -93,11 +93,11 @@ function AllBinaryVisualDebugVibration__m_vibrate_3__pIII(this, p_duration, p_ty
     return 0
     return 0
 }
-function AllBinaryVisualDebugVibration__m_paint_1__pO(this, p_graphics,    l_graphics) {
+function AllBinaryVisualDebugVibration__m_paint_1__pO__xGraphics(this, p_graphics,    l_graphics) {
     l_graphics = p_graphics
     if (jt(jm_isTimeTNT_0(AllBinaryVisualDebugVibration__uget_timeDelayHelper(this)))) {
         jsetf_delay(AllBinaryVisualDebugVibration__uget_timeDelayHelper(this), Integer__sget_MAX_VALUE())
-        jm_process_1__hO(AllBinaryVisualDebugVibration__uget_myFontProcessor(this), l_graphics)
+        jm_process_1__hO__xGraphics(AllBinaryVisualDebugVibration__uget_myFontProcessor(this), l_graphics)
         if ((jexc != 0)) {
             return 0
         }

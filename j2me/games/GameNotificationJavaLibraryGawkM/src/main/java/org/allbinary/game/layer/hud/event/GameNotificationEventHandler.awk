@@ -80,7 +80,7 @@ function GameNotificationEventHandler__m_removeAllListeners_0(this,    l_eventLi
         return 0
     }
     if (jt(jb((l_eventListenerInterface != NullEventListener__sget_NULL_EVENT_LISTENER())))) {
-        jm_addListenerInterface_1__hO(this, l_eventListenerInterface)
+        jm_addListenerInterface_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
         if ((jexc != 0)) {
             return 0
         }
@@ -94,14 +94,14 @@ function GameNotificationEventHandler__s_getInstance_0() {
     return 0
     return 0
 }
-function GameNotificationEventHandler__m_process_2__pOO(this, p_eventObject, p_eventListenerInterface,    l_eventObject, l_eventListenerInterface, l_gameNotificationListenerInterface) {
+function GameNotificationEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface(this, p_eventObject, p_eventListenerInterface,    l_eventObject, l_eventListenerInterface, l_gameNotificationListenerInterface) {
     l_eventObject = p_eventObject
     l_eventListenerInterface = p_eventListenerInterface
     if (jt(jnot(GameNotificationEventHandler__uget_enabled(this)))) {
         return 0
     }
     l_gameNotificationListenerInterface = l_eventListenerInterface
-    jm_onGameNotificationEvent_1__hO(l_gameNotificationListenerInterface, l_eventObject)
+    jm_onGameNotificationEvent_1__hO__xGameNotificationEvent(l_gameNotificationListenerInterface, l_eventObject)
     if ((jexc != 0)) {
         return 0
     }

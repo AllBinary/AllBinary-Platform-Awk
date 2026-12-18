@@ -55,13 +55,13 @@ function LockablePaintable__new_1(p_lockedIndex,    this) {
     return this
     return 0
 }
-function LockablePaintable__m_paint_4__pOIII(this, p_graphics, p_currentIndex, p_x, p_y,    l_graphics, l_currentIndex, l_x, l_y) {
+function LockablePaintable__m_paint_4__pOIII__xGraphics_int_int_int(this, p_graphics, p_currentIndex, p_x, p_y,    l_graphics, l_currentIndex, l_x, l_y) {
     l_graphics = p_graphics
     l_currentIndex = p_currentIndex
     l_x = p_x
     l_y = p_y
     if (jt(jb((jt(jm_isLocked_0(LockedUtil__s_getInstance_0())) && jt(jb((l_currentIndex >= jm_getLockedIndex_0(this)))))))) {
-        jm_paintXY_3__hOII(jm_getAnimation_0(this), l_graphics, l_x, l_y)
+        jm_paintXY_3__hOII__xGraphics_int_int(jm_getAnimation_0(this), l_graphics, l_x, l_y)
         if ((jexc != 0)) {
             return 0
         }

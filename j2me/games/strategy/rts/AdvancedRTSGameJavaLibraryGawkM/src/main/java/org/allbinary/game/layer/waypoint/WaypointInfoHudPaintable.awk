@@ -57,9 +57,9 @@ function WaypointInfoHudPaintable__new_0(    this) {
     return this
     return 0
 }
-function WaypointInfoHudPaintable__m_updateMeasurement_1__pO(this, p_graphics,    l_graphics, l_font) {
+function WaypointInfoHudPaintable__m_updateMeasurement_1__pO__xGraphics(this, p_graphics,    l_graphics, l_font) {
     l_graphics = p_graphics
-    SelectionHudPaintable__m_updateMeasurement_1__hO(this, l_graphics)
+    SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics(this, l_graphics)
     if ((jexc != 0)) {
         return 0
     }
@@ -91,7 +91,7 @@ function WaypointInfoHudPaintable__m_updateSelectionInfo_0(this,    l_rtsLayer) 
     return 0
     return 0
 }
-function WaypointInfoHudPaintable__m_setRtsLayer_1__pO(this, p_rtsLayer,    l_rtsLayer) {
+function WaypointInfoHudPaintable__m_setRtsLayer_1__pO__xRTSLayer(this, p_rtsLayer,    l_rtsLayer) {
     l_rtsLayer = p_rtsLayer
     WaypointInfoHudPaintable__uset_rtsLayerP(this, l_rtsLayer)
     return 0
@@ -102,17 +102,17 @@ function WaypointInfoHudPaintable__m_getRtsLayer_0(this) {
     return 0
     return 0
 }
-function WaypointInfoHudPaintable__m_paint_1__pO(this, p_graphics,    l_graphics) {
+function WaypointInfoHudPaintable__m_paint_1__pO__xGraphics(this, p_graphics,    l_graphics) {
     l_graphics = p_graphics
-    SelectionHudPaintable__m_paint_1__hO(this, l_graphics)
+    SelectionHudPaintable__m_paint_1__hO__xGraphics(this, l_graphics)
     if ((jexc != 0)) {
         return 0
     }
-    jm_paint_2__hOI(WaypointInfoHudPaintable__uget_keyvalueDrawString(this), l_graphics, WaypointInfoHudPaintable__uget_textLine2Y(this))
+    jm_paint_2__hOI__xGraphics_int(WaypointInfoHudPaintable__uget_keyvalueDrawString(this), l_graphics, WaypointInfoHudPaintable__uget_textLine2Y(this))
     if ((jexc != 0)) {
         return 0
     }
-    jm_paintXY_3__hOUU(jm_getAnimationInterface_0(this), l_graphics, WaypointInfoHudPaintable__uget_imageX(this), WaypointInfoHudPaintable__uget_y(this))
+    jm_paintXY_3__hOUU__xGraphics_0_0(jm_getAnimationInterface_0(this), l_graphics, WaypointInfoHudPaintable__uget_imageX(this), WaypointInfoHudPaintable__uget_y(this))
     if ((jexc != 0)) {
         return 0
     }

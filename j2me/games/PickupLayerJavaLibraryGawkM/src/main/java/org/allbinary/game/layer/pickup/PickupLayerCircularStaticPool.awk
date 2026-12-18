@@ -67,7 +67,7 @@ function PickupLayerCircularStaticPool__s_getInstance_0() {
     return 0
     return 0
 }
-function PickupLayerCircularStaticPool__m_getInstanceXYZ_4__pOIII(this, p_pickedUpLayerInterfaceFactoryInterface, p_x, p_y, p_z,    l_pickedUpLayerInterfaceFactoryInterface, l_x, l_y, l_z, l_pickupLayer) {
+function PickupLayerCircularStaticPool__m_getInstanceXYZ_4__pOIII__xPickedUpLayerInterfaceFactoryInterface_int_int_int(this, p_pickedUpLayerInterfaceFactoryInterface, p_x, p_y, p_z,    l_pickedUpLayerInterfaceFactoryInterface, l_x, l_y, l_z, l_pickupLayer) {
     l_pickedUpLayerInterfaceFactoryInterface = p_pickedUpLayerInterfaceFactoryInterface
     l_x = p_x
     l_y = p_y
@@ -80,7 +80,7 @@ function PickupLayerCircularStaticPool__m_getInstanceXYZ_4__pOIII(this, p_picked
     if ((jexc != 0)) {
         return 0
     }
-    jm_init_2__hOU(l_pickupLayer, l_pickedUpLayerInterfaceFactoryInterface, jm_getAnimationInterface_0(l_pickedUpLayerInterfaceFactoryInterface))
+    jm_init_2__hOU__xPickedUpLayerInterfaceFactoryInterface_0(l_pickupLayer, l_pickedUpLayerInterfaceFactoryInterface, jm_getAnimationInterface_0(l_pickedUpLayerInterfaceFactoryInterface))
     if ((jexc != 0)) {
         return 0
     }

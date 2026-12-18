@@ -91,7 +91,7 @@ function GameGraphicsResourceUtil__init_0(this,    l_e, l_commonStrings) {
         if ((jexc != 0)) {
             return 0
         }
-        jm_put_4__hSOSU(GameGraphicsResourceUtil__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings), l_e)
+        jm_put_4__hSOSU__xString_0_String_0(GameGraphicsResourceUtil__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings), l_e)
         if ((jexc != 0)) {
             return 0
         }
@@ -131,11 +131,11 @@ function GameGraphicsResourceUtil__m_getString_0(this,    l_graphicsFeatureFacto
     } else if (jt(jm_isFeature_1__hU(l_features, jgetf_IMAGE_ROTATION_ON_THE_FLY(l_graphicsFeatureFactory)))) {
         l_graphicsFeature = jgetf_IMAGE_ROTATION_ON_THE_FLY(l_graphicsFeatureFactory)
     }
-    return jm_getStringForFeature_1__hO(this, l_graphicsFeature)
+    return jm_getStringForFeature_1__hO__xGraphicsFeature(this, l_graphicsFeature)
     return 0
     return 0
 }
-function GameGraphicsResourceUtil__m_getStringForFeature_1__pO(this, p_graphicsFeature,    l_graphicsFeature, l_stringBuffer, l_graphicsFeatureFactory, l_features) {
+function GameGraphicsResourceUtil__m_getStringForFeature_1__pO__xGraphicsFeature(this, p_graphicsFeature,    l_graphicsFeature, l_stringBuffer, l_graphicsFeatureFactory, l_features) {
     l_graphicsFeature = p_graphicsFeature
     l_stringBuffer = StringMaker__new_0()
     if ((jexc != 0)) {

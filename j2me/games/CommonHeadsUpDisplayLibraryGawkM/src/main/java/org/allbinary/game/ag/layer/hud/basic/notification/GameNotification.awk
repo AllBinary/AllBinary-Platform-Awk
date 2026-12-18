@@ -73,7 +73,7 @@ function GameNotification__new_0(    this) {
     return this
     return 0
 }
-function GameNotification__m_add_3__pSOO(this, p_string, p_seconds, p_basicColor,    l_string, l_seconds, l_basicColor) {
+function GameNotification__m_add_3__pSOO__xString_Integer_BasicColor(this, p_string, p_seconds, p_basicColor,    l_string, l_seconds, l_basicColor) {
     l_string = p_string
     l_seconds = p_seconds
     l_basicColor = p_basicColor
@@ -82,11 +82,11 @@ function GameNotification__m_add_3__pSOO(this, p_string, p_seconds, p_basicColor
         if ((jexc != 0)) {
             return 0
         }
-        jm_add_1__hO(GameNotification__uget_timeList(this), l_seconds)
+        jm_add_1__hO__xInteger(GameNotification__uget_timeList(this), l_seconds)
         if ((jexc != 0)) {
             return 0
         }
-        jm_add_1__hO(GameNotification__uget_colorList(this), l_basicColor)
+        jm_add_1__hO__xBasicColor(GameNotification__uget_colorList(this), l_basicColor)
         if ((jexc != 0)) {
             return 0
         }

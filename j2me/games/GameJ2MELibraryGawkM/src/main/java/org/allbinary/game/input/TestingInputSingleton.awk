@@ -84,7 +84,7 @@ function TestingInputSingleton__m_initInputProcessors_0(this) {
     return 0
     return 0
 }
-function TestingInputSingleton__m_initInputProcessorsForTestInput_1__pO(this, p_aTestInputInterface,    l_aTestInputInterface, l_testInputInterface) {
+function TestingInputSingleton__m_initInputProcessorsForTestInput_1__pO__xTestInputInterface(this, p_aTestInputInterface,    l_aTestInputInterface, l_testInputInterface) {
     l_aTestInputInterface = p_aTestInputInterface
     l_testInputInterface = l_aTestInputInterface
     TestingInputSingleton__uset_testInputPaintable(this, l_testInputInterface)
@@ -119,7 +119,7 @@ function TestingInputSingleton__m_initInputProcessorsForTestInput_1__pO(this, p_
     return 0
     return 0
 }
-function TestingInputSingleton__m_processInputList_2__pOO(this, p_allbinaryLayerManager, p_list,    l_allbinaryLayerManager, l_list, l_key, l_gameKeyEvent, l_size, l_index, jfirst_N79115) {
+function TestingInputSingleton__m_processInputList_2__pOO__xAllBinaryLayerManager_BasicArrayList(this, p_allbinaryLayerManager, p_list,    l_allbinaryLayerManager, l_list, l_key, l_gameKeyEvent, l_size, l_index, jfirst_N79235) {
     l_allbinaryLayerManager = p_allbinaryLayerManager
     l_list = p_list
     l_key = 0
@@ -129,12 +129,12 @@ function TestingInputSingleton__m_processInputList_2__pOO(this, p_allbinaryLayer
         return 0
     }
     l_index = 0
-    jfirst_N79115 = 1
+    jfirst_N79235 = 1
     while (1) {
-        if ((!jfirst_N79115)) {
+        if ((!jfirst_N79235)) {
             l_index = ji((l_index + 1))
         }
-        jfirst_N79115 = 0
+        jfirst_N79235 = 0
         if ((!jt(jb((l_index < l_size))))) {
             break
         }
@@ -146,7 +146,7 @@ function TestingInputSingleton__m_processInputList_2__pOO(this, p_allbinaryLayer
         if ((jexc != 0)) {
             break
         }
-        jm_processEvent_2__hOU(jr_aget(TestingInputSingleton__uget_inputProcessorArray(this), l_key), l_allbinaryLayerManager, GameKeyEvent__sget_NONE())
+        jm_processEvent_2__hOU__xAllBinaryLayerManager_0(jr_aget(TestingInputSingleton__uget_inputProcessorArray(this), l_key), l_allbinaryLayerManager, GameKeyEvent__sget_NONE())
         if ((jexc != 0)) {
             break
         }
@@ -157,9 +157,9 @@ function TestingInputSingleton__m_processInputList_2__pOO(this, p_allbinaryLayer
     return 0
     return 0
 }
-function TestingInputSingleton__m_processInput_1__pO(this, p_allbinaryLayerManager,    l_allbinaryLayerManager) {
+function TestingInputSingleton__m_processInput_1__pO__xAllBinaryLayerManager(this, p_allbinaryLayerManager,    l_allbinaryLayerManager) {
     l_allbinaryLayerManager = p_allbinaryLayerManager
-    jm_processInputList_2__hOU(this, l_allbinaryLayerManager, jm_getGameKeyEventList_0(this))
+    jm_processInputList_2__hOU__xAllBinaryLayerManager_0(this, l_allbinaryLayerManager, jm_getGameKeyEventList_0(this))
     if ((jexc != 0)) {
         return 0
     }
@@ -170,9 +170,9 @@ function TestingInputSingleton__m_processInput_1__pO(this, p_allbinaryLayerManag
     return 0
     return 0
 }
-function TestingInputSingleton__m_paint_1__pO(this, p_graphics,    l_graphics) {
+function TestingInputSingleton__m_paint_1__pO__xGraphics(this, p_graphics,    l_graphics) {
     l_graphics = p_graphics
-    jm_paint_1__hO(TestingInputSingleton__uget_testInputPaintable(this), l_graphics)
+    jm_paint_1__hO__xGraphics(TestingInputSingleton__uget_testInputPaintable(this), l_graphics)
     if ((jexc != 0)) {
         return 0
     }
@@ -210,7 +210,7 @@ function TestingInputSingleton_1__new_2(p_jouter, p_c_testInputInterface,    thi
     return this
     return 0
 }
-function TestingInputSingleton_1__m_processEvent_2__pOO(this, p_allbinaryLayerManager, p_gameKeyEvent,    l_allbinaryLayerManager, l_gameKeyEvent) {
+function TestingInputSingleton_1__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this, p_allbinaryLayerManager, p_gameKeyEvent,    l_allbinaryLayerManager, l_gameKeyEvent) {
     l_allbinaryLayerManager = p_allbinaryLayerManager
     l_gameKeyEvent = p_gameKeyEvent
     jm_up_0(TestingInputSingleton_1__uget_c_testInputInterface(this))
@@ -246,7 +246,7 @@ function TestingInputSingleton_2__new_2(p_jouter, p_c_testInputInterface,    thi
     return this
     return 0
 }
-function TestingInputSingleton_2__m_processEvent_2__pOO(this, p_allbinaryLayerManager, p_gameKeyEvent,    l_allbinaryLayerManager, l_gameKeyEvent) {
+function TestingInputSingleton_2__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this, p_allbinaryLayerManager, p_gameKeyEvent,    l_allbinaryLayerManager, l_gameKeyEvent) {
     l_allbinaryLayerManager = p_allbinaryLayerManager
     l_gameKeyEvent = p_gameKeyEvent
     jm_down_0(TestingInputSingleton_2__uget_c_testInputInterface(this))
@@ -282,7 +282,7 @@ function TestingInputSingleton_3__new_2(p_jouter, p_c_testInputInterface,    thi
     return this
     return 0
 }
-function TestingInputSingleton_3__m_processEvent_2__pOO(this, p_allbinaryLayerManager, p_gameKeyEvent,    l_allbinaryLayerManager, l_gameKeyEvent) {
+function TestingInputSingleton_3__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this, p_allbinaryLayerManager, p_gameKeyEvent,    l_allbinaryLayerManager, l_gameKeyEvent) {
     l_allbinaryLayerManager = p_allbinaryLayerManager
     l_gameKeyEvent = p_gameKeyEvent
     jm_left_0(TestingInputSingleton_3__uget_c_testInputInterface(this))
@@ -318,7 +318,7 @@ function TestingInputSingleton_4__new_2(p_jouter, p_c_testInputInterface,    thi
     return this
     return 0
 }
-function TestingInputSingleton_4__m_processEvent_2__pOO(this, p_allbinaryLayerManager, p_gameKeyEvent,    l_allbinaryLayerManager, l_gameKeyEvent) {
+function TestingInputSingleton_4__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this, p_allbinaryLayerManager, p_gameKeyEvent,    l_allbinaryLayerManager, l_gameKeyEvent) {
     l_allbinaryLayerManager = p_allbinaryLayerManager
     l_gameKeyEvent = p_gameKeyEvent
     jm_right_0(TestingInputSingleton_4__uget_c_testInputInterface(this))
@@ -354,7 +354,7 @@ function TestingInputSingleton_5__new_2(p_jouter, p_c_testInputInterface,    thi
     return this
     return 0
 }
-function TestingInputSingleton_5__m_processEvent_2__pOO(this, p_allbinaryLayerManager, p_gameKeyEvent,    l_allbinaryLayerManager, l_gameKeyEvent) {
+function TestingInputSingleton_5__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this, p_allbinaryLayerManager, p_gameKeyEvent,    l_allbinaryLayerManager, l_gameKeyEvent) {
     l_allbinaryLayerManager = p_allbinaryLayerManager
     l_gameKeyEvent = p_gameKeyEvent
     jm_strafeLeft_0(TestingInputSingleton_5__uget_c_testInputInterface(this))
@@ -390,7 +390,7 @@ function TestingInputSingleton_6__new_2(p_jouter, p_c_testInputInterface,    thi
     return this
     return 0
 }
-function TestingInputSingleton_6__m_processEvent_2__pOO(this, p_allbinaryLayerManager, p_gameKeyEvent,    l_allbinaryLayerManager, l_gameKeyEvent) {
+function TestingInputSingleton_6__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this, p_allbinaryLayerManager, p_gameKeyEvent,    l_allbinaryLayerManager, l_gameKeyEvent) {
     l_allbinaryLayerManager = p_allbinaryLayerManager
     l_gameKeyEvent = p_gameKeyEvent
     jm_strafeRight_0(TestingInputSingleton_6__uget_c_testInputInterface(this))

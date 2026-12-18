@@ -76,7 +76,7 @@ function VectorMirrorGenerator__new_0(    this) {
     return this
     return 0
 }
-function VectorMirrorGenerator__m_getInstance_2__pAI(this, p_points, p_width,    l_points, l_width, l_pointFactory, l_pointBasicArrayList, l_nextPoints, l_size2, l_size, l_pointsBasicArrayList, l_frame, jfirst_N68710, l_index, jfirst_N68828, jfirst_N69097, l_newPoints, l_e, l_commonStrings) {
+function VectorMirrorGenerator__m_getInstance_2__pAI__xintAAA_int(this, p_points, p_width,    l_points, l_width, l_pointFactory, l_pointBasicArrayList, l_nextPoints, l_size2, l_size, l_pointsBasicArrayList, l_frame, jfirst_N68710, l_index, jfirst_N68828, jfirst_N69097, l_newPoints, l_e, l_commonStrings) {
     l_points = p_points
     l_width = p_width
     while (1) {
@@ -129,7 +129,7 @@ function VectorMirrorGenerator__m_getInstance_2__pAI(this, p_points, p_width,   
             if ((jexc != 0)) {
                 break
             }
-            jm_add_1__hO(l_pointsBasicArrayList, l_pointBasicArrayList)
+            jm_add_1__hO__xBasicArrayList(l_pointsBasicArrayList, l_pointBasicArrayList)
             if ((jexc != 0)) {
                 break
             }
@@ -147,7 +147,7 @@ function VectorMirrorGenerator__m_getInstance_2__pAI(this, p_points, p_width,   
             if ((!jt(jb((l_index < jr_alen(l_points)))))) {
                 break
             }
-            jm_add_1__hU(l_pointsBasicArrayList, jm_getInstance_2__hOI(this, jr_aget(jgetf_objectArray(l_pointsBasicArrayList), l_index), l_width))
+            jm_add_1__hU(l_pointsBasicArrayList, jm_getInstance_2__hOI__xBasicArrayList_int(this, jr_aget(jgetf_objectArray(l_pointsBasicArrayList), l_index), l_width))
             if ((jexc != 0)) {
                 break
             }
@@ -155,7 +155,7 @@ function VectorMirrorGenerator__m_getInstance_2__pAI(this, p_points, p_width,   
         if ((jexc != 0)) {
             break
         }
-        l_newPoints = jm_toAnimationArrayFromListOfPointList_1__hO(VectorMirrorGenerator__uget_vectorAnimationUtil(this), l_pointsBasicArrayList)
+        l_newPoints = jm_toAnimationArrayFromListOfPointList_1__hO__xBasicArrayList(VectorMirrorGenerator__uget_vectorAnimationUtil(this), l_pointsBasicArrayList)
         if ((jexc != 0)) {
             break
         }
@@ -169,7 +169,7 @@ function VectorMirrorGenerator__m_getInstance_2__pAI(this, p_points, p_width,   
         if ((jexc != 0)) {
             return 0
         }
-        jm_put_4__hSOSU(VectorMirrorGenerator__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e)
+        jm_put_4__hSOSU__xString_0_String_0(VectorMirrorGenerator__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e)
         if ((jexc != 0)) {
             return 0
         }
@@ -181,7 +181,7 @@ function VectorMirrorGenerator__m_getInstance_2__pAI(this, p_points, p_width,   
     return 0
     return 0
 }
-function VectorMirrorGenerator__m_getInstance_2__pOI(this, p_pointBasicArrayList, p_width,    l_pointBasicArrayList, l_width, l_graphicsPipe) {
+function VectorMirrorGenerator__m_getInstance_2__pOI__xBasicArrayList_int(this, p_pointBasicArrayList, p_width,    l_pointBasicArrayList, l_width, l_graphicsPipe) {
     l_pointBasicArrayList = p_pointBasicArrayList
     l_width = p_width
     l_graphicsPipe = BasicGraphicsPipeline__new_1(l_pointBasicArrayList)

@@ -80,9 +80,9 @@ function PlacedLayerFactory__m_getRandomInstance_0(this) {
     return 0
     return 0
 }
-function PlacedLayerFactory__m_add_1__pO(this, p_layerInterfaceFactoryInterface,    l_layerInterfaceFactoryInterface) {
+function PlacedLayerFactory__m_add_1__pO__xAllBinaryLayerFactoryInterface(this, p_layerInterfaceFactoryInterface,    l_layerInterfaceFactoryInterface) {
     l_layerInterfaceFactoryInterface = p_layerInterfaceFactoryInterface
-    jm_add_1__hO(PlacedLayerFactory__uget_list(this), l_layerInterfaceFactoryInterface)
+    jm_add_1__hO__xAllBinaryLayerFactoryInterface(PlacedLayerFactory__uget_list(this), l_layerInterfaceFactoryInterface)
     if ((jexc != 0)) {
         return 0
     }

@@ -184,7 +184,7 @@ function GameKeyMappingFactory__m_getGameKey_1__pI(this, p_key,    l_key) {
     return 0
     return 0
 }
-function GameKeyMappingFactory__m_setGameKey_1__pO(this, p_gameKey,    l_gameKey) {
+function GameKeyMappingFactory__m_setGameKey_1__pO__xGameKey(this, p_gameKey,    l_gameKey) {
     l_gameKey = p_gameKey
     jr_aset(GameKeyMappingFactory__uget_intKeyToGameKey(this), jm_getId_0(l_gameKey), l_gameKey)
     if ((jexc != 0)) {

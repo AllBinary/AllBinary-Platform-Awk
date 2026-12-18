@@ -118,7 +118,7 @@ function PersistentInputMapping__m_getDefault_0(this) {
     return 0
     return 0
 }
-function PersistentInputMapping__m_setDefault_1__pO(this, p_abeClientInformation,    l_abeClientInformation) {
+function PersistentInputMapping__m_setDefault_1__pO__xAbeClientInformationInterface(this, p_abeClientInformation,    l_abeClientInformation) {
     l_abeClientInformation = p_abeClientInformation
     jm_removeAll_0(jm_getInputMapping_0(this))
     if ((jexc != 0)) {
@@ -128,29 +128,29 @@ function PersistentInputMapping__m_setDefault_1__pO(this, p_abeClientInformation
     if ((jexc != 0)) {
         return 0
     }
-    jm_save_1__hO(this, l_abeClientInformation)
+    jm_save_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function PersistentInputMapping__m_update_1__pO(this, p_abeClientInformation,    l_abeClientInformation) {
+function PersistentInputMapping__m_update_1__pO__xAbeClientInformationInterface(this, p_abeClientInformation,    l_abeClientInformation) {
     l_abeClientInformation = p_abeClientInformation
-    jm_deleteAll_1__hO(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation)
+    jm_deleteAll_1__hO__xAbeClientInformationInterface(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation)
     if ((jexc != 0)) {
         return 0
     }
-    jm_save_1__hO(this, l_abeClientInformation)
+    jm_save_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function PersistentInputMapping__m_save_1__pO(this, p_abeClientInformation,    l_abeClientInformation) {
+function PersistentInputMapping__m_save_1__pO__xAbeClientInformationInterface(this, p_abeClientInformation,    l_abeClientInformation) {
     l_abeClientInformation = p_abeClientInformation
-    jm_save_2__hOU(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation, jm_getHashtable_0(jm_getInputMapping_0(this)))
+    jm_save_2__hOU__xAbeClientInformationInterface_0(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation, jm_getHashtable_0(jm_getInputMapping_0(this)))
     if ((jexc != 0)) {
         return 0
     }
@@ -167,14 +167,14 @@ function PersistentInputMapping__m_save_1__pO(this, p_abeClientInformation,    l
     return 0
     return 0
 }
-function PersistentInputMapping__m_init_1__pO(this, p_abeClientInformation,    l_abeClientInformation, l_e, l_list, l_totalMappedTo, l_size, l_hashtable, l_enumeration, l_mappedToInput, l_gameActionInput, l_index, jfirst_N72051, l_stringBuffer) {
+function PersistentInputMapping__m_init_1__pO__xAbeClientInformationInterface(this, p_abeClientInformation,    l_abeClientInformation, l_e, l_list, l_totalMappedTo, l_size, l_hashtable, l_enumeration, l_mappedToInput, l_gameActionInput, l_index, jfirst_N72094, l_stringBuffer) {
     l_abeClientInformation = p_abeClientInformation
-    jm_putF_3__hSOS(PersistentInputMapping__uget_logUtil(this), jgetf_START(PersistentInputMapping__uget_commonStrings(this)), this, jgetf_INIT(PersistentInputMapping__uget_commonStrings(this)))
+    jm_putF_3__hSOS__xString_0_String(PersistentInputMapping__uget_logUtil(this), jgetf_START(PersistentInputMapping__uget_commonStrings(this)), this, jgetf_INIT(PersistentInputMapping__uget_commonStrings(this)))
     if ((jexc != 0)) {
         return 0
     }
     while (1) {
-        jm_loadAll_1__hO(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation)
+        jm_loadAll_1__hO__xAbeClientInformationInterface(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation)
         if ((jexc != 0)) {
             break
         }
@@ -183,19 +183,19 @@ function PersistentInputMapping__m_init_1__pO(this, p_abeClientInformation,    l
     if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
         l_e = jexc
         jexc = 0
-        PreLogUtil__s_putOE_4__hSOSU(jgetf_EXCEPTION(PersistentInputMapping__uget_commonStrings(this)), this, jgetf_INIT(PersistentInputMapping__uget_commonStrings(this)), l_e)
+        PreLogUtil__s_putOE_4__hSOSU__xString_0_String_0(jgetf_EXCEPTION(PersistentInputMapping__uget_commonStrings(this)), this, jgetf_INIT(PersistentInputMapping__uget_commonStrings(this)), l_e)
         if ((jexc != 0)) {
             return 0
         }
-        jm_deleteRecoreStore_1__hO(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation)
+        jm_deleteRecoreStore_1__hO__xAbeClientInformationInterface(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation)
         if ((jexc != 0)) {
             return 0
         }
-        jm_setDefault_1__hO(this, l_abeClientInformation)
+        jm_setDefault_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation)
         if ((jexc != 0)) {
             return 0
         }
-        jm_loadAll_1__hO(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation)
+        jm_loadAll_1__hO__xAbeClientInformationInterface(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation)
         if ((jexc != 0)) {
             return 0
         }
@@ -217,12 +217,12 @@ function PersistentInputMapping__m_init_1__pO(this, p_abeClientInformation,    l
     l_mappedToInput = 0
     l_gameActionInput = 0
     l_index = 0
-    jfirst_N72051 = 1
+    jfirst_N72094 = 1
     while (1) {
-        if ((!jfirst_N72051)) {
+        if ((!jfirst_N72094)) {
             l_index = ji((l_index + 1))
         }
-        jfirst_N72051 = 0
+        jfirst_N72094 = 0
         if ((!jt(jb((l_index < l_size))))) {
             break
         }
@@ -234,17 +234,17 @@ function PersistentInputMapping__m_init_1__pO(this, p_abeClientInformation,    l
         if ((jexc != 0)) {
             break
         }
-        while (jt(jm_hasMoreElements_1__hO(PersistentInputMapping__uget_enumerationUtil(this), l_enumeration))) {
-            l_mappedToInput = jm_nextElement_1__hO(PersistentInputMapping__uget_enumerationUtil(this), l_enumeration)
+        while (jt(jm_hasMoreElements_1__hO__xEnumeration(PersistentInputMapping__uget_enumerationUtil(this), l_enumeration))) {
+            l_mappedToInput = jm_nextElement_1__hO__xEnumeration(PersistentInputMapping__uget_enumerationUtil(this), l_enumeration)
             if ((jexc != 0)) {
                 break
             }
-            l_gameActionInput = jm_get_1__hO(l_hashtable, l_mappedToInput)
+            l_gameActionInput = jm_get_1__hO__xInput(l_hashtable, l_mappedToInput)
             if ((jexc != 0)) {
                 break
             }
             l_totalMappedTo = ji((l_totalMappedTo + 1))
-            jm_add_2__hOO(jm_getInputMapping_0(this), l_gameActionInput, l_mappedToInput)
+            jm_add_2__hOO__xInput_Input(jm_getInputMapping_0(this), l_gameActionInput, l_mappedToInput)
             if ((jexc != 0)) {
                 break
             }
@@ -276,14 +276,14 @@ function PersistentInputMapping__m_init_1__pO(this, p_abeClientInformation,    l
     if ((jexc != 0)) {
         return 0
     }
-    jm_putF_3__hSOS(PersistentInputMapping__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_INIT(PersistentInputMapping__uget_commonStrings(this)))
+    jm_putF_3__hSOS__xString_0_String(PersistentInputMapping__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_INIT(PersistentInputMapping__uget_commonStrings(this)))
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function PersistentInputMapping__m_setInputMappingEventListenerInterface_1__pO(this, p_inputMappingEventListenerInterface,    l_inputMappingEventListenerInterface) {
+function PersistentInputMapping__m_setInputMappingEventListenerInterface_1__pO__xInputMappingEventListenerInterface(this, p_inputMappingEventListenerInterface,    l_inputMappingEventListenerInterface) {
     l_inputMappingEventListenerInterface = p_inputMappingEventListenerInterface
     PersistentInputMapping__uset_inputMappingEventListenerInterface(this, l_inputMappingEventListenerInterface)
     return 0
@@ -299,7 +299,7 @@ function PersistentInputMapping__m_getInputMapping_0(this) {
     return 0
     return 0
 }
-function PersistentInputMapping__m_isDelete_1__pO(this, p_input,    l_input) {
+function PersistentInputMapping__m_isDelete_1__pO__xInput(this, p_input,    l_input) {
     l_input = p_input
     jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(PersistentInputMapping__uget_commonStrings(this))))
     if ((jexc != 0)) {
@@ -308,7 +308,7 @@ function PersistentInputMapping__m_isDelete_1__pO(this, p_input,    l_input) {
     return 0
     return 0
 }
-function PersistentInputMapping__m_isSystemInput_1__pO(this, p_input,    l_input) {
+function PersistentInputMapping__m_isSystemInput_1__pO__xInput(this, p_input,    l_input) {
     l_input = p_input
     jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(PersistentInputMapping__uget_commonStrings(this))))
     if ((jexc != 0)) {

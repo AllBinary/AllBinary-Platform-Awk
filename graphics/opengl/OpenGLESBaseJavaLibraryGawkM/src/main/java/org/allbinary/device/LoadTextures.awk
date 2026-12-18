@@ -47,7 +47,7 @@ function LoadTextures__new_0(    this) {
     return this
     return 0
 }
-function LoadTextures__m_load_1__pO(this, p_gl,    l_gl) {
+function LoadTextures__m_load_1__pO__xGL10(this, p_gl,    l_gl) {
     l_gl = p_gl
     return 0
     return 0

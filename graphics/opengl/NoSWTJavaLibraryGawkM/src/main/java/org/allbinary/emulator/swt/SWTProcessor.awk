@@ -71,7 +71,7 @@ function SWTProcessor__s_getInstance_0() {
     return 0
     return 0
 }
-function SWTProcessor__m_process_1__pO(this, p_display,    l_display) {
+function SWTProcessor__m_process_1__pO__xEclipseDisplay(this, p_display,    l_display) {
     l_display = p_display
     jm_sleep_0(l_display)
     if ((jexc != 0)) {

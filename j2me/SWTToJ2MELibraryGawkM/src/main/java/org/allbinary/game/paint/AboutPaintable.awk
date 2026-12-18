@@ -89,7 +89,7 @@ function AboutPaintable__new_2(p_info, p_developers,    this) {
     return this
     return 0
 }
-function AboutPaintable__m_updateMeasurement_1__pO(this, p_graphics,    l_graphics, l_font, l_infoSize, l_index, jfirst_N70383, l_size, jfirst_N70593) {
+function AboutPaintable__m_updateMeasurement_1__pO__xGraphics(this, p_graphics,    l_graphics, l_font, l_infoSize, l_index, jfirst_N70383, l_size, jfirst_N70593) {
     l_graphics = p_graphics
     l_font = jm_getFont_0(l_graphics)
     if ((jexc != 0)) {
@@ -153,9 +153,9 @@ function AboutPaintable__m_getPaintableArrayInstance_0(this) {
     return 0
     return 0
 }
-function AboutPaintable__m_paint_1__pO(this, p_graphics,    l_graphics, l_halfWidth, l_infoSize, l_index, jfirst_N71124, l_size, jfirst_N71377) {
+function AboutPaintable__m_paint_1__pO__xGraphics(this, p_graphics,    l_graphics, l_halfWidth, l_infoSize, l_index, jfirst_N71124, l_size, jfirst_N71377) {
     l_graphics = p_graphics
-    jm_process_1__hO(AboutPaintable__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(AboutPaintable__uget_myFontProcessor(this), l_graphics)
     if ((jexc != 0)) {
         return 0
     }

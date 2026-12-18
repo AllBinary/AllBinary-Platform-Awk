@@ -59,7 +59,7 @@ function ShakeAnimationListener__m_onLargeShakeEvent_0(this) {
     return 0
     return 0
 }
-function ShakeAnimationListener__m_onShakeEvent_1__pO(this, p_shakeEvent,    l_shakeEvent) {
+function ShakeAnimationListener__m_onShakeEvent_1__pO__xShakeEvent(this, p_shakeEvent,    l_shakeEvent) {
     l_shakeEvent = p_shakeEvent
     return 0
     return 0

@@ -57,7 +57,7 @@ function ThreadObjectUtil__s_getInstance_0() {
     return 0
     return 0
 }
-function ThreadObjectUtil__m_notifyObject_1__pO(this, p_anyType,    l_anyType) {
+function ThreadObjectUtil__m_notifyObject_1__pO__xAny(this, p_anyType,    l_anyType) {
     l_anyType = p_anyType
     jm_notify_0(l_anyType)
     if ((jexc != 0)) {
@@ -66,7 +66,7 @@ function ThreadObjectUtil__m_notifyObject_1__pO(this, p_anyType,    l_anyType) {
     return 0
     return 0
 }
-function ThreadObjectUtil__m_waitObject_1__pO(this, p_anyType,    l_anyType) {
+function ThreadObjectUtil__m_waitObject_1__pO__xAny(this, p_anyType,    l_anyType) {
     l_anyType = p_anyType
     jm_wait_0(l_anyType)
     if ((jexc != 0)) {
@@ -75,17 +75,17 @@ function ThreadObjectUtil__m_waitObject_1__pO(this, p_anyType,    l_anyType) {
     return 0
     return 0
 }
-function ThreadObjectUtil__m_waitObjectFor_2__pOL(this, p_anyType, p_delay,    l_anyType, l_delay) {
+function ThreadObjectUtil__m_waitObjectFor_2__pOL__xAny_long(this, p_anyType, p_delay,    l_anyType, l_delay) {
     l_anyType = p_anyType
     l_delay = p_delay
-    jm_waitFor_2__hOL(TsUtil__s_getInstance_0(), l_anyType, l_delay)
+    jm_waitFor_2__hOL__xAny_long(TsUtil__s_getInstance_0(), l_anyType, l_delay)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function ThreadObjectUtil__m_processThread_1__pO(this, p_runnable,    l_runnable, l_thread) {
+function ThreadObjectUtil__m_processThread_1__pO__xRunnable(this, p_runnable,    l_runnable, l_thread) {
     l_runnable = p_runnable
     l_thread = Thread__new_1(l_runnable)
     if ((jexc != 0)) {

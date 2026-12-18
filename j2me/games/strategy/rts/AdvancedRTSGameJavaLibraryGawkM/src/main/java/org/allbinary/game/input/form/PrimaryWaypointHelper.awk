@@ -77,7 +77,7 @@ function PrimaryWaypointHelper__m_getWaypointLayer_0(this) {
     return 0
     return 0
 }
-function PrimaryWaypointHelper__m_setWaypointLayer_1__pO(this, p_waypointLayer,    l_waypointLayer) {
+function PrimaryWaypointHelper__m_setWaypointLayer_1__pO__xWaypointLayer(this, p_waypointLayer,    l_waypointLayer) {
     l_waypointLayer = p_waypointLayer
     PrimaryWaypointHelper__uset_waypointLayer(this, l_waypointLayer)
     return 0

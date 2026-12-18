@@ -108,16 +108,16 @@ function MyRandomFactory__m_getAbsoluteNextIntAllowZero_1__pI(this, p_range,    
     return 0
     return 0
 }
-function MyRandomFactory__m_shuffle_1__pA(this, p_intArray,    l_intArray) {
+function MyRandomFactory__m_shuffle_1__pA__xintA(this, p_intArray,    l_intArray) {
     l_intArray = p_intArray
-    jm_shuffleTotal_2__hAI(this, l_intArray, ji((jr_alen(l_intArray) * 7)))
+    jm_shuffleTotal_2__hAI__xintA_int(this, l_intArray, ji((jr_alen(l_intArray) * 7)))
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function MyRandomFactory__m_shuffleTotal_2__pAI(this, p_intArray, p_shuffleTotal,    l_intArray, l_shuffleTotal, l_size, l_randomIndex, l_randomIndex2, l_value, l_index, jfirst_N68038) {
+function MyRandomFactory__m_shuffleTotal_2__pAI__xintA_int(this, p_intArray, p_shuffleTotal,    l_intArray, l_shuffleTotal, l_size, l_randomIndex, l_randomIndex2, l_value, l_index, jfirst_N68038) {
     l_intArray = p_intArray
     l_shuffleTotal = p_shuffleTotal
     l_size = jr_alen(l_intArray)
@@ -161,17 +161,17 @@ function MyRandomFactory__m_shuffleTotal_2__pAI(this, p_intArray, p_shuffleTotal
     return 0
     return 0
 }
-function MyRandomFactory__m_shuffle2_2__pAA(this, p_intArray, p_intArray2,    l_intArray, l_intArray2) {
+function MyRandomFactory__m_shuffle2_2__pAA__xintA_intA(this, p_intArray, p_intArray2,    l_intArray, l_intArray2) {
     l_intArray = p_intArray
     l_intArray2 = p_intArray2
-    jm_shuffle2Total_3__hAAI(this, l_intArray, l_intArray2, ji((jr_alen(l_intArray) * 7)))
+    jm_shuffle2Total_3__hAAI__xintA_intA_int(this, l_intArray, l_intArray2, ji((jr_alen(l_intArray) * 7)))
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function MyRandomFactory__m_shuffle2Total_3__pAAI(this, p_intArray, p_intArray2, p_shuffleTotal,    l_intArray, l_intArray2, l_shuffleTotal, l_size, l_randomIndex, l_randomIndex2, l_value, l_value2, l_index, jfirst_N68683) {
+function MyRandomFactory__m_shuffle2Total_3__pAAI__xintA_intA_int(this, p_intArray, p_intArray2, p_shuffleTotal,    l_intArray, l_intArray2, l_shuffleTotal, l_size, l_randomIndex, l_randomIndex2, l_value, l_value2, l_index, jfirst_N68683) {
     l_intArray = p_intArray
     l_intArray2 = p_intArray2
     l_shuffleTotal = p_shuffleTotal
@@ -302,7 +302,7 @@ function MyRandomFactory__s_main_1__pA(p_args,    l_args, l_randomFactory, l_str
     if ((jexc != 0)) {
         return 0
     }
-    jm_shuffle2_2__hAA(l_randomFactory, l_intArray, l_intArray2)
+    jm_shuffle2_2__hAA__xintA_intA(l_randomFactory, l_intArray, l_intArray2)
     if ((jexc != 0)) {
         return 0
     }

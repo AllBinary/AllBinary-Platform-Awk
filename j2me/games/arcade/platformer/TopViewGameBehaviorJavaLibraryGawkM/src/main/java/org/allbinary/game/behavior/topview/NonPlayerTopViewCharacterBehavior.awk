@@ -56,7 +56,7 @@ function NonPlayerTopViewCharacterBehavior__new_0(    this) {
     return this
     return 0
 }
-function NonPlayerTopViewCharacterBehavior__m_terrainEvent_7__pOOIIAAO(this, p_layer, p_direction, p_x, p_y, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray, p_geographicMapCellPosition,    l_layer, l_direction, l_x, l_y, l_geographicMapInterfaceArray, l_geographicMapCellTypeArray, l_geographicMapCellPosition, l_maxColumns, l_nextTerrainGeographicMapCellPosition, l_geographicMapCellPositionFactory, l_hasSolidBlock, l_terrainEvent) {
+function NonPlayerTopViewCharacterBehavior__m_terrainEvent_7__pOOIIAAO__xAllBinaryLayer_Direction_int_int_BasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition(this, p_layer, p_direction, p_x, p_y, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray, p_geographicMapCellPosition,    l_layer, l_direction, l_x, l_y, l_geographicMapInterfaceArray, l_geographicMapCellTypeArray, l_geographicMapCellPosition, l_maxColumns, l_nextTerrainGeographicMapCellPosition, l_geographicMapCellPositionFactory, l_hasSolidBlock, l_terrainEvent) {
     l_layer = p_layer
     l_direction = p_direction
     l_x = p_x
@@ -85,11 +85,11 @@ function NonPlayerTopViewCharacterBehavior__m_terrainEvent_7__pOOIIAAO(this, p_l
                 return 0
             }
         }
-        jm_getCellTypeAt_3__hAAO(NonPlayerTopViewCharacterBehavior__uget_geographicMapBehavior(this), l_geographicMapInterfaceArray, l_geographicMapCellTypeArray, l_nextTerrainGeographicMapCellPosition)
+        jm_getCellTypeAt_3__hAAO__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition(NonPlayerTopViewCharacterBehavior__uget_geographicMapBehavior(this), l_geographicMapInterfaceArray, l_geographicMapCellTypeArray, l_nextTerrainGeographicMapCellPosition)
         if ((jexc != 0)) {
             return 0
         }
-        l_hasSolidBlock = jm_hasSolidBlock_2__hAA(this, l_geographicMapInterfaceArray, l_geographicMapCellTypeArray)
+        l_hasSolidBlock = jm_hasSolidBlock_2__hAA__xBasicGeographicMapA_GeographicMapCellTypeA(this, l_geographicMapInterfaceArray, l_geographicMapCellTypeArray)
         if ((jexc != 0)) {
             return 0
         }
@@ -98,7 +98,7 @@ function NonPlayerTopViewCharacterBehavior__m_terrainEvent_7__pOOIIAAO(this, p_l
             if ((jexc != 0)) {
                 return 0
             }
-            jm_fireEvent_1__hO(TerrainEventHandler__s_getInstance_1__hO(l_layer), l_terrainEvent)
+            jm_fireEvent_1__hO__xTerrainEvent(TerrainEventHandler__s_getInstance_1__hO__xAllBinaryLayer(l_layer), l_terrainEvent)
             if ((jexc != 0)) {
                 return 0
             }
@@ -107,7 +107,7 @@ function NonPlayerTopViewCharacterBehavior__m_terrainEvent_7__pOOIIAAO(this, p_l
     return 0
     return 0
 }
-function NonPlayerTopViewCharacterBehavior__m_terrainMove_4__pOAII(this, p_layer, p_geographicMapInterfaceArray, p_x, p_y,    l_layer, l_geographicMapInterfaceArray, l_x, l_y) {
+function NonPlayerTopViewCharacterBehavior__m_terrainMove_4__pOAII__xAllBinaryLayer_BasicGeographicMapA_int_int(this, p_layer, p_geographicMapInterfaceArray, p_x, p_y,    l_layer, l_geographicMapInterfaceArray, l_x, l_y) {
     l_layer = p_layer
     l_geographicMapInterfaceArray = p_geographicMapInterfaceArray
     l_x = p_x

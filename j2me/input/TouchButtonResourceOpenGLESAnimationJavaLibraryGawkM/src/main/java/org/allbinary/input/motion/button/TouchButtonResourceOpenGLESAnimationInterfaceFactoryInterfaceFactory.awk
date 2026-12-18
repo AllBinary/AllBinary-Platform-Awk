@@ -50,7 +50,7 @@ function TouchButtonResourceOpenGLESAnimationInterfaceFactoryInterfaceFactory__n
 }
 function TouchButtonResourceOpenGLESAnimationInterfaceFactoryInterfaceFactory__m_init_1__pI(this, p_level,    l_level) {
     l_level = p_level
-    TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__hUI(this, OpenGLImageCacheFactory__s_getInstance_0(), l_level)
+    TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__hUI__x0_int(this, OpenGLImageCacheFactory__s_getInstance_0(), l_level)
     if ((jexc != 0)) {
         return 0
     }

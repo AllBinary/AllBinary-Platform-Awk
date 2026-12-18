@@ -80,10 +80,10 @@ function ImageFactory__m_createImage_3__pSII(this, p_caller, p_width, p_height, 
     return 0
     return 0
 }
-function ImageFactory__m_createImageFromInputStream_2__pOO(this, p_key, p_inputStream,    l_key, l_inputStream, l_image) {
+function ImageFactory__m_createImageFromInputStream_2__pOO__xAny_InputStream(this, p_key, p_inputStream,    l_key, l_inputStream, l_image) {
     l_key = p_key
     l_inputStream = p_inputStream
-    l_image = jm_createImageFromInputStream_1__hO(MIDPUtil__s_getInstance_0(), l_inputStream)
+    l_image = jm_createImageFromInputStream_1__hO__xInputStream(MIDPUtil__s_getInstance_0(), l_inputStream)
     if ((jexc != 0)) {
         return 0
     }
@@ -91,9 +91,9 @@ function ImageFactory__m_createImageFromInputStream_2__pOO(this, p_key, p_inputS
     return 0
     return 0
 }
-function ImageFactory__m_createImageFromInputStream_1__pO(this, p_inputStream,    l_inputStream) {
+function ImageFactory__m_createImageFromInputStream_1__pO__xInputStream(this, p_inputStream,    l_inputStream) {
     l_inputStream = p_inputStream
-    return jm_createImageFromInputStream_1__hO(MIDPUtil__s_getInstance_0(), l_inputStream)
+    return jm_createImageFromInputStream_1__hO__xInputStream(MIDPUtil__s_getInstance_0(), l_inputStream)
     return 0
     return 0
 }

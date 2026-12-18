@@ -55,22 +55,22 @@ function VectorRotationAnimation__new_3(p_currentPoints, p_basicColor, p_animati
     return this
     return 0
 }
-function VectorRotationAnimation__m_setFrameByDirection_1__pO(this, p_direction,    l_direction, l_angle) {
+function VectorRotationAnimation__m_setFrameByDirection_1__pO__xDirection(this, p_direction,    l_direction, l_angle) {
     l_direction = p_direction
-    l_angle = jm_getFrameAngle_1__hO(VectorRotationAnimation__uget_directionUtil(this), l_direction)
+    l_angle = jm_getFrameAngle_1__hO__xDirection(VectorRotationAnimation__uget_directionUtil(this), l_direction)
     if ((jexc != 0)) {
         return 0
     }
-    jm_adjustFrameToAngle_1__hO(this, l_angle)
+    jm_adjustFrameToAngle_1__hO__xAngle(this, l_angle)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function VectorRotationAnimation__m_setFrameToAngle_1__pO(this, p_angle,    l_angle) {
+function VectorRotationAnimation__m_setFrameToAngle_1__pO__xAngle(this, p_angle,    l_angle) {
     l_angle = p_angle
-    jm_adjustFrameToAngle_1__hO(this, l_angle)
+    jm_adjustFrameToAngle_1__hO__xAngle(this, l_angle)
     if ((jexc != 0)) {
         return 0
     }
@@ -99,7 +99,7 @@ function VectorRotationAnimation__m_adjustFrame_1__pI(this, p_newAngle,    l_new
     return 0
     return 0
 }
-function VectorRotationAnimation__m_adjustFrameToAngle_1__pO(this, p_newAngle,    l_newAngle) {
+function VectorRotationAnimation__m_adjustFrameToAngle_1__pO__xAngle(this, p_newAngle,    l_newAngle) {
     l_newAngle = p_newAngle
     jm_adjustFrame_1__hI(this, jm_getValue_0(l_newAngle))
     if ((jexc != 0)) {

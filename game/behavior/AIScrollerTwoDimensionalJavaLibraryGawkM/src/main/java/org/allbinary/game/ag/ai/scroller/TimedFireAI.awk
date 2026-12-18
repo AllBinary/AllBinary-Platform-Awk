@@ -70,7 +70,7 @@ function TimedFireAI__new_3(p_delay, p_ownerLayerInterface, p_gameInput,    this
     return this
     return 0
 }
-function TimedFireAI__m_processAI_1__pO(this, p_allBinaryLayerManager,    l_allBinaryLayerManager, l_timeFiredInterface) {
+function TimedFireAI__m_processAI_1__pO__xAllBinaryLayerManager(this, p_allBinaryLayerManager,    l_allBinaryLayerManager, l_timeFiredInterface) {
     l_allBinaryLayerManager = p_allBinaryLayerManager
     l_timeFiredInterface = jm_getOwnerLayerInterface_0(this)
     if ((jexc != 0)) {

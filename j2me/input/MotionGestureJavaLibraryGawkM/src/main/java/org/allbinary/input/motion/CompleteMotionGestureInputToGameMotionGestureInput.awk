@@ -77,7 +77,7 @@ function CompleteMotionGestureInputToGameMotionGestureInput__m_init_0(this,    l
         return 0
     }
     while (1) {
-        PreLogUtil__s_put_3__hSOS(jr_str(jr_lit("jls_b285176aafd42e5f")), this, jgetf_INIT(l_commonStrings))
+        PreLogUtil__s_put_3__hSOS__xString_0_String(jr_str(jr_lit("jls_b285176aafd42e5f")), this, jgetf_INIT(l_commonStrings))
         if ((jexc != 0)) {
             break
         }
@@ -97,7 +97,7 @@ function CompleteMotionGestureInputToGameMotionGestureInput__m_init_0(this,    l
         if ((jexc != 0)) {
             break
         }
-        jm_addMotionGestureAction_2__hOU(l_motionGestureConfiguration, l_list, DiagonalDownLeftTouchInputToGameKeyEventAction__s_getInstance_0())
+        jm_addMotionGestureAction_2__hOU__xBasicArrayList_0(l_motionGestureConfiguration, l_list, DiagonalDownLeftTouchInputToGameKeyEventAction__s_getInstance_0())
         if ((jexc != 0)) {
             break
         }
@@ -109,7 +109,7 @@ function CompleteMotionGestureInputToGameMotionGestureInput__m_init_0(this,    l
         if ((jexc != 0)) {
             break
         }
-        jm_addMotionGestureAction_2__hOU(l_motionGestureConfiguration, l_list, DiagonalDownRightTouchInputToGameKeyEventAction__s_getInstance_0())
+        jm_addMotionGestureAction_2__hOU__xBasicArrayList_0(l_motionGestureConfiguration, l_list, DiagonalDownRightTouchInputToGameKeyEventAction__s_getInstance_0())
         if ((jexc != 0)) {
             break
         }
@@ -121,7 +121,7 @@ function CompleteMotionGestureInputToGameMotionGestureInput__m_init_0(this,    l
         if ((jexc != 0)) {
             break
         }
-        jm_addMotionGestureAction_2__hOU(l_motionGestureConfiguration, l_list, DiagonalUpLeftTouchInputToGameKeyEventAction__s_getInstance_0())
+        jm_addMotionGestureAction_2__hOU__xBasicArrayList_0(l_motionGestureConfiguration, l_list, DiagonalUpLeftTouchInputToGameKeyEventAction__s_getInstance_0())
         if ((jexc != 0)) {
             break
         }
@@ -133,7 +133,7 @@ function CompleteMotionGestureInputToGameMotionGestureInput__m_init_0(this,    l
         if ((jexc != 0)) {
             break
         }
-        jm_addMotionGestureAction_2__hOU(l_motionGestureConfiguration, l_list, DiagonalUpRightTouchInputToGameKeyEventAction__s_getInstance_0())
+        jm_addMotionGestureAction_2__hOU__xBasicArrayList_0(l_motionGestureConfiguration, l_list, DiagonalUpRightTouchInputToGameKeyEventAction__s_getInstance_0())
         if ((jexc != 0)) {
             break
         }
@@ -145,7 +145,7 @@ function CompleteMotionGestureInputToGameMotionGestureInput__m_init_0(this,    l
         if ((jexc != 0)) {
             break
         }
-        jm_addMotionGestureAction_2__hOU(l_motionGestureConfiguration, l_list, LeftTouchInputToGameKeyEventAction__s_getInstance_0())
+        jm_addMotionGestureAction_2__hOU__xBasicArrayList_0(l_motionGestureConfiguration, l_list, LeftTouchInputToGameKeyEventAction__s_getInstance_0())
         if ((jexc != 0)) {
             break
         }
@@ -157,7 +157,7 @@ function CompleteMotionGestureInputToGameMotionGestureInput__m_init_0(this,    l
         if ((jexc != 0)) {
             break
         }
-        jm_addMotionGestureAction_2__hOU(l_motionGestureConfiguration, l_list, RightTouchInputToGameKeyEventAction__s_getInstance_0())
+        jm_addMotionGestureAction_2__hOU__xBasicArrayList_0(l_motionGestureConfiguration, l_list, RightTouchInputToGameKeyEventAction__s_getInstance_0())
         if ((jexc != 0)) {
             break
         }
@@ -169,7 +169,7 @@ function CompleteMotionGestureInputToGameMotionGestureInput__m_init_0(this,    l
         if ((jexc != 0)) {
             break
         }
-        jm_addMotionGestureAction_2__hOU(l_motionGestureConfiguration, l_list, DownTouchInputToGameKeyEventAction__s_getInstance_0())
+        jm_addMotionGestureAction_2__hOU__xBasicArrayList_0(l_motionGestureConfiguration, l_list, DownTouchInputToGameKeyEventAction__s_getInstance_0())
         if ((jexc != 0)) {
             break
         }
@@ -181,7 +181,7 @@ function CompleteMotionGestureInputToGameMotionGestureInput__m_init_0(this,    l
         if ((jexc != 0)) {
             break
         }
-        jm_addMotionGestureAction_2__hOU(l_motionGestureConfiguration, l_list, UpTouchInputToGameKeyEventAction__s_getInstance_0())
+        jm_addMotionGestureAction_2__hOU__xBasicArrayList_0(l_motionGestureConfiguration, l_list, UpTouchInputToGameKeyEventAction__s_getInstance_0())
         if ((jexc != 0)) {
             break
         }
@@ -193,7 +193,7 @@ function CompleteMotionGestureInputToGameMotionGestureInput__m_init_0(this,    l
         if ((jexc != 0)) {
             break
         }
-        jm_addMotionGestureAction_2__hOU(l_motionGestureConfiguration, l_list, ReleaseTouchInputToGameKeyEventAction__s_getInstance_0())
+        jm_addMotionGestureAction_2__hOU__xBasicArrayList_0(l_motionGestureConfiguration, l_list, ReleaseTouchInputToGameKeyEventAction__s_getInstance_0())
         if ((jexc != 0)) {
             break
         }
@@ -202,7 +202,7 @@ function CompleteMotionGestureInputToGameMotionGestureInput__m_init_0(this,    l
     if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
         l_e = jexc
         jexc = 0
-        jm_put_4__hSOSU(CompleteMotionGestureInputToGameMotionGestureInput__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_INIT(l_commonStrings), l_e)
+        jm_put_4__hSOSU__xString_0_String_0(CompleteMotionGestureInputToGameMotionGestureInput__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_INIT(l_commonStrings), l_e)
         if ((jexc != 0)) {
             return 0
         }

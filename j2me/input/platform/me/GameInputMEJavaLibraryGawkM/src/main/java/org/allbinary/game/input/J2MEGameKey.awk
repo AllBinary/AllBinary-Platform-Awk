@@ -46,7 +46,7 @@ function J2MEGameKey__init_2(this, p_key, p_keyName,    l_key, l_keyName, l_id, 
         if ((jexc != 0)) {
             return 0
         }
-        jm_add_2__hIO(l_inputFactory, l_id, this)
+        jm_add_2__hIO__xint_0(l_inputFactory, l_id, this)
         if ((jexc != 0)) {
             return 0
         }

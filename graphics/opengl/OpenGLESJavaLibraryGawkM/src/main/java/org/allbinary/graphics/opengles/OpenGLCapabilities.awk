@@ -173,7 +173,7 @@ function OpenGLCapabilities__m_requireInitialization_0(this) {
     return 0
     return 0
 }
-function OpenGLCapabilities__m_initCapabilities_1__pO(this, p_gl,    l_gl, l_METHOD_NAME, l_features, l_openGLFeatureFactory, l_openGLImageSpecificFactory, l_stringBuffer, l_GL_SHADING_LANGUAGE_VERSION, l_startIndex, l_e, l_commonStrings, l_stringUtil, l_maxTextureSizeArray) {
+function OpenGLCapabilities__m_initCapabilities_1__pO__xGL10(this, p_gl,    l_gl, l_METHOD_NAME, l_features, l_openGLFeatureFactory, l_openGLImageSpecificFactory, l_stringBuffer, l_GL_SHADING_LANGUAGE_VERSION, l_startIndex, l_e, l_commonStrings, l_stringUtil, l_maxTextureSizeArray) {
     l_gl = p_gl
     l_METHOD_NAME = jr_str(jr_lit("jls_bbe89c68f33dede6"))
     while (1) {
@@ -231,7 +231,7 @@ function OpenGLCapabilities__m_initCapabilities_1__pO(this, p_gl,    l_gl, l_MET
             if ((jexc != 0)) {
                 break
             }
-            jm_put_4__hSOSU(OpenGLCapabilities__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, l_METHOD_NAME, l_e)
+            jm_put_4__hSOSU__xString_0_String_0(OpenGLCapabilities__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, l_METHOD_NAME, l_e)
             if ((jexc != 0)) {
                 break
             }
@@ -294,18 +294,18 @@ function OpenGLCapabilities__m_initCapabilities_1__pO(this, p_gl,    l_gl, l_MET
             OpenGLCapabilities__uset_glExtensions(this, jgetf_EMPTY_STRING(OpenGLCapabilities__uget_stringUtil(this)))
         }
         if (jt(OpenGLCapabilities__uget_possiblyAccelerated(this))) {
-            PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_appendboolean_1__hZ(jm_append_1__hS(jm_appendboolean_1__hZ(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_7eb9a49f3e31ed87"))), (jb((OpenGLCapabilities__uget_glInstanceVersion(this) == OpenGLCapabilities__uget_VERSION_1_1(this))))), jr_str(jr_lit("jls_c1fcfbc1bafaf689"))), jm_isExtension_1__hU(this, jgetf_OPENGL_VERTEX_BUFFER_OBJECT(l_openGLFeatureFactory)))), this, l_METHOD_NAME)
+            PreLogUtil__s_put_3__hSOS__xString_0_String(jm_toString_0(jm_appendboolean_1__hZ(jm_append_1__hS(jm_appendboolean_1__hZ(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_7eb9a49f3e31ed87"))), (jb((OpenGLCapabilities__uget_glInstanceVersion(this) == OpenGLCapabilities__uget_VERSION_1_1(this))))), jr_str(jr_lit("jls_c1fcfbc1bafaf689"))), jm_isExtension_1__hU(this, jgetf_OPENGL_VERTEX_BUFFER_OBJECT(l_openGLFeatureFactory)))), this, l_METHOD_NAME)
             if ((jexc != 0)) {
                 break
             }
             if (jt((jb((jt(jb((OpenGLCapabilities__uget_glInstanceVersion(this) == OpenGLCapabilities__uget_VERSION_1_1(this)))) || jt(jm_isExtension_1__hU(this, jgetf_OPENGL_VERTEX_BUFFER_OBJECT(l_openGLFeatureFactory)))))))) {
                 if (jt(AndroidUtil__s_isAndroid_0())) {
-                    PreLogUtil__s_put_3__hSOS(jr_str(jr_lit("jls_abf0d5bc728599a8")), this, l_METHOD_NAME)
+                    PreLogUtil__s_put_3__hSOS__xString_0_String(jr_str(jr_lit("jls_abf0d5bc728599a8")), this, l_METHOD_NAME)
                     if ((jexc != 0)) {
                         break
                     }
                 } else {
-                    PreLogUtil__s_put_3__hSOS(jr_str(jr_lit("jls_0e7294ef0056c5c8")), this, l_METHOD_NAME)
+                    PreLogUtil__s_put_3__hSOS__xString_0_String(jr_str(jr_lit("jls_0e7294ef0056c5c8")), this, l_METHOD_NAME)
                     if ((jexc != 0)) {
                         break
                     }
@@ -318,7 +318,7 @@ function OpenGLCapabilities__m_initCapabilities_1__pO(this, p_gl,    l_gl, l_MET
         }
         if (jt(jm_isDefault_1__hU(l_features, jgetf_OPENGL_AUTO_SELECT(l_openGLFeatureFactory)))) {
             if (jt(OpenGLCapabilities__uget_vertexBufferObjectSupport(this))) {
-                jm_setImageFactory_1__hO(l_openGLImageSpecificFactory, OpenGLESGL11VBOImageFactory__new_0())
+                jm_setImageFactory_1__hO__xOpenGLESGL11VBOImageFactory(l_openGLImageSpecificFactory, OpenGLESGL11VBOImageFactory__new_0())
                 if ((jexc != 0)) {
                     break
                 }
@@ -335,11 +335,11 @@ function OpenGLCapabilities__m_initCapabilities_1__pO(this, p_gl,    l_gl, l_MET
                 if ((jexc != 0)) {
                     break
                 }
-                PreLogUtil__s_put_3__hSOS(jm_toString_0(l_stringBuffer), this, l_METHOD_NAME)
+                PreLogUtil__s_put_3__hSOS__xString_0_String(jm_toString_0(l_stringBuffer), this, l_METHOD_NAME)
                 if ((jexc != 0)) {
                     break
                 }
-                jm_setImageFactory_1__hO(l_openGLImageSpecificFactory, OpenGLESGL10ImageFactory__new_0())
+                jm_setImageFactory_1__hO__xOpenGLESGL10ImageFactory(l_openGLImageSpecificFactory, OpenGLESGL10ImageFactory__new_0())
                 if ((jexc != 0)) {
                     break
                 }
@@ -353,11 +353,11 @@ function OpenGLCapabilities__m_initCapabilities_1__pO(this, p_gl,    l_gl, l_MET
             if ((jexc != 0)) {
                 break
             }
-            PreLogUtil__s_put_3__hSOS(jm_toString_0(l_stringBuffer), this, l_METHOD_NAME)
+            PreLogUtil__s_put_3__hSOS__xString_0_String(jm_toString_0(l_stringBuffer), this, l_METHOD_NAME)
             if ((jexc != 0)) {
                 break
             }
-            jm_setImageFactory_1__hO(l_openGLImageSpecificFactory, OpenGLESGL10ImageFactory__new_0())
+            jm_setImageFactory_1__hO__xOpenGLESGL10ImageFactory(l_openGLImageSpecificFactory, OpenGLESGL10ImageFactory__new_0())
             if ((jexc != 0)) {
                 break
             }
@@ -366,7 +366,7 @@ function OpenGLCapabilities__m_initCapabilities_1__pO(this, p_gl,    l_gl, l_MET
         if ((jexc != 0)) {
             break
         }
-        jm_glGetIntegerv_3__hIAI(l_gl, GL10__sget_GL_MAX_TEXTURE_SIZE(), l_maxTextureSizeArray, 0)
+        jm_glGetIntegerv_3__hIAI__xint_intA_int(l_gl, GL10__sget_GL_MAX_TEXTURE_SIZE(), l_maxTextureSizeArray, 0)
         if ((jexc != 0)) {
             break
         }
@@ -384,7 +384,7 @@ function OpenGLCapabilities__m_initCapabilities_1__pO(this, p_gl,    l_gl, l_MET
         if ((jexc != 0)) {
             return 0
         }
-        jm_put_4__hSOSU(OpenGLCapabilities__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, l_METHOD_NAME, l_e)
+        jm_put_4__hSOSU__xString_0_String_0(OpenGLCapabilities__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, l_METHOD_NAME, l_e)
         if ((jexc != 0)) {
             return 0
         }
@@ -395,7 +395,7 @@ function OpenGLCapabilities__m_initCapabilities_1__pO(this, p_gl,    l_gl, l_MET
     return 0
     return 0
 }
-function OpenGLCapabilities__m_isExtension_1__pO(this, p_gameFeature,    l_gameFeature, l_index) {
+function OpenGLCapabilities__m_isExtension_1__pO__xOpenGLFeature(this, p_gameFeature,    l_gameFeature, l_index) {
     l_gameFeature = p_gameFeature
     l_index = jm_indexOf_1__hS(OpenGLCapabilities__uget_glExtensions(this), jm_getName_0(l_gameFeature))
     if ((jexc != 0)) {
@@ -499,7 +499,7 @@ function OpenGLCapabilities__m_isTextureSizeValid_1__pI(this, p_widthAndHeight, 
     return 0
     return 0
 }
-function OpenGLCapabilities__m_toString_0(this,    l_commonSeps, l_stringBuffer, l_tokenizer, l_list, l_size, l_index, jfirst_N79144, l_e, l_commonStrings) {
+function OpenGLCapabilities__m_toString_0(this,    l_commonSeps, l_stringBuffer, l_tokenizer, l_list, l_size, l_index, jfirst_N80327, l_e, l_commonStrings) {
     l_commonSeps = CommonSeps__s_getInstance_0()
     if ((jexc != 0)) {
         return 0
@@ -589,7 +589,7 @@ function OpenGLCapabilities__m_toString_0(this,    l_commonSeps, l_stringBuffer,
         if ((jexc != 0)) {
             break
         }
-        l_list = jm_getTokensFromString_2__hSO(l_tokenizer, OpenGLCapabilities__uget_glExtensions(this), BasicArrayListD__new_0())
+        l_list = jm_getTokensFromString_2__hSO__xString_BasicArrayListD(l_tokenizer, OpenGLCapabilities__uget_glExtensions(this), BasicArrayListD__new_0())
         if ((jexc != 0)) {
             break
         }
@@ -598,12 +598,12 @@ function OpenGLCapabilities__m_toString_0(this,    l_commonSeps, l_stringBuffer,
             break
         }
         l_index = 0
-        jfirst_N79144 = 1
+        jfirst_N80327 = 1
         while (1) {
-            if ((!jfirst_N79144)) {
+            if ((!jfirst_N80327)) {
                 l_index = ji((l_index + 1))
             }
-            jfirst_N79144 = 0
+            jfirst_N80327 = 0
             if ((!jt(jb((l_index < l_size))))) {
                 break
             }
@@ -628,7 +628,7 @@ function OpenGLCapabilities__m_toString_0(this,    l_commonSeps, l_stringBuffer,
         if ((jexc != 0)) {
             return 0
         }
-        PreLogUtil__s_putOE_4__hSOSU(jgetf_EXCEPTION(l_commonStrings), this, jgetf_TOSTRING(l_commonStrings), l_e)
+        PreLogUtil__s_putOE_4__hSOSU__xString_0_String_0(jgetf_EXCEPTION(l_commonStrings), this, jgetf_TOSTRING(l_commonStrings), l_e)
         if ((jexc != 0)) {
             return 0
         }

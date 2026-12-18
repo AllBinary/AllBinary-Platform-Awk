@@ -50,11 +50,11 @@ function ColorLessVectorAnimation__new_2(p_currentPoints, p_animationBehavior,  
     return this
     return 0
 }
-function ColorLessVectorAnimation__m_paintXY_3__pOII(this, p_graphics, p_x, p_y,    l_graphics, l_x, l_y) {
+function ColorLessVectorAnimation__m_paintXY_3__pOII__xGraphics_int_int(this, p_graphics, p_x, p_y,    l_graphics, l_x, l_y) {
     l_graphics = p_graphics
     l_x = p_x
     l_y = p_y
-    jm_paintVectors_3__hOII(this, l_graphics, l_x, l_y)
+    jm_paintVectors_3__hOII__xGraphics_int_int(this, l_graphics, l_x, l_y)
     if ((jexc != 0)) {
         return 0
     }

@@ -79,7 +79,7 @@ function RTSLayerUtil__s_getInstance_0() {
     return 0
     return 0
 }
-function RTSLayerUtil__m_createWeaponProperties_3__pOII(this, p_weaponProperties, p_currentLevel, p_lastLevel,    l_weaponProperties, l_currentLevel, l_lastLevel, l_reloadTime, l_newWeaponProperties) {
+function RTSLayerUtil__m_createWeaponProperties_3__pOII__xWeaponProperties_int_int(this, p_weaponProperties, p_currentLevel, p_lastLevel,    l_weaponProperties, l_currentLevel, l_lastLevel, l_reloadTime, l_newWeaponProperties) {
     l_weaponProperties = p_weaponProperties
     l_currentLevel = p_currentLevel
     l_lastLevel = p_lastLevel
@@ -100,7 +100,7 @@ function RTSLayerUtil__m_createWeaponProperties_3__pOII(this, p_weaponProperties
     return 0
     return 0
 }
-function RTSLayerUtil__m_downgrade_1__pO(this, p_rtsLayer,    l_rtsLayer, l_partInterfaceArray, l_size, l_partInterface, l_index, jfirst_N80758) {
+function RTSLayerUtil__m_downgrade_1__pO__xRTSLayer(this, p_rtsLayer,    l_rtsLayer, l_partInterfaceArray, l_size, l_partInterface, l_index, jfirst_N80816) {
     l_rtsLayer = p_rtsLayer
     jm_setLevel_1__hI(l_rtsLayer, ji((jm_getLevel_0(l_rtsLayer) - 1)))
     if ((jexc != 0)) {
@@ -113,9 +113,9 @@ function RTSLayerUtil__m_downgrade_1__pO(this, p_rtsLayer,    l_rtsLayer, l_part
     l_size = jr_alen(l_partInterfaceArray)
     l_partInterface = 0
     l_index = l_size
-    jfirst_N80758 = 1
+    jfirst_N80816 = 1
     while (1) {
-        jfirst_N80758 = 0
+        jfirst_N80816 = 0
         if ((!jt(jb(((l_index = ji(l_index - 1)) >= 0))))) {
             break
         }
@@ -123,7 +123,7 @@ function RTSLayerUtil__m_downgrade_1__pO(this, p_rtsLayer,    l_rtsLayer, l_part
         if ((jexc != 0)) {
             break
         }
-        jm_setWeaponProperties_1__hO(l_partInterface, jm_createWeaponProperties_3__hUII(this, jm_getWeaponProperties_0(l_partInterface), jm_getLevel_0(l_rtsLayer), ji((jm_getLevel_0(l_rtsLayer) + 1))))
+        jm_setWeaponProperties_1__hO(l_partInterface, jm_createWeaponProperties_3__hUII__x0_int_int(this, jm_getWeaponProperties_0(l_partInterface), jm_getLevel_0(l_rtsLayer), ji((jm_getLevel_0(l_rtsLayer) + 1))))
         if ((jexc != 0)) {
             break
         }
@@ -138,7 +138,7 @@ function RTSLayerUtil__m_downgrade_1__pO(this, p_rtsLayer,    l_rtsLayer, l_part
     return 0
     return 0
 }
-function RTSLayerUtil__m_upgrade_1__pO(this, p_rtsLayer,    l_rtsLayer, l_partInterfaceArray, l_size, l_partInterface, l_index, jfirst_N81212) {
+function RTSLayerUtil__m_upgrade_1__pO__xRTSLayer(this, p_rtsLayer,    l_rtsLayer, l_partInterfaceArray, l_size, l_partInterface, l_index, jfirst_N81270) {
     l_rtsLayer = p_rtsLayer
     jm_setLevel_1__hI(l_rtsLayer, ji((jm_getLevel_0(l_rtsLayer) + 1)))
     if ((jexc != 0)) {
@@ -151,9 +151,9 @@ function RTSLayerUtil__m_upgrade_1__pO(this, p_rtsLayer,    l_rtsLayer, l_partIn
     l_size = jr_alen(l_partInterfaceArray)
     l_partInterface = 0
     l_index = l_size
-    jfirst_N81212 = 1
+    jfirst_N81270 = 1
     while (1) {
-        jfirst_N81212 = 0
+        jfirst_N81270 = 0
         if ((!jt(jb(((l_index = ji(l_index - 1)) >= 0))))) {
             break
         }
@@ -161,7 +161,7 @@ function RTSLayerUtil__m_upgrade_1__pO(this, p_rtsLayer,    l_rtsLayer, l_partIn
         if ((jexc != 0)) {
             break
         }
-        jm_setWeaponProperties_1__hO(l_partInterface, jm_createWeaponProperties_3__hUII(this, jm_getWeaponProperties_0(l_partInterface), jm_getLevel_0(l_rtsLayer), ji((jm_getLevel_0(l_rtsLayer) - 1))))
+        jm_setWeaponProperties_1__hO(l_partInterface, jm_createWeaponProperties_3__hUII__x0_int_int(this, jm_getWeaponProperties_0(l_partInterface), jm_getLevel_0(l_rtsLayer), ji((jm_getLevel_0(l_rtsLayer) - 1))))
         if ((jexc != 0)) {
             break
         }
@@ -182,7 +182,7 @@ function RTSLayerUtil__m_getCostExponential_1__pL(this, p_cost,    l_cost) {
     return 0
     return 0
 }
-function RTSLayerUtil__m_getWeaponPropertiesCost_1__pO(this, p_weaponProperties,    l_weaponProperties, l_cost) {
+function RTSLayerUtil__m_getWeaponPropertiesCost_1__pO__xWeaponProperties(this, p_weaponProperties,    l_weaponProperties, l_cost) {
     l_weaponProperties = p_weaponProperties
     l_cost = (jladd(ji((jm_getDamage_0(l_weaponProperties) + jm_getRange_0(l_weaponProperties))), (jlshr((jldiv(RTSLayerUtil__uget_MAX_RELOAD_TIME(this), jm_getReloadTime_0(l_weaponProperties))), 1))))
     if ((jexc != 0)) {
@@ -196,7 +196,7 @@ function RTSLayerUtil__m_getWeaponPropertiesCost_1__pO(this, p_weaponProperties,
     return 0
     return 0
 }
-function RTSLayerUtil__m_getCost_1__pO(this, p_rtsLayer,    l_rtsLayer, l_total, l_partInterfaceArray, l_size, l_partInterface, l_weaponProperties, l_index, jfirst_N82102) {
+function RTSLayerUtil__m_getCost_1__pO__xRTSLayer(this, p_rtsLayer,    l_rtsLayer, l_total, l_partInterfaceArray, l_size, l_partInterface, l_weaponProperties, l_index, jfirst_N82160) {
     l_rtsLayer = p_rtsLayer
     l_total = 0
     l_partInterfaceArray = jm_getPartInterfaceArray_0(l_rtsLayer)
@@ -207,12 +207,12 @@ function RTSLayerUtil__m_getCost_1__pO(this, p_rtsLayer,    l_rtsLayer, l_total,
     l_partInterface = 0
     l_weaponProperties = 0
     l_index = ji((l_size - 1))
-    jfirst_N82102 = 1
+    jfirst_N82160 = 1
     while (1) {
-        if ((!jfirst_N82102)) {
+        if ((!jfirst_N82160)) {
             l_index = ji((l_index - 1))
         }
-        jfirst_N82102 = 0
+        jfirst_N82160 = 0
         if ((!jt(jb((l_index >= 0))))) {
             break
         }
@@ -224,7 +224,7 @@ function RTSLayerUtil__m_getCost_1__pO(this, p_rtsLayer,    l_rtsLayer, l_total,
         if ((jexc != 0)) {
             break
         }
-        l_total = ji((l_total + jm_getWeaponPropertiesCost_1__hO(this, l_weaponProperties)))
+        l_total = ji((l_total + jm_getWeaponPropertiesCost_1__hO__xWeaponProperties(this, l_weaponProperties)))
         if ((jexc != 0)) {
             break
         }
@@ -236,7 +236,7 @@ function RTSLayerUtil__m_getCost_1__pO(this, p_rtsLayer,    l_rtsLayer, l_total,
     return 0
     return 0
 }
-function RTSLayerUtil__m_getDowngradeCost_1__pO(this, p_rtsLayer,    l_rtsLayer, l_partInterfaceArray, l_size, l_downgradeCost, l_partInterface, l_weaponProperties, l_downgradeWeaponCost, l_currentWeaponCost, l_index, jfirst_N82592) {
+function RTSLayerUtil__m_getDowngradeCost_1__pO__xRTSLayer(this, p_rtsLayer,    l_rtsLayer, l_partInterfaceArray, l_size, l_downgradeCost, l_partInterface, l_weaponProperties, l_downgradeWeaponCost, l_currentWeaponCost, l_index, jfirst_N82650) {
     l_rtsLayer = p_rtsLayer
     l_partInterfaceArray = jm_getPartInterfaceArray_0(l_rtsLayer)
     if ((jexc != 0)) {
@@ -249,12 +249,12 @@ function RTSLayerUtil__m_getDowngradeCost_1__pO(this, p_rtsLayer,    l_rtsLayer,
     l_downgradeWeaponCost = 0
     l_currentWeaponCost = 0
     l_index = ji((l_size - 1))
-    jfirst_N82592 = 1
+    jfirst_N82650 = 1
     while (1) {
-        if ((!jfirst_N82592)) {
+        if ((!jfirst_N82650)) {
             l_index = ji((l_index - 1))
         }
-        jfirst_N82592 = 0
+        jfirst_N82650 = 0
         if ((!jt(jb((l_index >= 0))))) {
             break
         }
@@ -266,11 +266,11 @@ function RTSLayerUtil__m_getDowngradeCost_1__pO(this, p_rtsLayer,    l_rtsLayer,
         if ((jexc != 0)) {
             break
         }
-        l_downgradeWeaponCost = jm_getWeaponPropertiesCost_1__hO(this, jm_createWeaponProperties_3__hOII(this, l_weaponProperties, ji((jm_getLevel_0(l_rtsLayer) - 1)), jm_getLevel_0(l_rtsLayer)))
+        l_downgradeWeaponCost = jm_getWeaponPropertiesCost_1__hO(this, jm_createWeaponProperties_3__hOII__xWeaponProperties_int_int(this, l_weaponProperties, ji((jm_getLevel_0(l_rtsLayer) - 1)), jm_getLevel_0(l_rtsLayer)))
         if ((jexc != 0)) {
             break
         }
-        l_currentWeaponCost = jm_getWeaponPropertiesCost_1__hO(this, l_weaponProperties)
+        l_currentWeaponCost = jm_getWeaponPropertiesCost_1__hO__xWeaponProperties(this, l_weaponProperties)
         if ((jexc != 0)) {
             break
         }
@@ -280,7 +280,7 @@ function RTSLayerUtil__m_getDowngradeCost_1__pO(this, p_rtsLayer,    l_rtsLayer,
         return 0
     }
     l_downgradeCost = jidiv(ji((l_downgradeCost * 9)), 10)
-    jm_putF_3__hSOS(RTSLayerUtil__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_e98c84ad89d3de00"))), l_downgradeCost)), this, jr_str(jr_lit("jls_0e601bce075dee38")))
+    jm_putF_3__hSOS__xString_0_String(RTSLayerUtil__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_e98c84ad89d3de00"))), l_downgradeCost)), this, jr_str(jr_lit("jls_0e601bce075dee38")))
     if ((jexc != 0)) {
         return 0
     }
@@ -288,7 +288,7 @@ function RTSLayerUtil__m_getDowngradeCost_1__pO(this, p_rtsLayer,    l_rtsLayer,
     return 0
     return 0
 }
-function RTSLayerUtil__m_getUpgradeCost_1__pO(this, p_rtsLayer,    l_rtsLayer, l_upgradeCost, l_partInterfaceArray, l_size, l_partInterface, l_weaponProperties, l_upgradedWeaponCost, l_currentWeaponCost, l_index, jfirst_N83355) {
+function RTSLayerUtil__m_getUpgradeCost_1__pO__xRTSLayer(this, p_rtsLayer,    l_rtsLayer, l_upgradeCost, l_partInterfaceArray, l_size, l_partInterface, l_weaponProperties, l_upgradedWeaponCost, l_currentWeaponCost, l_index, jfirst_N83413) {
     l_rtsLayer = p_rtsLayer
     l_upgradeCost = 0
     l_partInterfaceArray = jm_getPartInterfaceArray_0(l_rtsLayer)
@@ -301,12 +301,12 @@ function RTSLayerUtil__m_getUpgradeCost_1__pO(this, p_rtsLayer,    l_rtsLayer, l
     l_upgradedWeaponCost = 0
     l_currentWeaponCost = 0
     l_index = ji((l_size - 1))
-    jfirst_N83355 = 1
+    jfirst_N83413 = 1
     while (1) {
-        if ((!jfirst_N83355)) {
+        if ((!jfirst_N83413)) {
             l_index = ji((l_index - 1))
         }
-        jfirst_N83355 = 0
+        jfirst_N83413 = 0
         if ((!jt(jb((l_index >= 0))))) {
             break
         }
@@ -318,11 +318,11 @@ function RTSLayerUtil__m_getUpgradeCost_1__pO(this, p_rtsLayer,    l_rtsLayer, l
         if ((jexc != 0)) {
             break
         }
-        l_upgradedWeaponCost = jm_getWeaponPropertiesCost_1__hO(this, jm_createWeaponProperties_3__hOII(this, l_weaponProperties, ji((jm_getLevel_0(l_rtsLayer) + 1)), jm_getLevel_0(l_rtsLayer)))
+        l_upgradedWeaponCost = jm_getWeaponPropertiesCost_1__hO(this, jm_createWeaponProperties_3__hOII__xWeaponProperties_int_int(this, l_weaponProperties, ji((jm_getLevel_0(l_rtsLayer) + 1)), jm_getLevel_0(l_rtsLayer)))
         if ((jexc != 0)) {
             break
         }
-        l_currentWeaponCost = jm_getWeaponPropertiesCost_1__hO(this, l_weaponProperties)
+        l_currentWeaponCost = jm_getWeaponPropertiesCost_1__hO__xWeaponProperties(this, l_weaponProperties)
         if ((jexc != 0)) {
             break
         }
@@ -331,7 +331,7 @@ function RTSLayerUtil__m_getUpgradeCost_1__pO(this, p_rtsLayer,    l_rtsLayer, l
     if ((jexc != 0)) {
         return 0
     }
-    jm_putF_3__hSOS(RTSLayerUtil__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_e98c84ad89d3de00"))), l_upgradeCost)), this, jr_str(jr_lit("jls_d35b164bb0063f20")))
+    jm_putF_3__hSOS__xString_0_String(RTSLayerUtil__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_e98c84ad89d3de00"))), l_upgradeCost)), this, jr_str(jr_lit("jls_d35b164bb0063f20")))
     if ((jexc != 0)) {
         return 0
     }
@@ -339,16 +339,16 @@ function RTSLayerUtil__m_getUpgradeCost_1__pO(this, p_rtsLayer,    l_rtsLayer, l
     return 0
     return 0
 }
-function RTSLayerUtil__m_destroyAndClear_1__pO(this, p_list,    l_list, l_rtsLayer, l_index, jfirst_N83874) {
+function RTSLayerUtil__m_destroyAndClear_1__pO__xBasicArrayList(this, p_list,    l_list, l_rtsLayer, l_index, jfirst_N83932) {
     l_list = p_list
     l_rtsLayer = 0
     l_index = ji((jm_size_0(l_list) - 1))
-    jfirst_N83874 = 1
+    jfirst_N83932 = 1
     while (1) {
-        if ((!jfirst_N83874)) {
+        if ((!jfirst_N83932)) {
             l_index = ji((l_index - 1))
         }
-        jfirst_N83874 = 0
+        jfirst_N83932 = 0
         if ((!jt(jb((l_index >= 0))))) {
             break
         }
@@ -371,7 +371,7 @@ function RTSLayerUtil__m_destroyAndClear_1__pO(this, p_list,    l_list, l_rtsLay
     return 0
     return 0
 }
-function RTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO(this, p_baseRaceTrackGeographicMap,    l_baseRaceTrackGeographicMap, l_hashtable, l_layerManager) {
+function RTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO__xBaseRaceTrackGeographicMap(this, p_baseRaceTrackGeographicMap,    l_baseRaceTrackGeographicMap, l_hashtable, l_layerManager) {
     l_baseRaceTrackGeographicMap = p_baseRaceTrackGeographicMap
     l_hashtable = jm_createHashtable_0(StdUtil__s_getInstance_0())
     if ((jexc != 0)) {
@@ -381,15 +381,15 @@ function RTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO(this, p_baseRaceTrack
     if ((jexc != 0)) {
         return 0
     }
-    jm_setGeographicMapInterface_1__hA(l_layerManager, jr_aend(jr_abegin(1) + jr_aput(l_baseRaceTrackGeographicMap)))
+    jm_setGeographicMapInterface_1__hA__xBasicGeographicMapA(l_layerManager, jr_aend(jr_abegin(1) + jr_aput(l_baseRaceTrackGeographicMap)))
     if ((jexc != 0)) {
         return 0
     }
-    jm_put_2__hUO(l_hashtable, AllBinaryGameLayerManager__sget_ID(), l_layerManager)
+    jm_put_2__hUO__x0_FakeLayerManager(l_hashtable, AllBinaryGameLayerManager__sget_ID(), l_layerManager)
     if ((jexc != 0)) {
         return 0
     }
-    jm_put_2__hSU(l_hashtable, jgetf_NAME(DirectionFactory__s_getInstance_0()), jgetf_LEFT(DirectionFactory__s_getInstance_0()))
+    jm_put_2__hSU__xString_0(l_hashtable, jgetf_NAME(DirectionFactory__s_getInstance_0()), jgetf_LEFT(DirectionFactory__s_getInstance_0()))
     if ((jexc != 0)) {
         return 0
     }

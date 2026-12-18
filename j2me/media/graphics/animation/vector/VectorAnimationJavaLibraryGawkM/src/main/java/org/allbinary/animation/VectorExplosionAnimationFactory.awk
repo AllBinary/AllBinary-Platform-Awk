@@ -47,7 +47,7 @@ function VectorExplosionAnimationFactory__init_2(this, p_basicColor, p_animation
     }
     VectorExplosionAnimationFactory__initFields(this)
     VectorExplosionAnimationFactory__uset_animationBehaviorFactory(this, l_animationBehaviorFactory)
-    jm_setBasicColorP_1__hO(this, l_basicColor)
+    jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
     if ((jexc != 0)) {
         return 0
     }
@@ -64,7 +64,7 @@ function VectorExplosionAnimationFactory__new_2(p_basicColor, p_animationBehavio
     return this
     return 0
 }
-function VectorExplosionAnimationFactory__m_getInstanceAnimation_1__pO(this, p_animationInterface,    l_animationInterface, l_vectorRotationAnimationInterface, l_frame, l_framePoints, l_points) {
+function VectorExplosionAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation(this, p_animationInterface,    l_animationInterface, l_vectorRotationAnimationInterface, l_frame, l_framePoints, l_points) {
     l_animationInterface = p_animationInterface
     l_vectorRotationAnimationInterface = l_animationInterface
     l_frame = jm_getFrame_0(l_vectorRotationAnimationInterface)
@@ -75,7 +75,7 @@ function VectorExplosionAnimationFactory__m_getInstanceAnimation_1__pO(this, p_a
     if ((jexc != 0)) {
         return 0
     }
-    l_points = jm_getInstance_3__hAIU(VectorExplosionAnimationFactory__uget_vectorExplosionGenerator(this), l_framePoints, 6, jgetf_ROTATION(VectorExplosionAnimationFactory__uget_vectorExplosionGenerator(this)))
+    l_points = jm_getInstance_3__hAIU__xintAA_int_0(VectorExplosionAnimationFactory__uget_vectorExplosionGenerator(this), l_framePoints, 6, jgetf_ROTATION(VectorExplosionAnimationFactory__uget_vectorExplosionGenerator(this)))
     if ((jexc != 0)) {
         return 0
     }
@@ -83,7 +83,7 @@ function VectorExplosionAnimationFactory__m_getInstanceAnimation_1__pO(this, p_a
     return 0
     return 0
 }
-function VectorExplosionAnimationFactory__m_setBasicColorP_1__pO(this, p_basicColor,    l_basicColor) {
+function VectorExplosionAnimationFactory__m_setBasicColorP_1__pO__xBasicColor(this, p_basicColor,    l_basicColor) {
     l_basicColor = p_basicColor
     VectorExplosionAnimationFactory__uset_basicColor(this, l_basicColor)
     return 0

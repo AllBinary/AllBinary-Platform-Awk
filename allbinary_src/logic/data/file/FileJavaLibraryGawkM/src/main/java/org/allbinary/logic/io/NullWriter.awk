@@ -65,7 +65,7 @@ function NullWriter__m_write_1__pI(this, p_c,    l_c) {
     return 0
     return 0
 }
-function NullWriter__m_write_3__pAII(this, p_cbuf, p_off, p_len,    l_cbuf, l_off, l_len) {
+function NullWriter__m_write_3__pAII__xcharA_int_int(this, p_cbuf, p_off, p_len,    l_cbuf, l_off, l_len) {
     l_cbuf = p_cbuf
     l_off = p_off
     l_len = p_len

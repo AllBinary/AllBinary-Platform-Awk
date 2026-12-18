@@ -66,12 +66,12 @@ function DisposalUtil__s_getInstance_0() {
     return 0
     return 0
 }
-function DisposalUtil__m_disposeImage_1__pO(this, p_image,    l_image) {
+function DisposalUtil__m_disposeImage_1__pO__xImage(this, p_image,    l_image) {
     l_image = p_image
     return 0
     return 0
 }
-function DisposalUtil__m_disposeResource_1__pO(this, p_resource,    l_resource) {
+function DisposalUtil__m_disposeResource_1__pO__xResource(this, p_resource,    l_resource) {
     l_resource = p_resource
     if (jt(jnot(jm_isDisposed_0(l_resource)))) {
         jm_dispose_0(l_resource)

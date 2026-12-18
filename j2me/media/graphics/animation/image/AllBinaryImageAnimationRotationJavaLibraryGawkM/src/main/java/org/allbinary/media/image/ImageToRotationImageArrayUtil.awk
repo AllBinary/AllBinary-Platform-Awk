@@ -67,7 +67,7 @@ function ImageToRotationImageArrayUtil__new_0(    this) {
     return this
     return 0
 }
-function ImageToRotationImageArrayUtil__m_generate_3__pOII(this, p_image, p_angleIncrement, p_totalAngle,    l_image, l_angleIncrement, l_totalAngle, l_imageRotationUtil, l_totalFrames, l_imageArray, l_index, jfirst_N70815) {
+function ImageToRotationImageArrayUtil__m_generate_3__pOII__xImage_int_int(this, p_image, p_angleIncrement, p_totalAngle,    l_image, l_angleIncrement, l_totalAngle, l_imageRotationUtil, l_totalFrames, l_imageArray, l_index, jfirst_N70842) {
     l_image = p_image
     l_angleIncrement = p_angleIncrement
     l_totalAngle = p_totalAngle
@@ -85,16 +85,16 @@ function ImageToRotationImageArrayUtil__m_generate_3__pOII(this, p_image, p_angl
         return 0
     }
     l_index = 1
-    jfirst_N70815 = 1
+    jfirst_N70842 = 1
     while (1) {
-        if ((!jfirst_N70815)) {
+        if ((!jfirst_N70842)) {
             l_index = ji((l_index + 1))
         }
-        jfirst_N70815 = 0
+        jfirst_N70842 = 0
         if ((!jt(jb((l_index < l_totalFrames))))) {
             break
         }
-        jr_aset(l_imageArray, l_index, jm_createRotatedImage_2__hOI(l_imageRotationUtil, l_image, ji((l_index * l_angleIncrement))))
+        jr_aset(l_imageArray, l_index, jm_createRotatedImage_2__hOI__xImage_int(l_imageRotationUtil, l_image, ji((l_index * l_angleIncrement))))
         if ((jexc != 0)) {
             break
         }

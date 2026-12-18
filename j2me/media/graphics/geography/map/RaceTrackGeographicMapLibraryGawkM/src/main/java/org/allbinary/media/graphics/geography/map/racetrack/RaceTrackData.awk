@@ -103,7 +103,7 @@ function RaceTrackData__new_7(p_id, p_cellWidth, p_cellHeight, p_miniCellWidth, 
     return this
     return 0
 }
-function RaceTrackData__m_setMapArray_1__pA(this, p_mapArray,    l_mapArray) {
+function RaceTrackData__m_setMapArray_1__pA__xintAA(this, p_mapArray,    l_mapArray) {
     l_mapArray = p_mapArray
     RaceTrackData__uset_mapArray(this, l_mapArray)
     return 0
@@ -114,7 +114,7 @@ function RaceTrackData__m_getMapArray_0(this) {
     return 0
     return 0
 }
-function RaceTrackData__m_setCellTypeIdToGeographicMapCellTypeArray_1__pA(this, p_cellTypeIdToGeographicMapCellTypeArray,    l_cellTypeIdToGeographicMapCellTypeArray) {
+function RaceTrackData__m_setCellTypeIdToGeographicMapCellTypeArray_1__pA__xintA(this, p_cellTypeIdToGeographicMapCellTypeArray,    l_cellTypeIdToGeographicMapCellTypeArray) {
     l_cellTypeIdToGeographicMapCellTypeArray = p_cellTypeIdToGeographicMapCellTypeArray
     RaceTrackData__uset_cellTypeIdToGeographicMapCellTypeArray(this, l_cellTypeIdToGeographicMapCellTypeArray)
     return 0
@@ -152,7 +152,7 @@ function RaceTrackData__m_getOverPassGeographicMapCellPositionArray_0(this) {
     return 0
     return 0
 }
-function RaceTrackData__m_setOverPassGeographicMapCellPositionArray_1__pA(this, p_overPassGeographicMapCellPositionArray,    l_overPassGeographicMapCellPositionArray) {
+function RaceTrackData__m_setOverPassGeographicMapCellPositionArray_1__pA__xCellPositionA(this, p_overPassGeographicMapCellPositionArray,    l_overPassGeographicMapCellPositionArray) {
     l_overPassGeographicMapCellPositionArray = p_overPassGeographicMapCellPositionArray
     RaceTrackData__uset_overPassGeographicMapCellPositionArray(this, l_overPassGeographicMapCellPositionArray)
     return 0
@@ -163,7 +163,7 @@ function RaceTrackData__m_getTileSetImage_0(this) {
     return 0
     return 0
 }
-function RaceTrackData__m_setTileSetImage_1__pO(this, p_tileSetImage,    l_tileSetImage) {
+function RaceTrackData__m_setTileSetImage_1__pO__xImage(this, p_tileSetImage,    l_tileSetImage) {
     l_tileSetImage = p_tileSetImage
     RaceTrackData__uset_tileSetImage(this, l_tileSetImage)
     return 0
@@ -174,7 +174,7 @@ function RaceTrackData__m_getMiniTileSetImage_0(this) {
     return 0
     return 0
 }
-function RaceTrackData__m_setMiniTileSetImage_1__pO(this, p_miniTileSetImage,    l_miniTileSetImage) {
+function RaceTrackData__m_setMiniTileSetImage_1__pO__xImage(this, p_miniTileSetImage,    l_miniTileSetImage) {
     l_miniTileSetImage = p_miniTileSetImage
     RaceTrackData__uset_miniTileSetImage(this, l_miniTileSetImage)
     return 0
@@ -202,7 +202,7 @@ function RaceTrackData__m_setMiniCellHeight_1__pI(this, p_miniCellHeight,    l_m
     return 0
     return 0
 }
-function RaceTrackData__m_setId_1__pO(this, p_id,    l_id) {
+function RaceTrackData__m_setId_1__pO__xInteger(this, p_id,    l_id) {
     l_id = p_id
     RaceTrackData__uset_id(this, l_id)
     return 0

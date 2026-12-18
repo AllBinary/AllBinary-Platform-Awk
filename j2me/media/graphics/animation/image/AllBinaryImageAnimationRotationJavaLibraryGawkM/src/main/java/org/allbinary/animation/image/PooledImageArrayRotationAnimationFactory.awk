@@ -86,7 +86,7 @@ function PooledImageArrayRotationAnimationFactory__init_7(this, p_image, p_width
     if ((jexc != 0)) {
         return 0
     }
-    l_imageArray = jm_generate_3__hOII(ImageToRotationImageArrayUtil__s_getInstance_0(), l_image, l_angleIncrement, l_totalAngle)
+    l_imageArray = jm_generate_3__hOII__xImage_int_int(ImageToRotationImageArrayUtil__s_getInstance_0(), l_image, l_angleIncrement, l_totalAngle)
     if ((jexc != 0)) {
         return 0
     }
@@ -113,7 +113,7 @@ function PooledImageArrayRotationAnimationFactory__m_getInstance_1__pI(this, p_i
     return 0
     return 0
 }
-function PooledImageArrayRotationAnimationFactory__m_setInitialScale_1__pO(this, p_scaleProperties,    l_scaleProperties) {
+function PooledImageArrayRotationAnimationFactory__m_setInitialScale_1__pO__xScaleProperties(this, p_scaleProperties,    l_scaleProperties) {
     l_scaleProperties = p_scaleProperties
     return 0
     return 0

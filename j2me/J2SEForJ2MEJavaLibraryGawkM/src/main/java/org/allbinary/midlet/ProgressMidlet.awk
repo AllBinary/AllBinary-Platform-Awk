@@ -77,7 +77,7 @@ function ProgressMidlet__m_exitProgress_1__pZ(this, p_isProgress,    l_isProgres
         if ((jexc != 0)) {
             break
         }
-        jm_runTask_1__hO(l_primaryThreadPool, l_runnable)
+        jm_runTask_1__hO__xRunnable(l_primaryThreadPool, l_runnable)
         if ((jexc != 0)) {
             break
         }
@@ -86,7 +86,7 @@ function ProgressMidlet__m_exitProgress_1__pZ(this, p_isProgress,    l_isProgres
     if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
         l_e = jexc
         jexc = 0
-        jm_put_4__hSOSU(ProgressMidlet__uget_logUtil(this), jgetf_EXCEPTION(ProgressMidlet__uget_commonStrings(this)), this, jr_str(jr_lit("jls_e3096899ad3235ac")), l_e)
+        jm_put_4__hSOSU__xString_0_String_0(ProgressMidlet__uget_logUtil(this), jgetf_EXCEPTION(ProgressMidlet__uget_commonStrings(this)), this, jr_str(jr_lit("jls_e3096899ad3235ac")), l_e)
         if ((jexc != 0)) {
             return 0
         }
@@ -100,7 +100,7 @@ function ProgressMidlet__m_exitProgress_1__pZ(this, p_isProgress,    l_isProgres
         if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
             l_e2 = jexc
             jexc = 0
-            jm_put_4__hSOSU(ProgressMidlet__uget_logUtil(this), jgetf_EXCEPTION(ProgressMidlet__uget_commonStrings(this)), this, jr_str(jr_lit("jls_e3096899ad3235ac")), l_e)
+            jm_put_4__hSOSU__xString_0_String_0(ProgressMidlet__uget_logUtil(this), jgetf_EXCEPTION(ProgressMidlet__uget_commonStrings(this)), this, jr_str(jr_lit("jls_e3096899ad3235ac")), l_e)
             if ((jexc != 0)) {
                 return 0
             }

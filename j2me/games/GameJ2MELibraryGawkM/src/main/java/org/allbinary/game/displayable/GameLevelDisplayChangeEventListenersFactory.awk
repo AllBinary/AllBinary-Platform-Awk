@@ -71,13 +71,13 @@ function GameLevelDisplayChangeEventListenersFactory__s_getInstance_0() {
     return 0
     return 0
 }
-function GameLevelDisplayChangeEventListenersFactory__m_add_1__pO(this, p_displayChangeEventListener,    l_displayChangeEventListener) {
+function GameLevelDisplayChangeEventListenersFactory__m_add_1__pO__xDisplayChangeEventListener(this, p_displayChangeEventListener,    l_displayChangeEventListener) {
     l_displayChangeEventListener = p_displayChangeEventListener
-    jm_add_1__hO(GameLevelDisplayChangeEventListenersFactory__uget_list(this), l_displayChangeEventListener)
+    jm_add_1__hO__xDisplayChangeEventListener(GameLevelDisplayChangeEventListenersFactory__uget_list(this), l_displayChangeEventListener)
     if ((jexc != 0)) {
         return 0
     }
-    jm_addListenerInterface_1__hO(DisplayChangeEventHandler__s_getInstance_0(), l_displayChangeEventListener)
+    jm_addListenerInterface_1__hO__xDisplayChangeEventListener(DisplayChangeEventHandler__s_getInstance_0(), l_displayChangeEventListener)
     if ((jexc != 0)) {
         return 0
     }
@@ -101,7 +101,7 @@ function GameLevelDisplayChangeEventListenersFactory__m_clear_0(this,    l_displ
         if ((jexc != 0)) {
             break
         }
-        jm_removeListener_1__hO(l_displayChangeEventHandler, l_displayChangeEventListener)
+        jm_removeListener_1__hO__xDisplayChangeEventListener(l_displayChangeEventHandler, l_displayChangeEventListener)
         if ((jexc != 0)) {
             break
         }

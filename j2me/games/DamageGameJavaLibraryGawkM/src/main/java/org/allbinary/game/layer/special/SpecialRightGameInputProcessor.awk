@@ -49,7 +49,7 @@ function SpecialRightGameInputProcessor__new_1(p_collidableDestroyableDamageable
     return this
     return 0
 }
-function SpecialRightGameInputProcessor__m_processEvent_2__pOO(this, p_allbinaryLayerManager, p_gameKeyEvent,    l_allbinaryLayerManager, l_gameKeyEvent) {
+function SpecialRightGameInputProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this, p_allbinaryLayerManager, p_gameKeyEvent,    l_allbinaryLayerManager, l_gameKeyEvent) {
     l_allbinaryLayerManager = p_allbinaryLayerManager
     l_gameKeyEvent = p_gameKeyEvent
     jm_right_0(SpecialRightGameInputProcessor__uget_collidableDestroyableDamageableLayer(this))

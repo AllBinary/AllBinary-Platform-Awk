@@ -54,7 +54,7 @@ function ColorChangeEvent__new_1(p_anyType,    this) {
     return this
     return 0
 }
-function ColorChangeEvent__m_setBasicColorP_1__pO(this, p_basicColor,    l_basicColor) {
+function ColorChangeEvent__m_setBasicColorP_1__pO__xBasicColor(this, p_basicColor,    l_basicColor) {
     l_basicColor = p_basicColor
     ColorChangeEvent__uset_basicColor(this, l_basicColor)
     return 0

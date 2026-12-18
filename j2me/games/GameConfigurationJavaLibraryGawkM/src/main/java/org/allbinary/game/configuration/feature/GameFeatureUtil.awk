@@ -87,7 +87,7 @@ function GameFeatureUtil__s_getInstance_0() {
     return 0
     return 0
 }
-function GameFeatureUtil__m_setDefault_1__pO(this, p_choiceGroup,    l_choiceGroup, l_stringBuffer, l_METHOD_NAME, l_SELECTED_ARRAY_RETURN, l_SELECTED_SEP, l_selectedArray_return, l_total, l_features, l_index, jfirst_N75207, l_isSelected, l_selectedChoiceLabel, l_gameFeature) {
+function GameFeatureUtil__m_setDefault_1__pO__xChoiceGroup(this, p_choiceGroup,    l_choiceGroup, l_stringBuffer, l_METHOD_NAME, l_SELECTED_ARRAY_RETURN, l_SELECTED_SEP, l_selectedArray_return, l_total, l_features, l_index, jfirst_N75258, l_isSelected, l_selectedChoiceLabel, l_gameFeature) {
     l_choiceGroup = p_choiceGroup
     l_stringBuffer = StringMaker__new_0()
     if ((jexc != 0)) {
@@ -100,7 +100,7 @@ function GameFeatureUtil__m_setDefault_1__pO(this, p_choiceGroup,    l_choiceGro
     if ((jexc != 0)) {
         return 0
     }
-    l_total = jm_getSelectedFlags_1__hA(l_choiceGroup, l_selectedArray_return)
+    l_total = jm_getSelectedFlags_1__hA__xbooleanA(l_choiceGroup, l_selectedArray_return)
     if ((jexc != 0)) {
         return 0
     }
@@ -112,7 +112,7 @@ function GameFeatureUtil__m_setDefault_1__pO(this, p_choiceGroup,    l_choiceGro
     if ((jexc != 0)) {
         return 0
     }
-    jm_putF_3__hSOS(GameFeatureUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, l_METHOD_NAME)
+    jm_putF_3__hSOS__xString_0_String(GameFeatureUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, l_METHOD_NAME)
     if ((jexc != 0)) {
         return 0
     }
@@ -121,12 +121,12 @@ function GameFeatureUtil__m_setDefault_1__pO(this, p_choiceGroup,    l_choiceGro
         return 0
     }
     l_index = 0
-    jfirst_N75207 = 1
+    jfirst_N75258 = 1
     while (1) {
-        if ((!jfirst_N75207)) {
+        if ((!jfirst_N75258)) {
             l_index = ji((l_index + 1))
         }
-        jfirst_N75207 = 0
+        jfirst_N75258 = 0
         if ((!jt(jb((l_index < jr_alen(l_selectedArray_return)))))) {
             break
         }
@@ -154,7 +154,7 @@ function GameFeatureUtil__m_setDefault_1__pO(this, p_choiceGroup,    l_choiceGro
         if ((jexc != 0)) {
             break
         }
-        jm_putF_3__hSOS(GameFeatureUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, l_METHOD_NAME)
+        jm_putF_3__hSOS__xString_0_String(GameFeatureUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, l_METHOD_NAME)
         if ((jexc != 0)) {
             break
         }
@@ -166,8 +166,8 @@ function GameFeatureUtil__m_setDefault_1__pO(this, p_choiceGroup,    l_choiceGro
         if ((jexc != 0)) {
             break
         }
-        if (jt(jm_isDefault_1__hO(l_features, l_gameFeature))) {
-            jm_add_1__hO(l_features, l_gameFeature)
+        if (jt(jm_isDefault_1__hO__xFeature(l_features, l_gameFeature))) {
+            jm_add_1__hO__xFeature(l_features, l_gameFeature)
             if ((jexc != 0)) {
                 break
             }
@@ -176,7 +176,7 @@ function GameFeatureUtil__m_setDefault_1__pO(this, p_choiceGroup,    l_choiceGro
                 break
             }
         } else {
-            jm_remove_1__hO(l_features, l_gameFeature)
+            jm_remove_1__hO__xFeature(l_features, l_gameFeature)
             if ((jexc != 0)) {
                 break
             }
@@ -192,7 +192,7 @@ function GameFeatureUtil__m_setDefault_1__pO(this, p_choiceGroup,    l_choiceGro
     return 0
     return 0
 }
-function GameFeatureUtil__m_updateMultiple_1__pO(this, p_choiceGroup,    l_choiceGroup, l_stringBuffer, l_METHOD_NAME, l_SELECTED_ARRAY_RETURN, l_SELECTED_SEP, l_selectedArray_return, l_total, l_features, l_index, jfirst_N76309, l_isSelected, l_selectedChoiceLabel, l_gameFeature) {
+function GameFeatureUtil__m_updateMultiple_1__pO__xChoiceGroup(this, p_choiceGroup,    l_choiceGroup, l_stringBuffer, l_METHOD_NAME, l_SELECTED_ARRAY_RETURN, l_SELECTED_SEP, l_selectedArray_return, l_total, l_features, l_index, jfirst_N76360, l_isSelected, l_selectedChoiceLabel, l_gameFeature) {
     l_choiceGroup = p_choiceGroup
     l_stringBuffer = StringMaker__new_0()
     if ((jexc != 0)) {
@@ -205,7 +205,7 @@ function GameFeatureUtil__m_updateMultiple_1__pO(this, p_choiceGroup,    l_choic
     if ((jexc != 0)) {
         return 0
     }
-    l_total = jm_getSelectedFlags_1__hA(l_choiceGroup, l_selectedArray_return)
+    l_total = jm_getSelectedFlags_1__hA__xbooleanA(l_choiceGroup, l_selectedArray_return)
     if ((jexc != 0)) {
         return 0
     }
@@ -217,7 +217,7 @@ function GameFeatureUtil__m_updateMultiple_1__pO(this, p_choiceGroup,    l_choic
     if ((jexc != 0)) {
         return 0
     }
-    jm_putF_3__hSOS(GameFeatureUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, l_METHOD_NAME)
+    jm_putF_3__hSOS__xString_0_String(GameFeatureUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, l_METHOD_NAME)
     if ((jexc != 0)) {
         return 0
     }
@@ -226,12 +226,12 @@ function GameFeatureUtil__m_updateMultiple_1__pO(this, p_choiceGroup,    l_choic
         return 0
     }
     l_index = 0
-    jfirst_N76309 = 1
+    jfirst_N76360 = 1
     while (1) {
-        if ((!jfirst_N76309)) {
+        if ((!jfirst_N76360)) {
             l_index = ji((l_index + 1))
         }
-        jfirst_N76309 = 0
+        jfirst_N76360 = 0
         if ((!jt(jb((l_index < jr_alen(l_selectedArray_return)))))) {
             break
         }
@@ -259,7 +259,7 @@ function GameFeatureUtil__m_updateMultiple_1__pO(this, p_choiceGroup,    l_choic
         if ((jexc != 0)) {
             break
         }
-        jm_putF_3__hSOS(GameFeatureUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, l_METHOD_NAME)
+        jm_putF_3__hSOS__xString_0_String(GameFeatureUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, l_METHOD_NAME)
         if ((jexc != 0)) {
             break
         }
@@ -271,13 +271,13 @@ function GameFeatureUtil__m_updateMultiple_1__pO(this, p_choiceGroup,    l_choic
         if ((jexc != 0)) {
             break
         }
-        if (jt(jb((jt(jnot(l_isSelected)) && jt(jm_isFeature_1__hO(l_features, l_gameFeature)))))) {
-            jm_remove_1__hO(l_features, l_gameFeature)
+        if (jt(jb((jt(jnot(l_isSelected)) && jt(jm_isFeature_1__hO__xFeature(l_features, l_gameFeature)))))) {
+            jm_remove_1__hO__xFeature(l_features, l_gameFeature)
             if ((jexc != 0)) {
                 break
             }
-        } else if (jt(jb((jt(l_isSelected) && jt(jnot(jm_isFeature_1__hO(l_features, l_gameFeature))))))) {
-            jm_add_1__hO(l_features, l_gameFeature)
+        } else if (jt(jb((jt(l_isSelected) && jt(jnot(jm_isFeature_1__hO__xFeature(l_features, l_gameFeature))))))) {
+            jm_add_1__hO__xFeature(l_features, l_gameFeature)
             if ((jexc != 0)) {
                 break
             }
@@ -289,7 +289,7 @@ function GameFeatureUtil__m_updateMultiple_1__pO(this, p_choiceGroup,    l_choic
     return 0
     return 0
 }
-function GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO(this, p_choiceGroup,    l_choiceGroup, l_stringBuffer, l_METHOD_NAME, l_SELECTED_ARRAY_RETURN, l_SELECTED_SEP, l_selectedArray_return, l_total, l_index, jfirst_N77365, l_isSelected, l_selectedChoiceLabel) {
+function GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO__xChoiceGroup(this, p_choiceGroup,    l_choiceGroup, l_stringBuffer, l_METHOD_NAME, l_SELECTED_ARRAY_RETURN, l_SELECTED_SEP, l_selectedArray_return, l_total, l_index, jfirst_N77416, l_isSelected, l_selectedChoiceLabel) {
     l_choiceGroup = p_choiceGroup
     l_stringBuffer = StringMaker__new_0()
     if ((jexc != 0)) {
@@ -302,7 +302,7 @@ function GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO(this, p_choiceGr
     if ((jexc != 0)) {
         return 0
     }
-    l_total = jm_getSelectedFlags_1__hA(l_choiceGroup, l_selectedArray_return)
+    l_total = jm_getSelectedFlags_1__hA__xbooleanA(l_choiceGroup, l_selectedArray_return)
     if ((jexc != 0)) {
         return 0
     }
@@ -314,17 +314,17 @@ function GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO(this, p_choiceGr
     if ((jexc != 0)) {
         return 0
     }
-    jm_putF_3__hSOS(GameFeatureUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, l_METHOD_NAME)
+    jm_putF_3__hSOS__xString_0_String(GameFeatureUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, l_METHOD_NAME)
     if ((jexc != 0)) {
         return 0
     }
     l_index = 0
-    jfirst_N77365 = 1
+    jfirst_N77416 = 1
     while (1) {
-        if ((!jfirst_N77365)) {
+        if ((!jfirst_N77416)) {
             l_index = ji((l_index + 1))
         }
-        jfirst_N77365 = 0
+        jfirst_N77416 = 0
         if ((!jt(jb((l_index < jr_alen(l_selectedArray_return)))))) {
             break
         }
@@ -352,7 +352,7 @@ function GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO(this, p_choiceGr
         if ((jexc != 0)) {
             break
         }
-        jm_putF_3__hSOS(GameFeatureUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, l_METHOD_NAME)
+        jm_putF_3__hSOS__xString_0_String(GameFeatureUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, l_METHOD_NAME)
         if ((jexc != 0)) {
             break
         }
@@ -380,8 +380,8 @@ function GameFeatureUtil__m_isExclusive_1__pS(this, p_itemLabel,    l_itemLabel,
         return 0
     }
     l_name = 0
-    while (jt(jm_hasMoreElements_1__hO(GameFeatureUtil__uget_enumerationUtil(this), l_enumeration))) {
-        l_name = jm_nextElement_1__hO(GameFeatureUtil__uget_enumerationUtil(this), l_enumeration)
+    while (jt(jm_hasMoreElements_1__hO__xEnumeration(GameFeatureUtil__uget_enumerationUtil(this), l_enumeration))) {
+        l_name = jm_nextElement_1__hO__xEnumeration(GameFeatureUtil__uget_enumerationUtil(this), l_enumeration)
         if ((jexc != 0)) {
             break
         }
@@ -396,9 +396,9 @@ function GameFeatureUtil__m_isExclusive_1__pS(this, p_itemLabel,    l_itemLabel,
     return 0
     return 0
 }
-function GameFeatureUtil__m_updateExclusive_1__pS(this, p_selectedChoiceLabel,    l_selectedChoiceLabel, l_gameFeature, l_hashtable, l_objectArray, l_basicArrayList, l_anyType, l_size, l_index, jfirst_N78590) {
+function GameFeatureUtil__m_updateExclusive_1__pS(this, p_selectedChoiceLabel,    l_selectedChoiceLabel, l_gameFeature, l_hashtable, l_objectArray, l_basicArrayList, l_anyType, l_size, l_index, jfirst_N78641) {
     l_selectedChoiceLabel = p_selectedChoiceLabel
-    jm_putF_3__hSOS(GameFeatureUtil__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_ITEM_LABEL(CommonLabels__s_getInstance_0())), l_selectedChoiceLabel)), this, jr_str(jr_lit("jls_94b34c037bbcf145")))
+    jm_putF_3__hSOS__xString_0_String(GameFeatureUtil__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_ITEM_LABEL(CommonLabels__s_getInstance_0())), l_selectedChoiceLabel)), this, jr_str(jr_lit("jls_94b34c037bbcf145")))
     if ((jexc != 0)) {
         return 0
     }
@@ -410,7 +410,7 @@ function GameFeatureUtil__m_updateExclusive_1__pS(this, p_selectedChoiceLabel,  
     if ((jexc != 0)) {
         return 0
     }
-    l_objectArray = jm_getKeysAsArray_1__hO(HashtableUtil__s_getInstance_0(), l_hashtable)
+    l_objectArray = jm_getKeysAsArray_1__hO__xABHashtable(HashtableUtil__s_getInstance_0(), l_hashtable)
     if ((jexc != 0)) {
         return 0
     }
@@ -418,12 +418,12 @@ function GameFeatureUtil__m_updateExclusive_1__pS(this, p_selectedChoiceLabel,  
     l_anyType = 0
     l_size = jr_alen(l_objectArray)
     l_index = 0
-    jfirst_N78590 = 1
+    jfirst_N78641 = 1
     while (1) {
-        if ((!jfirst_N78590)) {
+        if ((!jfirst_N78641)) {
             l_index = ji((l_index + 1))
         }
-        jfirst_N78590 = 0
+        jfirst_N78641 = 0
         if ((!jt(jb((l_index < l_size))))) {
             break
         }
@@ -431,11 +431,11 @@ function GameFeatureUtil__m_updateExclusive_1__pS(this, p_selectedChoiceLabel,  
         if ((jexc != 0)) {
             break
         }
-        l_basicArrayList = jm_get_1__hO(l_hashtable, l_anyType)
+        l_basicArrayList = jm_get_1__hO__xAny(l_hashtable, l_anyType)
         if ((jexc != 0)) {
             break
         }
-        jm_updateExclusiveList_2__hOO(this, l_gameFeature, l_basicArrayList)
+        jm_updateExclusiveList_2__hOO__xFeature_BasicArrayList(this, l_gameFeature, l_basicArrayList)
         if ((jexc != 0)) {
             break
         }
@@ -446,15 +446,15 @@ function GameFeatureUtil__m_updateExclusive_1__pS(this, p_selectedChoiceLabel,  
     return 0
     return 0
 }
-function GameFeatureUtil__m_updateExclusiveList_2__pOO(this, p_gameFeature, p_list,    l_gameFeature, l_list, l_features, l_addIndex, l_size, l_index, jfirst_N79033) {
+function GameFeatureUtil__m_updateExclusiveList_2__pOO__xFeature_BasicArrayList(this, p_gameFeature, p_list,    l_gameFeature, l_list, l_features, l_addIndex, l_size, l_index, jfirst_N79084) {
     l_gameFeature = p_gameFeature
     l_list = p_list
-    if (jt(jm_contains_1__hO(l_list, l_gameFeature))) {
+    if (jt(jm_contains_1__hO__xFeature(l_list, l_gameFeature))) {
         l_features = Features__s_getInstance_0()
         if ((jexc != 0)) {
             return 0
         }
-        l_addIndex = jm_indexOf_1__hO(l_list, l_gameFeature)
+        l_addIndex = jm_indexOf_1__hO__xFeature(l_list, l_gameFeature)
         if ((jexc != 0)) {
             return 0
         }
@@ -463,22 +463,22 @@ function GameFeatureUtil__m_updateExclusiveList_2__pOO(this, p_gameFeature, p_li
             return 0
         }
         l_index = 0
-        jfirst_N79033 = 1
+        jfirst_N79084 = 1
         while (1) {
-            if ((!jfirst_N79033)) {
+            if ((!jfirst_N79084)) {
                 l_index = ji((l_index + 1))
             }
-            jfirst_N79033 = 0
+            jfirst_N79084 = 0
             if ((!jt(jb((l_index < l_size))))) {
                 break
             }
             if (jt(jb((l_addIndex != l_index)))) {
-                jm_remove_1__hO(l_features, jr_aget(jgetf_objectArray(l_list), l_index))
+                jm_remove_1__hO__xFeature(l_features, jr_aget(jgetf_objectArray(l_list), l_index))
                 if ((jexc != 0)) {
                     break
                 }
             } else {
-                jm_add_1__hO(l_features, jr_aget(jgetf_objectArray(l_list), l_index))
+                jm_add_1__hO__xFeature(l_features, jr_aget(jgetf_objectArray(l_list), l_index))
                 if ((jexc != 0)) {
                     break
                 }

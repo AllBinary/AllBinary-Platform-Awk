@@ -80,7 +80,7 @@ function GeographicMapDirectionUtil__new_0(    this) {
     return this
     return 0
 }
-function GeographicMapDirectionUtil__m_getDirectionFromCellPositionToAdjacentCellPosition_2__pOO(this, p_fromGeographicMapCellPosition, p_toGeographicMapCellPosition,    l_fromGeographicMapCellPosition, l_toGeographicMapCellPosition, l_fromColumn, l_fromRow, l_goColumn, l_goRow, l_directionFactory) {
+function GeographicMapDirectionUtil__m_getDirectionFromCellPositionToAdjacentCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition(this, p_fromGeographicMapCellPosition, p_toGeographicMapCellPosition,    l_fromGeographicMapCellPosition, l_toGeographicMapCellPosition, l_fromColumn, l_fromRow, l_goColumn, l_goRow, l_directionFactory) {
     l_fromGeographicMapCellPosition = p_fromGeographicMapCellPosition
     l_toGeographicMapCellPosition = p_toGeographicMapCellPosition
     l_fromColumn = jm_getColumn_0(l_fromGeographicMapCellPosition)
@@ -123,7 +123,7 @@ function GeographicMapDirectionUtil__m_getDirectionFromCellPositionToAdjacentCel
     return 0
     return 0
 }
-function GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToAdjacentCellPosition_2__pOO(this, p_fromGeographicMapCellPosition, p_toGeographicMapCellPosition,    l_fromGeographicMapCellPosition, l_toGeographicMapCellPosition, l_fromColumn, l_fromRow, l_goColumn, l_goRow, l_directionFactory) {
+function GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToAdjacentCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition(this, p_fromGeographicMapCellPosition, p_toGeographicMapCellPosition,    l_fromGeographicMapCellPosition, l_toGeographicMapCellPosition, l_fromColumn, l_fromRow, l_goColumn, l_goRow, l_directionFactory) {
     l_fromGeographicMapCellPosition = p_fromGeographicMapCellPosition
     l_toGeographicMapCellPosition = p_toGeographicMapCellPosition
     l_fromColumn = jm_getColumn_0(l_fromGeographicMapCellPosition)
@@ -182,7 +182,7 @@ function GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToAdjace
     return 0
     return 0
 }
-function GeographicMapDirectionUtil__m_getDirectionFromCellPositionToCellPosition_2__pOO(this, p_fromGeographicMapCellPosition, p_toGeographicMapCellPosition,    l_fromGeographicMapCellPosition, l_toGeographicMapCellPosition, l_fromColumn, l_fromRow, l_goColumn, l_goRow, l_directionFactory, l_stringMaker, l_string) {
+function GeographicMapDirectionUtil__m_getDirectionFromCellPositionToCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition(this, p_fromGeographicMapCellPosition, p_toGeographicMapCellPosition,    l_fromGeographicMapCellPosition, l_toGeographicMapCellPosition, l_fromColumn, l_fromRow, l_goColumn, l_goRow, l_directionFactory, l_stringMaker, l_string) {
     l_fromGeographicMapCellPosition = p_fromGeographicMapCellPosition
     l_toGeographicMapCellPosition = p_toGeographicMapCellPosition
     l_fromColumn = jm_getColumn_0(l_fromGeographicMapCellPosition)
@@ -218,7 +218,7 @@ function GeographicMapDirectionUtil__m_getDirectionFromCellPositionToCellPositio
     if ((jexc != 0)) {
         return 0
     }
-    l_string = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, CellPosition__s_toStringCellPosition_1__hO(l_fromGeographicMapCellPosition)), jr_str(jr_lit("jls_b94c0891000282f6"))), CellPosition__s_toStringCellPosition_1__hO(l_toGeographicMapCellPosition)))
+    l_string = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, CellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition(l_fromGeographicMapCellPosition)), jr_str(jr_lit("jls_b94c0891000282f6"))), CellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition(l_toGeographicMapCellPosition)))
     if ((jexc != 0)) {
         return 0
     }
@@ -233,7 +233,7 @@ function GeographicMapDirectionUtil__m_getDirectionFromCellPositionToCellPositio
     return 0
     return 0
 }
-function GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToCellPosition_2__pOO(this, p_fromGeographicMapCellPosition, p_toGeographicMapCellPosition,    l_fromGeographicMapCellPosition, l_toGeographicMapCellPosition, l_fromColumn, l_fromRow, l_goColumn, l_goRow, l_directionFactory, l_stringBuffer) {
+function GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition(this, p_fromGeographicMapCellPosition, p_toGeographicMapCellPosition,    l_fromGeographicMapCellPosition, l_toGeographicMapCellPosition, l_fromColumn, l_fromRow, l_goColumn, l_goRow, l_directionFactory, l_stringBuffer) {
     l_fromGeographicMapCellPosition = p_fromGeographicMapCellPosition
     l_toGeographicMapCellPosition = p_toGeographicMapCellPosition
     l_fromColumn = jm_getColumn_0(l_fromGeographicMapCellPosition)
@@ -289,7 +289,7 @@ function GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToCellPo
     if ((jexc != 0)) {
         return 0
     }
-    jm_append_1__hS(l_stringBuffer, CellPosition__s_toStringCellPosition_1__hO(l_fromGeographicMapCellPosition))
+    jm_append_1__hS(l_stringBuffer, CellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition(l_fromGeographicMapCellPosition))
     if ((jexc != 0)) {
         return 0
     }
@@ -297,7 +297,7 @@ function GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToCellPo
     if ((jexc != 0)) {
         return 0
     }
-    jm_append_1__hS(l_stringBuffer, CellPosition__s_toStringCellPosition_1__hO(l_toGeographicMapCellPosition))
+    jm_append_1__hS(l_stringBuffer, CellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition(l_toGeographicMapCellPosition))
     if ((jexc != 0)) {
         return 0
     }

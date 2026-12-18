@@ -56,14 +56,14 @@ function HighScoresHelperBase__new_0(    this) {
     return this
     return 0
 }
-function HighScoresHelperBase__m_setHighScoresArray_1__pA(this, p_highScoresArrayP,    l_highScoresArrayP, l_commonStrings) {
+function HighScoresHelperBase__m_setHighScoresArray_1__pA__xHighScoresA(this, p_highScoresArrayP,    l_highScoresArrayP, l_commonStrings) {
     l_highScoresArrayP = p_highScoresArrayP
     if (jt(jb((l_highScoresArrayP != 0)))) {
         l_commonStrings = CommonStrings__s_getInstance_0()
         if ((jexc != 0)) {
             return 0
         }
-        jm_putF_3__hSOS(HighScoresHelperBase__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_START(l_commonStrings)), jr_alen(l_highScoresArrayP))), this, jr_str(jr_lit("jls_5ad080838834e5db")))
+        jm_putF_3__hSOS__xString_0_String(HighScoresHelperBase__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_START(l_commonStrings)), jr_alen(l_highScoresArrayP))), this, jr_str(jr_lit("jls_5ad080838834e5db")))
         if ((jexc != 0)) {
             return 0
         }
@@ -72,7 +72,7 @@ function HighScoresHelperBase__m_setHighScoresArray_1__pA(this, p_highScoresArra
         if ((jexc != 0)) {
             return 0
         }
-        jm_putF_3__hSOS(HighScoresHelperBase__uget_logUtil(this), jgetf_START(l_commonStrings), this, jr_str(jr_lit("jls_5ad080838834e5db")))
+        jm_putF_3__hSOS__xString_0_String(HighScoresHelperBase__uget_logUtil(this), jgetf_START(l_commonStrings), this, jr_str(jr_lit("jls_5ad080838834e5db")))
         if ((jexc != 0)) {
             return 0
         }
@@ -94,7 +94,7 @@ function HighScoresHelperBase__m_isAnyHighScores_0(this) {
     return 0
     return 0
 }
-function HighScoresHelperBase__m_setSelectedHighScores_1__pO(this, p_selectedHighScores,    l_selectedHighScores) {
+function HighScoresHelperBase__m_setSelectedHighScores_1__pO__xHighScores(this, p_selectedHighScores,    l_selectedHighScores) {
     l_selectedHighScores = p_selectedHighScores
     return 0
     return 0

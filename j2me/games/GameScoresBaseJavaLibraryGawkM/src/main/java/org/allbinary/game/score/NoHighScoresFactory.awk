@@ -76,10 +76,10 @@ function NoHighScoresFactory__new_0(    this) {
     return this
     return 0
 }
-function NoHighScoresFactory__m_fetchHighScores_2__pOO(this, p_gameInfo, p_highScoresResultsListener,    l_gameInfo, l_highScoresResultsListener) {
+function NoHighScoresFactory__m_fetchHighScores_2__pOO__xGameInfo_HighScoresResultsListener(this, p_gameInfo, p_highScoresResultsListener,    l_gameInfo, l_highScoresResultsListener) {
     l_gameInfo = p_gameInfo
     l_highScoresResultsListener = p_highScoresResultsListener
-    jm_putF_3__hSOS(NoHighScoresFactory__uget_logUtil(this), jr_str(jr_lit("jls_59273918628ccec7")), this, jr_str(jr_lit("jls_62ed59126a358993")))
+    jm_putF_3__hSOS__xString_0_String(NoHighScoresFactory__uget_logUtil(this), jr_str(jr_lit("jls_59273918628ccec7")), this, jr_str(jr_lit("jls_62ed59126a358993")))
     if ((jexc != 0)) {
         return 0
     }

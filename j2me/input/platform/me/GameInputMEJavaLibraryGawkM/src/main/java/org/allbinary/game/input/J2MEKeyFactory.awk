@@ -85,7 +85,7 @@ function J2MEKeyFactory__m_init_0(this,    l_gameKeyArray, l_inputFactory, l_ind
         if ((!jt(jb(((l_index = ji(l_index - 1)) >= 0))))) {
             break
         }
-        jm_add_2__hIO(l_inputFactory, jm_getId_0(jr_aget(l_gameKeyArray, l_index)), jr_aget(l_gameKeyArray, l_index))
+        jm_add_2__hIO__xint_0(l_inputFactory, jm_getId_0(jr_aget(l_gameKeyArray, l_index)), jr_aget(l_gameKeyArray, l_index))
         if ((jexc != 0)) {
             break
         }
@@ -96,7 +96,7 @@ function J2MEKeyFactory__m_init_0(this,    l_gameKeyArray, l_inputFactory, l_ind
     return 0
     return 0
 }
-function J2MEKeyFactory__m_isSubmission_1__pO(this, p_input,    l_input) {
+function J2MEKeyFactory__m_isSubmission_1__pO__xInput(this, p_input,    l_input) {
     l_input = p_input
     if (jt(jb((l_input == jgetf_FIRE(J2MEKeyFactory__uget_gameKeyFactory(this)))))) {
         return 1
@@ -105,7 +105,7 @@ function J2MEKeyFactory__m_isSubmission_1__pO(this, p_input,    l_input) {
     return 0
     return 0
 }
-function J2MEKeyFactory__m_isDelete_1__pO(this, p_input,    l_input) {
+function J2MEKeyFactory__m_isDelete_1__pO__xInput(this, p_input,    l_input) {
     l_input = p_input
     if (jt(jb((l_input == jgetf_GAME_D(J2MEKeyFactory__uget_gameKeyFactory(this)))))) {
         return 1
@@ -114,13 +114,13 @@ function J2MEKeyFactory__m_isDelete_1__pO(this, p_input,    l_input) {
     return 0
     return 0
 }
-function J2MEKeyFactory__m_isBackSpace_1__pO(this, p_input,    l_input) {
+function J2MEKeyFactory__m_isBackSpace_1__pO__xInput(this, p_input,    l_input) {
     l_input = p_input
     return 0
     return 0
     return 0
 }
-function J2MEKeyFactory__m_isUp_1__pO(this, p_input,    l_input) {
+function J2MEKeyFactory__m_isUp_1__pO__xInput(this, p_input,    l_input) {
     l_input = p_input
     if (jt(jb((l_input == jgetf_UP(J2MEKeyFactory__uget_gameKeyFactory(this)))))) {
         return 1
@@ -129,7 +129,7 @@ function J2MEKeyFactory__m_isUp_1__pO(this, p_input,    l_input) {
     return 0
     return 0
 }
-function J2MEKeyFactory__m_isDown_1__pO(this, p_input,    l_input) {
+function J2MEKeyFactory__m_isDown_1__pO__xInput(this, p_input,    l_input) {
     l_input = p_input
     if (jt(jb((l_input == jgetf_DOWN(J2MEKeyFactory__uget_gameKeyFactory(this)))))) {
         return 1
@@ -138,7 +138,7 @@ function J2MEKeyFactory__m_isDown_1__pO(this, p_input,    l_input) {
     return 0
     return 0
 }
-function J2MEKeyFactory__m_isLeft_1__pO(this, p_input,    l_input) {
+function J2MEKeyFactory__m_isLeft_1__pO__xInput(this, p_input,    l_input) {
     l_input = p_input
     if (jt(jb((l_input == jgetf_LEFT(J2MEKeyFactory__uget_gameKeyFactory(this)))))) {
         return 1
@@ -147,7 +147,7 @@ function J2MEKeyFactory__m_isLeft_1__pO(this, p_input,    l_input) {
     return 0
     return 0
 }
-function J2MEKeyFactory__m_isRight_1__pO(this, p_input,    l_input) {
+function J2MEKeyFactory__m_isRight_1__pO__xInput(this, p_input,    l_input) {
     l_input = p_input
     if (jt(jb((l_input == jgetf_RIGHT(J2MEKeyFactory__uget_gameKeyFactory(this)))))) {
         return 1
@@ -156,7 +156,7 @@ function J2MEKeyFactory__m_isRight_1__pO(this, p_input,    l_input) {
     return 0
     return 0
 }
-function J2MEKeyFactory__m_isEnter_1__pO(this, p_input,    l_input) {
+function J2MEKeyFactory__m_isEnter_1__pO__xInput(this, p_input,    l_input) {
     l_input = p_input
     if (jt(jb((l_input == jgetf_FIRE(J2MEKeyFactory__uget_gameKeyFactory(this)))))) {
         return 1

@@ -116,7 +116,7 @@ function CancelTouchButtonInputFactory__new_0(    this) {
     return this
     return 0
 }
-function CancelTouchButtonInputFactory__m_getCancel_1__pO(this, p_touchButtonInput,    l_touchButtonInput) {
+function CancelTouchButtonInputFactory__m_getCancel_1__pO__xTouchButtonInput(this, p_touchButtonInput,    l_touchButtonInput) {
     l_touchButtonInput = p_touchButtonInput
     return jr_aget(CancelTouchButtonInputFactory__uget_cancelInputArray(this), jm_getSourceId_0(l_touchButtonInput))
     return 0

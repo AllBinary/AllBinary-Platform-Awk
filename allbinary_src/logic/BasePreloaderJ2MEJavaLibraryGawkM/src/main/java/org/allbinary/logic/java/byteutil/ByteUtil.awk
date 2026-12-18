@@ -67,7 +67,7 @@ function ByteUtil__new_0(    this) {
     return this
     return 0
 }
-function ByteUtil__m_xor_2__pAI(this, p_array, p_mask,    l_array, l_mask, l_bytes, l_size, l_index, l_currentByte) {
+function ByteUtil__m_xor_2__pAI__xbyteA_byte(this, p_array, p_mask,    l_array, l_mask, l_bytes, l_size, l_index, l_currentByte) {
     l_array = p_array
     l_mask = p_mask
     l_bytes = jr_newArray(jr_alen(l_array))
@@ -95,7 +95,7 @@ function ByteUtil__m_xor_2__pAI(this, p_array, p_mask,    l_array, l_mask, l_byt
     return 0
     return 0
 }
-function ByteUtil__m_not_1__pA(this, p_array,    l_array, l_bytes, l_size, l_index) {
+function ByteUtil__m_not_1__pA__xbyteA(this, p_array,    l_array, l_bytes, l_size, l_index) {
     l_array = p_array
     l_bytes = jr_newArray(jr_alen(l_array))
     if ((jexc != 0)) {
@@ -117,7 +117,7 @@ function ByteUtil__m_not_1__pA(this, p_array,    l_array, l_bytes, l_size, l_ind
     return 0
     return 0
 }
-function ByteUtil__m_xorByte_2__pAI(this, p_array, p_index,    l_array, l_index, l_mask) {
+function ByteUtil__m_xorByte_2__pAI__xbyteA_int(this, p_array, p_index,    l_array, l_index, l_mask) {
     l_array = p_array
     l_index = p_index
     l_mask = 0
@@ -145,11 +145,11 @@ function ByteUtil__m_xorByte_2__pAI(this, p_array, p_index,    l_array, l_index,
     if (jt(jb((l_index == 7)))) {
         l_mask = jr_i8(((-127)))
     }
-    return jm_xor_2__hAI(this, l_array, l_mask)
+    return jm_xor_2__hAI__xbyteA_byte(this, l_array, l_mask)
     return 0
     return 0
 }
-function ByteUtil__m_compare_2__pAA(this, p_newByteArray, p_oldByteArray,    l_newByteArray, l_oldByteArray, l_size, l_index, jfirst_N67088) {
+function ByteUtil__m_compare_2__pAA__xbyteA_byteA(this, p_newByteArray, p_oldByteArray,    l_newByteArray, l_oldByteArray, l_size, l_index, jfirst_N67088) {
     l_newByteArray = p_newByteArray
     l_oldByteArray = p_oldByteArray
     if (jt(jb((jr_alen(l_newByteArray) != jr_alen(l_oldByteArray))))) {
@@ -178,7 +178,7 @@ function ByteUtil__m_compare_2__pAA(this, p_newByteArray, p_oldByteArray,    l_n
     return 0
     return 0
 }
-function ByteUtil__m_compareWithStats_4__pAIAA(this, p_newByteArray, p_newSize, p_oldByteArray, p_stats,    l_newByteArray, l_newSize, l_oldByteArray, l_stats, l_size, l_index, jfirst_N67576) {
+function ByteUtil__m_compareWithStats_4__pAIAA__xbyteA_int_byteA_intA(this, p_newByteArray, p_newSize, p_oldByteArray, p_stats,    l_newByteArray, l_newSize, l_oldByteArray, l_stats, l_size, l_index, jfirst_N67576) {
     l_newByteArray = p_newByteArray
     l_newSize = p_newSize
     l_oldByteArray = p_oldByteArray

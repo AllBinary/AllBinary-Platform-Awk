@@ -67,32 +67,32 @@ function GameInputProcessor__new_0(    this) {
     return this
     return 0
 }
-function GameInputProcessor__m_processEvent_2__pOO(this, p_allbinaryLayerManager, p_gameKeyEvent,    l_allbinaryLayerManager, l_gameKeyEvent) {
+function GameInputProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this, p_allbinaryLayerManager, p_gameKeyEvent,    l_allbinaryLayerManager, l_gameKeyEvent) {
     l_allbinaryLayerManager = p_allbinaryLayerManager
     l_gameKeyEvent = p_gameKeyEvent
     return 0
     return 0
 }
-function GameInputProcessor__m_processReleasedEvent_2__pOO(this, p_allbinaryLayerManager, p_gameKeyEvent,    l_allbinaryLayerManager, l_gameKeyEvent) {
+function GameInputProcessor__m_processReleasedEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this, p_allbinaryLayerManager, p_gameKeyEvent,    l_allbinaryLayerManager, l_gameKeyEvent) {
     l_allbinaryLayerManager = p_allbinaryLayerManager
     l_gameKeyEvent = p_gameKeyEvent
     return 0
     return 0
 }
-function GameInputProcessor__m_processAnalog_3__pOOI(this, p_allbinaryLayerManager, p_gameKeyEvent, p_analogValue,    l_allbinaryLayerManager, l_gameKeyEvent, l_analogValue) {
+function GameInputProcessor__m_processAnalog_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int(this, p_allbinaryLayerManager, p_gameKeyEvent, p_analogValue,    l_allbinaryLayerManager, l_gameKeyEvent, l_analogValue) {
     l_allbinaryLayerManager = p_allbinaryLayerManager
     l_gameKeyEvent = p_gameKeyEvent
     l_analogValue = p_analogValue
     return 0
     return 0
 }
-function GameInputProcessor__m_process_2__pOO(this, p_allbinaryLayerManager, p_keyAsInteger,    l_allbinaryLayerManager, l_keyAsInteger) {
+function GameInputProcessor__m_process_2__pOO__xAllBinaryLayerManager_Integer(this, p_allbinaryLayerManager, p_keyAsInteger,    l_allbinaryLayerManager, l_keyAsInteger) {
     l_allbinaryLayerManager = p_allbinaryLayerManager
     l_keyAsInteger = p_keyAsInteger
     return 0
     return 0
 }
-function GameInputProcessor__m_processReleased_2__pOO(this, p_allbinaryLayerManager, p_keyAsInteger,    l_allbinaryLayerManager, l_keyAsInteger) {
+function GameInputProcessor__m_processReleased_2__pOO__xAllBinaryLayerManager_Integer(this, p_allbinaryLayerManager, p_keyAsInteger,    l_allbinaryLayerManager, l_keyAsInteger) {
     l_allbinaryLayerManager = p_allbinaryLayerManager
     l_keyAsInteger = p_keyAsInteger
     return 0

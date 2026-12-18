@@ -85,7 +85,7 @@ function WeakCrypt__init_1(this, p_key,    l_key, l_e, l_commonStrings) {
         if ((jexc != 0)) {
             return 0
         }
-        PreLogUtil__s_putOE_4__hSOSU(jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit("jls_186157fdacbf30b0")), l_e)
+        PreLogUtil__s_putOE_4__hSOSU__xString_0_String_0(jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit("jls_186157fdacbf30b0")), l_e)
         if ((jexc != 0)) {
             return 0
         }
@@ -113,13 +113,13 @@ function WeakCrypt__m_encrypt_1__pS(this, p_value,    l_value, l_crypted, l_e) {
         if ((jexc != 0)) {
             break
         }
-        return DatabaseEncoder__s_encode_1__hA(l_crypted)
+        return DatabaseEncoder__s_encode_1__hA__xbyteA(l_crypted)
         break
     }
     if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
         l_e = jexc
         jexc = 0
-        PreLogUtil__s_putOE_4__hSOSU(jr_str(jr_lit("jls_dd73901c2fa68014")), this, jr_str(jr_lit("jls_a20a03fd57c26623")), l_e)
+        PreLogUtil__s_putOE_4__hSOSU__xString_0_String_0(jr_str(jr_lit("jls_dd73901c2fa68014")), this, jr_str(jr_lit("jls_a20a03fd57c26623")), l_e)
         if ((jexc != 0)) {
             return 0
         }
@@ -144,7 +144,7 @@ function WeakCrypt__m_decrypt_1__pS(this, p_value,    l_value, l_decrypted, l_e)
     if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
         l_e = jexc
         jexc = 0
-        PreLogUtil__s_putOE_4__hSOSU(jr_str(jr_lit("jls_22f660162dab4e66")), this, jr_str(jr_lit("jls_e7f5efc7fcc17f95")), l_e)
+        PreLogUtil__s_putOE_4__hSOSU__xString_0_String_0(jr_str(jr_lit("jls_22f660162dab4e66")), this, jr_str(jr_lit("jls_e7f5efc7fcc17f95")), l_e)
         if ((jexc != 0)) {
             return 0
         }

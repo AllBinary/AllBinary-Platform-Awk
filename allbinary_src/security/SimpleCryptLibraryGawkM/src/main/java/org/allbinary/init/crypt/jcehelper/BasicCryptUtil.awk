@@ -79,7 +79,7 @@ function BasicCryptUtil__s_getInstance_0() {
     return 0
     return 0
 }
-function BasicCryptUtil__m_getDecryptedInputStream_2__pOO(this, p_inputStream, p_cryptInterface,    l_inputStream, l_cryptInterface, l_buffer, l_ch, l_decrypted, l_decryptedString, l_index) {
+function BasicCryptUtil__m_getDecryptedInputStream_2__pOO__xInputStream_CryptInterface(this, p_inputStream, p_cryptInterface,    l_inputStream, l_cryptInterface, l_buffer, l_ch, l_decrypted, l_decryptedString, l_index) {
     l_inputStream = p_inputStream
     l_cryptInterface = p_cryptInterface
     l_buffer = ByteArrayOutputStream__new_0()

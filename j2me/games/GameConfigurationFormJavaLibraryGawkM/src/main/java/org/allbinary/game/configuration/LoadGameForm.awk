@@ -44,7 +44,7 @@ function LoadGameForm__init_4(this, p_commandListener, p_title, p_backgrounBasic
         return 0
     }
     LoadGameForm__initFields(this)
-    jm_putF_3__hSOS(LoadGameForm__uget_logUtil(this), jgetf_START(LoadGameForm__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(LoadGameForm__uget_commonStrings(this)))
+    jm_putF_3__hSOS__xString_0_String(LoadGameForm__uget_logUtil(this), jgetf_START(LoadGameForm__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(LoadGameForm__uget_commonStrings(this)))
     if ((jexc != 0)) {
         return 0
     }
@@ -52,7 +52,7 @@ function LoadGameForm__init_4(this, p_commandListener, p_title, p_backgrounBasic
     if ((jexc != 0)) {
         return 0
     }
-    jm_initCommands_1__hO(this, l_commandListener)
+    jm_initCommands_1__hO__xCommandListener(this, l_commandListener)
     if ((jexc != 0)) {
         return 0
     }
@@ -69,7 +69,7 @@ function LoadGameForm__new_4(p_commandListener, p_title, p_backgrounBasicColor, 
     return this
     return 0
 }
-function LoadGameForm__m_initCommands_1__pO(this, p_cmdListener,    l_cmdListener, l_gameCommandsFactory) {
+function LoadGameForm__m_initCommands_1__pO__xCommandListener(this, p_cmdListener,    l_cmdListener, l_gameCommandsFactory) {
     l_cmdListener = p_cmdListener
     l_gameCommandsFactory = GameCommandsFactory__s_getInstance_0()
     if ((jexc != 0)) {
@@ -91,7 +91,7 @@ function LoadGameForm__m_initCommands_1__pO(this, p_cmdListener,    l_cmdListene
     if ((jexc != 0)) {
         return 0
     }
-    jm_setCommandListener_1__hO(this, l_cmdListener)
+    jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener)
     if ((jexc != 0)) {
         return 0
     }
@@ -108,13 +108,13 @@ function LoadGameForm__m_update_0(this,    l_list) {
         return 0
     }
     if (jt(jb((jm_size_0(l_list) > 0)))) {
-        jm_add_3__hOSI(this, l_list, jr_str(jr_lit("jls_42f6c435eac3d83b")), Choice__sget_EXCLUSIVE())
+        jm_add_3__hOSI__xBasicArrayList_String_int(this, l_list, jr_str(jr_lit("jls_42f6c435eac3d83b")), Choice__sget_EXCLUSIVE())
         if ((jexc != 0)) {
             return 0
         }
         LoadGameForm__uset_areChoices(this, 1)
     } else {
-        jm_appendItem_2__hOO(LoadGameForm__uget_meUtil(this), this, StringItem__new_3(jr_str(jr_lit("jls_a009317d0f116041")), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), LcduiItem__sget_PLAIN()))
+        jm_appendItem_2__hOO__x0_StringItem(LoadGameForm__uget_meUtil(this), this, StringItem__new_3(jr_str(jr_lit("jls_a009317d0f116041")), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), LcduiItem__sget_PLAIN()))
         if ((jexc != 0)) {
             return 0
         }
@@ -127,11 +127,11 @@ function LoadGameForm__m_update_0(this,    l_list) {
     return 0
     return 0
 }
-function LoadGameForm__m_add_3__pOSI(this, p_list, p_name, p_option,    l_list, l_name, l_option, l_choiceGroup) {
+function LoadGameForm__m_add_3__pOSI__xBasicArrayList_String_int(this, p_list, p_name, p_option,    l_list, l_name, l_option, l_choiceGroup) {
     l_list = p_list
     l_name = p_name
     l_option = p_option
-    l_choiceGroup = jm_getChoiceGroup_3__hOSI(this, l_list, l_name, l_option)
+    l_choiceGroup = jm_getChoiceGroup_3__hOSI__xBasicArrayList_String_int(this, l_list, l_name, l_option)
     if ((jexc != 0)) {
         return 0
     }
@@ -141,14 +141,14 @@ function LoadGameForm__m_add_3__pOSI(this, p_list, p_name, p_option,    l_list, 
             return 0
         }
     }
-    jm_appendItem_2__hOO(LoadGameForm__uget_meUtil(this), this, l_choiceGroup)
+    jm_appendItem_2__hOO__x0_ChoiceGroup(LoadGameForm__uget_meUtil(this), this, l_choiceGroup)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function LoadGameForm__m_getChoiceGroup_3__pOSI(this, p_list, p_name, p_option,    l_list, l_name, l_option, l_METHOD_NAME, l_ADDING_CHOICE, l_choiceGroup, l_size, l_index, jfirst_N80747, l_anyType) {
+function LoadGameForm__m_getChoiceGroup_3__pOSI__xBasicArrayList_String_int(this, p_list, p_name, p_option,    l_list, l_name, l_option, l_METHOD_NAME, l_ADDING_CHOICE, l_choiceGroup, l_size, l_index, jfirst_N80856, l_anyType) {
     l_list = p_list
     l_name = p_name
     l_option = p_option
@@ -163,12 +163,12 @@ function LoadGameForm__m_getChoiceGroup_3__pOSI(this, p_list, p_name, p_option, 
         return 0
     }
     l_index = 0
-    jfirst_N80747 = 1
+    jfirst_N80856 = 1
     while (1) {
-        if ((!jfirst_N80747)) {
+        if ((!jfirst_N80856)) {
             l_index = ji((l_index + 1))
         }
-        jfirst_N80747 = 0
+        jfirst_N80856 = 0
         if ((!jt(jb((l_index < l_size))))) {
             break
         }
@@ -176,11 +176,11 @@ function LoadGameForm__m_getChoiceGroup_3__pOSI(this, p_list, p_name, p_option, 
         if ((jexc != 0)) {
             break
         }
-        jm_putF_3__hSOS(LoadGameForm__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_ADDING_CHOICE), jm_toString_0(l_anyType))), this, l_METHOD_NAME)
+        jm_putF_3__hSOS__xString_0_String(LoadGameForm__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_ADDING_CHOICE), jm_toString_0(l_anyType))), this, l_METHOD_NAME)
         if ((jexc != 0)) {
             break
         }
-        jm_append_2__hSU(l_choiceGroup, jm_toString_0(l_anyType), NullImage__sget_NULL_IMAGE())
+        jm_append_2__hSU__xString_0(l_choiceGroup, jm_toString_0(l_anyType), NullImage__sget_NULL_IMAGE())
         if ((jexc != 0)) {
             break
         }

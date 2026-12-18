@@ -62,26 +62,26 @@ function BasicHighScoresFactory__new_2(p_abeClientInformation, p_softwareInforma
     return this
     return 0
 }
-function BasicHighScoresFactory__m_fetchHighScores_2__pOO(this, p_gameInfo, p_highScoresResultsListener,    l_gameInfo, l_highScoresResultsListener) {
+function BasicHighScoresFactory__m_fetchHighScores_2__pOO__xGameInfo_HighScoresResultsListener(this, p_gameInfo, p_highScoresResultsListener,    l_gameInfo, l_highScoresResultsListener) {
     l_gameInfo = p_gameInfo
     l_highScoresResultsListener = p_highScoresResultsListener
-    jm_putF_3__hSOS(BasicHighScoresFactory__uget_logUtil(this), jr_str(jr_lit("jls_0ecc72e6000a2d22")), this, BasicHighScoresFactory__uget_FETCH(this))
+    jm_putF_3__hSOS__xString_0_String(BasicHighScoresFactory__uget_logUtil(this), jr_str(jr_lit("jls_0ecc72e6000a2d22")), this, BasicHighScoresFactory__uget_FETCH(this))
     if ((jexc != 0)) {
         return 0
     }
-    jm_fetchHighScoresPreload_3__hOOZ(this, l_gameInfo, l_highScoresResultsListener, 1)
+    jm_fetchHighScoresPreload_3__hOOZ__xGameInfo_HighScoresResultsListener_boolean(this, l_gameInfo, l_highScoresResultsListener, 1)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function BasicHighScoresFactory__m_fetchHighScoresPreload_3__pOOZ(this, p_gameInfo, p_highScoresResultsListener, p_preload,    l_gameInfo, l_highScoresResultsListener, l_preload, l_e) {
+function BasicHighScoresFactory__m_fetchHighScoresPreload_3__pOOZ__xGameInfo_HighScoresResultsListener_boolean(this, p_gameInfo, p_highScoresResultsListener, p_preload,    l_gameInfo, l_highScoresResultsListener, l_preload, l_e) {
     l_gameInfo = p_gameInfo
     l_highScoresResultsListener = p_highScoresResultsListener
     l_preload = p_preload
     while (1) {
-        jr_aset(BasicHighScoresFactory__uget_highScoresArray(this), 0, RecordStoreHighScores__s_getInstance_6__hOOSSSO(BasicHighScoresFactory__uget_abeClientInformation(this), l_gameInfo, BasicHighScoresFactory__uget_TOP(this), BasicHighScoresFactory__uget_PERSONAL_HIGH_SCORES(this), BasicHighScoresFactory__uget_SCORES(this), ScoreComparator__new_1(1)))
+        jr_aset(BasicHighScoresFactory__uget_highScoresArray(this), 0, RecordStoreHighScores__s_getInstance_6__hOOSSSO__x0_GameInfo_String_String_String_ScoreComparator(BasicHighScoresFactory__uget_abeClientInformation(this), l_gameInfo, BasicHighScoresFactory__uget_TOP(this), BasicHighScoresFactory__uget_PERSONAL_HIGH_SCORES(this), BasicHighScoresFactory__uget_SCORES(this), ScoreComparator__new_1(1)))
         if ((jexc != 0)) {
             break
         }
@@ -94,7 +94,7 @@ function BasicHighScoresFactory__m_fetchHighScoresPreload_3__pOOZ(this, p_gameIn
     if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
         l_e = jexc
         jexc = 0
-        jm_put_4__hSOSU(BasicHighScoresFactory__uget_logUtil(this), jgetf_EXCEPTION(BasicHighScoresFactory__uget_commonStrings(this)), this, BasicHighScoresFactory__uget_FETCH(this), l_e)
+        jm_put_4__hSOSU__xString_0_String_0(BasicHighScoresFactory__uget_logUtil(this), jgetf_EXCEPTION(BasicHighScoresFactory__uget_commonStrings(this)), this, BasicHighScoresFactory__uget_FETCH(this), l_e)
         if ((jexc != 0)) {
             return 0
         }

@@ -84,7 +84,7 @@ function VectorInfo__m_getPoints_0(this) {
     return 0
     return 0
 }
-function VectorInfo__m_setPoints_1__pA(this, p_points,    l_points) {
+function VectorInfo__m_setPoints_1__pA__xintAA(this, p_points,    l_points) {
     l_points = p_points
     VectorInfo__uset_points(this, l_points)
     return 0

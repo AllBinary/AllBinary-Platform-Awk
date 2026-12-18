@@ -77,7 +77,7 @@ function CountedPickedUpLayerInterfaceFactory__new_3(p_pickeUpLayerType, p_iconL
     return this
     return 0
 }
-function CountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII(this, p_hashtable, p_x, p_y, p_z,    l_hashtable, l_x, l_y, l_z) {
+function CountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII__xABHashtable_int_int_int(this, p_hashtable, p_x, p_y, p_z,    l_hashtable, l_x, l_y, l_z) {
     l_hashtable = p_hashtable
     l_x = p_x
     l_y = p_y

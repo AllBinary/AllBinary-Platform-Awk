@@ -61,7 +61,7 @@ function ColorCompositeSpriteIndexedAnimationFactory__new_5(p_image, p_basicColo
 }
 function ColorCompositeSpriteIndexedAnimationFactory__m_getInstance_1__pI(this, p_instanceId,    l_instanceId, l_sprite) {
     l_instanceId = p_instanceId
-    l_sprite = jm_createImage_5__hUIIII(ColorCompositeSpriteIndexedAnimationFactory__uget_animationFactorySpriteScaleUtil(this), jm_getImage_0(this), jgetf_width(ColorCompositeSpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_height(ColorCompositeSpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_scaleWidth(ColorCompositeSpriteIndexedAnimationFactory__uget_scaleProperties(this)), jgetf_scaleHeight(ColorCompositeSpriteIndexedAnimationFactory__uget_scaleProperties(this)))
+    l_sprite = jm_createImage_5__hUIIII__x0_int_int_int_int(ColorCompositeSpriteIndexedAnimationFactory__uget_animationFactorySpriteScaleUtil(this), jm_getImage_0(this), jgetf_width(ColorCompositeSpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_height(ColorCompositeSpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_scaleWidth(ColorCompositeSpriteIndexedAnimationFactory__uget_scaleProperties(this)), jgetf_scaleHeight(ColorCompositeSpriteIndexedAnimationFactory__uget_scaleProperties(this)))
     if ((jexc != 0)) {
         return 0
     }
@@ -69,7 +69,7 @@ function ColorCompositeSpriteIndexedAnimationFactory__m_getInstance_1__pI(this, 
     return 0
     return 0
 }
-function ColorCompositeSpriteIndexedAnimationFactory__m_getInstanceAnimation_1__pO(this, p_animationInterface,    l_animationInterface) {
+function ColorCompositeSpriteIndexedAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation(this, p_animationInterface,    l_animationInterface) {
     l_animationInterface = p_animationInterface
     return jm_getInstance_1__hI(this, 0)
     return 0

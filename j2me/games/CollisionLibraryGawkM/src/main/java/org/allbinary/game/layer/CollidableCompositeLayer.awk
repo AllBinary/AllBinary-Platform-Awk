@@ -89,7 +89,7 @@ function CollidableCompositeLayer__new_4(p_name, p_layerInfo, p_viewPosition, p_
     return 0
 }
 function CollidableCompositeLayer__m_getArtificialIntelligenceInterface_0(this) {
-    ForcedLogUtil__s_log_2__hSO(jgetf_NOT_IMPLEMENTED(CollidableCompositeLayer__uget_commonStrings(this)), this)
+    ForcedLogUtil__s_log_2__hSO__xString_0(jgetf_NOT_IMPLEMENTED(CollidableCompositeLayer__uget_commonStrings(this)), this)
     if ((jexc != 0)) {
         return 0
     }
@@ -102,7 +102,7 @@ function CollidableCompositeLayer__m_getCollidableInferface_0(this) {
     return 0
     return 0
 }
-function CollidableCompositeLayer__m_setCollidableInferface_1__pO(this, p_collidableInferface,    l_collidableInferface) {
+function CollidableCompositeLayer__m_setCollidableInferface_1__pO__xCollidableBaseBehavior(this, p_collidableInferface,    l_collidableInferface) {
     l_collidableInferface = p_collidableInferface
     CollidableCompositeLayer__uset_collidableInferface(this, l_collidableInferface)
     return 0
@@ -113,13 +113,13 @@ function CollidableCompositeLayer__m_implmentsCollidableInterface_0(this) {
     return 0
     return 0
 }
-function CollidableCompositeLayer__m_toStringAppend_1__pO(this, p_stringBuffer,    l_stringBuffer, l_commonSeps) {
+function CollidableCompositeLayer__m_toStringAppend_1__pO__xStringMaker(this, p_stringBuffer,    l_stringBuffer, l_commonSeps) {
     l_stringBuffer = p_stringBuffer
     l_commonSeps = CommonSeps__s_getInstance_0()
     if ((jexc != 0)) {
         return 0
     }
-    AllBinaryGameLayer__m_toStringAppend_1__hO(this, l_stringBuffer)
+    AllBinaryGameLayer__m_toStringAppend_1__hO__xStringMaker(this, l_stringBuffer)
     if ((jexc != 0)) {
         return 0
     }
@@ -139,7 +139,7 @@ function CollidableCompositeLayer__m_toString_0(this,    l_stringBuffer) {
     if ((jexc != 0)) {
         return 0
     }
-    jm_toStringAppend_1__hO(this, l_stringBuffer)
+    jm_toStringAppend_1__hO__xStringMaker(this, l_stringBuffer)
     if ((jexc != 0)) {
         return 0
     }

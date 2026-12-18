@@ -120,7 +120,7 @@ function AutoCompoundRotationAnimation__m_nextRotation_0(this) {
     return 0
     return 0
 }
-function AutoCompoundRotationAnimation__m_setSequence_1__pA(this, p_sequence,    l_sequence) {
+function AutoCompoundRotationAnimation__m_setSequence_1__pA__xintA(this, p_sequence,    l_sequence) {
     l_sequence = p_sequence
     return 0
     return 0
@@ -130,23 +130,23 @@ function AutoCompoundRotationAnimation__m_getSequence_0(this) {
     return 0
     return 0
 }
-function AutoCompoundRotationAnimation__m_paintXY_3__pOII(this, p_graphics, p_x, p_y,    l_graphics, l_x, l_y) {
+function AutoCompoundRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int(this, p_graphics, p_x, p_y,    l_graphics, l_x, l_y) {
     l_graphics = p_graphics
     l_x = p_x
     l_y = p_y
-    jm_paintXY_3__hOII(jr_aget(AutoCompoundRotationAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(AutoCompoundRotationAnimation__uget_circularIndexUtil(this))), l_graphics, l_x, l_y)
+    jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(AutoCompoundRotationAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(AutoCompoundRotationAnimation__uget_circularIndexUtil(this))), l_graphics, l_x, l_y)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function AutoCompoundRotationAnimation__m_paintThreedXYZ_4__pOIII(this, p_graphics, p_x, p_y, p_z,    l_graphics, l_x, l_y, l_z) {
+function AutoCompoundRotationAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int(this, p_graphics, p_x, p_y, p_z,    l_graphics, l_x, l_y, l_z) {
     l_graphics = p_graphics
     l_x = p_x
     l_y = p_y
     l_z = p_z
-    jm_paintThreedXYZ_4__hOIII(jr_aget(AutoCompoundRotationAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(AutoCompoundRotationAnimation__uget_circularIndexUtil(this))), l_graphics, l_x, l_y, l_z)
+    jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(jr_aget(AutoCompoundRotationAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(AutoCompoundRotationAnimation__uget_circularIndexUtil(this))), l_graphics, l_x, l_y, l_z)
     if ((jexc != 0)) {
         return 0
     }
@@ -207,25 +207,25 @@ function AutoCompoundRotationAnimation__m_setAnimation_1__pI(this, p_index,    l
     return 0
     return 0
 }
-function AutoCompoundRotationAnimation__m_setFrameByDirection_1__pO(this, p_direction,    l_direction) {
+function AutoCompoundRotationAnimation__m_setFrameByDirection_1__pO__xDirection(this, p_direction,    l_direction) {
     l_direction = p_direction
-    jm_setFrameByDirection_1__hO(jr_aget(AutoCompoundRotationAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(AutoCompoundRotationAnimation__uget_circularIndexUtil(this))), l_direction)
+    jm_setFrameByDirection_1__hO__xDirection(jr_aget(AutoCompoundRotationAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(AutoCompoundRotationAnimation__uget_circularIndexUtil(this))), l_direction)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function AutoCompoundRotationAnimation__m_setFrameToAngle_1__pO(this, p_angle,    l_angle) {
+function AutoCompoundRotationAnimation__m_setFrameToAngle_1__pO__xAngle(this, p_angle,    l_angle) {
     l_angle = p_angle
-    jm_setFrameToAngle_1__hO(jr_aget(AutoCompoundRotationAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(AutoCompoundRotationAnimation__uget_circularIndexUtil(this))), l_angle)
+    jm_setFrameToAngle_1__hO__xAngle(jr_aget(AutoCompoundRotationAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(AutoCompoundRotationAnimation__uget_circularIndexUtil(this))), l_angle)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function AutoCompoundRotationAnimation__m_adjustFrameToAngle_1__pO(this, p_newAngle,    l_newAngle) {
+function AutoCompoundRotationAnimation__m_adjustFrameToAngle_1__pO__xAngle(this, p_newAngle,    l_newAngle) {
     l_newAngle = p_newAngle
     jm_adjustFrame_1__hI(this, jm_getValue_0(l_newAngle))
     if ((jexc != 0)) {
@@ -253,13 +253,13 @@ function AutoCompoundRotationAnimation__m_getAnimationInterfaceArray_0(this) {
     return 0
     return 0
 }
-function AutoCompoundRotationAnimation__m_setAnimationInterfaceArray_1__pA(this, p_animationInterfaceArray,    l_animationInterfaceArray) {
+function AutoCompoundRotationAnimation__m_setAnimationInterfaceArray_1__pA__xRotationAnimationA(this, p_animationInterfaceArray,    l_animationInterfaceArray) {
     l_animationInterfaceArray = p_animationInterfaceArray
     AutoCompoundRotationAnimation__uset_animationInterfaceArray(this, l_animationInterfaceArray)
     return 0
     return 0
 }
-function AutoCompoundRotationAnimation__m_set_1__pO(this, p_gl,    l_gl, l_index, jfirst_N71643) {
+function AutoCompoundRotationAnimation__m_set_1__pO__xGL(this, p_gl,    l_gl, l_index, jfirst_N71643) {
     l_gl = p_gl
     l_index = jr_alen(AutoCompoundRotationAnimation__uget_animationInterfaceArray(this))
     jfirst_N71643 = 1
@@ -268,7 +268,7 @@ function AutoCompoundRotationAnimation__m_set_1__pO(this, p_gl,    l_gl, l_index
         if ((!jt(jb(((l_index = ji(l_index - 1)) >= 0))))) {
             break
         }
-        jm_set_1__hO(jr_aget(AutoCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_gl)
+        jm_set_1__hO__xGL(jr_aget(AutoCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_gl)
         if ((jexc != 0)) {
             break
         }

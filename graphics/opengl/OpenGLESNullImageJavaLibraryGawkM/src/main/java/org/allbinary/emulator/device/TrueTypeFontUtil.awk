@@ -90,7 +90,7 @@ function TrueTypeFontUtil__m_getCellSize_1__pI(this, p_cellSize,    l_cellSize) 
     return 0
     return 0
 }
-function TrueTypeFontUtil__m_getFontBitmap_4__pSIIO(this, p_filename, p_fontSize, p_cellSize, p_basicColor,    l_filename, l_fontSize, l_cellSize, l_basicColor) {
+function TrueTypeFontUtil__m_getFontBitmap_4__pSIIO__xString_int_int_BasicColor(this, p_filename, p_fontSize, p_cellSize, p_basicColor,    l_filename, l_fontSize, l_cellSize, l_basicColor) {
     l_filename = p_filename
     l_fontSize = p_fontSize
     l_cellSize = p_cellSize
@@ -106,7 +106,7 @@ function TrueTypeFontUtil__m_saveFontAtlasAsFile_0(this) {
     return 0
     return 0
 }
-function TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO(this, p_gl, p_filename, p_cellSize, p_basicColor,    l_gl, l_filename, l_cellSize, l_basicColor) {
+function TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO__xGL10_String_int_BasicColor(this, p_gl, p_filename, p_cellSize, p_basicColor,    l_gl, l_filename, l_cellSize, l_basicColor) {
     l_gl = p_gl
     l_filename = p_filename
     l_cellSize = p_cellSize

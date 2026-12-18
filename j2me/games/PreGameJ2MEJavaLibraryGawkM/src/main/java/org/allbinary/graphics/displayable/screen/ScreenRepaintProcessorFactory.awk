@@ -67,7 +67,7 @@ function ScreenRepaintProcessorFactory__new_0(    this) {
     return this
     return 0
 }
-function ScreenRepaintProcessorFactory__m_create_1__pO(this, p_displayable,    l_displayable) {
+function ScreenRepaintProcessorFactory__m_create_1__pO__xDisplayable(this, p_displayable,    l_displayable) {
     l_displayable = p_displayable
     if (jt(jnot(J2MEUtil__s_isJ2ME_0()))) {
         return ScreenRepaintProcessor__new_1(l_displayable)

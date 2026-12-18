@@ -71,7 +71,7 @@ function MyFontProcessor__s_defaultStringWidth_2__pOI(p_font, p_size,    l_font,
     MyFontProcessor__clinit()
     l_font = p_font
     l_size = p_size
-    return ji((MyFontProcessor__s_defaultCharWidth_1__hO(l_font) * l_size))
+    return ji((MyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font) * l_size))
     return 0
     return 0
 }
@@ -81,7 +81,7 @@ function MyFontProcessor__s_getInstance_0() {
     return 0
     return 0
 }
-function MyFontProcessor__m_process_1__pO(this, p_graphics,    l_graphics) {
+function MyFontProcessor__m_process_1__pO__xGraphics(this, p_graphics,    l_graphics) {
     l_graphics = p_graphics
     return 0
     return 0

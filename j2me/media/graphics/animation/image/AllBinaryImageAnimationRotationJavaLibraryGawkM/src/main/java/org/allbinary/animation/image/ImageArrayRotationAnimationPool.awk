@@ -68,9 +68,9 @@ function ImageArrayRotationAnimationPool__s_getInstance_0() {
     return 0
     return 0
 }
-function ImageArrayRotationAnimationPool__m_remove_1__pO(this, p_key,    l_key, l_cacheableInterface, l_allBinaryImageRotationAnimationInfo, l_imageArrayRotationAnimationCacheable) {
+function ImageArrayRotationAnimationPool__m_remove_1__pO__xAny(this, p_key,    l_key, l_cacheableInterface, l_allBinaryImageRotationAnimationInfo, l_imageArrayRotationAnimationCacheable) {
     l_key = p_key
-    l_cacheableInterface = BasicArrayListResetablePool__m_remove_1__hO(this, l_key)
+    l_cacheableInterface = BasicArrayListResetablePool__m_remove_1__hO__xAny(this, l_key)
     if ((jexc != 0)) {
         return 0
     }

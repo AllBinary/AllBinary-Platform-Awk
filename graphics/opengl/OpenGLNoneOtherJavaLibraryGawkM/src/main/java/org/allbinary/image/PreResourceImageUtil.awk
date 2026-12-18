@@ -66,19 +66,19 @@ function PreResourceImageUtil__s_getInstance_0() {
     return 0
     return 0
 }
-function PreResourceImageUtil__m_encapsulate_1__pO(this, p_image,    l_image) {
+function PreResourceImageUtil__m_encapsulate_1__pO__xImage(this, p_image,    l_image) {
     l_image = p_image
     return l_image
     return 0
     return 0
 }
-function PreResourceImageUtil__m_updateGL_2__pOO(this, p_gl, p_image,    l_gl, l_image) {
+function PreResourceImageUtil__m_updateGL_2__pOO__xGL_Image(this, p_gl, p_image,    l_gl, l_image) {
     l_gl = p_gl
     l_image = p_image
     return 0
     return 0
 }
-function PreResourceImageUtil__m_update_2__pOO(this, p_graphics, p_image,    l_graphics, l_image) {
+function PreResourceImageUtil__m_update_2__pOO__xGraphics_Image(this, p_graphics, p_image,    l_graphics, l_image) {
     l_graphics = p_graphics
     l_image = p_image
     return 0

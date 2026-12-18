@@ -47,7 +47,7 @@ function LicenseCheckRunnableFactory__new_0(    this) {
     return this
     return 0
 }
-function LicenseCheckRunnableFactory__m_getInstance_1__pO(this, p_specialDemoGameMidlet,    l_specialDemoGameMidlet) {
+function LicenseCheckRunnableFactory__m_getInstance_1__pO__xSpecialDemoGameMidlet(this, p_specialDemoGameMidlet,    l_specialDemoGameMidlet) {
     l_specialDemoGameMidlet = p_specialDemoGameMidlet
     return NullABRunnable__s_getInstance_0()
     return 0

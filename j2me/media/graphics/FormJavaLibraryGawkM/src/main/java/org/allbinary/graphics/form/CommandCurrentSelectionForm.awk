@@ -54,7 +54,7 @@ function CommandCurrentSelectionForm__init_6(this, p_title, p_items, p_border, p
     if ((jexc != 0)) {
         return 0
     }
-    jm_addAll_1__hA(this, l_items)
+    jm_addAll_1__hA__xABCustomItemA(this, l_items)
     if ((jexc != 0)) {
         return 0
     }
@@ -71,28 +71,28 @@ function CommandCurrentSelectionForm__new_6(p_title, p_items, p_border, p_moveFo
     return this
     return 0
 }
-function CommandCurrentSelectionForm__m_updateMeasurement_1__pO(this, p_graphics,    l_graphics) {
+function CommandCurrentSelectionForm__m_updateMeasurement_1__pO__xGraphics(this, p_graphics,    l_graphics) {
     l_graphics = p_graphics
-    jm_updateAll_2__hOU(this, l_graphics, jm_getAllitems_0(this))
+    jm_updateAll_2__hOU__xGraphics_0(this, l_graphics, jm_getAllitems_0(this))
     if ((jexc != 0)) {
         return 0
     }
-    ScrollCurrentSelectionForm__m_updateMeasurement_1__hO(this, l_graphics)
+    ScrollCurrentSelectionForm__m_updateMeasurement_1__hO__xGraphics(this, l_graphics)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function CommandCurrentSelectionForm__m_initAnimations_0(this,    l_nullAnimation, l_index, jfirst_N75324, jfirst_N75438) {
+function CommandCurrentSelectionForm__m_initAnimations_0(this,    l_nullAnimation, l_index, jfirst_N75437, jfirst_N75551) {
     l_nullAnimation = jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0)
     if ((jexc != 0)) {
         return 0
     }
     l_index = jr_alen(CommandCurrentSelectionForm__uget_selectedAnimationArray(this))
-    jfirst_N75324 = 1
+    jfirst_N75437 = 1
     while (1) {
-        jfirst_N75324 = 0
+        jfirst_N75437 = 0
         if ((!jt(jb(((l_index = ji(l_index - 1)) >= 0))))) {
             break
         }
@@ -105,9 +105,9 @@ function CommandCurrentSelectionForm__m_initAnimations_0(this,    l_nullAnimatio
         return 0
     }
     l_index = jr_alen(CommandCurrentSelectionForm__uget_unSelectedAnimationArray(this))
-    jfirst_N75438 = 1
+    jfirst_N75551 = 1
     while (1) {
-        jfirst_N75438 = 0
+        jfirst_N75551 = 0
         if ((!jt(jb(((l_index = ji(l_index - 1)) >= 0))))) {
             break
         }
@@ -122,16 +122,16 @@ function CommandCurrentSelectionForm__m_initAnimations_0(this,    l_nullAnimatio
     return 0
     return 0
 }
-function CommandCurrentSelectionForm__m_addAll_1__pA(this, p_items,    l_items, l_index, jfirst_N75577) {
+function CommandCurrentSelectionForm__m_addAll_1__pA__xABCustomItemA(this, p_items,    l_items, l_index, jfirst_N75690) {
     l_items = p_items
     l_index = jr_alen(l_items)
-    jfirst_N75577 = 1
+    jfirst_N75690 = 1
     while (1) {
-        jfirst_N75577 = 0
+        jfirst_N75690 = 0
         if ((!jt(jb(((l_index = ji(l_index - 1)) >= 0))))) {
             break
         }
-        jm_addAt_2__hIO(this, l_index, jr_aget(l_items, l_index))
+        jm_addAt_2__hIO__xint_0(this, l_index, jr_aget(l_items, l_index))
         if ((jexc != 0)) {
             break
         }
@@ -142,7 +142,7 @@ function CommandCurrentSelectionForm__m_addAll_1__pA(this, p_items,    l_items, 
     return 0
     return 0
 }
-function CommandCurrentSelectionForm__m_addAt_2__pIO(this, p_index, p_item,    l_index, l_item, l_basicColorFactory, l_buttonColor, l_selectedButtonColor, l_width, l_height, l_adjustedBorder, l_offset, l_rectWidth, l_rectHeight) {
+function CommandCurrentSelectionForm__m_addAt_2__pIO__xint_ABCustomItem(this, p_index, p_item,    l_index, l_item, l_basicColorFactory, l_buttonColor, l_selectedButtonColor, l_width, l_height, l_adjustedBorder, l_offset, l_rectWidth, l_rectHeight) {
     l_index = p_index
     l_item = p_item
     l_basicColorFactory = BasicColorFactory__s_getInstance_0()
@@ -189,21 +189,21 @@ function CommandCurrentSelectionForm__m_addAt_2__pIO(this, p_index, p_item,    l
     return 0
     return 0
 }
-function CommandCurrentSelectionForm__m_updateAll_2__pOA(this, p_graphics, p_items,    l_graphics, l_items, l_index, jfirst_N76762) {
+function CommandCurrentSelectionForm__m_updateAll_2__pOA__xGraphics_ABCustomItemA(this, p_graphics, p_items,    l_graphics, l_items, l_index, jfirst_N76875) {
     l_graphics = p_graphics
     l_items = p_items
     l_index = jr_alen(l_items)
-    jfirst_N76762 = 1
+    jfirst_N76875 = 1
     while (1) {
-        jfirst_N76762 = 0
+        jfirst_N76875 = 0
         if ((!jt(jb(((l_index = ji(l_index - 1)) >= 0))))) {
             break
         }
-        jm_preMeasurement_1__hO(jr_aget(l_items, l_index), l_graphics)
+        jm_preMeasurement_1__hO__xGraphics(jr_aget(l_items, l_index), l_graphics)
         if ((jexc != 0)) {
             break
         }
-        jm_updateAt_2__hIO(this, l_index, jr_aget(l_items, l_index))
+        jm_updateAt_2__hIO__xint_0(this, l_index, jr_aget(l_items, l_index))
         if ((jexc != 0)) {
             break
         }
@@ -214,7 +214,7 @@ function CommandCurrentSelectionForm__m_updateAll_2__pOA(this, p_graphics, p_ite
     return 0
     return 0
 }
-function CommandCurrentSelectionForm__m_updateAt_2__pIO(this, p_index, p_item,    l_index, l_item, l_basicColorFactory, l_buttonColor, l_selectedButtonColor, l_width, l_height, l_adjustedBorder, l_offset, l_rectWidth, l_rectHeight, l_rectangleAdjustedAnimation) {
+function CommandCurrentSelectionForm__m_updateAt_2__pIO__xint_ABCustomItem(this, p_index, p_item,    l_index, l_item, l_basicColorFactory, l_buttonColor, l_selectedButtonColor, l_width, l_height, l_adjustedBorder, l_offset, l_rectWidth, l_rectHeight, l_rectangleAdjustedAnimation) {
     l_index = p_index
     l_item = p_item
     l_basicColorFactory = BasicColorFactory__s_getInstance_0()
@@ -256,7 +256,7 @@ function CommandCurrentSelectionForm__m_updateAt_2__pIO(this, p_index, p_item,  
         if ((jexc != 0)) {
             return 0
         }
-        jm_setBasicColorP_1__hO(l_rectangleAdjustedAnimation, l_selectedButtonColor)
+        jm_setBasicColorP_1__hO__xBasicColor(l_rectangleAdjustedAnimation, l_selectedButtonColor)
         if ((jexc != 0)) {
             return 0
         }
@@ -281,7 +281,7 @@ function CommandCurrentSelectionForm__m_updateAt_2__pIO(this, p_index, p_item,  
         if ((jexc != 0)) {
             return 0
         }
-        jm_setBasicColorP_1__hO(l_rectangleAdjustedAnimation, l_selectedButtonColor)
+        jm_setBasicColorP_1__hO__xBasicColor(l_rectangleAdjustedAnimation, l_selectedButtonColor)
         if ((jexc != 0)) {
             return 0
         }
@@ -308,7 +308,7 @@ function CommandCurrentSelectionForm__m_updateAt_2__pIO(this, p_index, p_item,  
         if ((jexc != 0)) {
             return 0
         }
-        jm_setBasicColorP_1__hO(l_rectangleAdjustedAnimation, l_buttonColor)
+        jm_setBasicColorP_1__hO__xBasicColor(l_rectangleAdjustedAnimation, l_buttonColor)
         if ((jexc != 0)) {
             return 0
         }
@@ -333,7 +333,7 @@ function CommandCurrentSelectionForm__m_updateAt_2__pIO(this, p_index, p_item,  
         if ((jexc != 0)) {
             return 0
         }
-        jm_setBasicColorP_1__hO(l_rectangleAdjustedAnimation, l_buttonColor)
+        jm_setBasicColorP_1__hO__xBasicColor(l_rectangleAdjustedAnimation, l_buttonColor)
         if ((jexc != 0)) {
             return 0
         }
@@ -354,13 +354,13 @@ function CommandCurrentSelectionForm__m_getSelectedCommand_0(this,    l_index, l
     return 0
     return 0
 }
-function CommandCurrentSelectionForm__m_append_1__pO(this, p_item,    l_item, l_result) {
+function CommandCurrentSelectionForm__m_append_1__pO__xABCustomItem(this, p_item,    l_item, l_result) {
     l_item = p_item
-    l_result = ScrollCurrentSelectionForm__m_append_1__hO(this, l_item)
+    l_result = ScrollCurrentSelectionForm__m_append_1__hO__xABCustomItem(this, l_item)
     if ((jexc != 0)) {
         return 0
     }
-    jm_addAt_2__hIO(this, l_result, l_item)
+    jm_addAt_2__hIO__xint_ABCustomItem(this, l_result, l_item)
     if ((jexc != 0)) {
         return 0
     }
@@ -389,64 +389,64 @@ function CommandCurrentSelectionForm__m_deleteAll_0(this) {
     return 0
     return 0
 }
-function CommandCurrentSelectionForm__m_insert_2__pIO(this, p_itemNum, p_item,    l_itemNum, l_item) {
+function CommandCurrentSelectionForm__m_insert_2__pIO__xint_ABCustomItem(this, p_itemNum, p_item,    l_itemNum, l_item) {
     l_itemNum = p_itemNum
     l_item = p_item
-    ScrollCurrentSelectionForm__m_insert_2__hIO(this, l_itemNum, l_item)
+    ScrollCurrentSelectionForm__m_insert_2__hIO__xint_ABCustomItem(this, l_itemNum, l_item)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function CommandCurrentSelectionForm__m_set_2__pIO(this, p_itemNum, p_item,    l_itemNum, l_item) {
+function CommandCurrentSelectionForm__m_set_2__pIO__xint_ABCustomItem(this, p_itemNum, p_item,    l_itemNum, l_item) {
     l_itemNum = p_itemNum
     l_item = p_item
-    ScrollCurrentSelectionForm__m_set_2__hIO(this, l_itemNum, l_item)
+    ScrollCurrentSelectionForm__m_set_2__hIO__xint_ABCustomItem(this, l_itemNum, l_item)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function CommandCurrentSelectionForm__m_paint_1__pO(this, p_graphics,    l_graphics) {
+function CommandCurrentSelectionForm__m_paint_1__pO__xGraphics(this, p_graphics,    l_graphics) {
     l_graphics = p_graphics
-    jm_process_1__hO(CommandCurrentSelectionForm__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(CommandCurrentSelectionForm__uget_myFontProcessor(this), l_graphics)
     if ((jexc != 0)) {
         return 0
     }
-    ScrollCurrentSelectionForm__m_paint_1__hO(this, l_graphics)
+    ScrollCurrentSelectionForm__m_paint_1__hO__xGraphics(this, l_graphics)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function CommandCurrentSelectionForm__m_paintItem_5__pOIOII(this, p_graphics, p_index, p_item, p_x, p_y,    l_graphics, l_index, l_item, l_x, l_y) {
+function CommandCurrentSelectionForm__m_paintItem_5__pOIOII__xGraphics_int_ABCustomItem_int_int(this, p_graphics, p_index, p_item, p_x, p_y,    l_graphics, l_index, l_item, l_x, l_y) {
     l_graphics = p_graphics
     l_index = p_index
     l_item = p_item
     l_x = p_x
     l_y = p_y
-    jm_paintXY_3__hOII(jr_aget(CommandCurrentSelectionForm__uget_selectedAnimationArray(this), l_index), l_graphics, l_x, l_y)
+    jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(CommandCurrentSelectionForm__uget_selectedAnimationArray(this), l_index), l_graphics, l_x, l_y)
     if ((jexc != 0)) {
         return 0
     }
-    return ScrollCurrentSelectionForm__m_paintItem_5__hOIOII(this, l_graphics, l_index, l_item, l_x, l_y)
+    return ScrollCurrentSelectionForm__m_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int(this, l_graphics, l_index, l_item, l_x, l_y)
     return 0
     return 0
 }
-function CommandCurrentSelectionForm__m_paintUnselectedItem_5__pOIOII(this, p_graphics, p_index, p_item, p_x, p_y,    l_graphics, l_index, l_item, l_x, l_y) {
+function CommandCurrentSelectionForm__m_paintUnselectedItem_5__pOIOII__xGraphics_int_ABCustomItem_int_int(this, p_graphics, p_index, p_item, p_x, p_y,    l_graphics, l_index, l_item, l_x, l_y) {
     l_graphics = p_graphics
     l_index = p_index
     l_item = p_item
     l_x = p_x
     l_y = p_y
-    jm_paintXY_3__hOII(jr_aget(CommandCurrentSelectionForm__uget_unSelectedAnimationArray(this), l_index), l_graphics, l_x, l_y)
+    jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(CommandCurrentSelectionForm__uget_unSelectedAnimationArray(this), l_index), l_graphics, l_x, l_y)
     if ((jexc != 0)) {
         return 0
     }
-    return ScrollCurrentSelectionForm__m_paintUnselectedItem_5__hOIOII(this, l_graphics, l_index, l_item, l_x, l_y)
+    return ScrollCurrentSelectionForm__m_paintUnselectedItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int(this, l_graphics, l_index, l_item, l_x, l_y)
     return 0
     return 0
 }

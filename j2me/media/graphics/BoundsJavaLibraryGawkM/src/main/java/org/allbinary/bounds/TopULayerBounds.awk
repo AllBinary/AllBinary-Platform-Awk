@@ -49,7 +49,7 @@ function TopULayerBounds__new_1(p_rectangle,    this) {
     return this
     return 0
 }
-function TopULayerBounds__m_visit_1__pO(this, p_boundsVisitorInterface,    l_boundsVisitorInterface) {
+function TopULayerBounds__m_visit_1__pO__xBoundsVisitorInterface(this, p_boundsVisitorInterface,    l_boundsVisitorInterface) {
     l_boundsVisitorInterface = p_boundsVisitorInterface
     if (jt(jb((jm_getX_0(l_boundsVisitorInterface) > jm_getMaxX_0(TopULayerBounds__uget_rectangle(this)))))) {
         jm_maxX_0(l_boundsVisitorInterface)

@@ -47,11 +47,11 @@ function DiveAndDirectionalTrackingAIFactory__new_0(    this) {
     return this
     return 0
 }
-function DiveAndDirectionalTrackingAIFactory__m_getInstance_3__pOOO(this, p_hashtable, p_ownerLayerInterface, p_gameInput,    l_hashtable, l_ownerLayerInterface, l_gameInput, l_visitorCanBeNull, l_hashtable2, l_artificialIntelligenceInterface) {
+function DiveAndDirectionalTrackingAIFactory__m_getInstance_3__pOOO__xABHashtable_AllBinaryLayer_GameInput(this, p_hashtable, p_ownerLayerInterface, p_gameInput,    l_hashtable, l_ownerLayerInterface, l_gameInput, l_visitorCanBeNull, l_hashtable2, l_artificialIntelligenceInterface) {
     l_hashtable = p_hashtable
     l_ownerLayerInterface = p_ownerLayerInterface
     l_gameInput = p_gameInput
-    l_visitorCanBeNull = jm_get_1__hO(l_hashtable, BasicAI__sget_AI_VISITOR())
+    l_visitorCanBeNull = jm_get_1__hO__xAny(l_hashtable, BasicAI__sget_AI_VISITOR())
     if ((jexc != 0)) {
         return 0
     }
@@ -69,7 +69,7 @@ function DiveAndDirectionalTrackingAIFactory__m_getInstance_3__pOOO(this, p_hash
     if ((jexc != 0)) {
         return 0
     }
-    l_artificialIntelligenceInterface = jm_getInstance_3__hOOO(BasicRandomAIFactory__new_0(), l_hashtable2, l_ownerLayerInterface, l_gameInput)
+    l_artificialIntelligenceInterface = jm_getInstance_3__hOOO__xABHashtable_AllBinaryLayer_GameInput(BasicRandomAIFactory__new_0(), l_hashtable2, l_ownerLayerInterface, l_gameInput)
     if ((jexc != 0)) {
         return 0
     }

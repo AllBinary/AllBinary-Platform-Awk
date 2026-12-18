@@ -47,7 +47,7 @@ function PathFindingNode__init_2(this, p_parent, p_geographicMapCellPosition,   
     }
     PathFindingNode__initFields(this)
     PathFindingNode__uset_parent(this, l_parent)
-    jm_setGeographicMapCellPositionP_1__hO(this, l_geographicMapCellPosition)
+    jm_setGeographicMapCellPositionP_1__hO__xGeographicMapCellPosition(this, l_geographicMapCellPosition)
     if ((jexc != 0)) {
         return 0
     }
@@ -75,7 +75,7 @@ function PathFindingNode__m_getParentP_0(this) {
     return 0
     return 0
 }
-function PathFindingNode__m_setGeographicMapCellPositionP_1__pO(this, p_geographicMapCellPosition,    l_geographicMapCellPosition) {
+function PathFindingNode__m_setGeographicMapCellPositionP_1__pO__xGeographicMapCellPosition(this, p_geographicMapCellPosition,    l_geographicMapCellPosition) {
     l_geographicMapCellPosition = p_geographicMapCellPosition
     PathFindingNode__uset_geographicMapCellPosition(this, l_geographicMapCellPosition)
     return 0

@@ -64,7 +64,7 @@ function OverlayPaintable__m_update_0(this,    l_e, l_commonStrings) {
         if ((jexc != 0)) {
             return 0
         }
-        jm_put_4__hSOSU(OverlayPaintable__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_UPDATE(l_commonStrings), l_e)
+        jm_put_4__hSOSU__xString_0_String_0(OverlayPaintable__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_UPDATE(l_commonStrings), l_e)
         if ((jexc != 0)) {
             return 0
         }
@@ -75,7 +75,7 @@ function OverlayPaintable__m_update_0(this,    l_e, l_commonStrings) {
     return 0
     return 0
 }
-function OverlayPaintable__m_paint_1__pO(this, p_graphics,    l_graphics) {
+function OverlayPaintable__m_paint_1__pO__xGraphics(this, p_graphics,    l_graphics) {
     l_graphics = p_graphics
     return 0
     return 0

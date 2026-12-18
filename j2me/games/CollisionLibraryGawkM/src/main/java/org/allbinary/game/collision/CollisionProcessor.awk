@@ -33,7 +33,7 @@ function CollisionProcessor__new_0(    this) {
     return this
     return 0
 }
-function CollisionProcessor__m_isCollision_2__pOO(this, p_myLayer, p_myLayer2,    l_myLayer, l_myLayer2) {
+function CollisionProcessor__m_isCollision_2__pOO__xAllBinaryLayer_AllBinaryLayer(this, p_myLayer, p_myLayer2,    l_myLayer, l_myLayer2) {
     l_myLayer = p_myLayer
     l_myLayer2 = p_myLayer2
     return 0

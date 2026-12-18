@@ -38,7 +38,7 @@ function SwtOpenGLESImageBridge__s_addImage_2__pOO(p_util, p_image,    l_util, l
     SwtOpenGLESImageBridge__clinit()
     l_util = p_util
     l_image = p_image
-    return jm_addImage_1__hO(l_util, l_image)
+    return jm_addImage_1__hO__xImage(l_util, l_image)
     return 0
     return 0
 }
@@ -46,7 +46,7 @@ function SwtOpenGLESImageBridge__s_isCustomScaling_2__pOO(p_util, p_image,    l_
     SwtOpenGLESImageBridge__clinit()
     l_util = p_util
     l_image = p_image
-    return jm_isCustomScaling_1__hO(l_util, l_image)
+    return jm_isCustomScaling_1__hO__xImage(l_util, l_image)
     return 0
     return 0
 }

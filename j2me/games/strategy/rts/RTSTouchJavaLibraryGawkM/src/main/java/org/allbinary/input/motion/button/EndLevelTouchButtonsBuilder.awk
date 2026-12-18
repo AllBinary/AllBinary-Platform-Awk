@@ -54,7 +54,7 @@ function EndLevelTouchButtonsBuilder__new_0(    this) {
 }
 function EndLevelTouchButtonsBuilder__m_getList_0(this,    l_list, l_e) {
     while (1) {
-        jm_putF_3__hSOS(EndLevelTouchButtonsBuilder__uget_logUtil(this), jgetf_START(EndLevelTouchButtonsBuilder__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(EndLevelTouchButtonsBuilder__uget_commonStrings(this)))
+        jm_putF_3__hSOS__xString_0_String(EndLevelTouchButtonsBuilder__uget_logUtil(this), jgetf_START(EndLevelTouchButtonsBuilder__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(EndLevelTouchButtonsBuilder__uget_commonStrings(this)))
         if ((jexc != 0)) {
             break
         }
@@ -74,7 +74,7 @@ function EndLevelTouchButtonsBuilder__m_getList_0(this,    l_list, l_e) {
         if ((jexc != 0)) {
             break
         }
-        jm_addList_1__hO(this, l_list)
+        jm_addList_1__hO__xBasicArrayList(this, l_list)
         if ((jexc != 0)) {
             break
         }
@@ -84,7 +84,7 @@ function EndLevelTouchButtonsBuilder__m_getList_0(this,    l_list, l_e) {
     if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
         l_e = jexc
         jexc = 0
-        jm_put_4__hSOSU(EndLevelTouchButtonsBuilder__uget_logUtil(this), jgetf_EXCEPTION(EndLevelTouchButtonsBuilder__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(EndLevelTouchButtonsBuilder__uget_commonStrings(this)), l_e)
+        jm_put_4__hSOSU__xString_0_String_0(EndLevelTouchButtonsBuilder__uget_logUtil(this), jgetf_EXCEPTION(EndLevelTouchButtonsBuilder__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(EndLevelTouchButtonsBuilder__uget_commonStrings(this)), l_e)
         if ((jexc != 0)) {
             return 0
         }

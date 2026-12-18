@@ -66,7 +66,7 @@ function MirrorMotionGestureEventUtil__new_0(    this) {
     return this
     return 0
 }
-function MirrorMotionGestureEventUtil__m_mirrorVerticle_2__pOI(this, p_motionGestureEvent, p_halfWidth,    l_motionGestureEvent, l_halfWidth, l_event, l_previousNewX, l_currentNewX, l_pointFactory, l_mirroredPreviousPoint, l_mirroredCurrentPoint) {
+function MirrorMotionGestureEventUtil__m_mirrorVerticle_2__pOI__xMotionGestureEvent_int(this, p_motionGestureEvent, p_halfWidth,    l_motionGestureEvent, l_halfWidth, l_event, l_previousNewX, l_currentNewX, l_pointFactory, l_mirroredPreviousPoint, l_mirroredCurrentPoint) {
     l_motionGestureEvent = p_motionGestureEvent
     l_halfWidth = p_halfWidth
     l_event = jm_getInstance_1__hU(MirrorMotionGestureEventUtil__uget_motionEventCircularPool(this), jm_getMotionGesture_0(l_motionGestureEvent))
@@ -93,11 +93,11 @@ function MirrorMotionGestureEventUtil__m_mirrorVerticle_2__pOI(this, p_motionGes
     if ((jexc != 0)) {
         return 0
     }
-    jm_setPreviousPoint_1__hO(l_event, l_mirroredPreviousPoint)
+    jm_setPreviousPoint_1__hO__xGPoint(l_event, l_mirroredPreviousPoint)
     if ((jexc != 0)) {
         return 0
     }
-    jm_setCurrentPoint_1__hO(l_event, l_mirroredCurrentPoint)
+    jm_setCurrentPoint_1__hO__xGPoint(l_event, l_mirroredCurrentPoint)
     if ((jexc != 0)) {
         return 0
     }

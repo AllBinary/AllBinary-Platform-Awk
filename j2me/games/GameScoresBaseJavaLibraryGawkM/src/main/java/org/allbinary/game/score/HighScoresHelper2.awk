@@ -56,7 +56,7 @@ function HighScoresHelper2__new_0(    this) {
     return this
     return 0
 }
-function HighScoresHelper2__m_setSelectedHighScores_1__pO(this, p_selectedHighScores,    l_selectedHighScores) {
+function HighScoresHelper2__m_setSelectedHighScores_1__pO__xHighScores(this, p_selectedHighScores,    l_selectedHighScores) {
     l_selectedHighScores = p_selectedHighScores
     HighScoresHelper2__uset_selectedHighScores(this, l_selectedHighScores)
     return 0
@@ -67,9 +67,9 @@ function HighScoresHelper2__m_getSelectedHighScores_0(this) {
     return 0
     return 0
 }
-function HighScoresHelper2__m_setHighScoresArray_1__pA(this, p_highScoresArrayP,    l_highScoresArrayP) {
+function HighScoresHelper2__m_setHighScoresArray_1__pA__xHighScoresA(this, p_highScoresArrayP,    l_highScoresArrayP) {
     l_highScoresArrayP = p_highScoresArrayP
-    HighScoresHelperBase__m_setHighScoresArray_1__hA(this, l_highScoresArrayP)
+    HighScoresHelperBase__m_setHighScoresArray_1__hA__xHighScoresA(this, l_highScoresArrayP)
     if ((jexc != 0)) {
         return 0
     }
@@ -111,7 +111,7 @@ function HighScoresHelper2__m_selectHighScores_0(this,    l_highScores, l_index)
     if ((jexc != 0)) {
         return 0
     }
-    jm_setSelectedHighScores_1__hO(this, l_highScores)
+    jm_setSelectedHighScores_1__hO__xHighScores(this, l_highScores)
     if ((jexc != 0)) {
         return 0
     }

@@ -76,7 +76,7 @@ function ImageUtil__init_0(this,    l_e) {
     }
     ImageUtil__initFields(this)
     while (1) {
-        jm_putF_3__hSOS(ImageUtil__uget_logUtil(this), jgetf_START(ImageUtil__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(ImageUtil__uget_commonStrings(this)))
+        jm_putF_3__hSOS__xString_0_String(ImageUtil__uget_logUtil(this), jgetf_START(ImageUtil__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(ImageUtil__uget_commonStrings(this)))
         if ((jexc != 0)) {
             break
         }
@@ -85,7 +85,7 @@ function ImageUtil__init_0(this,    l_e) {
     if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
         l_e = jexc
         jexc = 0
-        jm_put_4__hSOSU(ImageUtil__uget_logUtil(this), jgetf_EXCEPTION(ImageUtil__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(ImageUtil__uget_commonStrings(this)), l_e)
+        jm_put_4__hSOSU__xString_0_String_0(ImageUtil__uget_logUtil(this), jgetf_EXCEPTION(ImageUtil__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(ImageUtil__uget_commonStrings(this)), l_e)
         if ((jexc != 0)) {
             return 0
         }
@@ -113,11 +113,11 @@ function ImageUtil__m_create_2__pII(this, p_width, p_height,    l_width, l_heigh
     if ((jexc != 0)) {
         return 0
     }
-    return Image__new_3(l_display, l_width, l_height)
+    return SwtGraphicsImage__new_3(l_display, l_width, l_height)
     return 0
     return 0
 }
-function ImageUtil__m_createBufferedImage_3__pAIZ(this, p_bufferedImageArray, p_percent, p_scale,    l_bufferedImageArray, l_percent, l_scale, l_size, l_scaledBufferedImageArray, l_bufferedImage, l_imageData, l_index, jfirst_N91094, l_newWidth, l_newHeight) {
+function ImageUtil__m_createBufferedImage_3__pAIZ__xSwtGraphicsImageA_int_boolean(this, p_bufferedImageArray, p_percent, p_scale,    l_bufferedImageArray, l_percent, l_scale, l_size, l_scaledBufferedImageArray, l_bufferedImage, l_imageData, l_index, jfirst_N89551, l_newWidth, l_newHeight) {
     l_bufferedImageArray = p_bufferedImageArray
     l_percent = p_percent
     l_scale = p_scale
@@ -129,12 +129,12 @@ function ImageUtil__m_createBufferedImage_3__pAIZ(this, p_bufferedImageArray, p_
     l_bufferedImage = 0
     l_imageData = 0
     l_index = 0
-    jfirst_N91094 = 1
+    jfirst_N89551 = 1
     while (1) {
-        if ((!jfirst_N91094)) {
+        if ((!jfirst_N89551)) {
             l_index = ji((l_index + 1))
         }
-        jfirst_N91094 = 0
+        jfirst_N89551 = 0
         if ((!jt(jb((l_index < l_size))))) {
             break
         }
@@ -148,7 +148,7 @@ function ImageUtil__m_createBufferedImage_3__pAIZ(this, p_bufferedImageArray, p_
         }
         l_newWidth = (jidiv(ji((jgetf_width(l_imageData) * l_percent)), 100))
         l_newHeight = (jidiv(ji((jgetf_height(l_imageData) * l_percent)), 100))
-        jr_aset(l_scaledBufferedImageArray, l_index, jm_createBufferedImage5_4__hOIIZ(this, l_bufferedImage, l_newWidth, l_newHeight, l_scale))
+        jr_aset(l_scaledBufferedImageArray, l_index, jm_createBufferedImage5_4__hOIIZ__xSwtGraphicsImage_int_int_boolean(this, l_bufferedImage, l_newWidth, l_newHeight, l_scale))
         if ((jexc != 0)) {
             break
         }
@@ -160,7 +160,7 @@ function ImageUtil__m_createBufferedImage_3__pAIZ(this, p_bufferedImageArray, p_
     return 0
     return 0
 }
-function ImageUtil__m_createBufferedImage2_3__pADZ(this, p_bufferedImageArray, p_percent, p_scale,    l_bufferedImageArray, l_percent, l_scale, l_size, l_scaledBufferedImageArray, l_bufferedImage, l_imageData, l_index, jfirst_N91769, l_newWidth, l_newHeight) {
+function ImageUtil__m_createBufferedImage2_3__pADZ__xSwtGraphicsImageA_float_boolean(this, p_bufferedImageArray, p_percent, p_scale,    l_bufferedImageArray, l_percent, l_scale, l_size, l_scaledBufferedImageArray, l_bufferedImage, l_imageData, l_index, jfirst_N90226, l_newWidth, l_newHeight) {
     l_bufferedImageArray = p_bufferedImageArray
     l_percent = p_percent
     l_scale = p_scale
@@ -172,12 +172,12 @@ function ImageUtil__m_createBufferedImage2_3__pADZ(this, p_bufferedImageArray, p
     l_bufferedImage = 0
     l_imageData = 0
     l_index = 0
-    jfirst_N91769 = 1
+    jfirst_N90226 = 1
     while (1) {
-        if ((!jfirst_N91769)) {
+        if ((!jfirst_N90226)) {
             l_index = ji((l_index + 1))
         }
-        jfirst_N91769 = 0
+        jfirst_N90226 = 0
         if ((!jt(jb((l_index < l_size))))) {
             break
         }
@@ -191,7 +191,7 @@ function ImageUtil__m_createBufferedImage2_3__pADZ(this, p_bufferedImageArray, p
         }
         l_newWidth = jr_d2i((jd2f(jd((jf(jd2f(jl2d(jgetf_width(l_imageData)))) * jf(l_percent))))))
         l_newHeight = jr_d2i((jd2f(jd((jf(jd2f(jl2d(jgetf_height(l_imageData)))) * jf(l_percent))))))
-        jr_aset(l_scaledBufferedImageArray, l_index, jm_createBufferedImage5_4__hOIIZ(this, l_bufferedImage, l_newWidth, l_newHeight, l_scale))
+        jr_aset(l_scaledBufferedImageArray, l_index, jm_createBufferedImage5_4__hOIIZ__xSwtGraphicsImage_int_int_boolean(this, l_bufferedImage, l_newWidth, l_newHeight, l_scale))
         if ((jexc != 0)) {
             break
         }
@@ -203,7 +203,7 @@ function ImageUtil__m_createBufferedImage2_3__pADZ(this, p_bufferedImageArray, p
     return 0
     return 0
 }
-function ImageUtil__m_createBufferedImage3_4__pAIIZ(this, p_bufferedImageArray, p_width, p_height, p_scale,    l_bufferedImageArray, l_width, l_height, l_scale, l_size, l_scaledBufferedImageArray, l_index, jfirst_N92372) {
+function ImageUtil__m_createBufferedImage3_4__pAIIZ__xSwtGraphicsImageA_int_int_boolean(this, p_bufferedImageArray, p_width, p_height, p_scale,    l_bufferedImageArray, l_width, l_height, l_scale, l_size, l_scaledBufferedImageArray, l_index, jfirst_N90829) {
     l_bufferedImageArray = p_bufferedImageArray
     l_width = p_width
     l_height = p_height
@@ -214,16 +214,16 @@ function ImageUtil__m_createBufferedImage3_4__pAIIZ(this, p_bufferedImageArray, 
         return 0
     }
     l_index = 0
-    jfirst_N92372 = 1
+    jfirst_N90829 = 1
     while (1) {
-        if ((!jfirst_N92372)) {
+        if ((!jfirst_N90829)) {
             l_index = ji((l_index + 1))
         }
-        jfirst_N92372 = 0
+        jfirst_N90829 = 0
         if ((!jt(jb((l_index < l_size))))) {
             break
         }
-        jr_aset(l_scaledBufferedImageArray, l_index, jm_createBufferedImage5_4__hOIIZ(this, jr_aget(l_bufferedImageArray, l_index), l_width, l_height, l_scale))
+        jr_aset(l_scaledBufferedImageArray, l_index, jm_createBufferedImage5_4__hOIIZ__x0_int_int_boolean(this, jr_aget(l_bufferedImageArray, l_index), l_width, l_height, l_scale))
         if ((jexc != 0)) {
             break
         }
@@ -235,24 +235,24 @@ function ImageUtil__m_createBufferedImage3_4__pAIIZ(this, p_bufferedImageArray, 
     return 0
     return 0
 }
-function ImageUtil__m_createBufferedImage4_3__pOII(this, p_bufferedImage, p_newWidth, p_newHeight,    l_bufferedImage, l_newWidth, l_newHeight) {
+function ImageUtil__m_createBufferedImage4_3__pOII__xSwtGraphicsImage_int_int(this, p_bufferedImage, p_newWidth, p_newHeight,    l_bufferedImage, l_newWidth, l_newHeight) {
     l_bufferedImage = p_bufferedImage
     l_newWidth = p_newWidth
     l_newHeight = p_newHeight
-    return jm_createBufferedImage5_4__hOIIZ(this, l_bufferedImage, l_newWidth, l_newHeight, 1)
+    return jm_createBufferedImage5_4__hOIIZ__xSwtGraphicsImage_int_int_boolean(this, l_bufferedImage, l_newWidth, l_newHeight, 1)
     return 0
     return 0
 }
-function ImageUtil__m_createBufferedImage5_4__pOIIZ(this, p_bufferedImage, p_newWidth, p_newHeight, p_scale,    l_bufferedImage, l_newWidth, l_newHeight, l_scale) {
+function ImageUtil__m_createBufferedImage5_4__pOIIZ__xSwtGraphicsImage_int_int_boolean(this, p_bufferedImage, p_newWidth, p_newHeight, p_scale,    l_bufferedImage, l_newWidth, l_newHeight, l_scale) {
     l_bufferedImage = p_bufferedImage
     l_newWidth = p_newWidth
     l_newHeight = p_newHeight
     l_scale = p_scale
-    return jm_createBufferedImage6_5__hOIIZZ(this, l_bufferedImage, l_newWidth, l_newHeight, l_scale, 0)
+    return jm_createBufferedImage6_5__hOIIZZ__xSwtGraphicsImage_int_int_boolean_boolean(this, l_bufferedImage, l_newWidth, l_newHeight, l_scale, 0)
     return 0
     return 0
 }
-function ImageUtil__m_createBufferedImage6_5__pOIIZZ(this, p_bufferedImage, p_newWidth, p_newHeight, p_scale, p_allowTranslate,    l_bufferedImage, l_newWidth, l_newHeight, l_scale, l_allowTranslate, l_imageData, l_width, l_height, l_d_newWidth, l_d_newHeight, l_widthRatio, l_heightRatio, l_ratioX, l_ratioY, l_dx, l_dy, l_newBufferedImage, l_gc, l_affineTransform) {
+function ImageUtil__m_createBufferedImage6_5__pOIIZZ__xSwtGraphicsImage_int_int_boolean_boolean(this, p_bufferedImage, p_newWidth, p_newHeight, p_scale, p_allowTranslate,    l_bufferedImage, l_newWidth, l_newHeight, l_scale, l_allowTranslate, l_imageData, l_width, l_height, l_d_newWidth, l_d_newHeight, l_widthRatio, l_heightRatio, l_ratioX, l_ratioY, l_dx, l_dy, l_newBufferedImage, l_gc, l_affineTransform) {
     l_bufferedImage = p_bufferedImage
     l_newWidth = p_newWidth
     l_newHeight = p_newHeight
@@ -274,7 +274,7 @@ function ImageUtil__m_createBufferedImage6_5__pOIIZZ(this, p_bufferedImage, p_ne
         l_ratioX = l_widthRatio
         l_ratioY = l_heightRatio
     }
-    jm_putF_3__hSOS(ImageUtil__uget_logUtil(this), jm_toString_0(jm_appendfloat_1__hD(jm_append_1__hS(jm_appendfloat_1__hD(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendfloat_1__hD(jm_append_1__hS(jm_appendfloat_1__hD(StringMaker__new_0(), l_width), jgetf_FORWARD_SLASH(ImageUtil__uget_commonSeps(this))), l_height), jgetf_COLON(ImageUtil__uget_commonSeps(this))), l_newWidth), jgetf_FORWARD_SLASH(ImageUtil__uget_commonSeps(this))), l_newHeight), jgetf_COLON(ImageUtil__uget_commonSeps(this))), l_widthRatio), jgetf_FORWARD_SLASH(ImageUtil__uget_commonSeps(this))), l_heightRatio)), this, ImageUtil__uget_CREATE_BUFFERED_IMAGE(this))
+    jm_putF_3__hSOS__xString_0_String(ImageUtil__uget_logUtil(this), jm_toString_0(jm_appendfloat_1__hD(jm_append_1__hS(jm_appendfloat_1__hD(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendfloat_1__hD(jm_append_1__hS(jm_appendfloat_1__hD(StringMaker__new_0(), l_width), jgetf_FORWARD_SLASH(ImageUtil__uget_commonSeps(this))), l_height), jgetf_COLON(ImageUtil__uget_commonSeps(this))), l_newWidth), jgetf_FORWARD_SLASH(ImageUtil__uget_commonSeps(this))), l_newHeight), jgetf_COLON(ImageUtil__uget_commonSeps(this))), l_widthRatio), jgetf_FORWARD_SLASH(ImageUtil__uget_commonSeps(this))), l_heightRatio)), this, ImageUtil__uget_CREATE_BUFFERED_IMAGE(this))
     if ((jexc != 0)) {
         return 0
     }
@@ -283,12 +283,12 @@ function ImageUtil__m_createBufferedImage6_5__pOIIZZ(this, p_bufferedImage, p_ne
     if (jt(jb((jt(jnot(l_scale)) && jt(l_allowTranslate))))) {
         l_dx = jd2f(jd(jr_ddiv(jf((jd2f(jd((jf(jd2f(jl2d(l_newWidth))) - jf(l_width)))))), jf(jd(2.0)))))
         l_dy = jd2f(jd(jr_ddiv(jf((jd2f(jd((jf(jd2f(jl2d(l_newHeight))) - jf(l_height)))))), jf(jd(2.0)))))
-        jm_putF_3__hSOS(ImageUtil__uget_logUtil(this), jm_toString_0(jm_appendfloat_1__hD(jm_append_1__hS(jm_appendfloat_1__hD(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_ad50731feee7a05d"))), l_dx), jr_str(jr_lit("jls_5aa435bbf6c903f6"))), l_dy)), this, ImageUtil__uget_CREATE_BUFFERED_IMAGE(this))
+        jm_putF_3__hSOS__xString_0_String(ImageUtil__uget_logUtil(this), jm_toString_0(jm_appendfloat_1__hD(jm_append_1__hS(jm_appendfloat_1__hD(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_ad50731feee7a05d"))), l_dx), jr_str(jr_lit("jls_5aa435bbf6c903f6"))), l_dy)), this, ImageUtil__uget_CREATE_BUFFERED_IMAGE(this))
         if ((jexc != 0)) {
             return 0
         }
     }
-    l_newBufferedImage = Image__new_3(jm_getDisplay_0(BareMain__sget_shell()), l_newWidth, l_newHeight)
+    l_newBufferedImage = SwtGraphicsImage__new_3(jm_getDisplay_0(BareMain__sget_shell()), l_newWidth, l_newHeight)
     if ((jexc != 0)) {
         return 0
     }
@@ -308,7 +308,7 @@ function ImageUtil__m_createBufferedImage6_5__pOIIZZ(this, p_bufferedImage, p_ne
     if ((jexc != 0)) {
         return 0
     }
-    jm_setTransform_1__hO(l_gc, l_affineTransform)
+    jm_setTransform_1__hO__xTransform(l_gc, l_affineTransform)
     if ((jexc != 0)) {
         return 0
     }
@@ -320,7 +320,7 @@ function ImageUtil__m_createBufferedImage6_5__pOIIZZ(this, p_bufferedImage, p_ne
     if ((jexc != 0)) {
         return 0
     }
-    jm_drawImage_9__hOIIUIIIII(l_gc, l_bufferedImage, 0, 0, jgetf_width(jm_getBounds_0(l_bufferedImage)), jgetf_height(jm_getBounds_0(l_bufferedImage)), 0, 0, l_newWidth, l_newHeight)
+    jm_drawImage_9__hOIIUIIIII__xSwtGraphicsImage_int_int_0_int_int_int_int_int(l_gc, l_bufferedImage, 0, 0, jgetf_width(jm_getBounds_0(l_bufferedImage)), jgetf_height(jm_getBounds_0(l_bufferedImage)), 0, 0, l_newWidth, l_newHeight)
     if ((jexc != 0)) {
         return 0
     }
@@ -332,18 +332,18 @@ function ImageUtil__m_createBufferedImage6_5__pOIIZZ(this, p_bufferedImage, p_ne
     return 0
     return 0
 }
-function ImageUtil__m_drawTransformedImage_6__pOOIIII(this, p_image, p_parent, p_dx, p_dy, p_width, p_height,    l_image, l_parent, l_dx, l_dy, l_width, l_height, l_imageCanvas) {
+function ImageUtil__m_drawTransformedImage_6__pOOIIII__xSwtGraphicsImage_Composite_int_int_int_int(this, p_image, p_parent, p_dx, p_dy, p_width, p_height,    l_image, l_parent, l_dx, l_dy, l_width, l_height, l_imageCanvas) {
     l_image = p_image
     l_parent = p_parent
     l_dx = p_dx
     l_dy = p_dy
     l_width = p_width
     l_height = p_height
-    l_imageCanvas = Canvas__new_2(l_parent, SWT__sget_NONE())
+    l_imageCanvas = SwtWidgetsCanvas__new_2(l_parent, SWT__sget_NONE())
     if ((jexc != 0)) {
         return 0
     }
-    jm_addPaintListener_1__hO(l_imageCanvas, ImageUtil_1__new_6(this, l_dx, l_dy, l_image, l_width, l_height))
+    jm_addPaintListener_1__hO__xPaintListener(l_imageCanvas, ImageUtil_1__new_6(this, l_dx, l_dy, l_image, l_width, l_height))
     if ((jexc != 0)) {
         return 0
     }
@@ -351,7 +351,7 @@ function ImageUtil__m_drawTransformedImage_6__pOOIIII(this, p_image, p_parent, p
     return 0
     return 0
 }
-function ImageUtil__m_toString_1__pO(this, p_bufferedImage,    l_bufferedImage, l_commonLabels, l_stringBuffer, l_imageData) {
+function ImageUtil__m_toString_1__pO__xSwtGraphicsImage(this, p_bufferedImage,    l_bufferedImage, l_commonLabels, l_stringBuffer, l_imageData) {
     l_bufferedImage = p_bufferedImage
     l_commonLabels = CommonLabels__s_getInstance_0()
     if ((jexc != 0)) {
@@ -427,7 +427,7 @@ function ImageUtil_1__new_6(p_jouter, p_c_dx, p_c_dy, p_c_image, p_c_width, p_c_
     return this
     return 0
 }
-function ImageUtil_1__m_paintControl_1__pO(this, p_event,    l_event, l_gc, l_affineTransform) {
+function ImageUtil_1__m_paintControl_1__pO__xPaintEvent(this, p_event,    l_event, l_gc, l_affineTransform) {
     l_event = p_event
     l_gc = jgetf_gc(l_event)
     l_affineTransform = Transform__new_1(jm_getDevice_0(l_gc))
@@ -446,7 +446,7 @@ function ImageUtil_1__m_paintControl_1__pO(this, p_event,    l_event, l_gc, l_af
     if ((jexc != 0)) {
         return 0
     }
-    jm_drawImage_9__hOIIUIIIII(l_gc, ImageUtil_1__uget_c_image(this), 0, 0, jgetf_width(jm_getBounds_0(ImageUtil_1__uget_c_image(this))), jgetf_height(jm_getBounds_0(ImageUtil_1__uget_c_image(this))), 0, 0, ImageUtil_1__uget_c_width(this), ImageUtil_1__uget_c_height(this))
+    jm_drawImage_9__hOIIUIIIII__xSwtGraphicsImage_int_int_0_int_int_int_int_int(l_gc, ImageUtil_1__uget_c_image(this), 0, 0, jgetf_width(jm_getBounds_0(ImageUtil_1__uget_c_image(this))), jgetf_height(jm_getBounds_0(ImageUtil_1__uget_c_image(this))), 0, 0, ImageUtil_1__uget_c_width(this), ImageUtil_1__uget_c_height(this))
     if ((jexc != 0)) {
         return 0
     }

@@ -55,7 +55,7 @@ function OnDemandLoader__new_3(p_onDemandResourcesFactory, p_gameLayerPlacementI
     return this
     return 0
 }
-function OnDemandLoader__m_init_3__pOIS(this, p_imageCache, p_level, p_loadingString,    l_imageCache, l_level, l_loadingString, l_resourceLoadingLevelFactory, l_layerPlacementInterfaceBasicArrayListFactoryInterface) {
+function OnDemandLoader__m_init_3__pOIS__xImageCache_int_String(this, p_imageCache, p_level, p_loadingString,    l_imageCache, l_level, l_loadingString, l_resourceLoadingLevelFactory, l_layerPlacementInterfaceBasicArrayListFactoryInterface) {
     l_imageCache = p_imageCache
     l_level = p_level
     l_loadingString = p_loadingString
@@ -67,7 +67,7 @@ function OnDemandLoader__m_init_3__pOIS(this, p_imageCache, p_level, p_loadingSt
         if (jt(jm_isInitialized_0(OnDemandLoader__uget_resourceAnimationInterfaceFactoryInterfaceFactory(this)))) {
             return 0
         }
-        jm_initAll_2__hOS(this, l_imageCache, l_loadingString)
+        jm_initAll_2__hOS__xImageCache_String(this, l_imageCache, l_loadingString)
         if ((jexc != 0)) {
             return 0
         }
@@ -76,7 +76,7 @@ function OnDemandLoader__m_init_3__pOIS(this, p_imageCache, p_level, p_loadingSt
         if ((jexc != 0)) {
             return 0
         }
-        jm_initLevel_4__hOOIS(this, l_layerPlacementInterfaceBasicArrayListFactoryInterface, l_imageCache, l_level, l_loadingString)
+        jm_initLevel_4__hOOIS__xLayerPlacementInterfaceBasicArrayListFactoryInterface_ImageCache_int_String(this, l_layerPlacementInterfaceBasicArrayListFactoryInterface, l_imageCache, l_level, l_loadingString)
         if ((jexc != 0)) {
             return 0
         }
@@ -84,16 +84,16 @@ function OnDemandLoader__m_init_3__pOIS(this, p_imageCache, p_level, p_loadingSt
     return 0
     return 0
 }
-function OnDemandLoader__m_initAll_2__pOS(this, p_imageCache, p_loadingString,    l_imageCache, l_loadingString, l_index, l_portion, l_onDemandResources, l_onDemandIndex, jfirst_N70714) {
+function OnDemandLoader__m_initAll_2__pOS__xImageCache_String(this, p_imageCache, p_loadingString,    l_imageCache, l_loadingString, l_index, l_portion, l_onDemandResources, l_onDemandIndex, jfirst_N70819) {
     l_imageCache = p_imageCache
     l_loadingString = p_loadingString
     l_index = 0
     l_portion = 120
     l_onDemandResources = 0
     l_onDemandIndex = jm_size_0(OnDemandLoader__uget_onDemandResourcesFactory(this))
-    jfirst_N70714 = 1
+    jfirst_N70819 = 1
     while (1) {
-        jfirst_N70714 = 0
+        jfirst_N70819 = 0
         if ((!jt(jb(((l_onDemandIndex = ji(l_onDemandIndex - 1)) >= 0))))) {
             break
         }
@@ -102,7 +102,7 @@ function OnDemandLoader__m_initAll_2__pOS(this, p_imageCache, p_loadingString,  
             break
         }
         if (jt(jb((l_onDemandResources != OnDemandResources__sget_NULL_ON_DEMAND_RESOURCES())))) {
-            l_index = jm_initAt_5__hOOISI(l_onDemandResources, l_imageCache, OnDemandLoader__uget_resourceAnimationInterfaceFactoryInterfaceFactory(this), l_portion, l_loadingString, l_index)
+            l_index = jm_initAt_5__hOOISI__xImageCache_0_int_String_int(l_onDemandResources, l_imageCache, OnDemandLoader__uget_resourceAnimationInterfaceFactoryInterfaceFactory(this), l_portion, l_loadingString, l_index)
             if ((jexc != 0)) {
                 break
             }
@@ -114,7 +114,7 @@ function OnDemandLoader__m_initAll_2__pOS(this, p_imageCache, p_loadingString,  
     return 0
     return 0
 }
-function OnDemandLoader__m_initLevel_4__pOOIS(this, p_layerPlacementInterfaceBasicArrayListFactoryInterface, p_imageCache, p_level, p_loadingString,    l_layerPlacementInterfaceBasicArrayListFactoryInterface, l_imageCache, l_level, l_loadingString, l_commonStrings, l_portion, l_index, l_onDemandArray, l_onDemandResources, l_onDemandIndex, jfirst_N71338) {
+function OnDemandLoader__m_initLevel_4__pOOIS__xLayerPlacementInterfaceBasicArrayListFactoryInterface_ImageCache_int_String(this, p_layerPlacementInterfaceBasicArrayListFactoryInterface, p_imageCache, p_level, p_loadingString,    l_layerPlacementInterfaceBasicArrayListFactoryInterface, l_imageCache, l_level, l_loadingString, l_commonStrings, l_portion, l_index, l_onDemandArray, l_onDemandResources, l_onDemandIndex, jfirst_N71443) {
     l_layerPlacementInterfaceBasicArrayListFactoryInterface = p_layerPlacementInterfaceBasicArrayListFactoryInterface
     l_imageCache = p_imageCache
     l_level = p_level
@@ -129,15 +129,15 @@ function OnDemandLoader__m_initLevel_4__pOOIS(this, p_layerPlacementInterfaceBas
     if ((jexc != 0)) {
         return 0
     }
-    PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_START(l_commonStrings)), jr_alen(l_onDemandArray))), this, jr_str(jr_lit("jls_1116e61cc3e23b36")))
+    PreLogUtil__s_put_3__hSOS__xString_0_String(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_START(l_commonStrings)), jr_alen(l_onDemandArray))), this, jr_str(jr_lit("jls_1116e61cc3e23b36")))
     if ((jexc != 0)) {
         return 0
     }
     l_onDemandResources = 0
     l_onDemandIndex = jr_alen(l_onDemandArray)
-    jfirst_N71338 = 1
+    jfirst_N71443 = 1
     while (1) {
-        jfirst_N71338 = 0
+        jfirst_N71443 = 0
         if ((!jt(jb(((l_onDemandIndex = ji(l_onDemandIndex - 1)) >= 0))))) {
             break
         }
@@ -146,7 +146,7 @@ function OnDemandLoader__m_initLevel_4__pOOIS(this, p_layerPlacementInterfaceBas
             break
         }
         if (jt(jb((l_onDemandResources != OnDemandResources__sget_NULL_ON_DEMAND_RESOURCES())))) {
-            l_index = jm_initAt_5__hOOISI(l_onDemandResources, l_imageCache, OnDemandLoader__uget_resourceAnimationInterfaceFactoryInterfaceFactory(this), l_portion, l_loadingString, l_index)
+            l_index = jm_initAt_5__hOOISI__xImageCache_0_int_String_int(l_onDemandResources, l_imageCache, OnDemandLoader__uget_resourceAnimationInterfaceFactoryInterfaceFactory(this), l_portion, l_loadingString, l_index)
             if ((jexc != 0)) {
                 break
             }

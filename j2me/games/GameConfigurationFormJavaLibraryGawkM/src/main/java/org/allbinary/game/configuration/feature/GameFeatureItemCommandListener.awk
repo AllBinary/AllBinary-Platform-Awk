@@ -55,7 +55,7 @@ function GameFeatureItemCommandListener__new_1(p_gameOptionsForm,    this) {
     return this
     return 0
 }
-function GameFeatureItemCommandListener__m_commandAction_2__pOO(this, p_command, p_item,    l_command, l_item, l_itemLabel, l_e, l_commonStrings) {
+function GameFeatureItemCommandListener__m_commandAction_2__pOO__xCommand_LcduiItem(this, p_command, p_item,    l_command, l_item, l_itemLabel, l_e, l_commonStrings) {
     l_command = p_command
     l_item = p_item
     while (1) {
@@ -63,12 +63,12 @@ function GameFeatureItemCommandListener__m_commandAction_2__pOO(this, p_command,
         if ((jexc != 0)) {
             break
         }
-        jm_putF_3__hSOS(GameFeatureItemCommandListener__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_ITEM_LABEL(CommonLabels__s_getInstance_0())), l_itemLabel)), this, jgetf_COMMAND_ACTION(MidletStrings__s_getInstance_0()))
+        jm_putF_3__hSOS__xString_0_String(GameFeatureItemCommandListener__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_ITEM_LABEL(CommonLabels__s_getInstance_0())), l_itemLabel)), this, jgetf_COMMAND_ACTION(MidletStrings__s_getInstance_0()))
         if ((jexc != 0)) {
             break
         }
         if (jt(jb(jisa(jclass(l_item), jcid_GameConfigurationGauge)))) {
-            jm_change_2__hOO(GameConfigurationUtil__s_getInstance_0(), GameFeatureItemCommandListener__uget_gameOptionsForm(this), l_item)
+            jm_change_2__hOO__x0_GameConfigurationGauge(GameConfigurationUtil__s_getInstance_0(), GameFeatureItemCommandListener__uget_gameOptionsForm(this), l_item)
             if ((jexc != 0)) {
                 break
             }
@@ -82,7 +82,7 @@ function GameFeatureItemCommandListener__m_commandAction_2__pOO(this, p_command,
         if ((jexc != 0)) {
             return 0
         }
-        jm_put_4__hSOSU(GameFeatureItemCommandListener__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_COMMAND_ACTION(MidletStrings__s_getInstance_0()), l_e)
+        jm_put_4__hSOSU__xString_0_String_0(GameFeatureItemCommandListener__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_COMMAND_ACTION(MidletStrings__s_getInstance_0()), l_e)
         if ((jexc != 0)) {
             return 0
         }

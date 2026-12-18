@@ -44,11 +44,11 @@ function ResolveCompleteMotionGestureListener__init_0(this,    l_commonStrings) 
     if ((jexc != 0)) {
         return 0
     }
-    jm_putF_3__hSOS(ResolveCompleteMotionGestureListener__uget_logUtil(this), jr_str(jr_lit("jls_0c968e9e561d2786")), this, jgetf_CONSTRUCTOR(l_commonStrings))
+    jm_putF_3__hSOS__xString_0_String(ResolveCompleteMotionGestureListener__uget_logUtil(this), jr_str(jr_lit("jls_0c968e9e561d2786")), this, jgetf_CONSTRUCTOR(l_commonStrings))
     if ((jexc != 0)) {
         return 0
     }
-    jm_addListener_1__hO(CompleteMotionGestureInputEventHandler__s_getInstance_0(), GameKeyFromMotionGestureEventListener__new_0())
+    jm_addListener_1__hO__xGameKeyFromMotionGestureEventListener(CompleteMotionGestureInputEventHandler__s_getInstance_0(), GameKeyFromMotionGestureEventListener__new_0())
     if ((jexc != 0)) {
         return 0
     }
@@ -65,7 +65,7 @@ function ResolveCompleteMotionGestureListener__new_0(    this) {
     return this
     return 0
 }
-function ResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO(this, p_list,    l_list, l_configuration, l_commandActionsList, l_size, l_index, jfirst_N69522, l_association, l_completeMotionGestureInputEvent) {
+function ResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO__xBasicArrayList(this, p_list,    l_list, l_configuration, l_commandActionsList, l_size, l_index, jfirst_N69522, l_association, l_completeMotionGestureInputEvent) {
     l_list = p_list
     l_configuration = MotionGestureConfigurationFactory__s_getInstance_0()
     if ((jexc != 0)) {
@@ -93,12 +93,12 @@ function ResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO(
         if ((jexc != 0)) {
             break
         }
-        if (jt(jb((jm_isMotionGestureArrayEquals_1__hO(l_association, l_list) == 1)))) {
+        if (jt(jb((jm_isMotionGestureArrayEquals_1__hO__xBasicArrayList(l_association, l_list) == 1)))) {
             l_completeMotionGestureInputEvent = jm_getCommandAction_0(l_association)
             if ((jexc != 0)) {
                 break
             }
-            jm_fireEvent_1__hO(CompleteMotionGestureInputEventHandler__s_getInstance_0(), l_completeMotionGestureInputEvent)
+            jm_fireEvent_1__hO__xGameKeyCompleteMotionGestureInputEvent(CompleteMotionGestureInputEventHandler__s_getInstance_0(), l_completeMotionGestureInputEvent)
             if ((jexc != 0)) {
                 break
             }

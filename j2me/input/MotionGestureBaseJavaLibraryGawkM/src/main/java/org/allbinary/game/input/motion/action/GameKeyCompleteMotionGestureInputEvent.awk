@@ -101,7 +101,7 @@ function GameKeyCompleteMotionGestureInputEvent__m_update_0(this,    l_e, l_comm
         if ((jexc != 0)) {
             return 0
         }
-        jm_put_4__hSOSU(GameKeyCompleteMotionGestureInputEvent__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_UPDATE(l_commonStrings), l_e)
+        jm_put_4__hSOSU__xString_0_String_0(GameKeyCompleteMotionGestureInputEvent__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_UPDATE(l_commonStrings), l_e)
         if ((jexc != 0)) {
             return 0
         }
@@ -112,7 +112,7 @@ function GameKeyCompleteMotionGestureInputEvent__m_update_0(this,    l_e, l_comm
     return 0
     return 0
 }
-function GameKeyCompleteMotionGestureInputEvent__m_setGameKeyEvent_1__pO(this, p_gameKeyEvent,    l_gameKeyEvent) {
+function GameKeyCompleteMotionGestureInputEvent__m_setGameKeyEvent_1__pO__xGameKeyEvent(this, p_gameKeyEvent,    l_gameKeyEvent) {
     l_gameKeyEvent = p_gameKeyEvent
     GameKeyCompleteMotionGestureInputEvent__uset_gameKeyEvent(this, l_gameKeyEvent)
     return 0
@@ -123,7 +123,7 @@ function GameKeyCompleteMotionGestureInputEvent__m_getGameKeyEvent_0(this) {
     return 0
     return 0
 }
-function GameKeyCompleteMotionGestureInputEvent__m_setGameKey_1__pO(this, p_gameKey,    l_gameKey) {
+function GameKeyCompleteMotionGestureInputEvent__m_setGameKey_1__pO__xGameKey(this, p_gameKey,    l_gameKey) {
     l_gameKey = p_gameKey
     GameKeyCompleteMotionGestureInputEvent__uset_gameKey(this, l_gameKey)
     return 0

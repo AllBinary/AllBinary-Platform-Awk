@@ -81,7 +81,7 @@ function InGameOptionsFormFactory__s_getInstance_0() {
     return 0
     return 0
 }
-function InGameOptionsFormFactory__m_init_5__pOOSOO(this, p_commandListener, p_initInterface, p_title, p_backgrounBasicColor, p_foregroundBasicColor,    l_commandListener, l_initInterface, l_title, l_backgrounBasicColor, l_foregroundBasicColor, l_e, l_commonStrings) {
+function InGameOptionsFormFactory__m_init_5__pOOSOO__xCommandListener_Init_String_BasicColor_BasicColor(this, p_commandListener, p_initInterface, p_title, p_backgrounBasicColor, p_foregroundBasicColor,    l_commandListener, l_initInterface, l_title, l_backgrounBasicColor, l_foregroundBasicColor, l_e, l_commonStrings) {
     l_commandListener = p_commandListener
     l_initInterface = p_initInterface
     l_title = p_title
@@ -107,7 +107,7 @@ function InGameOptionsFormFactory__m_init_5__pOOSOO(this, p_commandListener, p_i
         if ((jexc != 0)) {
             return 0
         }
-        jm_put_4__hSOSU(InGameOptionsFormFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_INIT(l_commonStrings), l_e)
+        jm_put_4__hSOSU__xString_0_String_0(InGameOptionsFormFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_INIT(l_commonStrings), l_e)
         if ((jexc != 0)) {
             return 0
         }

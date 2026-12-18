@@ -142,9 +142,9 @@ function CollidableDestroyableDamageableLayer__m_initPositionXYZ_3__pIII(this, p
     return 0
     return 0
 }
-function CollidableDestroyableDamageableLayer__m_paint_1__pO(this, p_graphics,    l_graphics) {
+function CollidableDestroyableDamageableLayer__m_paint_1__pO__xGraphics(this, p_graphics,    l_graphics) {
     l_graphics = p_graphics
-    CollidableCompositeLayer__m_paint_1__hO(this, l_graphics)
+    CollidableCompositeLayer__m_paint_1__hO__xGraphics(this, l_graphics)
     if ((jexc != 0)) {
         return 0
     }
@@ -183,13 +183,13 @@ function CollidableDestroyableDamageableLayer__m_getGroupInterface_0(this) {
     return 0
     return 0
 }
-function CollidableDestroyableDamageableLayer__m_setGroupInterface_1__pA(this, p_teamInterface,    l_teamInterface) {
+function CollidableDestroyableDamageableLayer__m_setGroupInterface_1__pA__xGroupA(this, p_teamInterface,    l_teamInterface) {
     l_teamInterface = p_teamInterface
     CollidableDestroyableDamageableLayer__uset_groupInterface(this, l_teamInterface)
     return 0
     return 0
 }
-function CollidableDestroyableDamageableLayer__m_setAllBinaryGameLayerManager_1__pO(this, p_allBinaryGameLayerManager,    l_allBinaryGameLayerManager) {
+function CollidableDestroyableDamageableLayer__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager(this, p_allBinaryGameLayerManager,    l_allBinaryGameLayerManager) {
     l_allBinaryGameLayerManager = p_allBinaryGameLayerManager
     CollidableDestroyableDamageableLayer__uset_allBinaryGameLayerManagerP(this, l_allBinaryGameLayerManager)
     if (jt(jb((CollidableDestroyableDamageableLayer__uget_allBinaryGameLayerManagerP(this) == 0)))) {
@@ -256,37 +256,37 @@ function CollidableDestroyableDamageableLayer__m_strafeRight_0(this) {
     return 0
     return 0
 }
-function CollidableDestroyableDamageableLayer__m_fire_2__pOO(this, p_layerManager, p_gameKeyEvent,    l_layerManager, l_gameKeyEvent) {
+function CollidableDestroyableDamageableLayer__m_fire_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this, p_layerManager, p_gameKeyEvent,    l_layerManager, l_gameKeyEvent) {
     l_layerManager = p_layerManager
     l_gameKeyEvent = p_gameKeyEvent
     return 0
     return 0
 }
-function CollidableDestroyableDamageableLayer__m_special1_2__pOO(this, p_layerManager, p_gameKeyEvent,    l_layerManager, l_gameKeyEvent) {
+function CollidableDestroyableDamageableLayer__m_special1_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this, p_layerManager, p_gameKeyEvent,    l_layerManager, l_gameKeyEvent) {
     l_layerManager = p_layerManager
     l_gameKeyEvent = p_gameKeyEvent
     return 0
     return 0
 }
-function CollidableDestroyableDamageableLayer__m_special2_2__pOO(this, p_layerManager, p_gameKeyEvent,    l_layerManager, l_gameKeyEvent) {
+function CollidableDestroyableDamageableLayer__m_special2_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this, p_layerManager, p_gameKeyEvent,    l_layerManager, l_gameKeyEvent) {
     l_layerManager = p_layerManager
     l_gameKeyEvent = p_gameKeyEvent
     return 0
     return 0
 }
-function CollidableDestroyableDamageableLayer__m_special3_2__pOO(this, p_layerManager, p_gameKeyEvent,    l_layerManager, l_gameKeyEvent) {
+function CollidableDestroyableDamageableLayer__m_special3_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this, p_layerManager, p_gameKeyEvent,    l_layerManager, l_gameKeyEvent) {
     l_layerManager = p_layerManager
     l_gameKeyEvent = p_gameKeyEvent
     return 0
     return 0
 }
-function CollidableDestroyableDamageableLayer__m_special4_2__pOO(this, p_layerManager, p_gameKeyEvent,    l_layerManager, l_gameKeyEvent) {
+function CollidableDestroyableDamageableLayer__m_special4_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this, p_layerManager, p_gameKeyEvent,    l_layerManager, l_gameKeyEvent) {
     l_layerManager = p_layerManager
     l_gameKeyEvent = p_gameKeyEvent
     return 0
     return 0
 }
-function CollidableDestroyableDamageableLayer__m_special5_2__pOO(this, p_layerManager, p_gameKeyEvent,    l_layerManager, l_gameKeyEvent) {
+function CollidableDestroyableDamageableLayer__m_special5_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this, p_layerManager, p_gameKeyEvent,    l_layerManager, l_gameKeyEvent) {
     l_layerManager = p_layerManager
     l_gameKeyEvent = p_gameKeyEvent
     return 0
@@ -312,21 +312,21 @@ function CollidableDestroyableDamageableLayer__m_leftAnalog_1__pI(this, p_xAnalo
     return 0
     return 0
 }
-function CollidableDestroyableDamageableLayer__m_rightTrigger_3__pOOI(this, p_layerManager, p_gameKeyEvent, p_xAnalogValue,    l_layerManager, l_gameKeyEvent, l_xAnalogValue) {
+function CollidableDestroyableDamageableLayer__m_rightTrigger_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int(this, p_layerManager, p_gameKeyEvent, p_xAnalogValue,    l_layerManager, l_gameKeyEvent, l_xAnalogValue) {
     l_layerManager = p_layerManager
     l_gameKeyEvent = p_gameKeyEvent
     l_xAnalogValue = p_xAnalogValue
     return 0
     return 0
 }
-function CollidableDestroyableDamageableLayer__m_leftTrigger_3__pOOI(this, p_layerManager, p_gameKeyEvent, p_xAnalogValue,    l_layerManager, l_gameKeyEvent, l_xAnalogValue) {
+function CollidableDestroyableDamageableLayer__m_leftTrigger_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int(this, p_layerManager, p_gameKeyEvent, p_xAnalogValue,    l_layerManager, l_gameKeyEvent, l_xAnalogValue) {
     l_layerManager = p_layerManager
     l_gameKeyEvent = p_gameKeyEvent
     l_xAnalogValue = p_xAnalogValue
     return 0
     return 0
 }
-function CollidableDestroyableDamageableLayer__m_onDestroyed_1__pO(this, p_destroyedEvent,    l_destroyedEvent) {
+function CollidableDestroyableDamageableLayer__m_onDestroyed_1__pO__xDestroyedEvent(this, p_destroyedEvent,    l_destroyedEvent) {
     l_destroyedEvent = p_destroyedEvent
     return 0
     return 0
@@ -336,18 +336,18 @@ function CollidableDestroyableDamageableLayer__m_getPickupBehavior_0(this) {
     return 0
     return 0
 }
-function CollidableDestroyableDamageableLayer__m_setPickupBehavior_1__pO(this, p_pickupBehavior,    l_pickupBehavior) {
+function CollidableDestroyableDamageableLayer__m_setPickupBehavior_1__pO__xPickupBehavior(this, p_pickupBehavior,    l_pickupBehavior) {
     l_pickupBehavior = p_pickupBehavior
     CollidableDestroyableDamageableLayer__uset_pickupBehavior(this, l_pickupBehavior)
     return 0
     return 0
 }
-function CollidableDestroyableDamageableLayer__m_addPart_1__pO(this, p_pickedUpLayerInterfaceFactoryInterface,    l_pickedUpLayerInterfaceFactoryInterface) {
+function CollidableDestroyableDamageableLayer__m_addPart_1__pO__xPickedUpLayerInterfaceFactoryInterface(this, p_pickedUpLayerInterfaceFactoryInterface,    l_pickedUpLayerInterfaceFactoryInterface) {
     l_pickedUpLayerInterfaceFactoryInterface = p_pickedUpLayerInterfaceFactoryInterface
     return 0
     return 0
 }
-function CollidableDestroyableDamageableLayer__m_setPartInterfaceArray_1__pA(this, p_partInterfaceArray,    l_partInterfaceArray) {
+function CollidableDestroyableDamageableLayer__m_setPartInterfaceArray_1__pA__xPartInterfaceA(this, p_partInterfaceArray,    l_partInterfaceArray) {
     l_partInterfaceArray = p_partInterfaceArray
     CollidableDestroyableDamageableLayer__uset_partInterfaceArrayP(this, l_partInterfaceArray)
     return 0
@@ -358,7 +358,7 @@ function CollidableDestroyableDamageableLayer__m_getPartInterfaceArray_0(this) {
     return 0
     return 0
 }
-function CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO(this, p_stringBuffer,    l_stringBuffer, l_commonSeps, l_positionStrings, l_groupInterfaceArray, l_size, l_index, jfirst_N81261, l_pickupBehavior) {
+function CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO__xStringMaker(this, p_stringBuffer,    l_stringBuffer, l_commonSeps, l_positionStrings, l_groupInterfaceArray, l_size, l_index, jfirst_N82082, l_pickupBehavior) {
     l_stringBuffer = p_stringBuffer
     l_commonSeps = CommonSeps__s_getInstance_0()
     if ((jexc != 0)) {
@@ -368,7 +368,7 @@ function CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO(this, p_st
     if ((jexc != 0)) {
         return 0
     }
-    CollidableCompositeLayer__m_toStringAppend_1__hO(this, l_stringBuffer)
+    CollidableCompositeLayer__m_toStringAppend_1__hO__xStringMaker(this, l_stringBuffer)
     if ((jexc != 0)) {
         return 0
     }
@@ -382,12 +382,12 @@ function CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO(this, p_st
     }
     l_size = jr_alen(l_groupInterfaceArray)
     l_index = 0
-    jfirst_N81261 = 1
+    jfirst_N82082 = 1
     while (1) {
-        if ((!jfirst_N81261)) {
+        if ((!jfirst_N82082)) {
             l_index = ji((l_index + 1))
         }
-        jfirst_N81261 = 0
+        jfirst_N82082 = 0
         if ((!jt(jb((l_index < l_size))))) {
             break
         }
@@ -473,7 +473,7 @@ function CollidableDestroyableDamageableLayer__m_toString_0(this,    l_stringBuf
     if ((jexc != 0)) {
         return 0
     }
-    jm_toStringAppend_1__hO(this, l_stringBuffer)
+    jm_toStringAppend_1__hO__xStringMaker(this, l_stringBuffer)
     if ((jexc != 0)) {
         return 0
     }

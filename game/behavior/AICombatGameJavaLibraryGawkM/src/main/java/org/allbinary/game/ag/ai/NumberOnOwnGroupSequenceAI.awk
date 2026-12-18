@@ -54,7 +54,7 @@ function NumberOnOwnGroupSequenceAI__new_4(p_numberOnSameTeam, p_artificialIntel
     return this
     return 0
 }
-function NumberOnOwnGroupSequenceAI__m_processAI_1__pO(this, p_allBinaryLayerManager,    l_allBinaryLayerManager, l_layerInterface, l_index, l_size) {
+function NumberOnOwnGroupSequenceAI__m_processAI_1__pO__xAllBinaryLayerManager(this, p_allBinaryLayerManager,    l_allBinaryLayerManager, l_layerInterface, l_index, l_size) {
     l_allBinaryLayerManager = p_allBinaryLayerManager
     l_layerInterface = jm_getOwnerLayerInterface_0(this)
     if ((jexc != 0)) {
@@ -65,7 +65,7 @@ function NumberOnOwnGroupSequenceAI__m_processAI_1__pO(this, p_allBinaryLayerMan
         return 0
     }
     if (jt(jb((jr_alen(NumberOnOwnGroupSequenceAI__uget_numberOnSameTeam(this)) > l_index)))) {
-        l_size = jm_getGroupSizeFromInterface_1__hO(GroupLayerManagerListener__s_getInstance_0(), l_layerInterface)
+        l_size = jm_getGroupSizeFromInterface_1__hO__xAllBinaryLayer(GroupLayerManagerListener__s_getInstance_0(), l_layerInterface)
         if ((jexc != 0)) {
             return 0
         }
@@ -76,7 +76,7 @@ function NumberOnOwnGroupSequenceAI__m_processAI_1__pO(this, p_allBinaryLayerMan
             }
         }
     }
-    SequenceAI__m_processAI_1__hO(this, l_allBinaryLayerManager)
+    SequenceAI__m_processAI_1__hO__xAllBinaryLayerManager(this, l_allBinaryLayerManager)
     if ((jexc != 0)) {
         return 0
     }

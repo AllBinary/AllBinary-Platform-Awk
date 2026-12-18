@@ -48,7 +48,7 @@ function NullRotationAnimation2__new_0(    this) {
     return this
     return 0
 }
-function NullRotationAnimation2__m_paintXY_3__pOII(this, p_graphics, p_x, p_y,    l_graphics, l_x, l_y) {
+function NullRotationAnimation2__m_paintXY_3__pOII__xGraphics_int_int(this, p_graphics, p_x, p_y,    l_graphics, l_x, l_y) {
     l_graphics = p_graphics
     l_x = p_x
     l_y = p_y

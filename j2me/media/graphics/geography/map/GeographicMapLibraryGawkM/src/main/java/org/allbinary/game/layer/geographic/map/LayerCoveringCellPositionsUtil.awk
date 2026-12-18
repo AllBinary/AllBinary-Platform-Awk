@@ -71,7 +71,7 @@ function LayerCoveringCellPositionsUtil__s_getInstance_0() {
     return 0
     return 0
 }
-function LayerCoveringCellPositionsUtil__m_getAllXY_5__pOOIIO(this, p_geographicMapInterface, p_layerInterface, p_x, p_y, p_reusableList,    l_geographicMapInterface, l_layerInterface, l_x, l_y, l_reusableList, l_topLeftGeographicMapCellPosition) {
+function LayerCoveringCellPositionsUtil__m_getAllXY_5__pOOIIO__xBasicGeographicMap_AllBinaryLayer_int_int_BasicArrayList(this, p_geographicMapInterface, p_layerInterface, p_x, p_y, p_reusableList,    l_geographicMapInterface, l_layerInterface, l_x, l_y, l_reusableList, l_topLeftGeographicMapCellPosition) {
     l_geographicMapInterface = p_geographicMapInterface
     l_layerInterface = p_layerInterface
     l_x = p_x
@@ -81,11 +81,11 @@ function LayerCoveringCellPositionsUtil__m_getAllXY_5__pOOIIO(this, p_geographic
     if ((jexc != 0)) {
         return 0
     }
-    return jm_getAll_4__hOOOO(this, l_geographicMapInterface, l_topLeftGeographicMapCellPosition, l_layerInterface, l_reusableList)
+    return jm_getAll_4__hOOOO__xBasicGeographicMap_GeographicMapCellPosition_AllBinaryLayer_BasicArrayList(this, l_geographicMapInterface, l_topLeftGeographicMapCellPosition, l_layerInterface, l_reusableList)
     return 0
     return 0
 }
-function LayerCoveringCellPositionsUtil__m_getAll_4__pOOOO(this, p_geographicMapInterface, p_topLeftGeographicMapCellPosition, p_layerInterface, p_reusableList,    l_geographicMapInterface, l_topLeftGeographicMapCellPosition, l_layerInterface, l_reusableList, l_columns, l_rows) {
+function LayerCoveringCellPositionsUtil__m_getAll_4__pOOOO__xBasicGeographicMap_GeographicMapCellPosition_AllBinaryLayer_BasicArrayList(this, p_geographicMapInterface, p_topLeftGeographicMapCellPosition, p_layerInterface, p_reusableList,    l_geographicMapInterface, l_topLeftGeographicMapCellPosition, l_layerInterface, l_reusableList, l_columns, l_rows) {
     l_geographicMapInterface = p_geographicMapInterface
     l_topLeftGeographicMapCellPosition = p_topLeftGeographicMapCellPosition
     l_layerInterface = p_layerInterface
@@ -108,7 +108,7 @@ function LayerCoveringCellPositionsUtil__m_getAll_4__pOOOO(this, p_geographicMap
     if (jt(jb((l_rows == 0)))) {
         l_rows = 1
     }
-    return jm_getAll_5__hOOIIO(LayerCoveringCellPositionsUtil__uget_cellPositionsUtil(this), l_geographicMapInterface, l_topLeftGeographicMapCellPosition, l_columns, l_rows, l_reusableList)
+    return jm_getAll_5__hOOIIO__xBasicGeographicMap_GeographicMapCellPosition_int_int_BasicArrayList(LayerCoveringCellPositionsUtil__uget_cellPositionsUtil(this), l_geographicMapInterface, l_topLeftGeographicMapCellPosition, l_columns, l_rows, l_reusableList)
     return 0
     return 0
 }

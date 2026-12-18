@@ -38,7 +38,7 @@ function SimultaneousCompoundRotationAnimationInterfaceFactory__init_2(this, p_b
     }
     SimultaneousCompoundRotationAnimationInterfaceFactory__initFields(this)
     if (jt(jb((l_animationBehaviorFactory == AnimationBehaviorFactory__s_getInstance_0())))) {
-        ForcedLogUtil__s_log_2__hSO(jr_str(jr_lit("jls_1fe83860bc76887c")), this)
+        ForcedLogUtil__s_log_2__hSO__xString_0(jr_str(jr_lit("jls_1fe83860bc76887c")), this)
         if ((jexc != 0)) {
             return 0
         }
@@ -62,7 +62,7 @@ function SimultaneousCompoundRotationAnimationInterfaceFactory__m_createArray_1_
     return 0
     return 0
 }
-function SimultaneousCompoundRotationAnimationInterfaceFactory__m_createAnimation_1__pA(this, p_animationInterfaceArray,    l_animationInterfaceArray) {
+function SimultaneousCompoundRotationAnimationInterfaceFactory__m_createAnimation_1__pA__xAnimationA(this, p_animationInterfaceArray,    l_animationInterfaceArray) {
     l_animationInterfaceArray = p_animationInterfaceArray
     return SimultaneousCompoundRotationAnimation__new_2(l_animationInterfaceArray, jm_getOrCreateInstance_0(SimultaneousCompoundRotationAnimationInterfaceFactory__uget_animationBehaviorFactory(this)))
     return 0

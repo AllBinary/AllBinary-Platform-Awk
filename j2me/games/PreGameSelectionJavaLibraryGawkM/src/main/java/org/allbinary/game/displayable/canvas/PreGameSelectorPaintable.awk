@@ -73,17 +73,17 @@ function PreGameSelectorPaintable__m_update_0(this,    l_displayInfo) {
     return 0
     return 0
 }
-function PreGameSelectorPaintable__m_paint_1__pO(this, p_graphics,    l_graphics) {
+function PreGameSelectorPaintable__m_paint_1__pO__xGraphics(this, p_graphics,    l_graphics) {
     l_graphics = p_graphics
     jm_setColor_1__hI(l_graphics, jm_intValue_0(jgetf_WHITE(BasicColorFactory__s_getInstance_0())))
     if ((jexc != 0)) {
         return 0
     }
-    jm_paint_3__hOSI(PreGameSelectorPaintable__uget_canvasDrawLineString(this), l_graphics, PreGameSelectorPaintable__uget_title(this), 0)
+    jm_paint_3__hOSI__xGraphics_String_int(PreGameSelectorPaintable__uget_canvasDrawLineString(this), l_graphics, PreGameSelectorPaintable__uget_title(this), 0)
     if ((jexc != 0)) {
         return 0
     }
-    jm_paint_1__hO(jm_getPreGameSelectionForm_0(this), l_graphics)
+    jm_paint_1__hO__xGraphics(jm_getPreGameSelectionForm_0(this), l_graphics)
     if ((jexc != 0)) {
         return 0
     }

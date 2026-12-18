@@ -46,7 +46,7 @@ function BasicPlatormGeographicMapCellTypeFactory__init_2(this, p_tileTypeToTile
     if ((jexc != 0)) {
         return 0
     }
-    jm_putF_3__hSOS(BasicPlatormGeographicMapCellTypeFactory__uget_logUtil(this), jgetf_START(l_commonStrings), this, jgetf_INIT(l_commonStrings))
+    jm_putF_3__hSOS__xString_0_String(BasicPlatormGeographicMapCellTypeFactory__uget_logUtil(this), jgetf_START(l_commonStrings), this, jgetf_INIT(l_commonStrings))
     if ((jexc != 0)) {
         return 0
     }
@@ -71,12 +71,12 @@ function BasicPlatormGeographicMapCellTypeFactory__init_2(this, p_tileTypeToTile
     l_idsWithTypeList = 0
     l_key = 0
     l_basicPlatormGeographicMapCellType = 0
-    while (jt(jm_hasMoreElements_1__hO(BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil(this), l_enumeration))) {
-        l_key = jm_nextElement_1__hO(BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil(this), l_enumeration)
+    while (jt(jm_hasMoreElements_1__hO__xEnumeration(BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil(this), l_enumeration))) {
+        l_key = jm_nextElement_1__hO__xEnumeration(BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil(this), l_enumeration)
         if ((jexc != 0)) {
             break
         }
-        jm_putF_3__hSOS(BasicPlatormGeographicMapCellTypeFactory__uget_logUtil(this), l_key, this, jgetf_INIT(l_commonStrings))
+        jm_putF_3__hSOS__xString_0_String(BasicPlatormGeographicMapCellTypeFactory__uget_logUtil(this), l_key, this, jgetf_INIT(l_commonStrings))
         if ((jexc != 0)) {
             break
         }
@@ -140,7 +140,7 @@ function BasicPlatormGeographicMapCellTypeFactory__m_getEmptyType_0(this) {
     return 0
     return 0
 }
-function BasicPlatormGeographicMapCellTypeFactory__m_isPath_1__pO(this, p_cellType,    l_cellType) {
+function BasicPlatormGeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType(this, p_cellType,    l_cellType) {
     l_cellType = p_cellType
     if (jt(jb((jm_getType_0(l_cellType) == 0)))) {
         return 1

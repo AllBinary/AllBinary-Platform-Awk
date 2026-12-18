@@ -71,7 +71,7 @@ function OpenGLESGraphicsCompositeFactory__s_getInstance_0() {
     return 0
     return 0
 }
-function OpenGLESGraphicsCompositeFactory__m_set_1__pO(this, p_openGLESGraphicsFactory,    l_openGLESGraphicsFactory) {
+function OpenGLESGraphicsCompositeFactory__m_set_1__pO__xOpenGLESGraphicsFactory(this, p_openGLESGraphicsFactory,    l_openGLESGraphicsFactory) {
     l_openGLESGraphicsFactory = p_openGLESGraphicsFactory
     OpenGLESGraphicsCompositeFactory__uset_openGLESGraphicsFactory(this, l_openGLESGraphicsFactory)
     return 0

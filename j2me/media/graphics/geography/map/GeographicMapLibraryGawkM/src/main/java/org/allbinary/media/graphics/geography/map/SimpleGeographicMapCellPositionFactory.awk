@@ -60,7 +60,7 @@ function SimpleGeographicMapCellPositionFactory__new_0(    this) {
     return this
     return 0
 }
-function SimpleGeographicMapCellPositionFactory__m_getInstance_7__pOIIIIII(this, p_geographicMapInterface, p_i_column, p_i_row, p_columns, p_rows, p_width, p_height,    l_geographicMapInterface, l_i_column, l_i_row, l_columns, l_rows, l_width, l_height) {
+function SimpleGeographicMapCellPositionFactory__m_getInstance_7__pOIIIIII__xBasicGeographicMap_int_int_int_int_int_int(this, p_geographicMapInterface, p_i_column, p_i_row, p_columns, p_rows, p_width, p_height,    l_geographicMapInterface, l_i_column, l_i_row, l_columns, l_rows, l_width, l_height) {
     l_geographicMapInterface = p_geographicMapInterface
     l_i_column = p_i_column
     l_i_row = p_i_row

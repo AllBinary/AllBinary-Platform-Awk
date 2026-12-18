@@ -76,7 +76,7 @@ function DestroyedLayerProcessor__s_getInstance_0() {
     return 0
     return 0
 }
-function DestroyedLayerProcessor__m_process_1__pO(this, p_allBinaryLayerManager,    l_allBinaryLayerManager, l_list, l_size, l_destroyedEventHandler, l_destroyEventCircularStaticPool, l_destroyedEvent, l_layerInterface, l_index, jfirst_N74046, l_layerInterfaceCanBeNull, l_commonStrings) {
+function DestroyedLayerProcessor__m_process_1__pO__xAllBinaryLayerManager(this, p_allBinaryLayerManager,    l_allBinaryLayerManager, l_list, l_size, l_destroyedEventHandler, l_destroyEventCircularStaticPool, l_destroyedEvent, l_layerInterface, l_index, jfirst_N74061, l_layerInterfaceCanBeNull, l_commonStrings) {
     l_allBinaryLayerManager = p_allBinaryLayerManager
     l_list = jm_getList_0(this)
     if ((jexc != 0)) {
@@ -97,12 +97,12 @@ function DestroyedLayerProcessor__m_process_1__pO(this, p_allBinaryLayerManager,
     l_destroyedEvent = 0
     l_layerInterface = 0
     l_index = 0
-    jfirst_N74046 = 1
+    jfirst_N74061 = 1
     while (1) {
-        if ((!jfirst_N74046)) {
+        if ((!jfirst_N74061)) {
             l_index = ji((l_index + 1))
         }
-        jfirst_N74046 = 0
+        jfirst_N74061 = 0
         if ((!jt(jb((l_index < l_size))))) {
             break
         }
@@ -112,15 +112,15 @@ function DestroyedLayerProcessor__m_process_1__pO(this, p_allBinaryLayerManager,
         }
         if (jt(jb((l_layerInterfaceCanBeNull != 0)))) {
             l_layerInterface = l_layerInterfaceCanBeNull
-            jm_remove_1__hO(l_allBinaryLayerManager, l_layerInterface)
+            jm_remove_1__hO__xAllBinaryLayer(l_allBinaryLayerManager, l_layerInterface)
             if ((jexc != 0)) {
                 break
             }
-            l_destroyedEvent = jm_getInstanceForLayer_1__hO(l_destroyEventCircularStaticPool, l_layerInterface)
+            l_destroyedEvent = jm_getInstanceForLayer_1__hO__xAllBinaryLayer(l_destroyEventCircularStaticPool, l_layerInterface)
             if ((jexc != 0)) {
                 break
             }
-            jm_fireEvent_1__hO(l_destroyedEventHandler, l_destroyedEvent)
+            jm_fireEvent_1__hO__xDestroyedEvent(l_destroyedEventHandler, l_destroyedEvent)
             if ((jexc != 0)) {
                 break
             }

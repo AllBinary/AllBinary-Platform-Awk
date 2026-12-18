@@ -81,7 +81,7 @@ function GameConfiguration__init_4(this, p_name, p_defaultValue, p_minValue, p_m
     if ((jexc != 0)) {
         return 0
     }
-    jm_setDefaultValue_1__hO(this, l_defaultValue)
+    jm_setDefaultValue_1__hO__xInteger(this, l_defaultValue)
     if ((jexc != 0)) {
         return 0
     }
@@ -89,15 +89,15 @@ function GameConfiguration__init_4(this, p_name, p_defaultValue, p_minValue, p_m
     if ((jexc != 0)) {
         return 0
     }
-    jm_setMinValue_1__hO(this, l_minValue)
+    jm_setMinValue_1__hO__xInteger(this, l_minValue)
     if ((jexc != 0)) {
         return 0
     }
-    jm_setMaxValue_1__hO(this, l_maxValue)
+    jm_setMaxValue_1__hO__xInteger(this, l_maxValue)
     if ((jexc != 0)) {
         return 0
     }
-    jm_put_2__hSO(jm_getHashtable_0(GameConfigurationSingleton__s_getInstance_0()), jm_getName_0(this), this)
+    jm_put_2__hSO__xString_0(jm_getHashtable_0(GameConfigurationSingleton__s_getInstance_0()), jm_getName_0(this), this)
     if ((jexc != 0)) {
         return 0
     }
@@ -114,12 +114,12 @@ function GameConfiguration__new_4(p_name, p_defaultValue, p_minValue, p_maxValue
     return this
     return 0
 }
-function GameConfiguration__m_setValue_1__pO(this, p_value,    l_value, l_oldValue) {
+function GameConfiguration__m_setValue_1__pO__xInteger(this, p_value,    l_value, l_oldValue) {
     l_value = p_value
     if (jt(jb((GameConfiguration__uget_value(this) != l_value)))) {
         l_oldValue = GameConfiguration__uget_value(this)
         GameConfiguration__uset_value(this, l_value)
-        jm_fireEvent_1__hO(GameFeatureEventHandler__s_getInstance_0(), GameFeatureEvent__new_2(this, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), GameConfiguration__uget_name(this)), jr_str(jr_lit("jls_c76950d2e53b2665"))), jm_intValue_0(l_oldValue)), jr_str(jr_lit("jls_f26fca850d38662b"))), jm_intValue_0(GameConfiguration__uget_value(this))))))
+        jm_fireEvent_1__hO__xGameFeatureEvent(GameFeatureEventHandler__s_getInstance_0(), GameFeatureEvent__new_2(this, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), GameConfiguration__uget_name(this)), jr_str(jr_lit("jls_c76950d2e53b2665"))), jm_intValue_0(l_oldValue)), jr_str(jr_lit("jls_f26fca850d38662b"))), jm_intValue_0(GameConfiguration__uget_value(this))))))
         if ((jexc != 0)) {
             return 0
         }
@@ -132,7 +132,7 @@ function GameConfiguration__m_getValue_0(this) {
     return 0
     return 0
 }
-function GameConfiguration__m_setMaxValue_1__pO(this, p_maxValue,    l_maxValue) {
+function GameConfiguration__m_setMaxValue_1__pO__xInteger(this, p_maxValue,    l_maxValue) {
     l_maxValue = p_maxValue
     GameConfiguration__uset_maxValue(this, l_maxValue)
     return 0
@@ -143,7 +143,7 @@ function GameConfiguration__m_getMaxValue_0(this) {
     return 0
     return 0
 }
-function GameConfiguration__m_setMinValue_1__pO(this, p_minValue,    l_minValue) {
+function GameConfiguration__m_setMinValue_1__pO__xInteger(this, p_minValue,    l_minValue) {
     l_minValue = p_minValue
     GameConfiguration__uset_minValue(this, l_minValue)
     return 0
@@ -165,7 +165,7 @@ function GameConfiguration__m_getName_0(this) {
     return 0
     return 0
 }
-function GameConfiguration__m_setDefaultValue_1__pO(this, p_defaultValue,    l_defaultValue) {
+function GameConfiguration__m_setDefaultValue_1__pO__xInteger(this, p_defaultValue,    l_defaultValue) {
     l_defaultValue = p_defaultValue
     GameConfiguration__uset_defaultValue(this, l_defaultValue)
     return 0
@@ -241,7 +241,7 @@ function GameConfiguration__m_toString_0(this,    l_stringBuffer) {
     return 0
     return 0
 }
-function GameConfiguration__m_setModifiable_1__pO(this, p_modifiable,    l_modifiable) {
+function GameConfiguration__m_setModifiable_1__pO__xBoolean(this, p_modifiable,    l_modifiable) {
     l_modifiable = p_modifiable
     GameConfiguration__uset_modifiable(this, l_modifiable)
     return 0

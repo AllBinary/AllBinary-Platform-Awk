@@ -48,7 +48,7 @@ function OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__new_0(    
     return this
     return 0
 }
-function OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3__pOOI(this, p_allBinaryLayerManager, p_layerInterface, p_startIndex,    l_allBinaryLayerManager, l_layerInterface, l_startIndex, l_collidableInterfaceCompositeInterface, l_collidableBase, l_layerManager, l_size, l_collidableInterfaceCompositeInterface2, l_collidableBase2, l_index, jfirst_N70569) {
+function OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3__pOOI__xAllBinaryLayerManager_AllBinaryLayer_int(this, p_allBinaryLayerManager, p_layerInterface, p_startIndex,    l_allBinaryLayerManager, l_layerInterface, l_startIndex, l_collidableInterfaceCompositeInterface, l_collidableBase, l_layerManager, l_size, l_collidableInterfaceCompositeInterface2, l_collidableBase2, l_index, jfirst_N70584) {
     l_allBinaryLayerManager = p_allBinaryLayerManager
     l_layerInterface = p_layerInterface
     l_startIndex = p_startIndex
@@ -57,7 +57,7 @@ function OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processA
     if ((jexc != 0)) {
         return 0
     }
-    if (jt(jm_isCollidable_1__hO(l_collidableBase, l_collidableInterfaceCompositeInterface))) {
+    if (jt(jm_isCollidable_1__hO__xCollidableCompositeLayer(l_collidableBase, l_collidableInterfaceCompositeInterface))) {
         l_layerManager = jm_getLayerManager_0(this)
         if ((jexc != 0)) {
             return 0
@@ -69,12 +69,12 @@ function OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processA
         l_collidableInterfaceCompositeInterface2 = 0
         l_collidableBase2 = 0
         l_index = ji((l_startIndex + 1))
-        jfirst_N70569 = 1
+        jfirst_N70584 = 1
         while (1) {
-            if ((!jfirst_N70569)) {
+            if ((!jfirst_N70584)) {
                 l_index = ji((l_index + 1))
             }
-            jfirst_N70569 = 0
+            jfirst_N70584 = 0
             if ((!jt(jb((l_index < l_size))))) {
                 break
             }
@@ -86,12 +86,12 @@ function OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processA
             if ((jexc != 0)) {
                 break
             }
-            if (jt(jb((jt(jm_isCollidable_1__hO(l_collidableBase2, l_collidableInterfaceCompositeInterface)) && jt(jm_isCollision_2__hOO(l_collidableBase, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2)))))) {
-                jm_collide_2__hOO(l_collidableBase, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2)
+            if (jt(jb((jt(jm_isCollidable_1__hO__xCollidableCompositeLayer(l_collidableBase2, l_collidableInterfaceCompositeInterface)) && jt(jm_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(l_collidableBase, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2)))))) {
+                jm_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(l_collidableBase, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2)
                 if ((jexc != 0)) {
                     break
                 }
-                jm_collide_2__hOO(l_collidableBase2, l_collidableInterfaceCompositeInterface2, l_collidableInterfaceCompositeInterface)
+                jm_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(l_collidableBase2, l_collidableInterfaceCompositeInterface2, l_collidableInterfaceCompositeInterface)
                 if ((jexc != 0)) {
                     break
                 }
@@ -104,7 +104,7 @@ function OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processA
     return 0
     return 0
 }
-function OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_isProcessorLayer_1__pO(this, p_layerInterface,    l_layerInterface) {
+function OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_isProcessorLayer_1__pO__xAllBinaryLayer(this, p_layerInterface,    l_layerInterface) {
     l_layerInterface = p_layerInterface
     if (jt(jm_implmentsCollidableInterface_0(l_layerInterface))) {
         return 1

@@ -57,7 +57,7 @@ function LineAnimationFactory__m_getInstance_1__pI(this, p_instanceId,    l_inst
     return 0
     return 0
 }
-function LineAnimationFactory__m_setInitialScale_1__pO(this, p_scaleProperties,    l_scaleProperties) {
+function LineAnimationFactory__m_setInitialScale_1__pO__xScaleProperties(this, p_scaleProperties,    l_scaleProperties) {
     l_scaleProperties = p_scaleProperties
     return 0
     return 0

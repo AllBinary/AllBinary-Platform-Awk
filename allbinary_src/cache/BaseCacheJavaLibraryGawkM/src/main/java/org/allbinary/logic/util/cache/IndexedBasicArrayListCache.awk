@@ -116,25 +116,25 @@ function IndexedBasicArrayListCache__m_addDefault_0(this) {
     return 0
     return 0
 }
-function IndexedBasicArrayListCache__m_addObject_1__pO(this, p_anyType,    l_anyType) {
+function IndexedBasicArrayListCache__m_addObject_1__pO__xAny(this, p_anyType,    l_anyType) {
     l_anyType = p_anyType
-    jm_add_1__hO(IndexedBasicArrayListCache__uget_list(this), l_anyType)
+    jm_add_1__hO__xAny(IndexedBasicArrayListCache__uget_list(this), l_anyType)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function IndexedBasicArrayListCache__m_add_1__pO(this, p_cacheableInterface,    l_cacheableInterface) {
+function IndexedBasicArrayListCache__m_add_1__pO__xCacheableInterface(this, p_cacheableInterface,    l_cacheableInterface) {
     l_cacheableInterface = p_cacheableInterface
-    jm_add_1__hO(IndexedBasicArrayListCache__uget_list(this), l_cacheableInterface)
+    jm_add_1__hO__xCacheableInterface(IndexedBasicArrayListCache__uget_list(this), l_cacheableInterface)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function IndexedBasicArrayListCache__m_addArray_1__pA(this, p_cacheableInterfaces,    l_cacheableInterfaces) {
+function IndexedBasicArrayListCache__m_addArray_1__pA__xCacheableInterfaceA(this, p_cacheableInterfaces,    l_cacheableInterfaces) {
     l_cacheableInterfaces = p_cacheableInterfaces
     jthrow(Exception__new_1(jr_str(jr_lit("jls_59649f3bb15f1af2"))))
     if ((jexc != 0)) {

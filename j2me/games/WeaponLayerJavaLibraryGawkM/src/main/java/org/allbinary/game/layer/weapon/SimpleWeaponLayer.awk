@@ -49,7 +49,7 @@ function SimpleWeaponLayer__init_8(this, p_name, p_remoteInfo, p_multiPlayerType
         return 0
     }
     SimpleWeaponLayer__initFields(this)
-    jm_setCollidableInferface_1__hO(this, CollidableWeaponBehavior__new_1(1))
+    jm_setCollidableInferface_1__hO__xCollidableWeaponBehavior(this, CollidableWeaponBehavior__new_1(1))
     if ((jexc != 0)) {
         return 0
     }

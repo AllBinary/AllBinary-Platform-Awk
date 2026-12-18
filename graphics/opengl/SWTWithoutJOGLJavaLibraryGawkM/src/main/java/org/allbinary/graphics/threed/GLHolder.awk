@@ -53,19 +53,19 @@ function GLHolder__new_0(    this) {
     return this
     return 0
 }
-function GLHolder__m_runOnSurfaceCreated_1__pO(this, p_renderer,    l_renderer) {
+function GLHolder__m_runOnSurfaceCreated_1__pO__xAny(this, p_renderer,    l_renderer) {
     l_renderer = p_renderer
     return 0
     return 0
 }
-function GLHolder__m_runOnSurfaceChanged_3__pOII(this, p_renderer, p_width, p_height,    l_renderer, l_width, l_height) {
+function GLHolder__m_runOnSurfaceChanged_3__pOII__xAny_int_int(this, p_renderer, p_width, p_height,    l_renderer, l_width, l_height) {
     l_renderer = p_renderer
     l_width = p_width
     l_height = p_height
     return 0
     return 0
 }
-function GLHolder__m_run_1__pO(this, p_renderer,    l_renderer) {
+function GLHolder__m_run_1__pO__xAny(this, p_renderer,    l_renderer) {
     l_renderer = p_renderer
     return 0
     return 0

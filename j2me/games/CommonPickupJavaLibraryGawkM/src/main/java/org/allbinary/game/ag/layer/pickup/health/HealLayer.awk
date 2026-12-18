@@ -48,12 +48,12 @@ function HealLayer__new_0(    this) {
     return this
     return 0
 }
-function HealLayer__m_paint_1__pO(this, p_graphics,    l_graphics) {
+function HealLayer__m_paint_1__pO__xGraphics(this, p_graphics,    l_graphics) {
     l_graphics = p_graphics
     return 0
     return 0
 }
-function HealLayer__m_visit_1__pO(this, p_healthInterface,    l_healthInterface) {
+function HealLayer__m_visit_1__pO__xHealthInterface(this, p_healthInterface,    l_healthInterface) {
     l_healthInterface = p_healthInterface
     if (jt(jm_isAlive_0(l_healthInterface))) {
         jm_healMax_0(l_healthInterface)
@@ -61,7 +61,7 @@ function HealLayer__m_visit_1__pO(this, p_healthInterface,    l_healthInterface)
             return 0
         }
     } else {
-        jm_putF_3__hSOS(HealLayer__uget_logUtil(this), jr_str(jr_lit("jls_3aadde9aa20f07e2")), this, jr_str(jr_lit("jls_e246c779473efd5b")))
+        jm_putF_3__hSOS__xString_0_String(HealLayer__uget_logUtil(this), jr_str(jr_lit("jls_3aadde9aa20f07e2")), this, jr_str(jr_lit("jls_e246c779473efd5b")))
         if ((jexc != 0)) {
             return 0
         }

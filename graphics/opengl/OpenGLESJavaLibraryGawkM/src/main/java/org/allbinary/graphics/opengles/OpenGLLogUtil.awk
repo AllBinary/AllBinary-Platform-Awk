@@ -65,7 +65,7 @@ function OpenGLLogUtil__s_getInstance_0() {
     return 0
     return 0
 }
-function OpenGLLogUtil__m_logError_1__pO(this, p_gl,    l_gl, l_error, l_stringBuffer, l_maxTextureSize) {
+function OpenGLLogUtil__m_logError_1__pO__xGL10(this, p_gl,    l_gl, l_error, l_stringBuffer, l_maxTextureSize) {
     l_gl = p_gl
     l_error = jm_glGetError_0(l_gl)
     if ((jexc != 0)) {
@@ -93,7 +93,7 @@ function OpenGLLogUtil__m_logError_1__pO(this, p_gl,    l_gl, l_error, l_stringB
             if ((jexc != 0)) {
                 return 0
             }
-            jm_glGetIntegerv_3__hIAI(l_gl, GL10__sget_GL_MAX_TEXTURE_SIZE(), l_maxTextureSize, 0)
+            jm_glGetIntegerv_3__hIAI__xint_intA_int(l_gl, GL10__sget_GL_MAX_TEXTURE_SIZE(), l_maxTextureSize, 0)
             if ((jexc != 0)) {
                 return 0
             }
@@ -103,12 +103,12 @@ function OpenGLLogUtil__m_logError_1__pO(this, p_gl,    l_gl, l_error, l_stringB
             }
         }
         if (jt(jb((l_error == 1280)))) {
-            PreLogUtil__s_put_3__hSOS(jm_toString_0(l_stringBuffer), this, jgetf_SET(OpenGLStrings__s_getInstance_0()))
+            PreLogUtil__s_put_3__hSOS__xString_0_String(jm_toString_0(l_stringBuffer), this, jgetf_SET(OpenGLStrings__s_getInstance_0()))
             if ((jexc != 0)) {
                 return 0
             }
         } else {
-            ForcedLogUtil__s_log_2__hSO(jm_toString_0(l_stringBuffer), this)
+            ForcedLogUtil__s_log_2__hSO__xString_0(jm_toString_0(l_stringBuffer), this)
             if ((jexc != 0)) {
                 return 0
             }
@@ -117,7 +117,7 @@ function OpenGLLogUtil__m_logError_1__pO(this, p_gl,    l_gl, l_error, l_stringB
     return 0
     return 0
 }
-function OpenGLLogUtil__m_logError_2__pOO(this, p_gl, p_image,    l_gl, l_image, l_error, l_stringBuffer, l_maxTextureSize) {
+function OpenGLLogUtil__m_logError_2__pOO__xGL10_Image(this, p_gl, p_image,    l_gl, l_image, l_error, l_stringBuffer, l_maxTextureSize) {
     l_gl = p_gl
     l_image = p_image
     l_error = jm_glGetError_0(l_gl)
@@ -146,7 +146,7 @@ function OpenGLLogUtil__m_logError_2__pOO(this, p_gl, p_image,    l_gl, l_image,
             if ((jexc != 0)) {
                 return 0
             }
-            jm_glGetIntegerv_3__hIAI(l_gl, GL10__sget_GL_MAX_TEXTURE_SIZE(), l_maxTextureSize, 0)
+            jm_glGetIntegerv_3__hIAI__xint_intA_int(l_gl, GL10__sget_GL_MAX_TEXTURE_SIZE(), l_maxTextureSize, 0)
             if ((jexc != 0)) {
                 return 0
             }
@@ -163,7 +163,7 @@ function OpenGLLogUtil__m_logError_2__pOO(this, p_gl, p_image,    l_gl, l_image,
         if ((jexc != 0)) {
             return 0
         }
-        PreLogUtil__s_put_3__hSOS(jm_toString_0(l_stringBuffer), this, OpenGLLogUtil__uget_LOG_ERROR(this))
+        PreLogUtil__s_put_3__hSOS__xString_0_String(jm_toString_0(l_stringBuffer), this, OpenGLLogUtil__uget_LOG_ERROR(this))
         if ((jexc != 0)) {
             return 0
         }

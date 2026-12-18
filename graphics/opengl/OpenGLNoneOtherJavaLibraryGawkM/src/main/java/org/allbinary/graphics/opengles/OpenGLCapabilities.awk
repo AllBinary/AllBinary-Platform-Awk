@@ -121,7 +121,7 @@ function OpenGLCapabilities__m_isInitialized_0(this) {
     return 0
     return 0
 }
-function OpenGLCapabilities__m_initCapabilities_1__pO(this, p_gl,    l_gl) {
+function OpenGLCapabilities__m_initCapabilities_1__pO__xAny(this, p_gl,    l_gl) {
     l_gl = p_gl
     return 0
     return 0

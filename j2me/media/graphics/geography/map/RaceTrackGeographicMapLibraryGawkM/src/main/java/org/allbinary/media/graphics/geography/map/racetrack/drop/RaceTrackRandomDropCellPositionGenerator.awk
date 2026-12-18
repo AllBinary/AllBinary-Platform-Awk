@@ -88,10 +88,10 @@ function RaceTrackRandomDropCellPositionGenerator__new_0(    this) {
     return this
     return 0
 }
-function RaceTrackRandomDropCellPositionGenerator__m_update_2__pOO(this, p_allBinaryGameLayerManager, p_geographicMapInterface,    l_allBinaryGameLayerManager, l_geographicMapInterface, l_tiledLayer) {
+function RaceTrackRandomDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap(this, p_allBinaryGameLayerManager, p_geographicMapInterface,    l_allBinaryGameLayerManager, l_geographicMapInterface, l_tiledLayer) {
     l_allBinaryGameLayerManager = p_allBinaryGameLayerManager
     l_geographicMapInterface = p_geographicMapInterface
-    RaceTrackDropCellPositionGenerator__m_update_2__hOO(this, l_allBinaryGameLayerManager, l_geographicMapInterface)
+    RaceTrackDropCellPositionGenerator__m_update_2__hOO__xAllBinaryGameLayerManager_BasicGeographicMap(this, l_allBinaryGameLayerManager, l_geographicMapInterface)
     if ((jexc != 0)) {
         return 0
     }
@@ -110,7 +110,7 @@ function RaceTrackRandomDropCellPositionGenerator__m_update_2__pOO(this, p_allBi
     return 0
     return 0
 }
-function RaceTrackRandomDropCellPositionGenerator__m_drop_2__pOI(this, p_allBinaryLayerManager, p_index,    l_allBinaryLayerManager, l_index, l_geographicMapCellPosition, l_point, l_randomCell, l_row, l_column, l_x, l_y, l_pickedUpLayerInterfaceFactory, l_tiledLayer, l_pickupLayer) {
+function RaceTrackRandomDropCellPositionGenerator__m_drop_2__pOI__xAllBinaryLayerManager_int(this, p_allBinaryLayerManager, p_index,    l_allBinaryLayerManager, l_index, l_geographicMapCellPosition, l_point, l_randomCell, l_row, l_column, l_x, l_y, l_pickedUpLayerInterfaceFactory, l_tiledLayer, l_pickupLayer) {
     l_allBinaryLayerManager = p_allBinaryLayerManager
     l_index = p_index
     l_geographicMapCellPosition = jm_get_1__hI(RaceTrackRandomDropCellPositionGenerator__uget_list(this), l_index)
@@ -149,11 +149,11 @@ function RaceTrackRandomDropCellPositionGenerator__m_drop_2__pOI(this, p_allBina
     if ((jexc != 0)) {
         return 0
     }
-    l_pickupLayer = jm_getInstanceXYZ_4__hOIII(PickupLayerCircularStaticPool__s_getInstance_0(), l_pickedUpLayerInterfaceFactory, l_x, l_y, ji((jm_getZP_0(l_tiledLayer) + 3)))
+    l_pickupLayer = jm_getInstanceXYZ_4__hOIII__xPickedUpLayerInterfaceFactoryInterface_int_int_int(PickupLayerCircularStaticPool__s_getInstance_0(), l_pickedUpLayerInterfaceFactory, l_x, l_y, ji((jm_getZP_0(l_tiledLayer) + 3)))
     if ((jexc != 0)) {
         return 0
     }
-    jm_setTiledLayer_1__hO(l_pickupLayer, l_tiledLayer)
+    jm_setTiledLayer_1__hO__xAllBinaryTiledLayer(l_pickupLayer, l_tiledLayer)
     if ((jexc != 0)) {
         return 0
     }

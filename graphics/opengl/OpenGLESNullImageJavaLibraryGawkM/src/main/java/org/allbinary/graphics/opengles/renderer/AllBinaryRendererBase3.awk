@@ -52,7 +52,7 @@ function AllBinaryRendererBase3__new_0(    this) {
     return this
     return 0
 }
-function AllBinaryRendererBase3__m_update_1__pO(this, p_gl,    l_gl, l_openGLESImage) {
+function AllBinaryRendererBase3__m_update_1__pO__xGL10(this, p_gl,    l_gl, l_openGLESImage) {
     l_gl = p_gl
     while (jt(jb((jm_size_0(AllBinaryRendererBase3__uget_list(this)) > 0)))) {
         l_openGLESImage = jm_removeAt_1__hI(AllBinaryRendererBase3__uget_list(this), 0)
@@ -60,7 +60,7 @@ function AllBinaryRendererBase3__m_update_1__pO(this, p_gl,    l_gl, l_openGLESI
             break
         }
         if (jt(jb((l_openGLESImage != 0)))) {
-            jm_set_1__hO(l_openGLESImage, l_gl)
+            jm_set_1__hO__xGL10(l_openGLESImage, l_gl)
             if ((jexc != 0)) {
                 break
             }
@@ -72,9 +72,9 @@ function AllBinaryRendererBase3__m_update_1__pO(this, p_gl,    l_gl, l_openGLESI
     return 0
     return 0
 }
-function AllBinaryRendererBase3__m_add_1__pO(this, p_image,    l_image) {
+function AllBinaryRendererBase3__m_add_1__pO__xImage(this, p_image,    l_image) {
     l_image = p_image
-    jm_add_1__hO(AllBinaryRendererBase3__uget_list(this), l_image)
+    jm_add_1__hO__xImage(AllBinaryRendererBase3__uget_list(this), l_image)
     if ((jexc != 0)) {
         return 0
     }

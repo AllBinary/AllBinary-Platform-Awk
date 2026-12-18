@@ -52,7 +52,7 @@ function OpenGLThreadUtil__s_getInstance_0() {
     return 0
     return 0
 }
-function OpenGLThreadUtil__m_set_1__pO(this, p_glSurfaceView,    l_glSurfaceView) {
+function OpenGLThreadUtil__m_set_1__pO__xAny(this, p_glSurfaceView,    l_glSurfaceView) {
     l_glSurfaceView = p_glSurfaceView
     return 0
     return 0

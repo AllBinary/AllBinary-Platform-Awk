@@ -47,7 +47,7 @@ function OpenGLImageUtilBase__new_0(    this) {
     return this
     return 0
 }
-function OpenGLImageUtilBase__m_paint_3__pOOI(this, p_alphaBitmap, p_originalBitmap, p_index,    l_alphaBitmap, l_originalBitmap, l_index) {
+function OpenGLImageUtilBase__m_paint_3__pOOI__xOpenGLBitmap_OpenGLBitmap_int(this, p_alphaBitmap, p_originalBitmap, p_index,    l_alphaBitmap, l_originalBitmap, l_index) {
     l_alphaBitmap = p_alphaBitmap
     l_originalBitmap = p_originalBitmap
     l_index = p_index
@@ -58,7 +58,7 @@ function OpenGLImageUtilBase__m_paint_3__pOOI(this, p_alphaBitmap, p_originalBit
     return 0
     return 0
 }
-function OpenGLImageUtilBase__m_paint_4__pOOIO(this, p_colorBitmap, p_originalBitmap, p_alpha, p_basicColor,    l_colorBitmap, l_originalBitmap, l_alpha, l_basicColor) {
+function OpenGLImageUtilBase__m_paint_4__pOOIO__xOpenGLBitmap_OpenGLBitmap_int_BasicColor(this, p_colorBitmap, p_originalBitmap, p_alpha, p_basicColor,    l_colorBitmap, l_originalBitmap, l_alpha, l_basicColor) {
     l_colorBitmap = p_colorBitmap
     l_originalBitmap = p_originalBitmap
     l_alpha = p_alpha
@@ -79,7 +79,7 @@ function OpenGLImageUtilBase__m_createImage_1__pS(this, p_name,    l_name) {
     return 0
     return 0
 }
-function OpenGLImageUtilBase__m_createImageFromInputStream_1__pO(this, p_inputStream,    l_inputStream) {
+function OpenGLImageUtilBase__m_createImageFromInputStream_1__pO__xInputStream(this, p_inputStream,    l_inputStream) {
     l_inputStream = p_inputStream
     jthrow(RuntimeException__new_0())
     if ((jexc != 0)) {

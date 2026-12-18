@@ -64,7 +64,7 @@ function OrientationToGameKeyEvent__new_0(    this) {
     return this
     return 0
 }
-function OrientationToGameKeyEvent__m_setAllBinaryGyroSensor_1__pO(this, p_allBinaryGyroSensor,    l_allBinaryGyroSensor) {
+function OrientationToGameKeyEvent__m_setAllBinaryGyroSensor_1__pO__xAllBinaryOrientationSensor(this, p_allBinaryGyroSensor,    l_allBinaryGyroSensor) {
     l_allBinaryGyroSensor = p_allBinaryGyroSensor
     OrientationToGameKeyEvent__uset_allBinaryGyroSensor(this, l_allBinaryGyroSensor)
     return 0
@@ -79,7 +79,7 @@ function OrientationToGameKeyEvent__m_process_0(this) {
     return 0
     return 0
 }
-function OrientationToGameKeyEvent__m_updateGameKeyEvents_4__pOIII(this, p_orientation, p_yaw, p_pitch, p_roll,    l_orientation, l_yaw, l_pitch, l_roll) {
+function OrientationToGameKeyEvent__m_updateGameKeyEvents_4__pOIII__xOrientation_int_int_int(this, p_orientation, p_yaw, p_pitch, p_roll,    l_orientation, l_yaw, l_pitch, l_roll) {
     l_orientation = p_orientation
     l_yaw = p_yaw
     l_pitch = p_pitch

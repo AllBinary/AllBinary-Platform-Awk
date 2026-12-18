@@ -47,13 +47,13 @@ function ThirdPartyInApplicationPurchase__new_0(    this) {
     return this
     return 0
 }
-function ThirdPartyInApplicationPurchase__m_isPurchased_1__pO(this, p_lockableFeature,    l_lockableFeature) {
+function ThirdPartyInApplicationPurchase__m_isPurchased_1__pO__xLockableFeature(this, p_lockableFeature,    l_lockableFeature) {
     l_lockableFeature = p_lockableFeature
     return 0
     return 0
     return 0
 }
-function ThirdPartyInApplicationPurchase__m_onCreate_2__pOO(this, p_anyType, p_stateObject,    l_anyType, l_stateObject) {
+function ThirdPartyInApplicationPurchase__m_onCreate_2__pOO__xAny_Any(this, p_anyType, p_stateObject,    l_anyType, l_stateObject) {
     l_anyType = p_anyType
     l_stateObject = p_stateObject
     return 0
@@ -67,14 +67,14 @@ function ThirdPartyInApplicationPurchase__m_onStart_0(this) {
     return 0
     return 0
 }
-function ThirdPartyInApplicationPurchase__m_onActivityResult_3__pIIO(this, p_requestCode, p_resultCode, p_dataObject,    l_requestCode, l_resultCode, l_dataObject) {
+function ThirdPartyInApplicationPurchase__m_onActivityResult_3__pIIO__xint_int_Any(this, p_requestCode, p_resultCode, p_dataObject,    l_requestCode, l_resultCode, l_dataObject) {
     l_requestCode = p_requestCode
     l_resultCode = p_resultCode
     l_dataObject = p_dataObject
     return 0
     return 0
 }
-function ThirdPartyInApplicationPurchase__m_onSaveInstanceState_1__pO(this, p_anyType,    l_anyType) {
+function ThirdPartyInApplicationPurchase__m_onSaveInstanceState_1__pO__xAny(this, p_anyType,    l_anyType) {
     l_anyType = p_anyType
     return 0
     return 0
@@ -83,7 +83,7 @@ function ThirdPartyInApplicationPurchase__m_onStop_0(this) {
     return 0
     return 0
 }
-function ThirdPartyInApplicationPurchase__m_requestPurchase_1__pO(this, p_lockableFeature,    l_lockableFeature) {
+function ThirdPartyInApplicationPurchase__m_requestPurchase_1__pO__xLockableFeature(this, p_lockableFeature,    l_lockableFeature) {
     l_lockableFeature = p_lockableFeature
     return 0
     return 0
@@ -92,7 +92,7 @@ function ThirdPartyInApplicationPurchase__m_requestReceipts_0(this) {
     return 0
     return 0
 }
-function ThirdPartyInApplicationPurchase__m_add_1__pO(this, p_lockableFeature,    l_lockableFeature) {
+function ThirdPartyInApplicationPurchase__m_add_1__pO__xLockableFeature(this, p_lockableFeature,    l_lockableFeature) {
     l_lockableFeature = p_lockableFeature
     return 0
     return 0

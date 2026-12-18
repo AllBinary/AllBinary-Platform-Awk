@@ -85,7 +85,7 @@ function ExceptionUtil__new_0(    this) {
     return this
     return 0
 }
-function ExceptionUtil__m_getStackTrace_1__pO(this, p_e,    l_e, l_byteArrayOutputStream, l_printStream, l_output) {
+function ExceptionUtil__m_getStackTrace_1__pO__xThrowable(this, p_e,    l_e, l_byteArrayOutputStream, l_printStream, l_output) {
     l_e = p_e
     if (jt(jb((l_e != 0)))) {
         l_byteArrayOutputStream = ByteArrayOutputStream__new_0()
@@ -96,7 +96,7 @@ function ExceptionUtil__m_getStackTrace_1__pO(this, p_e,    l_e, l_byteArrayOutp
         if ((jexc != 0)) {
             return 0
         }
-        jm_printStackTrace_1__hO(l_e, l_printStream)
+        jm_printStackTrace_1__hO__xPrintStream(l_e, l_printStream)
         if ((jexc != 0)) {
             return 0
         }

@@ -67,12 +67,12 @@ function LogUtil__new_0(    this) {
     return this
     return 0
 }
-function LogUtil__m_putP_1__pO(this, p_log,    l_log) {
+function LogUtil__m_putP_1__pO__xLog(this, p_log,    l_log) {
     l_log = p_log
     return 0
     return 0
 }
-function LogUtil__m_putF_3__pSOS(this, p_specialMessage, p_anyType, p_functionName,    l_specialMessage, l_anyType, l_functionName) {
+function LogUtil__m_putF_3__pSOS__xString_Any_String(this, p_specialMessage, p_anyType, p_functionName,    l_specialMessage, l_anyType, l_functionName) {
     l_specialMessage = p_specialMessage
     l_anyType = p_anyType
     l_functionName = p_functionName
@@ -86,7 +86,7 @@ function LogUtil__m_putFS_3__pSSS(this, p_specialMessage, p_className, p_functio
     return 0
     return 0
 }
-function LogUtil__m_put_4__pSOSO(this, p_specialMessage, p_anyType, p_functionName, p_exception,    l_specialMessage, l_anyType, l_functionName, l_exception) {
+function LogUtil__m_put_4__pSOSO__xString_Any_String_Any(this, p_specialMessage, p_anyType, p_functionName, p_exception,    l_specialMessage, l_anyType, l_functionName, l_exception) {
     l_specialMessage = p_specialMessage
     l_anyType = p_anyType
     l_functionName = p_functionName

@@ -119,7 +119,7 @@ function DiveAndDirectionalTrackingAI__new_4(p_ownerLayerInterface, p_artificial
     return this
     return 0
 }
-function DiveAndDirectionalTrackingAI__m_processAI_1__pO(this, p_allBinaryLayerManager,    l_allBinaryLayerManager) {
+function DiveAndDirectionalTrackingAI__m_processAI_1__pO__xAllBinaryLayerManager(this, p_allBinaryLayerManager,    l_allBinaryLayerManager) {
     l_allBinaryLayerManager = p_allBinaryLayerManager
     if (jt(jm_isBeyondTarget_0(this))) {
         jm_init_0(this)
@@ -132,7 +132,7 @@ function DiveAndDirectionalTrackingAI__m_processAI_1__pO(this, p_allBinaryLayerM
         }
     }
     if (jt(jnot(DiveAndDirectionalTrackingAI__uget_diveP(this)))) {
-        jm_target_1__hO(this, l_allBinaryLayerManager)
+        jm_target_1__hO__xAllBinaryLayerManager(this, l_allBinaryLayerManager)
         if ((jexc != 0)) {
             return 0
         }
@@ -166,7 +166,7 @@ function DiveAndDirectionalTrackingAI__m_init_0(this) {
     return 0
     return 0
 }
-function DiveAndDirectionalTrackingAI__m_target_1__pO(this, p_allBinaryLayerManager,    l_allBinaryLayerManager, l_lastTrackingEvent, l_layerInterface, l_ownerLayerInterface, l_groupArray, l_ownerGroupArray, l_x, l_y, l_yDistance, l_xDistance, l_directionFactory) {
+function DiveAndDirectionalTrackingAI__m_target_1__pO__xAllBinaryLayerManager(this, p_allBinaryLayerManager,    l_allBinaryLayerManager, l_lastTrackingEvent, l_layerInterface, l_ownerLayerInterface, l_groupArray, l_ownerGroupArray, l_x, l_y, l_yDistance, l_xDistance, l_directionFactory) {
     l_allBinaryLayerManager = p_allBinaryLayerManager
     if (jt(jb((jm_size_0(DiveAndDirectionalTrackingAI__uget_list(this)) == 0)))) {
         return 0
@@ -246,7 +246,7 @@ function DiveAndDirectionalTrackingAI__m_target_1__pO(this, p_allBinaryLayerMana
                 return 0
             }
         } else {
-            jm_processAI_1__hO(DiveAndDirectionalTrackingAI__uget_artificialIntelligenceInterface(this), l_allBinaryLayerManager)
+            jm_processAI_1__hO__xAllBinaryLayerManager(DiveAndDirectionalTrackingAI__uget_artificialIntelligenceInterface(this), l_allBinaryLayerManager)
             if ((jexc != 0)) {
                 return 0
             }
@@ -448,25 +448,25 @@ function DiveAndDirectionalTrackingAI__m_isBeyondTarget_0(this) {
     return 0
     return 0
 }
-function DiveAndDirectionalTrackingAI__m_onEvent_1__pO(this, p_eventObject,    l_eventObject) {
+function DiveAndDirectionalTrackingAI__m_onEvent_1__pO__xAllBinaryEventObject(this, p_eventObject,    l_eventObject) {
     l_eventObject = p_eventObject
-    ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
+    ForcedLogUtil__s_log_2__hSO__xString_0(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function DiveAndDirectionalTrackingAI__m_onMovement_1__pO(this, p_trackingEvent,    l_trackingEvent) {
+function DiveAndDirectionalTrackingAI__m_onMovement_1__pO__xTrackingEvent(this, p_trackingEvent,    l_trackingEvent) {
     l_trackingEvent = p_trackingEvent
-    jm_add_1__hO(DiveAndDirectionalTrackingAI__uget_list(this), l_trackingEvent)
+    jm_add_1__hO__xTrackingEvent(DiveAndDirectionalTrackingAI__uget_list(this), l_trackingEvent)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function DiveAndDirectionalTrackingAI__m_onDestroyed_1__pO(this, p_destroyedEvent,    l_destroyedEvent) {
+function DiveAndDirectionalTrackingAI__m_onDestroyed_1__pO__xDestroyedEvent(this, p_destroyedEvent,    l_destroyedEvent) {
     l_destroyedEvent = p_destroyedEvent
     if (jt(jb((jm_getOwnerLayerInterface_0(this) == jm_getLayerInterface_0(l_destroyedEvent))))) {
         jm_removeListener_1__hO(TrackingEventHandler__s_getInstance_0(), this)
@@ -481,7 +481,7 @@ function DiveAndDirectionalTrackingAI__m_onDestroyed_1__pO(this, p_destroyedEven
     return 0
     return 0
 }
-function DiveAndDirectionalTrackingAI__m_setLastDirection_1__pO(this, p_lastDirection,    l_lastDirection, l_value) {
+function DiveAndDirectionalTrackingAI__m_setLastDirection_1__pO__xDirection(this, p_lastDirection,    l_lastDirection, l_value) {
     l_lastDirection = p_lastDirection
     DiveAndDirectionalTrackingAI__uset_lastDirection(this, l_lastDirection)
     l_value = jm_getValue_0(jm_getLastDirection_0(this))

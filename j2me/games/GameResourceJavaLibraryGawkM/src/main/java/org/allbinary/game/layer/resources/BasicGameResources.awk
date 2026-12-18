@@ -74,7 +74,7 @@ function BasicGameResources__new_0(    this) {
     return this
     return 0
 }
-function BasicGameResources__m_init_2__pSA(this, p_ROOT, p_SIZE,    l_ROOT, l_SIZE, l_scale, l_e, l_commonStrings) {
+function BasicGameResources__m_init_2__pSA__xString_StringA(this, p_ROOT, p_SIZE,    l_ROOT, l_SIZE, l_scale, l_e, l_commonStrings) {
     l_ROOT = p_ROOT
     l_SIZE = p_SIZE
     while (1) {
@@ -102,7 +102,7 @@ function BasicGameResources__m_init_2__pSA(this, p_ROOT, p_SIZE,    l_ROOT, l_SI
         if ((jexc != 0)) {
             return 0
         }
-        jm_put_4__hSOSU(BasicGameResources__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_INIT(l_commonStrings), l_e)
+        jm_put_4__hSOSU__xString_0_String_0(BasicGameResources__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_INIT(l_commonStrings), l_e)
         if ((jexc != 0)) {
             return 0
         }

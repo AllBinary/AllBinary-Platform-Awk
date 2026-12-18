@@ -52,16 +52,16 @@ function SingleKeyPressGameKeyFromMotionGestureEventListener__new_0(    this) {
     return this
     return 0
 }
-function SingleKeyPressGameKeyFromMotionGestureEventListener__m_onEvent_1__pO(this, p_eventObject,    l_eventObject) {
+function SingleKeyPressGameKeyFromMotionGestureEventListener__m_onEvent_1__pO__xAllBinaryEventObject(this, p_eventObject,    l_eventObject) {
     l_eventObject = p_eventObject
-    ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
+    ForcedLogUtil__s_log_2__hSO__xString_0(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function SingleKeyPressGameKeyFromMotionGestureEventListener__m_onCompleteMotionGestureInputEvent_1__pO(this, p_completeMotionGestureInputEvent,    l_completeMotionGestureInputEvent, l_gameKeyCompleteMotionGestureInputEvent, l_gameKeyEvent, l_e, l_commonStrings) {
+function SingleKeyPressGameKeyFromMotionGestureEventListener__m_onCompleteMotionGestureInputEvent_1__pO__xCompleteMotionGestureInputEvent(this, p_completeMotionGestureInputEvent,    l_completeMotionGestureInputEvent, l_gameKeyCompleteMotionGestureInputEvent, l_gameKeyEvent, l_e, l_commonStrings) {
     l_completeMotionGestureInputEvent = p_completeMotionGestureInputEvent
     while (1) {
         l_gameKeyCompleteMotionGestureInputEvent = l_completeMotionGestureInputEvent
@@ -69,7 +69,7 @@ function SingleKeyPressGameKeyFromMotionGestureEventListener__m_onCompleteMotion
         if ((jexc != 0)) {
             break
         }
-        jm_fireEvent_1__hO(PressGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent)
+        jm_fireEvent_1__hO__xGameKeyEvent(PressGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent)
         if ((jexc != 0)) {
             break
         }
@@ -82,7 +82,7 @@ function SingleKeyPressGameKeyFromMotionGestureEventListener__m_onCompleteMotion
         if ((jexc != 0)) {
             return 0
         }
-        jm_put_4__hSOSU(SingleKeyPressGameKeyFromMotionGestureEventListener__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit("jls_0dc656ae0e2d8f4c")), l_e)
+        jm_put_4__hSOSU__xString_0_String_0(SingleKeyPressGameKeyFromMotionGestureEventListener__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit("jls_0dc656ae0e2d8f4c")), l_e)
         if ((jexc != 0)) {
             return 0
         }

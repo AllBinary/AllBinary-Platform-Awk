@@ -63,7 +63,7 @@ function HighScores__new_3(p_name, p_heading, p_columnTwoHeading,    this) {
     return this
     return 0
 }
-function HighScores__m_setList_1__pO(this, p_orderedHighScoresList,    l_orderedHighScoresList) {
+function HighScores__m_setList_1__pO__xBasicArrayList(this, p_orderedHighScoresList,    l_orderedHighScoresList) {
     l_orderedHighScoresList = p_orderedHighScoresList
     HighScores__uset_orderedHighScoresList(this, l_orderedHighScoresList)
     return 0
@@ -84,9 +84,9 @@ function HighScores__m_getTotal_0(this) {
     return 0
     return 0
 }
-function HighScores__m_addHighScore_1__pO(this, p_newHighScore,    l_newHighScore) {
+function HighScores__m_addHighScore_1__pO__xHighScore(this, p_newHighScore,    l_newHighScore) {
     l_newHighScore = p_newHighScore
-    jm_add_1__hO(HighScores__uget_orderedHighScoresList(this), l_newHighScore)
+    jm_add_1__hO__xHighScore(HighScores__uget_orderedHighScoresList(this), l_newHighScore)
     if ((jexc != 0)) {
         return 0
     }
@@ -108,7 +108,7 @@ function HighScores__m_getColumnTwoHeading_0(this) {
     return 0
     return 0
 }
-function HighScores__m_isBestScore_1__pO(this, p_newHighScore,    l_newHighScore) {
+function HighScores__m_isBestScore_1__pO__xHighScore(this, p_newHighScore,    l_newHighScore) {
     l_newHighScore = p_newHighScore
     return 0
     return 0

@@ -47,7 +47,7 @@ function GeologicalGeographicMapCellPositionFactoryInitVisitor__new_0(    this) 
     return this
     return 0
 }
-function GeologicalGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO(this, p_tiledLayer, p_cellPosition,    l_tiledLayer, l_cellPosition, l_geologicalGeographicMapCellPosition) {
+function GeologicalGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO__xAllBinaryTiledLayer_GeographicMapCellPosition(this, p_tiledLayer, p_cellPosition,    l_tiledLayer, l_cellPosition, l_geologicalGeographicMapCellPosition) {
     l_tiledLayer = p_tiledLayer
     l_cellPosition = p_cellPosition
     l_geologicalGeographicMapCellPosition = (l_cellPosition)

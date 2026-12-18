@@ -219,9 +219,9 @@ function AbFile__m_list_0(this) {
     return 0
     return 0
 }
-function AbFile__m_listWithFilter_1__pO(this, p_filter,    l_filter) {
+function AbFile__m_listWithFilter_1__pO__xFilenameFilter(this, p_filter,    l_filter) {
     l_filter = p_filter
-    return jm_list_1__hO(AbFile__uget_file(this), l_filter)
+    return jm_list_1__hO__xFilenameFilter(AbFile__uget_file(this), l_filter)
     return 0
     return 0
 }
@@ -230,15 +230,15 @@ function AbFile__m_listFiles_0(this) {
     return 0
     return 0
 }
-function AbFile__m_listFilesFileNameFilter_1__pO(this, p_filter,    l_filter) {
+function AbFile__m_listFilesFileNameFilter_1__pO__xFilenameFilter(this, p_filter,    l_filter) {
     l_filter = p_filter
-    return jm_listFiles_1__hO(AbFile__uget_file(this), l_filter)
+    return jm_listFiles_1__hO__xFilenameFilter(AbFile__uget_file(this), l_filter)
     return 0
     return 0
 }
-function AbFile__m_listFilesFileFilter_1__pO(this, p_filter,    l_filter) {
+function AbFile__m_listFilesFileFilter_1__pO__xFileFilter(this, p_filter,    l_filter) {
     l_filter = p_filter
-    return jm_listFiles_1__hO(AbFile__uget_file(this), l_filter)
+    return jm_listFiles_1__hO__xFileFilter(AbFile__uget_file(this), l_filter)
     return 0
     return 0
 }
@@ -252,7 +252,7 @@ function AbFile__m_mkdirs_0(this) {
     return 0
     return 0
 }
-function AbFile__m_renameTo_1__pO(this, p_dest,    l_dest) {
+function AbFile__m_renameTo_1__pO__xAbFile(this, p_dest,    l_dest) {
     l_dest = p_dest
     return jm_renameTo_1__hO(AbFile__uget_file(this), jm_getFile_0(l_dest))
     return 0
@@ -328,15 +328,15 @@ function AbFile__m_getUsableSpace_0(this) {
     return 0
     return 0
 }
-function AbFile__m_compareTo_1__pO(this, p_pathname,    l_pathname) {
+function AbFile__m_compareTo_1__pO__xFile(this, p_pathname,    l_pathname) {
     l_pathname = p_pathname
-    return jm_compareTo_1__hO(AbFile__uget_file(this), l_pathname)
+    return jm_compareTo_1__hO__xFile(AbFile__uget_file(this), l_pathname)
     return 0
     return 0
 }
-function AbFile__m_equals_1__pO(this, p_obj,    l_obj) {
+function AbFile__m_equals_1__pO__xAny(this, p_obj,    l_obj) {
     l_obj = p_obj
-    return jm_equalsNotstring_2__hOO(TsUtil__s_getInstance_0(), AbFile__uget_file(this), l_obj)
+    return jm_equalsNotstring_2__hOO__x0_Any(TsUtil__s_getInstance_0(), AbFile__uget_file(this), l_obj)
     return 0
     return 0
 }

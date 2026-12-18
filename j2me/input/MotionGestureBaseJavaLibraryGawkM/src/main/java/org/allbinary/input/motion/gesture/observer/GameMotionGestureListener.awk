@@ -53,7 +53,7 @@ function GameMotionGestureListener__init_1(this, p_signed,    l_signed) {
         return 0
     }
     GameMotionGestureListener__initFields(this)
-    jm_putF_3__hSOS(GameMotionGestureListener__uget_logUtil(this), jgetf_START(GameMotionGestureListener__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(GameMotionGestureListener__uget_commonStrings(this)))
+    jm_putF_3__hSOS__xString_0_String(GameMotionGestureListener__uget_logUtil(this), jgetf_START(GameMotionGestureListener__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(GameMotionGestureListener__uget_commonStrings(this)))
     if ((jexc != 0)) {
         return 0
     }
@@ -71,88 +71,88 @@ function GameMotionGestureListener__new_1(p_signed,    this) {
     return this
     return 0
 }
-function GameMotionGestureListener__m_onEvent_1__pO(this, p_eventObject,    l_eventObject) {
+function GameMotionGestureListener__m_onEvent_1__pO__xAllBinaryEventObject(this, p_eventObject,    l_eventObject) {
     l_eventObject = p_eventObject
-    ForcedLogUtil__s_log_2__hSO(jgetf_NOT_IMPLEMENTED(GameMotionGestureListener__uget_commonStrings(this)), this)
+    ForcedLogUtil__s_log_2__hSO__xString_0(jgetf_NOT_IMPLEMENTED(GameMotionGestureListener__uget_commonStrings(this)), this)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function GameMotionGestureListener__m_onUpMotionGestureEvent_1__pO(this, p_ev,    l_ev) {
+function GameMotionGestureListener__m_onUpMotionGestureEvent_1__pO__xMotionGestureEvent(this, p_ev,    l_ev) {
     l_ev = p_ev
-    jm_onMotionGestureEvent_1__hO(this, l_ev)
+    jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function GameMotionGestureListener__m_onDownMotionGestureEvent_1__pO(this, p_ev,    l_ev) {
+function GameMotionGestureListener__m_onDownMotionGestureEvent_1__pO__xMotionGestureEvent(this, p_ev,    l_ev) {
     l_ev = p_ev
-    jm_onMotionGestureEvent_1__hO(this, l_ev)
+    jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function GameMotionGestureListener__m_onLeftMotionGestureEvent_1__pO(this, p_ev,    l_ev) {
+function GameMotionGestureListener__m_onLeftMotionGestureEvent_1__pO__xMotionGestureEvent(this, p_ev,    l_ev) {
     l_ev = p_ev
-    jm_onMotionGestureEvent_1__hO(this, l_ev)
+    jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function GameMotionGestureListener__m_onRightMotionGestureEvent_1__pO(this, p_ev,    l_ev) {
+function GameMotionGestureListener__m_onRightMotionGestureEvent_1__pO__xMotionGestureEvent(this, p_ev,    l_ev) {
     l_ev = p_ev
-    jm_onMotionGestureEvent_1__hO(this, l_ev)
+    jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function GameMotionGestureListener__m_onDiagonalDownRightMotionGestureEvent_1__pO(this, p_ev,    l_ev) {
+function GameMotionGestureListener__m_onDiagonalDownRightMotionGestureEvent_1__pO__xMotionGestureEvent(this, p_ev,    l_ev) {
     l_ev = p_ev
-    jm_onMotionGestureEvent_1__hO(this, l_ev)
+    jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function GameMotionGestureListener__m_onDiagonalDownLeftMotionGestureEvent_1__pO(this, p_ev,    l_ev) {
+function GameMotionGestureListener__m_onDiagonalDownLeftMotionGestureEvent_1__pO__xMotionGestureEvent(this, p_ev,    l_ev) {
     l_ev = p_ev
-    jm_onMotionGestureEvent_1__hO(this, l_ev)
+    jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function GameMotionGestureListener__m_onDiagonalUpRightMotionGestureEvent_1__pO(this, p_ev,    l_ev) {
+function GameMotionGestureListener__m_onDiagonalUpRightMotionGestureEvent_1__pO__xMotionGestureEvent(this, p_ev,    l_ev) {
     l_ev = p_ev
-    jm_onMotionGestureEvent_1__hO(this, l_ev)
+    jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function GameMotionGestureListener__m_onDiagonalUpLeftMotionGestureEvent_1__pO(this, p_ev,    l_ev) {
+function GameMotionGestureListener__m_onDiagonalUpLeftMotionGestureEvent_1__pO__xMotionGestureEvent(this, p_ev,    l_ev) {
     l_ev = p_ev
-    jm_onMotionGestureEvent_1__hO(this, l_ev)
+    jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function GameMotionGestureListener__m_onPressedMotionGestureEvent_1__pO(this, p_ev,    l_ev) {
+function GameMotionGestureListener__m_onPressedMotionGestureEvent_1__pO__xMotionGestureEvent(this, p_ev,    l_ev) {
     l_ev = p_ev
     jm_add_1__hU(GameMotionGestureListener__uget_touchGestureCollection(this), jm_getMotionGesture_0(l_ev))
     if ((jexc != 0)) {
@@ -161,7 +161,7 @@ function GameMotionGestureListener__m_onPressedMotionGestureEvent_1__pO(this, p_
     return 0
     return 0
 }
-function GameMotionGestureListener__m_released_1__pO(this, p_ev,    l_ev, l_e, l_stringBuffer) {
+function GameMotionGestureListener__m_released_1__pO__xMotionGestureEvent(this, p_ev,    l_ev, l_e, l_stringBuffer) {
     l_ev = p_ev
     while (1) {
         jm_add_1__hU(GameMotionGestureListener__uget_touchGestureCollection(this), jm_getMotionGesture_0(l_ev))
@@ -193,7 +193,7 @@ function GameMotionGestureListener__m_released_1__pO(this, p_ev,    l_ev, l_e, l
         if ((jexc != 0)) {
             return 0
         }
-        jm_put_4__hSOSU(GameMotionGestureListener__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit("jls_07f0f8afd997460f")), l_e)
+        jm_put_4__hSOSU__xString_0_String_0(GameMotionGestureListener__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit("jls_07f0f8afd997460f")), l_e)
         if ((jexc != 0)) {
             return 0
         }
@@ -204,12 +204,12 @@ function GameMotionGestureListener__m_released_1__pO(this, p_ev,    l_ev, l_e, l
     return 0
     return 0
 }
-function GameMotionGestureListener__m_onScrolledMotionGestureEvent_1__pO(this, p_motionGestureEvent,    l_motionGestureEvent) {
+function GameMotionGestureListener__m_onScrolledMotionGestureEvent_1__pO__xMotionGestureEvent(this, p_motionGestureEvent,    l_motionGestureEvent) {
     l_motionGestureEvent = p_motionGestureEvent
     return 0
     return 0
 }
-function GameMotionGestureListener__m_onMotionGestureEvent_1__pO(this, p_ev,    l_ev, l_motionGestureInput, l_e, l_stringBuffer) {
+function GameMotionGestureListener__m_onMotionGestureEvent_1__pO__xMotionGestureEvent(this, p_ev,    l_ev, l_motionGestureInput, l_e, l_stringBuffer) {
     l_ev = p_ev
     while (1) {
         l_motionGestureInput = jm_getMotionGesture_0(l_ev)
@@ -217,17 +217,17 @@ function GameMotionGestureListener__m_onMotionGestureEvent_1__pO(this, p_ev,    
             break
         }
         if (jt(jb((l_motionGestureInput == jgetf_PRESSED(TouchMotionGestureFactory__s_getInstance_0()))))) {
-            jm_onPressedMotionGestureEvent_1__hO(this, l_ev)
+            jm_onPressedMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
             if ((jexc != 0)) {
                 break
             }
         } else if (jt(jb((l_motionGestureInput == jgetf_RELEASED(TouchMotionGestureFactory__s_getInstance_0()))))) {
-            jm_released_1__hO(this, l_ev)
+            jm_released_1__hO__xMotionGestureEvent(this, l_ev)
             if ((jexc != 0)) {
                 break
             }
         } else {
-            jm_add_1__hO(GameMotionGestureListener__uget_motionGestureCollection(this), l_motionGestureInput)
+            jm_add_1__hO__xMotionGestureInput(GameMotionGestureListener__uget_motionGestureCollection(this), l_motionGestureInput)
             if ((jexc != 0)) {
                 break
             }
@@ -261,7 +261,7 @@ function GameMotionGestureListener__m_onMotionGestureEvent_1__pO(this, p_ev,    
         if ((jexc != 0)) {
             return 0
         }
-        jm_put_4__hSOSU(GameMotionGestureListener__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit("jls_954246a088ceb8b6")), l_e)
+        jm_put_4__hSOSU__xString_0_String_0(GameMotionGestureListener__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit("jls_954246a088ceb8b6")), l_e)
         if ((jexc != 0)) {
             return 0
         }

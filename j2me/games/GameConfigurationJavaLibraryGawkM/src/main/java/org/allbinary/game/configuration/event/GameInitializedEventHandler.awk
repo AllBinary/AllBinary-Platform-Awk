@@ -67,11 +67,11 @@ function GameInitializedEventHandler__s_getInstance_0() {
     return 0
     return 0
 }
-function GameInitializedEventHandler__m_process_2__pOO(this, p_eventObject, p_eventListenerInterface,    l_eventObject, l_eventListenerInterface, l_gameInitializedListenerInterface) {
+function GameInitializedEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface(this, p_eventObject, p_eventListenerInterface,    l_eventObject, l_eventListenerInterface, l_gameInitializedListenerInterface) {
     l_eventObject = p_eventObject
     l_eventListenerInterface = p_eventListenerInterface
     l_gameInitializedListenerInterface = (l_eventListenerInterface)
-    jm_onGameInitialized_1__hO(l_gameInitializedListenerInterface, l_eventObject)
+    jm_onGameInitialized_1__hO__xGameInitializedEvent(l_gameInitializedListenerInterface, l_eventObject)
     if ((jexc != 0)) {
         return 0
     }

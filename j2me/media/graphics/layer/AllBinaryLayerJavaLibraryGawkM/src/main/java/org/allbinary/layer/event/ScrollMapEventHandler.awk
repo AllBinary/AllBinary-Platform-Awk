@@ -67,11 +67,11 @@ function ScrollMapEventHandler__s_getInstance_0() {
     return 0
     return 0
 }
-function ScrollMapEventHandler__m_process_2__pOO(this, p_eventObject, p_eventListenerInterface,    l_eventObject, l_eventListenerInterface, l_scrollMapEventListenerInterface) {
+function ScrollMapEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface(this, p_eventObject, p_eventListenerInterface,    l_eventObject, l_eventListenerInterface, l_scrollMapEventListenerInterface) {
     l_eventObject = p_eventObject
     l_eventListenerInterface = p_eventListenerInterface
     l_scrollMapEventListenerInterface = (l_eventListenerInterface)
-    jm_onMoveEvent_1__hO(l_scrollMapEventListenerInterface, l_eventObject)
+    jm_onMoveEvent_1__hO__xScrollMapEvent(l_scrollMapEventListenerInterface, l_eventObject)
     if ((jexc != 0)) {
         return 0
     }

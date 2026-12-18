@@ -53,7 +53,7 @@ function MultiPlayerGameFeatureFactory__new_0(    this) {
     return this
     return 0
 }
-function MultiPlayerGameFeatureFactory__m_addCommands_1__pO(this, p_anyType,    l_anyType, l_gameCommandsFactory, l_canvas) {
+function MultiPlayerGameFeatureFactory__m_addCommands_1__pO__xAny(this, p_anyType,    l_anyType, l_gameCommandsFactory, l_canvas) {
     l_anyType = p_anyType
     l_gameCommandsFactory = GameCommandsFactory__s_getInstance_0()
     if ((jexc != 0)) {

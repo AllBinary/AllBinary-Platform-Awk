@@ -193,7 +193,7 @@ function RTSLayer__init_16(this, p_remoteInfo, p_groupInterface, p_rootName, p_n
     RTSLayer__uset_rootName(this, l_rootName)
     RTSLayer__uset_healthInterface(this, l_healthInterface)
     RTSLayer__uset_rtsFormInput(this, l_rtsFormInput)
-    jm_setPosition_3__hIIU(this, l_x, l_y, RTSLayer__uget_z(this))
+    jm_setPosition_3__hIIU__xint_int_0(this, l_x, l_y, RTSLayer__uget_z(this))
     if ((jexc != 0)) {
         return 0
     }
@@ -248,9 +248,9 @@ function RTSLayer__new_16(p_remoteInfo, p_groupInterface, p_rootName, p_name, p_
     return this
     return 0
 }
-function RTSLayer__m_setAllBinaryGameLayerManager_1__pO(this, p_allBinaryGameLayerManager,    l_allBinaryGameLayerManager, l_geographicMapCompositeInterface, l_geographicMapInterface, l_tiledLayer, l_viewPosition2) {
+function RTSLayer__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager(this, p_allBinaryGameLayerManager,    l_allBinaryGameLayerManager, l_geographicMapCompositeInterface, l_geographicMapInterface, l_tiledLayer, l_viewPosition2) {
     l_allBinaryGameLayerManager = p_allBinaryGameLayerManager
-    MultiPlayerGameLayer__m_setAllBinaryGameLayerManager_1__hO(this, l_allBinaryGameLayerManager)
+    MultiPlayerGameLayer__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this, l_allBinaryGameLayerManager)
     if ((jexc != 0)) {
         return 0
     }
@@ -267,29 +267,29 @@ function RTSLayer__m_setAllBinaryGameLayerManager_1__pO(this, p_allBinaryGameLay
     if ((jexc != 0)) {
         return 0
     }
-    jm_setTiledLayer_1__hO(l_viewPosition2, l_tiledLayer)
+    jm_setTiledLayer_1__hO__xAllBinaryTiledLayer(l_viewPosition2, l_tiledLayer)
     if ((jexc != 0)) {
         return 0
     }
-    jm_updateWaypointBehavior_1__hO(this, l_geographicMapInterface)
+    jm_updateWaypointBehavior_1__hO__xBasicGeographicMap(this, l_geographicMapInterface)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function RTSLayer__m_updateWaypointBehavior_1__pO(this, p_geographicMapInterface,    l_geographicMapInterface) {
+function RTSLayer__m_updateWaypointBehavior_1__pO__xBasicGeographicMap(this, p_geographicMapInterface,    l_geographicMapInterface) {
     l_geographicMapInterface = p_geographicMapInterface
-    jm_update_1__hO(RTSLayer__uget_geographicMapCellPositionAreaBase(this), l_geographicMapInterface)
+    jm_update_1__hO__xBasicGeographicMap(RTSLayer__uget_geographicMapCellPositionAreaBase(this), l_geographicMapInterface)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function RTSLayer__m_construct_1__pO(this, p_rtsPlayerLayerInterface,    l_rtsPlayerLayerInterface) {
+function RTSLayer__m_construct_1__pO__xRTSPlayerLayerInterface(this, p_rtsPlayerLayerInterface,    l_rtsPlayerLayerInterface) {
     l_rtsPlayerLayerInterface = p_rtsPlayerLayerInterface
-    jm_addListener_1__hO(ViewPositionEventHandler__s_getInstance_0(), this)
+    jm_addListener_1__hO__xAllBinaryLayer(ViewPositionEventHandler__s_getInstance_0(), this)
     if ((jexc != 0)) {
         return 0
     }
@@ -351,17 +351,17 @@ function RTSLayer__m_initInputProcessors_0(this) {
     return 0
     return 0
 }
-function RTSLayer__m_processBuiltTick_1__pO(this, p_allBinaryLayerManager,    l_allBinaryLayerManager) {
+function RTSLayer__m_processBuiltTick_1__pO__xAllBinaryLayerManager(this, p_allBinaryLayerManager,    l_allBinaryLayerManager) {
     l_allBinaryLayerManager = p_allBinaryLayerManager
     RTSLayer__uset_animationInterface(this, RTSLayer__uget_indexedButShouldBeRotationAnimationInterface(this))
     return 0
     return 0
 }
-function RTSLayer__m_processTick_1__pO(this, p_allBinaryLayerManager,    l_allBinaryLayerManager, l_e) {
+function RTSLayer__m_processTick_1__pO__xAllBinaryLayerManager(this, p_allBinaryLayerManager,    l_allBinaryLayerManager, l_e) {
     l_allBinaryLayerManager = p_allBinaryLayerManager
     while (1) {
         if (jt(jm_isCompleted_0(this))) {
-            jm_processBuiltTick_1__hO(this, l_allBinaryLayerManager)
+            jm_processBuiltTick_1__hO__xAllBinaryLayerManager(this, l_allBinaryLayerManager)
             if ((jexc != 0)) {
                 break
             }
@@ -376,7 +376,7 @@ function RTSLayer__m_processTick_1__pO(this, p_allBinaryLayerManager,    l_allBi
     if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
         l_e = jexc
         jexc = 0
-        jm_put_4__hSOSU(RTSLayer__uget_logUtil(this), jgetf_EXCEPTION(RTSLayer__uget_commonStrings(this)), this, jr_str(jr_lit("jls_7aa250d1cde0b946")), l_e)
+        jm_put_4__hSOSU__xString_0_String_0(RTSLayer__uget_logUtil(this), jgetf_EXCEPTION(RTSLayer__uget_commonStrings(this)), this, jr_str(jr_lit("jls_7aa250d1cde0b946")), l_e)
         if ((jexc != 0)) {
             return 0
         }
@@ -387,7 +387,7 @@ function RTSLayer__m_processTick_1__pO(this, p_allBinaryLayerManager,    l_allBi
     return 0
     return 0
 }
-function RTSLayer__m_processInput_1__pO(this, p_layerManager,    l_layerManager) {
+function RTSLayer__m_processInput_1__pO__xAllBinaryLayerManager(this, p_layerManager,    l_layerManager) {
     l_layerManager = p_layerManager
     return 0
     return 0
@@ -396,19 +396,19 @@ function RTSLayer__m_reload_0(this) {
     return 0
     return 0
 }
-function RTSLayer__m_onMovement_1__pO(this, p_trackingEvent,    l_trackingEvent) {
+function RTSLayer__m_onMovement_1__pO__xTrackingEvent(this, p_trackingEvent,    l_trackingEvent) {
     l_trackingEvent = p_trackingEvent
     return 0
     return 0
 }
-function RTSLayer__m_onMovementFound_1__pO(this, p_trackingEvent,    l_trackingEvent) {
+function RTSLayer__m_onMovementFound_1__pO__xTrackingEvent(this, p_trackingEvent,    l_trackingEvent) {
     l_trackingEvent = p_trackingEvent
     return 0
     return 0
 }
-function RTSLayer__m_paint_1__pO(this, p_graphics,    l_graphics, l_viewPosition, l_viewX, l_viewY) {
+function RTSLayer__m_paint_1__pO__xGraphics(this, p_graphics,    l_graphics, l_viewPosition, l_viewX, l_viewY) {
     l_graphics = p_graphics
-    MultiPlayerGameLayer__m_paintFirst_1__hO(this, l_graphics)
+    MultiPlayerGameLayer__m_paintFirst_1__hO__xGraphics(this, l_graphics)
     if ((jexc != 0)) {
         return 0
     }
@@ -424,7 +424,7 @@ function RTSLayer__m_paint_1__pO(this, p_graphics,    l_graphics, l_viewPosition
     if ((jexc != 0)) {
         return 0
     }
-    jm_paintXY_3__hOII(jm_getAnimationInterface_0(this), l_graphics, l_viewX, l_viewY)
+    jm_paintXY_3__hOII__xGraphics_int_int(jm_getAnimationInterface_0(this), l_graphics, l_viewX, l_viewY)
     if ((jexc != 0)) {
         return 0
     }
@@ -543,15 +543,15 @@ function RTSLayer__m_getAnimationInterface_0(this) {
     return 0
     return 0
 }
-function RTSLayer__m_setAnimationInterface_1__pO(this, p_animationInterface,    l_animationInterface) {
+function RTSLayer__m_setAnimationInterface_1__pO__xAnimation(this, p_animationInterface,    l_animationInterface) {
     l_animationInterface = p_animationInterface
     RTSLayer__uset_animationInterface(this, l_animationInterface)
     return 0
     return 0
 }
-function RTSLayer__m_setTarget_1__pO(this, p_targetGameLayer,    l_targetGameLayer, l_anotherTargetDistance, l_waypointBehaviorBase) {
+function RTSLayer__m_setTarget_1__pO__xPathFindingLayerInterface(this, p_targetGameLayer,    l_targetGameLayer, l_anotherTargetDistance, l_waypointBehaviorBase) {
     l_targetGameLayer = p_targetGameLayer
-    l_anotherTargetDistance = jm_getDistance_2__hOO(RTSLayer__uget_layerDistanceUtil(this), this, l_targetGameLayer)
+    l_anotherTargetDistance = jm_getDistance_2__hOO__xAllBinaryLayer_AllBinaryLayer(RTSLayer__uget_layerDistanceUtil(this), this, l_targetGameLayer)
     if ((jexc != 0)) {
         return 0
     }
@@ -559,7 +559,7 @@ function RTSLayer__m_setTarget_1__pO(this, p_targetGameLayer,    l_targetGameLay
     if ((jexc != 0)) {
         return 0
     }
-    jm_setTargetWithDistance_2__hOI(l_waypointBehaviorBase, l_targetGameLayer, l_anotherTargetDistance)
+    jm_setTargetWithDistance_2__hOI__xPathFindingLayerInterface_int(l_waypointBehaviorBase, l_targetGameLayer, l_anotherTargetDistance)
     if ((jexc != 0)) {
         return 0
     }
@@ -598,7 +598,7 @@ function RTSLayer__m_getHealthInterface_0(this) {
     return 0
     return 0
 }
-function RTSLayer__m_setHealthInterface_1__pO(this, p_healthInterface,    l_healthInterface) {
+function RTSLayer__m_setHealthInterface_1__pO__xHealth(this, p_healthInterface,    l_healthInterface) {
     l_healthInterface = p_healthInterface
     RTSLayer__uset_healthInterface(this, l_healthInterface)
     return 0
@@ -645,7 +645,7 @@ function RTSLayer__m_shouldHandleStartSameAsEnd_0(this) {
     return 0
     return 0
 }
-function RTSLayer__m_handleCost_1__pO(this, p_ownerLayer,    l_ownerLayer) {
+function RTSLayer__m_handleCost_1__pO__xPathFindingLayerInterface(this, p_ownerLayer,    l_ownerLayer) {
     l_ownerLayer = p_ownerLayer
     return 0
     return 0
@@ -704,7 +704,7 @@ function RTSLayer__m_isShowMoreCaptionStates_0(this) {
     return 0
     return 0
 }
-function RTSLayer__m_init_2__pOO(this, p_geographicMapCellHistory, p_geographicMapCellPositionBasicArrayList,    l_geographicMapCellHistory, l_geographicMapCellPositionBasicArrayList) {
+function RTSLayer__m_init_2__pOO__xGeographicMapCellHistory_BasicArrayList(this, p_geographicMapCellHistory, p_geographicMapCellPositionBasicArrayList,    l_geographicMapCellHistory, l_geographicMapCellPositionBasicArrayList) {
     l_geographicMapCellHistory = p_geographicMapCellHistory
     l_geographicMapCellPositionBasicArrayList = p_geographicMapCellPositionBasicArrayList
     return 0
@@ -726,7 +726,7 @@ function RTSLayer__m_getTopLeftGeographicMapCellPosition_0(this) {
     return 0
     return 0
 }
-function RTSLayer__m_getMoveOutOfBuildAreaPath_1__pO(this, p_geographicMapCellPosition,    l_geographicMapCellPosition) {
+function RTSLayer__m_getMoveOutOfBuildAreaPath_1__pO__xGeographicMapCellPosition(this, p_geographicMapCellPosition,    l_geographicMapCellPosition) {
     l_geographicMapCellPosition = p_geographicMapCellPosition
     jthrow(RuntimeException__new_0())
     if ((jexc != 0)) {
@@ -735,12 +735,12 @@ function RTSLayer__m_getMoveOutOfBuildAreaPath_1__pO(this, p_geographicMapCellPo
     return 0
     return 0
 }
-function RTSLayer__m_setClosestGeographicMapCellHistory_1__pO(this, p_pathsList,    l_pathsList) {
+function RTSLayer__m_setClosestGeographicMapCellHistory_1__pO__xBasicArrayList(this, p_pathsList,    l_pathsList) {
     l_pathsList = p_pathsList
     return 0
     return 0
 }
-function RTSLayer__m_teleportTo_1__pO(this, p_geographicMapCellPosition,    l_geographicMapCellPosition) {
+function RTSLayer__m_teleportTo_1__pO__xGeographicMapCellPosition(this, p_geographicMapCellPosition,    l_geographicMapCellPosition) {
     l_geographicMapCellPosition = p_geographicMapCellPosition
     return 0
     return 0
@@ -782,7 +782,7 @@ function RTSLayer__m_getTrackingEvent_0(this) {
     return 0
     return 0
 }
-function RTSLayer__m_buildingChase_2__pOO(this, p_allbinaryLayer, p_cellPosition,    l_allbinaryLayer, l_cellPosition) {
+function RTSLayer__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition(this, p_allbinaryLayer, p_cellPosition,    l_allbinaryLayer, l_cellPosition) {
     l_allbinaryLayer = p_allbinaryLayer
     l_cellPosition = p_cellPosition
     return 0
@@ -844,7 +844,7 @@ function RTSLayer__m_setFrame_1__pI(this, p_index,    l_index) {
     return 0
     return 0
 }
-function RTSLayer__m_setRotationAnimationInterface_1__pO(this, p_rotationAnimationInterface,    l_rotationAnimationInterface) {
+function RTSLayer__m_setRotationAnimationInterface_1__pO__xRotationAnimation(this, p_rotationAnimationInterface,    l_rotationAnimationInterface) {
     l_rotationAnimationInterface = p_rotationAnimationInterface
     RTSLayer__uset_indexedButShouldBeRotationAnimationInterface(this, l_rotationAnimationInterface)
     return 0

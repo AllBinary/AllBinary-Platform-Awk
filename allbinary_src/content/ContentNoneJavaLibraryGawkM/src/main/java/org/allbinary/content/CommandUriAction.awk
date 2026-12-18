@@ -71,13 +71,13 @@ function CommandUriAction__s_getInstance_0() {
     return 0
     return 0
 }
-function CommandUriAction__m_add_2__pOS(this, p_command, p_url,    l_command, l_url) {
+function CommandUriAction__m_add_2__pOS__xCommand_String(this, p_command, p_url,    l_command, l_url) {
     l_command = p_command
     l_url = p_url
     return 0
     return 0
 }
-function CommandUriAction__m_process_1__pO(this, p_command,    l_command) {
+function CommandUriAction__m_process_1__pO__xCommand(this, p_command,    l_command) {
     l_command = p_command
     return 0
     return 0

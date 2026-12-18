@@ -124,7 +124,7 @@ function WeaponProperties__init_5(this, p_reloadTime, p_targetingTime, p_speed, 
         if ((jexc != 0)) {
             return 0
         }
-        PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(StringMaker__new_0(), l_MESSAGE), l_speed)), this, jgetf_CONSTRUCTOR(l_commonStrings))
+        PreLogUtil__s_put_3__hSOS__xString_0_String(jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(StringMaker__new_0(), l_MESSAGE), l_speed)), this, jgetf_CONSTRUCTOR(l_commonStrings))
         if ((jexc != 0)) {
             return 0
         }
@@ -146,7 +146,7 @@ function WeaponProperties__init_5(this, p_reloadTime, p_targetingTime, p_speed, 
     if ((jexc != 0)) {
         return 0
     }
-    jm_setSpeed_1__hO(this, BasicDecimal__new_1(l_speed))
+    jm_setSpeed_1__hO__xBasicDecimal(this, BasicDecimal__new_1(l_speed))
     if ((jexc != 0)) {
         return 0
     }
@@ -205,7 +205,7 @@ function WeaponProperties__m_getSpeed_0(this) {
     return 0
     return 0
 }
-function WeaponProperties__m_setSpeed_1__pO(this, p_speed,    l_speed) {
+function WeaponProperties__m_setSpeed_1__pO__xBasicDecimal(this, p_speed,    l_speed) {
     l_speed = p_speed
     WeaponProperties__uset_speed(this, l_speed)
     return 0

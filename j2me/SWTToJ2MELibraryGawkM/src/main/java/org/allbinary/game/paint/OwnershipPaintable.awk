@@ -83,7 +83,7 @@ function OwnershipPaintable__new_0(    this) {
     return this
     return 0
 }
-function OwnershipPaintable__m_updateMeasurement_1__pO(this, p_graphics,    l_graphics, l_font) {
+function OwnershipPaintable__m_updateMeasurement_1__pO__xGraphics(this, p_graphics,    l_graphics, l_font) {
     l_graphics = p_graphics
     l_font = jm_getFont_0(l_graphics)
     if ((jexc != 0)) {
@@ -104,7 +104,7 @@ function OwnershipPaintable__m_updateMeasurement_1__pO(this, p_graphics,    l_gr
     return 0
     return 0
 }
-function OwnershipPaintable__m_setBasicColorP_1__pO(this, p_basicColor,    l_basicColor) {
+function OwnershipPaintable__m_setBasicColorP_1__pO__xBasicColor(this, p_basicColor,    l_basicColor) {
     l_basicColor = p_basicColor
     OwnershipPaintable__uset_basicColor(this, l_basicColor)
     OwnershipPaintable__uset_color(this, jm_intValue_0(l_basicColor))
@@ -119,9 +119,9 @@ function OwnershipPaintable__m_getBasicColorP_0(this) {
     return 0
     return 0
 }
-function OwnershipPaintable__m_paint_1__pO(this, p_graphics,    l_graphics, l_halfWidth, l_height) {
+function OwnershipPaintable__m_paint_1__pO__xGraphics(this, p_graphics,    l_graphics, l_halfWidth, l_height) {
     l_graphics = p_graphics
-    jm_process_1__hO(OwnershipPaintable__uget_myFontProcessor(this), l_graphics)
+    jm_process_1__hO__xGraphics(OwnershipPaintable__uget_myFontProcessor(this), l_graphics)
     if ((jexc != 0)) {
         return 0
     }

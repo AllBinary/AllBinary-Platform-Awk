@@ -103,7 +103,7 @@ function CurrentlyPressedTouchButtonSingletonDebug__s_getInstance_0() {
     return 0
     return 0
 }
-function CurrentlyPressedTouchButtonSingletonDebug__m_appendTouchButtonInput_2__pSO(this, p_append, p_touchButtonInput,    l_append, l_touchButtonInput, l_stringBuffer) {
+function CurrentlyPressedTouchButtonSingletonDebug__m_appendTouchButtonInput_2__pSO__xString_TouchButtonInput(this, p_append, p_touchButtonInput,    l_append, l_touchButtonInput, l_stringBuffer) {
     l_append = p_append
     l_touchButtonInput = p_touchButtonInput
     l_stringBuffer = StringMaker__new_0()
@@ -168,45 +168,45 @@ function CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndNotFired_0(this)
     return 0
     return 0
 }
-function CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired_1__pO(this, p_touchButtonInput,    l_touchButtonInput) {
+function CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired_1__pO__xTouchButtonInput(this, p_touchButtonInput,    l_touchButtonInput) {
     l_touchButtonInput = p_touchButtonInput
-    jm_appendTouchButtonInput_2__hSO(this, CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED(this), l_touchButtonInput)
+    jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput(this, CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED(this), l_touchButtonInput)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired2_1__pO(this, p_touchButtonInput,    l_touchButtonInput) {
+function CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired2_1__pO__xTouchButtonInput(this, p_touchButtonInput,    l_touchButtonInput) {
     l_touchButtonInput = p_touchButtonInput
-    jm_appendTouchButtonInput_2__hSO(this, CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED_2(this), l_touchButtonInput)
+    jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput(this, CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED_2(this), l_touchButtonInput)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFiredAssociated_1__pO(this, p_touchButtonInput,    l_touchButtonInput) {
+function CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFiredAssociated_1__pO__xTouchButtonInput(this, p_touchButtonInput,    l_touchButtonInput) {
     l_touchButtonInput = p_touchButtonInput
-    jm_appendTouchButtonInput_2__hSO(this, CurrentlyPressedTouchButtonSingletonDebug__uget_ASSOCIATED_RELEASED_AND_FIRED(this), l_touchButtonInput)
+    jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput(this, CurrentlyPressedTouchButtonSingletonDebug__uget_ASSOCIATED_RELEASED_AND_FIRED(this), l_touchButtonInput)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndFired_1__pO(this, p_touchButtonInput,    l_touchButtonInput) {
+function CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndFired_1__pO__xTouchButtonInput(this, p_touchButtonInput,    l_touchButtonInput) {
     l_touchButtonInput = p_touchButtonInput
-    jm_appendTouchButtonInput_2__hSO(this, CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_FIRED(this), l_touchButtonInput)
+    jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput(this, CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_FIRED(this), l_touchButtonInput)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndNotFired_1__pO(this, p_touchButtonInput,    l_touchButtonInput) {
+function CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndNotFired_1__pO__xTouchButtonInput(this, p_touchButtonInput,    l_touchButtonInput) {
     l_touchButtonInput = p_touchButtonInput
-    jm_appendTouchButtonInput_2__hSO(this, CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_NOT_FIRED(this), l_touchButtonInput)
+    jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput(this, CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_NOT_FIRED(this), l_touchButtonInput)
     if ((jexc != 0)) {
         return 0
     }
@@ -231,9 +231,9 @@ function CurrentlyPressedTouchButtonSingletonDebug__m_removeAt_1__pI(this, p_ind
     return 0
     return 0
 }
-function CurrentlyPressedTouchButtonSingletonDebug__m_remove_1__pO(this, p_touchButtonInput,    l_touchButtonInput, l_isRemoved) {
+function CurrentlyPressedTouchButtonSingletonDebug__m_remove_1__pO__xTouchButtonInput(this, p_touchButtonInput,    l_touchButtonInput, l_isRemoved) {
     l_touchButtonInput = p_touchButtonInput
-    l_isRemoved = CurrentlyPressedTouchButtonSingleton__m_remove_1__hO(this, l_touchButtonInput)
+    l_isRemoved = CurrentlyPressedTouchButtonSingleton__m_remove_1__hO__xTouchButtonInput(this, l_touchButtonInput)
     if ((jexc != 0)) {
         return 0
     }
@@ -249,9 +249,9 @@ function CurrentlyPressedTouchButtonSingletonDebug__m_remove_1__pO(this, p_touch
     return 0
     return 0
 }
-function CurrentlyPressedTouchButtonSingletonDebug__m_add_1__pO(this, p_touchButtonInput,    l_touchButtonInput) {
+function CurrentlyPressedTouchButtonSingletonDebug__m_add_1__pO__xTouchButtonInput(this, p_touchButtonInput,    l_touchButtonInput) {
     l_touchButtonInput = p_touchButtonInput
-    CurrentlyPressedTouchButtonSingleton__m_add_1__hO(this, l_touchButtonInput)
+    CurrentlyPressedTouchButtonSingleton__m_add_1__hO__xTouchButtonInput(this, l_touchButtonInput)
     if ((jexc != 0)) {
         return 0
     }

@@ -96,7 +96,7 @@ function BasicEventHandler__m_toString_0(this,    l_stringBuffer, l_LISTENER, l_
             if ((jexc != 0)) {
                 break
             }
-            jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), l_eventListenerInterface))
+            jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xEventListenerInterface(StringUtil__s_getInstance_0(), l_eventListenerInterface))
             if ((jexc != 0)) {
                 break
             }
@@ -109,7 +109,7 @@ function BasicEventHandler__m_toString_0(this,    l_stringBuffer, l_LISTENER, l_
             if ((jexc != 0)) {
                 break
             }
-            jm_put_4__hSOSU(BasicEventHandler__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_TOSTRING(l_commonStrings), l_e)
+            jm_put_4__hSOSU__xString_0_String_0(BasicEventHandler__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_TOSTRING(l_commonStrings), l_e)
             if ((jexc != 0)) {
                 break
             }
@@ -134,10 +134,10 @@ function BasicEventHandler__m_removeAllListeners_0(this) {
     return 0
     return 0
 }
-function BasicEventHandler__m_addListenerSingleThreaded_1__pO(this, p_eventListenerInterface,    l_eventListenerInterface) {
+function BasicEventHandler__m_addListenerSingleThreaded_1__pO__xEventListenerInterface(this, p_eventListenerInterface,    l_eventListenerInterface) {
     l_eventListenerInterface = p_eventListenerInterface
-    if (jt(jnot(jm_contains_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)))) {
-        jm_add_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
+    if (jt(jnot(jm_contains_1__hO__xEventListenerInterface(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)))) {
+        jm_add_1__hO__xEventListenerInterface(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
         if ((jexc != 0)) {
             return 0
         }
@@ -145,10 +145,10 @@ function BasicEventHandler__m_addListenerSingleThreaded_1__pO(this, p_eventListe
     return 0
     return 0
 }
-function BasicEventHandler__m_addListenerInterface_1__pO(this, p_eventListenerInterface,    l_eventListenerInterface) {
+function BasicEventHandler__m_addListenerInterface_1__pO__xEventListenerInterface(this, p_eventListenerInterface,    l_eventListenerInterface) {
     l_eventListenerInterface = p_eventListenerInterface
-    if (jt(jnot(jm_contains_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)))) {
-        jm_add_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
+    if (jt(jnot(jm_contains_1__hO__xEventListenerInterface(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)))) {
+        jm_add_1__hO__xEventListenerInterface(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
         if ((jexc != 0)) {
             return 0
         }
@@ -156,25 +156,25 @@ function BasicEventHandler__m_addListenerInterface_1__pO(this, p_eventListenerIn
     return 0
     return 0
 }
-function BasicEventHandler__m_removeListenerSingleThreaded_1__pO(this, p_eventListenerInterface,    l_eventListenerInterface) {
+function BasicEventHandler__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface(this, p_eventListenerInterface,    l_eventListenerInterface) {
     l_eventListenerInterface = p_eventListenerInterface
-    jm_remove_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
+    jm_remove_1__hO__xEventListenerInterface(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function BasicEventHandler__m_removeListener_1__pO(this, p_eventListenerInterface,    l_eventListenerInterface) {
+function BasicEventHandler__m_removeListener_1__pO__xEventListenerInterface(this, p_eventListenerInterface,    l_eventListenerInterface) {
     l_eventListenerInterface = p_eventListenerInterface
-    jm_remove_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
+    jm_remove_1__hO__xEventListenerInterface(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function BasicEventHandler__m_fireEvent_1__pO(this, p_eventObject,    l_eventObject, l_index, l_eventListenerInterface, l_e, l_commonStrings) {
+function BasicEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject(this, p_eventObject,    l_eventObject, l_index, l_eventListenerInterface, l_e, l_commonStrings) {
     l_eventObject = p_eventObject
     l_index = 0
     l_eventListenerInterface = 0
@@ -184,7 +184,7 @@ function BasicEventHandler__m_fireEvent_1__pO(this, p_eventObject,    l_eventObj
             if ((jexc != 0)) {
                 break
             }
-            jm_process_2__hOO(this, l_eventObject, l_eventListenerInterface)
+            jm_process_2__hOO__xAllBinaryEventObject_EventListenerInterface(this, l_eventObject, l_eventListenerInterface)
             if ((jexc != 0)) {
                 break
             }
@@ -197,7 +197,7 @@ function BasicEventHandler__m_fireEvent_1__pO(this, p_eventObject,    l_eventObj
             if ((jexc != 0)) {
                 break
             }
-            jm_put_4__hSOSU(BasicEventHandler__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e)
+            jm_put_4__hSOSU__xString_0_String_0(BasicEventHandler__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e)
             if ((jexc != 0)) {
                 break
             }
@@ -213,10 +213,10 @@ function BasicEventHandler__m_fireEvent_1__pO(this, p_eventObject,    l_eventObj
     return 0
     return 0
 }
-function BasicEventHandler__m_process_2__pOO(this, p_eventObject, p_eventListenerInterface,    l_eventObject, l_eventListenerInterface) {
+function BasicEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface(this, p_eventObject, p_eventListenerInterface,    l_eventObject, l_eventListenerInterface) {
     l_eventObject = p_eventObject
     l_eventListenerInterface = p_eventListenerInterface
-    jm_onEvent_1__hO(l_eventListenerInterface, l_eventObject)
+    jm_onEvent_1__hO__xAllBinaryEventObject(l_eventListenerInterface, l_eventObject)
     if ((jexc != 0)) {
         return 0
     }

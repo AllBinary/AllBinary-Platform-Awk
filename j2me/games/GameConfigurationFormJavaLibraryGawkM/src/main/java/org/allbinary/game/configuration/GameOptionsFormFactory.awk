@@ -72,7 +72,7 @@ function GameOptionsFormFactory__s_getInstance_0() {
     return 0
     return 0
 }
-function GameOptionsFormFactory__m_init_4__pOSOO(this, p_commandListener, p_title, p_backgrounBasicColor, p_foregroundBasicColor,    l_commandListener, l_title, l_backgrounBasicColor, l_foregroundBasicColor, l_e, l_commonStrings) {
+function GameOptionsFormFactory__m_init_4__pOSOO__xCommandListener_String_BasicColor_BasicColor(this, p_commandListener, p_title, p_backgrounBasicColor, p_foregroundBasicColor,    l_commandListener, l_title, l_backgrounBasicColor, l_foregroundBasicColor, l_e, l_commonStrings) {
     l_commandListener = p_commandListener
     l_title = p_title
     l_backgrounBasicColor = p_backgrounBasicColor
@@ -88,7 +88,7 @@ function GameOptionsFormFactory__m_init_4__pOSOO(this, p_commandListener, p_titl
         if ((jexc != 0)) {
             return 0
         }
-        jm_put_4__hSOSU(GameOptionsFormFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_INIT(l_commonStrings), l_e)
+        jm_put_4__hSOSU__xString_0_String_0(GameOptionsFormFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_INIT(l_commonStrings), l_e)
         if ((jexc != 0)) {
             return 0
         }

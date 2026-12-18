@@ -73,7 +73,7 @@ function GeographicMapCellPathHistoryInfo__m_getPreviousGeographicMapCellPositio
     return 0
     return 0
 }
-function GeographicMapCellPathHistoryInfo__m_setPreviousGeographicMapCellPosition_1__pO(this, p_previousGeographicMapCellPosition,    l_previousGeographicMapCellPosition) {
+function GeographicMapCellPathHistoryInfo__m_setPreviousGeographicMapCellPosition_1__pO__xGeographicMapCellPosition(this, p_previousGeographicMapCellPosition,    l_previousGeographicMapCellPosition) {
     l_previousGeographicMapCellPosition = p_previousGeographicMapCellPosition
     GeographicMapCellPathHistoryInfo__uset_previousGeographicMapCellPosition(this, l_previousGeographicMapCellPosition)
     return 0
@@ -84,7 +84,7 @@ function GeographicMapCellPathHistoryInfo__m_getPreviousOnPathGeographicMapCellP
     return 0
     return 0
 }
-function GeographicMapCellPathHistoryInfo__m_setPreviousOnPathGeographicMapCellPosition_1__pO(this, p_previousOnPathGeographicMapCellPosition,    l_previousOnPathGeographicMapCellPosition) {
+function GeographicMapCellPathHistoryInfo__m_setPreviousOnPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition(this, p_previousOnPathGeographicMapCellPosition,    l_previousOnPathGeographicMapCellPosition) {
     l_previousOnPathGeographicMapCellPosition = p_previousOnPathGeographicMapCellPosition
     GeographicMapCellPathHistoryInfo__uset_previousOnPathGeographicMapCellPosition(this, l_previousOnPathGeographicMapCellPosition)
     return 0
@@ -95,7 +95,7 @@ function GeographicMapCellPathHistoryInfo__m_getNextUnvisitedOnPathGeographicMap
     return 0
     return 0
 }
-function GeographicMapCellPathHistoryInfo__m_setNextUnvisitedOnPathGeographicMapCellPosition_1__pO(this, p_nextUnvisitedOnPathGeographicMapCellPosition,    l_nextUnvisitedOnPathGeographicMapCellPosition) {
+function GeographicMapCellPathHistoryInfo__m_setNextUnvisitedOnPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition(this, p_nextUnvisitedOnPathGeographicMapCellPosition,    l_nextUnvisitedOnPathGeographicMapCellPosition) {
     l_nextUnvisitedOnPathGeographicMapCellPosition = p_nextUnvisitedOnPathGeographicMapCellPosition
     GeographicMapCellPathHistoryInfo__uset_nextUnvisitedOnPathGeographicMapCellPosition(this, l_nextUnvisitedOnPathGeographicMapCellPosition)
     return 0
@@ -106,7 +106,7 @@ function GeographicMapCellPathHistoryInfo__m_getNextOnPathGeographicMapCellPosit
     return 0
     return 0
 }
-function GeographicMapCellPathHistoryInfo__m_setNextOnPathGeographicMapCellPosition_1__pO(this, p_nextOnPathGeographicMapCellPosition,    l_nextOnPathGeographicMapCellPosition) {
+function GeographicMapCellPathHistoryInfo__m_setNextOnPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition(this, p_nextOnPathGeographicMapCellPosition,    l_nextOnPathGeographicMapCellPosition) {
     l_nextOnPathGeographicMapCellPosition = p_nextOnPathGeographicMapCellPosition
     GeographicMapCellPathHistoryInfo__uset_nextOnPathGeographicMapCellPosition(this, l_nextOnPathGeographicMapCellPosition)
     return 0
@@ -117,7 +117,7 @@ function GeographicMapCellPathHistoryInfo__m_getNextChosenOnPathGeographicMapCel
     return 0
     return 0
 }
-function GeographicMapCellPathHistoryInfo__m_setNextChosenOnPathGeographicMapCellPosition_1__pO(this, p_nextChosenOnPathGeographicMapCellPosition,    l_nextChosenOnPathGeographicMapCellPosition) {
+function GeographicMapCellPathHistoryInfo__m_setNextChosenOnPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition(this, p_nextChosenOnPathGeographicMapCellPosition,    l_nextChosenOnPathGeographicMapCellPosition) {
     l_nextChosenOnPathGeographicMapCellPosition = p_nextChosenOnPathGeographicMapCellPosition
     GeographicMapCellPathHistoryInfo__uset_nextChosenOnPathGeographicMapCellPosition(this, l_nextChosenOnPathGeographicMapCellPosition)
     return 0

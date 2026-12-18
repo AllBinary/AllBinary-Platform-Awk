@@ -47,16 +47,16 @@ function MotionInputMappingEventListener__new_0(    this) {
     return this
     return 0
 }
-function MotionInputMappingEventListener__m_onEvent_1__pO(this, p_eventObject,    l_eventObject) {
+function MotionInputMappingEventListener__m_onEvent_1__pO__xAllBinaryEventObject(this, p_eventObject,    l_eventObject) {
     l_eventObject = p_eventObject
-    ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
+    ForcedLogUtil__s_log_2__hSO__xString_0(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function MotionInputMappingEventListener__m_onInputMappingEvent_1__pO(this, p_inputMappingEvent,    l_inputMappingEvent) {
+function MotionInputMappingEventListener__m_onInputMappingEvent_1__pO__xInputMappingEvent(this, p_inputMappingEvent,    l_inputMappingEvent) {
     l_inputMappingEvent = p_inputMappingEvent
     return 0
     return 0

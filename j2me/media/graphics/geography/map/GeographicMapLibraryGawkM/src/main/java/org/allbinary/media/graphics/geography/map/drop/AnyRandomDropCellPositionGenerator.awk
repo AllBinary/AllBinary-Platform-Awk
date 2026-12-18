@@ -56,7 +56,7 @@ function AnyRandomDropCellPositionGenerator__new_0(    this) {
     return this
     return 0
 }
-function AnyRandomDropCellPositionGenerator__m_update_2__pOO(this, p_allBinaryGameLayerManager, p_geographicMapInterface,    l_allBinaryGameLayerManager, l_geographicMapInterface, l_basicGeographicMapCellPositionFactory, l_randomFactory, l_tiledLayer, l_total, l_randomColumn, l_randomRow, l_geographicMapCellPosition, l_index, jfirst_N71238) {
+function AnyRandomDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap(this, p_allBinaryGameLayerManager, p_geographicMapInterface,    l_allBinaryGameLayerManager, l_geographicMapInterface, l_basicGeographicMapCellPositionFactory, l_randomFactory, l_tiledLayer, l_total, l_randomColumn, l_randomRow, l_geographicMapCellPosition, l_index, jfirst_N71238) {
     l_allBinaryGameLayerManager = p_allBinaryGameLayerManager
     l_geographicMapInterface = p_geographicMapInterface
     AnyRandomDropCellPositionGenerator__uset_geographicMapInterface(this, l_geographicMapInterface)
@@ -98,8 +98,8 @@ function AnyRandomDropCellPositionGenerator__m_update_2__pOO(this, p_allBinaryGa
         if ((jexc != 0)) {
             break
         }
-        if (jt(jm_isDropAllowedAt_1__hO(this, l_geographicMapCellPosition))) {
-            jm_add_1__hO(AnyRandomDropCellPositionGenerator__uget_list(this), l_geographicMapCellPosition)
+        if (jt(jm_isDropAllowedAt_1__hO__xGeographicMapCellPosition(this, l_geographicMapCellPosition))) {
+            jm_add_1__hO__xGeographicMapCellPosition(AnyRandomDropCellPositionGenerator__uget_list(this), l_geographicMapCellPosition)
             if ((jexc != 0)) {
                 break
             }
@@ -111,7 +111,7 @@ function AnyRandomDropCellPositionGenerator__m_update_2__pOO(this, p_allBinaryGa
     return 0
     return 0
 }
-function AnyRandomDropCellPositionGenerator__m_processTick_1__pO(this, p_allBinaryLayerManager,    l_allBinaryLayerManager) {
+function AnyRandomDropCellPositionGenerator__m_processTick_1__pO__xAllBinaryLayerManager(this, p_allBinaryLayerManager,    l_allBinaryLayerManager) {
     l_allBinaryLayerManager = p_allBinaryLayerManager
     return 0
     return 0

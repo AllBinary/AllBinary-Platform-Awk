@@ -59,9 +59,9 @@ function HighScoresCanvasInputProcessor__m_close_0(this) {
     return 0
     return 0
 }
-function HighScoresCanvasInputProcessor__m_onPressGameKeyEvent_1__pO(this, p_gameKeyEvent,    l_gameKeyEvent) {
+function HighScoresCanvasInputProcessor__m_onPressGameKeyEvent_1__pO__xGameKeyEvent(this, p_gameKeyEvent,    l_gameKeyEvent) {
     l_gameKeyEvent = p_gameKeyEvent
-    PlayerGameInput__m_onPressGameKeyEvent_1__hO(this, l_gameKeyEvent)
+    PlayerGameInput__m_onPressGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
     if ((jexc != 0)) {
         return 0
     }
@@ -72,9 +72,9 @@ function HighScoresCanvasInputProcessor__m_onPressGameKeyEvent_1__pO(this, p_gam
     return 0
     return 0
 }
-function HighScoresCanvasInputProcessor__m_onDownGameKeyEvent_1__pO(this, p_gameKeyEvent,    l_gameKeyEvent) {
+function HighScoresCanvasInputProcessor__m_onDownGameKeyEvent_1__pO__xGameKeyEvent(this, p_gameKeyEvent,    l_gameKeyEvent) {
     l_gameKeyEvent = p_gameKeyEvent
-    PlayerGameInput__m_onDownGameKeyEvent_1__hO(this, l_gameKeyEvent)
+    PlayerGameInput__m_onDownGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
     if ((jexc != 0)) {
         return 0
     }
@@ -85,9 +85,9 @@ function HighScoresCanvasInputProcessor__m_onDownGameKeyEvent_1__pO(this, p_game
     return 0
     return 0
 }
-function HighScoresCanvasInputProcessor__m_onUpGameKeyEvent_1__pO(this, p_gameKeyEvent,    l_gameKeyEvent) {
+function HighScoresCanvasInputProcessor__m_onUpGameKeyEvent_1__pO__xGameKeyEvent(this, p_gameKeyEvent,    l_gameKeyEvent) {
     l_gameKeyEvent = p_gameKeyEvent
-    PlayerGameInput__m_onUpGameKeyEvent_1__hO(this, l_gameKeyEvent)
+    PlayerGameInput__m_onUpGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
     if ((jexc != 0)) {
         return 0
     }
@@ -98,7 +98,7 @@ function HighScoresCanvasInputProcessor__m_onUpGameKeyEvent_1__pO(this, p_gameKe
     return 0
     return 0
 }
-function HighScoresCanvasInputProcessor__m_paint_1__pO(this, p_graphics,    l_graphics) {
+function HighScoresCanvasInputProcessor__m_paint_1__pO__xGraphics(this, p_graphics,    l_graphics) {
     l_graphics = p_graphics
     return 0
     return 0

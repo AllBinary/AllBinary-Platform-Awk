@@ -62,11 +62,11 @@ function SimpleGeographicMap__init_6(this, p_id, p_name, p_cellTypeIdToGeographi
     SimpleGeographicMap__uset_name(this, l_name)
     SimpleGeographicMap__uset_cellTypeIdToGeographicMapCellType(this, l_cellTypeIdToGeographicMapCellType)
     SimpleGeographicMap__uset_tiledLayer(this, l_tiledLayer)
-    jm_setBackgroundBasicColor_1__hO(this, l_backgroundBasicColor)
+    jm_setBackgroundBasicColor_1__hO__xBasicColor(this, l_backgroundBasicColor)
     if ((jexc != 0)) {
         return 0
     }
-    jm_setForegroundBasicColor_1__hO(this, l_foregroundBasicColor)
+    jm_setForegroundBasicColor_1__hO__xBasicColor(this, l_foregroundBasicColor)
     if ((jexc != 0)) {
         return 0
     }
@@ -102,7 +102,7 @@ function SimpleGeographicMap__m_getAllBinaryTiledLayer_0(this) {
     return 0
     return 0
 }
-function SimpleGeographicMap__m_getCellTypeAt_1__pO(this, p_cellPosition,    l_cellPosition, l_i_column, l_i_row, l_cellTypeId) {
+function SimpleGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition(this, p_cellPosition,    l_cellPosition, l_i_column, l_i_row, l_cellTypeId) {
     l_cellPosition = p_cellPosition
     l_i_column = jm_getColumn_0(l_cellPosition)
     if ((jexc != 0)) {
@@ -137,7 +137,7 @@ function SimpleGeographicMap__m_getForegroundBasicColor_0(this) {
     return 0
     return 0
 }
-function SimpleGeographicMap__m_setForegroundBasicColor_1__pO(this, p_foregroundBasicColor,    l_foregroundBasicColor) {
+function SimpleGeographicMap__m_setForegroundBasicColor_1__pO__xBasicColor(this, p_foregroundBasicColor,    l_foregroundBasicColor) {
     l_foregroundBasicColor = p_foregroundBasicColor
     SimpleGeographicMap__uset_foregroundBasicColor(this, l_foregroundBasicColor)
     return 0
@@ -148,7 +148,7 @@ function SimpleGeographicMap__m_getBackgroundBasicColor_0(this) {
     return 0
     return 0
 }
-function SimpleGeographicMap__m_setBackgroundBasicColor_1__pO(this, p_backgroundBasicColor,    l_backgroundBasicColor) {
+function SimpleGeographicMap__m_setBackgroundBasicColor_1__pO__xBasicColor(this, p_backgroundBasicColor,    l_backgroundBasicColor) {
     l_backgroundBasicColor = p_backgroundBasicColor
     SimpleGeographicMap__uset_backgroundBasicColor(this, l_backgroundBasicColor)
     return 0

@@ -55,12 +55,12 @@ function GameAdStateBase__new_1(p_adConfiguration,    this) {
     return this
     return 0
 }
-function GameAdStateBase__m_initViewArray_1__pA(this, p_viewArray,    l_viewArray) {
+function GameAdStateBase__m_initViewArray_1__pA__xAnyA(this, p_viewArray,    l_viewArray) {
     l_viewArray = p_viewArray
     return 0
     return 0
 }
-function GameAdStateBase__m_onStart_1__pO(this, p_anyType,    l_anyType) {
+function GameAdStateBase__m_onStart_1__pO__xAny(this, p_anyType,    l_anyType) {
     l_anyType = p_anyType
     jm_init_0(this)
     if ((jexc != 0)) {
@@ -92,16 +92,16 @@ function GameAdStateBase__m_hide_0(this) {
     return 0
     return 0
 }
-function GameAdStateBase__m_onEvent_1__pO(this, p_eventObject,    l_eventObject) {
+function GameAdStateBase__m_onEvent_1__pO__xAllBinaryEventObject(this, p_eventObject,    l_eventObject) {
     l_eventObject = p_eventObject
-    ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
+    ForcedLogUtil__s_log_2__hSO__xString_0(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function GameAdStateBase__m_processAdState_2__pOO(this, p_gameState, p_gameType,    l_gameState, l_gameType) {
+function GameAdStateBase__m_processAdState_2__pOO__xGameState_GameType(this, p_gameState, p_gameType,    l_gameState, l_gameType) {
     l_gameState = p_gameState
     l_gameType = p_gameType
     return 0

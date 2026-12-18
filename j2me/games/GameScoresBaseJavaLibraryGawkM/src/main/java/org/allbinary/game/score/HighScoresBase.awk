@@ -53,7 +53,7 @@ function HighScoresBase__new_0(    this) {
     return this
     return 0
 }
-function HighScoresBase__m_fetchHighScores_2__pOO(this, p_gameInfo, p_highScoresResultsListener,    l_gameInfo, l_highScoresResultsListener) {
+function HighScoresBase__m_fetchHighScores_2__pOO__xGameInfo_HighScoresResultsListener(this, p_gameInfo, p_highScoresResultsListener,    l_gameInfo, l_highScoresResultsListener) {
     l_gameInfo = p_gameInfo
     l_highScoresResultsListener = p_highScoresResultsListener
     jthrow(RuntimeException__new_0())
@@ -63,7 +63,7 @@ function HighScoresBase__m_fetchHighScores_2__pOO(this, p_gameInfo, p_highScores
     return 0
     return 0
 }
-function HighScoresBase__m_fetchHighScoresPreload_3__pOOZ(this, p_gameInfo, p_highScoresResultsListener, p_preload,    l_gameInfo, l_highScoresResultsListener, l_preload) {
+function HighScoresBase__m_fetchHighScoresPreload_3__pOOZ__xGameInfo_HighScoresResultsListener_boolean(this, p_gameInfo, p_highScoresResultsListener, p_preload,    l_gameInfo, l_highScoresResultsListener, l_preload) {
     l_gameInfo = p_gameInfo
     l_highScoresResultsListener = p_highScoresResultsListener
     l_preload = p_preload

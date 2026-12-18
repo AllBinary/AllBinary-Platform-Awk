@@ -60,17 +60,17 @@ function NullEmulatorView__new_0(    this) {
     return this
     return 0
 }
-function NullEmulatorView__m_setMidlet_1__pO(this, p_midlet,    l_midlet) {
+function NullEmulatorView__m_setMidlet_1__pO__xMIDlet(this, p_midlet,    l_midlet) {
     l_midlet = p_midlet
     return 0
     return 0
 }
-function NullEmulatorView__m_onEmulatorInitComplete_1__pO(this, p_midletActivity,    l_midletActivity) {
+function NullEmulatorView__m_onEmulatorInitComplete_1__pO__xAny(this, p_midletActivity,    l_midletActivity) {
     l_midletActivity = p_midletActivity
     return 0
     return 0
 }
-function NullEmulatorView__m_onSetDisplayable_1__pO(this, p_displayable,    l_displayable) {
+function NullEmulatorView__m_onSetDisplayable_1__pO__xDisplayable(this, p_displayable,    l_displayable) {
     l_displayable = p_displayable
     return 0
     return 0

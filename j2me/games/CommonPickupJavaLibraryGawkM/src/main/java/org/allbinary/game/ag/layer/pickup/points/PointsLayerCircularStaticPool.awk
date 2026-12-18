@@ -37,7 +37,7 @@ function PointsLayerCircularStaticPool__init_2(this, p_allbinaryLayerFactoryInte
         return 0
     }
     PointsLayerCircularStaticPool__initFields(this)
-    AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI(this, l_allbinaryLayerFactoryInterface, l_total)
+    AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI__xAllBinaryLayerFactoryInterface_int(this, l_allbinaryLayerFactoryInterface, l_total)
     if ((jexc != 0)) {
         return 0
     }
@@ -54,14 +54,14 @@ function PointsLayerCircularStaticPool__new_2(p_allbinaryLayerFactoryInterface, 
     return this
     return 0
 }
-function PointsLayerCircularStaticPool__m_visit_1__pO(this, p_sourceLayerInterface,    l_sourceLayerInterface, l_pointsLayer, l_scoreableInterface) {
+function PointsLayerCircularStaticPool__m_visit_1__pO__xAllBinaryLayer(this, p_sourceLayerInterface,    l_sourceLayerInterface, l_pointsLayer, l_scoreableInterface) {
     l_sourceLayerInterface = p_sourceLayerInterface
     l_pointsLayer = jm_getNextInstance_0(this)
     if ((jexc != 0)) {
         return 0
     }
     l_scoreableInterface = l_sourceLayerInterface
-    jm_visit_1__hO(l_pointsLayer, l_scoreableInterface)
+    jm_visit_1__hO__xScoreableInterface(l_pointsLayer, l_scoreableInterface)
     if ((jexc != 0)) {
         return 0
     }

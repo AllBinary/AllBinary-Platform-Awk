@@ -72,7 +72,7 @@ function ImageRotationUtil__new_0(    this) {
     return this
     return 0
 }
-function ImageRotationUtil__m_createRotatedImage_2__pOI(this, p_originalImage, p_rotationInDegrees,    l_originalImage, l_rotationInDegrees) {
+function ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int(this, p_originalImage, p_rotationInDegrees,    l_originalImage, l_rotationInDegrees) {
     l_originalImage = p_originalImage
     l_rotationInDegrees = p_rotationInDegrees
     return l_originalImage

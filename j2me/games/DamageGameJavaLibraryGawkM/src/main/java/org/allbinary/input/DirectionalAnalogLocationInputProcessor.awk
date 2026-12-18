@@ -104,7 +104,7 @@ function DirectionalAnalogLocationInputProcessor__init_1(this, p_inputProcessorA
         if ((jexc != 0)) {
             return 0
         }
-        jm_put_4__hSOSU(DirectionalAnalogLocationInputProcessor__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings), l_e)
+        jm_put_4__hSOSU__xString_0_String_0(DirectionalAnalogLocationInputProcessor__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings), l_e)
         if ((jexc != 0)) {
             return 0
         }
@@ -125,7 +125,7 @@ function DirectionalAnalogLocationInputProcessor__new_1(p_inputProcessorArray,  
     return this
     return 0
 }
-function DirectionalAnalogLocationInputProcessor__m_process_2__pOO(this, p_allbinaryLayerManager, p_analogLocationInput,    l_allbinaryLayerManager, l_analogLocationInput, l_customGPoint, l_x, l_y, l_leftTrigger, l_rightTrigger, l_e, l_commonStrings) {
+function DirectionalAnalogLocationInputProcessor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInput(this, p_allbinaryLayerManager, p_analogLocationInput,    l_allbinaryLayerManager, l_analogLocationInput, l_customGPoint, l_x, l_y, l_leftTrigger, l_rightTrigger, l_e, l_commonStrings) {
     l_allbinaryLayerManager = p_allbinaryLayerManager
     l_analogLocationInput = p_analogLocationInput
     while (1) {
@@ -151,35 +151,35 @@ function DirectionalAnalogLocationInputProcessor__m_process_2__pOO(this, p_allbi
             break
         }
         if (jt(jb((l_x < 0)))) {
-            jm_processAnalog_3__hOOI(jr_aget(DirectionalAnalogLocationInputProcessor__uget_inputProcessorArray(this), jm_getKey_0(DirectionalAnalogLocationInputProcessor__uget_leftGameKeyEvent(this))), l_allbinaryLayerManager, DirectionalAnalogLocationInputProcessor__uget_leftGameKeyEvent(this), l_x)
+            jm_processAnalog_3__hOOI__xAllBinaryLayerManager_0_int(jr_aget(DirectionalAnalogLocationInputProcessor__uget_inputProcessorArray(this), jm_getKey_0(DirectionalAnalogLocationInputProcessor__uget_leftGameKeyEvent(this))), l_allbinaryLayerManager, DirectionalAnalogLocationInputProcessor__uget_leftGameKeyEvent(this), l_x)
             if ((jexc != 0)) {
                 break
             }
         } else if (jt(jb((l_x > 0)))) {
-            jm_processAnalog_3__hOOI(jr_aget(DirectionalAnalogLocationInputProcessor__uget_inputProcessorArray(this), jm_getKey_0(DirectionalAnalogLocationInputProcessor__uget_rightGameKeyEvent(this))), l_allbinaryLayerManager, DirectionalAnalogLocationInputProcessor__uget_rightGameKeyEvent(this), l_x)
+            jm_processAnalog_3__hOOI__xAllBinaryLayerManager_0_int(jr_aget(DirectionalAnalogLocationInputProcessor__uget_inputProcessorArray(this), jm_getKey_0(DirectionalAnalogLocationInputProcessor__uget_rightGameKeyEvent(this))), l_allbinaryLayerManager, DirectionalAnalogLocationInputProcessor__uget_rightGameKeyEvent(this), l_x)
             if ((jexc != 0)) {
                 break
             }
         }
         if (jt(jb((l_y < 0)))) {
-            jm_processAnalog_3__hOOI(jr_aget(DirectionalAnalogLocationInputProcessor__uget_inputProcessorArray(this), jm_getKey_0(DirectionalAnalogLocationInputProcessor__uget_downGameKeyEvent(this))), l_allbinaryLayerManager, DirectionalAnalogLocationInputProcessor__uget_downGameKeyEvent(this), l_y)
+            jm_processAnalog_3__hOOI__xAllBinaryLayerManager_0_int(jr_aget(DirectionalAnalogLocationInputProcessor__uget_inputProcessorArray(this), jm_getKey_0(DirectionalAnalogLocationInputProcessor__uget_downGameKeyEvent(this))), l_allbinaryLayerManager, DirectionalAnalogLocationInputProcessor__uget_downGameKeyEvent(this), l_y)
             if ((jexc != 0)) {
                 break
             }
         } else if (jt(jb((l_y > 0)))) {
-            jm_processAnalog_3__hOOI(jr_aget(DirectionalAnalogLocationInputProcessor__uget_inputProcessorArray(this), jm_getKey_0(DirectionalAnalogLocationInputProcessor__uget_upGameKeyEvent(this))), l_allbinaryLayerManager, DirectionalAnalogLocationInputProcessor__uget_upGameKeyEvent(this), l_y)
+            jm_processAnalog_3__hOOI__xAllBinaryLayerManager_0_int(jr_aget(DirectionalAnalogLocationInputProcessor__uget_inputProcessorArray(this), jm_getKey_0(DirectionalAnalogLocationInputProcessor__uget_upGameKeyEvent(this))), l_allbinaryLayerManager, DirectionalAnalogLocationInputProcessor__uget_upGameKeyEvent(this), l_y)
             if ((jexc != 0)) {
                 break
             }
         }
         if (jt(jb((l_leftTrigger > 0)))) {
-            jm_processAnalog_3__hOOI(jr_aget(DirectionalAnalogLocationInputProcessor__uget_inputProcessorArray(this), jm_getKey_0(DirectionalAnalogLocationInputProcessor__uget_leftTriggerGameKeyEvent(this))), l_allbinaryLayerManager, DirectionalAnalogLocationInputProcessor__uget_leftTriggerGameKeyEvent(this), l_leftTrigger)
+            jm_processAnalog_3__hOOI__xAllBinaryLayerManager_0_int(jr_aget(DirectionalAnalogLocationInputProcessor__uget_inputProcessorArray(this), jm_getKey_0(DirectionalAnalogLocationInputProcessor__uget_leftTriggerGameKeyEvent(this))), l_allbinaryLayerManager, DirectionalAnalogLocationInputProcessor__uget_leftTriggerGameKeyEvent(this), l_leftTrigger)
             if ((jexc != 0)) {
                 break
             }
         }
         if (jt(jb((l_rightTrigger > 0)))) {
-            jm_processAnalog_3__hOOI(jr_aget(DirectionalAnalogLocationInputProcessor__uget_inputProcessorArray(this), jm_getKey_0(DirectionalAnalogLocationInputProcessor__uget_rightTriggerGameKeyEvent(this))), l_allbinaryLayerManager, DirectionalAnalogLocationInputProcessor__uget_rightTriggerGameKeyEvent(this), l_rightTrigger)
+            jm_processAnalog_3__hOOI__xAllBinaryLayerManager_0_int(jr_aget(DirectionalAnalogLocationInputProcessor__uget_inputProcessorArray(this), jm_getKey_0(DirectionalAnalogLocationInputProcessor__uget_rightTriggerGameKeyEvent(this))), l_allbinaryLayerManager, DirectionalAnalogLocationInputProcessor__uget_rightTriggerGameKeyEvent(this), l_rightTrigger)
             if ((jexc != 0)) {
                 break
             }
@@ -193,7 +193,7 @@ function DirectionalAnalogLocationInputProcessor__m_process_2__pOO(this, p_allbi
         if ((jexc != 0)) {
             return 0
         }
-        jm_put_4__hSOSU(DirectionalAnalogLocationInputProcessor__uget_logUtil(this), jr_str(jr_lit("jls_827c77105f609f82")), this, jgetf_PROCESS(l_commonStrings), l_e)
+        jm_put_4__hSOSU__xString_0_String_0(DirectionalAnalogLocationInputProcessor__uget_logUtil(this), jr_str(jr_lit("jls_827c77105f609f82")), this, jgetf_PROCESS(l_commonStrings), l_e)
         if ((jexc != 0)) {
             return 0
         }

@@ -66,11 +66,11 @@ function LocalPlayerBuildingEventHandler__s_getInstance_0() {
     return 0
     return 0
 }
-function LocalPlayerBuildingEventHandler__m_process_2__pOO(this, p_eventObject, p_eventListenerInterface,    l_eventObject, l_eventListenerInterface, l_buildingEventListenerInterface) {
+function LocalPlayerBuildingEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface(this, p_eventObject, p_eventListenerInterface,    l_eventObject, l_eventListenerInterface, l_buildingEventListenerInterface) {
     l_eventObject = p_eventObject
     l_eventListenerInterface = p_eventListenerInterface
     l_buildingEventListenerInterface = (l_eventListenerInterface)
-    jm_onBuildingEvent_1__hO(l_buildingEventListenerInterface, l_eventObject)
+    jm_onBuildingEvent_1__hO__xRTSLayerEvent(l_buildingEventListenerInterface, l_eventObject)
     if ((jexc != 0)) {
         return 0
     }

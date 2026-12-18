@@ -78,7 +78,7 @@ function ResourceRelativeRelationshipFactory__m_getResourceRelativeRelationshipL
     return 0
     return 0
 }
-function ResourceRelativeRelationshipFactory__m_addResourceRelativeRelationship_2__pSO(this, p_resource, p_hardPoint,    l_resource, l_hardPoint, l_list) {
+function ResourceRelativeRelationshipFactory__m_addResourceRelativeRelationship_2__pSO__xString_RelativeRelationship(this, p_resource, p_hardPoint,    l_resource, l_hardPoint, l_list) {
     l_resource = p_resource
     l_hardPoint = p_hardPoint
     l_list = jm_getResourceRelativeRelationshipList_1__hS(this, l_resource)
@@ -91,11 +91,11 @@ function ResourceRelativeRelationshipFactory__m_addResourceRelativeRelationship_
             return 0
         }
     }
-    jm_add_1__hO(l_list, l_hardPoint)
+    jm_add_1__hO__xRelativeRelationship(l_list, l_hardPoint)
     if ((jexc != 0)) {
         return 0
     }
-    jm_put_2__hSO(ResourceRelativeRelationshipFactory__uget_hashtable(this), l_resource, l_list)
+    jm_put_2__hSO__xString_BasicArrayList(ResourceRelativeRelationshipFactory__uget_hashtable(this), l_resource, l_list)
     if ((jexc != 0)) {
         return 0
     }

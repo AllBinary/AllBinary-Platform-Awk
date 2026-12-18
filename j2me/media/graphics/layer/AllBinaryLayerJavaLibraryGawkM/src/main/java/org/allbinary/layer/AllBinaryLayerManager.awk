@@ -70,21 +70,21 @@ function AllBinaryLayerManager__m_getLayerProcessorArray_0(this) {
     return 0
     return 0
 }
-function AllBinaryLayerManager__m_setLayerProcessorArray_1__pA(this, p_layerProcessorArray,    l_layerProcessorArray) {
+function AllBinaryLayerManager__m_setLayerProcessorArray_1__pA__xLayerProcessorA(this, p_layerProcessorArray,    l_layerProcessorArray) {
     l_layerProcessorArray = p_layerProcessorArray
     AllBinaryLayerManager__uset_basicLayerProcessorArray(this, l_layerProcessorArray)
     return 0
     return 0
 }
-function AllBinaryLayerManager__m_log_0(this,    l_size, l_index, jfirst_N70008, l_layerProcessorInterface) {
+function AllBinaryLayerManager__m_log_0(this,    l_size, l_index, jfirst_N70023, l_layerProcessorInterface) {
     l_size = jr_alen(AllBinaryLayerManager__uget_basicLayerProcessorArray(this))
     l_index = 0
-    jfirst_N70008 = 1
+    jfirst_N70023 = 1
     while (1) {
-        if ((!jfirst_N70008)) {
+        if ((!jfirst_N70023)) {
             l_index = ji((l_index + 1))
         }
-        jfirst_N70008 = 0
+        jfirst_N70023 = 0
         if ((!jt(jb((l_index < l_size))))) {
             break
         }
@@ -99,14 +99,14 @@ function AllBinaryLayerManager__m_log_0(this,    l_size, l_index, jfirst_N70008,
     return 0
     return 0
 }
-function AllBinaryLayerManager__m_append_1__pO(this, p_layerInterface,    l_layerInterface) {
+function AllBinaryLayerManager__m_append_1__pO__xAllBinaryLayer(this, p_layerInterface,    l_layerInterface) {
     l_layerInterface = p_layerInterface
-    if (jt(jnot(jm_contains_1__hO(this, l_layerInterface)))) {
-        jm_appendProcessors_1__hO(this, l_layerInterface)
+    if (jt(jnot(jm_contains_1__hO__xAllBinaryLayer(this, l_layerInterface)))) {
+        jm_appendProcessors_1__hO__xAllBinaryLayer(this, l_layerInterface)
         if ((jexc != 0)) {
             return 0
         }
-        LayerManager__m_append_1__hO(this, l_layerInterface)
+        LayerManager__m_append_1__hO__xAllBinaryLayer(this, l_layerInterface)
         if ((jexc != 0)) {
             return 0
         }
@@ -114,15 +114,15 @@ function AllBinaryLayerManager__m_append_1__pO(this, p_layerInterface,    l_laye
     return 0
     return 0
 }
-function AllBinaryLayerManager__m_appendAt_2__pOI(this, p_layerInterface, p_index,    l_layerInterface, l_index) {
+function AllBinaryLayerManager__m_appendAt_2__pOI__xAllBinaryLayer_int(this, p_layerInterface, p_index,    l_layerInterface, l_index) {
     l_layerInterface = p_layerInterface
     l_index = p_index
-    if (jt(jnot(jm_contains_1__hO(this, l_layerInterface)))) {
-        jm_appendProcessors_1__hO(this, l_layerInterface)
+    if (jt(jnot(jm_contains_1__hO__xAllBinaryLayer(this, l_layerInterface)))) {
+        jm_appendProcessors_1__hO__xAllBinaryLayer(this, l_layerInterface)
         if ((jexc != 0)) {
             return 0
         }
-        LayerManager__m_appendAt_2__hOI(this, l_layerInterface, l_index)
+        LayerManager__m_appendAt_2__hOI__xAllBinaryLayer_int(this, l_layerInterface, l_index)
         if ((jexc != 0)) {
             return 0
         }
@@ -130,9 +130,9 @@ function AllBinaryLayerManager__m_appendAt_2__pOI(this, p_layerInterface, p_inde
     return 0
     return 0
 }
-function AllBinaryLayerManager__m_appendProcessors_1__pO(this, p_layerInterface,    l_layerInterface, l_layerProcessorInterface, l_index, jfirst_N70619) {
+function AllBinaryLayerManager__m_appendProcessors_1__pO__xAllBinaryLayer(this, p_layerInterface,    l_layerInterface, l_layerProcessorInterface, l_index, jfirst_N70634) {
     l_layerInterface = p_layerInterface
-    jm_setLayerInterface_1__hO(AllBinaryLayerManager__uget_createLayerManagerEvent(this), l_layerInterface)
+    jm_setLayerInterface_1__hO__xAllBinaryLayer(AllBinaryLayerManager__uget_createLayerManagerEvent(this), l_layerInterface)
     if ((jexc != 0)) {
         return 0
     }
@@ -142,9 +142,9 @@ function AllBinaryLayerManager__m_appendProcessors_1__pO(this, p_layerInterface,
     }
     l_layerProcessorInterface = 0
     l_index = jr_alen(AllBinaryLayerManager__uget_basicLayerProcessorArray(this))
-    jfirst_N70619 = 1
+    jfirst_N70634 = 1
     while (1) {
-        jfirst_N70619 = 0
+        jfirst_N70634 = 0
         if ((!jt(jb(((l_index = ji(l_index - 1)) >= 0))))) {
             break
         }
@@ -152,8 +152,8 @@ function AllBinaryLayerManager__m_appendProcessors_1__pO(this, p_layerInterface,
         if ((jexc != 0)) {
             break
         }
-        if (jt(jm_isProcessorLayer_1__hO(l_layerProcessorInterface, l_layerInterface))) {
-            jm_append_1__hO(jm_getLayerManager_0(l_layerProcessorInterface), l_layerInterface)
+        if (jt(jm_isProcessorLayer_1__hO__xAllBinaryLayer(l_layerProcessorInterface, l_layerInterface))) {
+            jm_append_1__hO__xAllBinaryLayer(jm_getLayerManager_0(l_layerProcessorInterface), l_layerInterface)
             if ((jexc != 0)) {
                 break
             }
@@ -165,9 +165,9 @@ function AllBinaryLayerManager__m_appendProcessors_1__pO(this, p_layerInterface,
     return 0
     return 0
 }
-function AllBinaryLayerManager__m_remove_1__pO(this, p_layerInterface,    l_layerInterface, l_layerProcessorInterface, l_index, jfirst_N70987) {
+function AllBinaryLayerManager__m_remove_1__pO__xAllBinaryLayer(this, p_layerInterface,    l_layerInterface, l_layerProcessorInterface, l_index, jfirst_N71002) {
     l_layerInterface = p_layerInterface
-    jm_setLayerInterface_1__hO(AllBinaryLayerManager__uget_deleteLayerManagerEvent(this), l_layerInterface)
+    jm_setLayerInterface_1__hO__xAllBinaryLayer(AllBinaryLayerManager__uget_deleteLayerManagerEvent(this), l_layerInterface)
     if ((jexc != 0)) {
         return 0
     }
@@ -177,9 +177,9 @@ function AllBinaryLayerManager__m_remove_1__pO(this, p_layerInterface,    l_laye
     }
     l_layerProcessorInterface = 0
     l_index = jr_alen(AllBinaryLayerManager__uget_basicLayerProcessorArray(this))
-    jfirst_N70987 = 1
+    jfirst_N71002 = 1
     while (1) {
-        jfirst_N70987 = 0
+        jfirst_N71002 = 0
         if ((!jt(jb(((l_index = ji(l_index - 1)) >= 0))))) {
             break
         }
@@ -187,7 +187,7 @@ function AllBinaryLayerManager__m_remove_1__pO(this, p_layerInterface,    l_laye
         if ((jexc != 0)) {
             break
         }
-        jm_remove_1__hO(jm_getLayerManager_0(l_layerProcessorInterface), l_layerInterface)
+        jm_remove_1__hO__xAllBinaryLayer(jm_getLayerManager_0(l_layerProcessorInterface), l_layerInterface)
         if ((jexc != 0)) {
             break
         }
@@ -195,23 +195,23 @@ function AllBinaryLayerManager__m_remove_1__pO(this, p_layerInterface,    l_laye
     if ((jexc != 0)) {
         return 0
     }
-    LayerManager__m_remove_1__hO(this, l_layerInterface)
+    LayerManager__m_remove_1__hO__xAllBinaryLayer(this, l_layerInterface)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function AllBinaryLayerManager__m_process_0(this,    l_layerProcessorInterface, l_size, l_index, jfirst_N71317) {
+function AllBinaryLayerManager__m_process_0(this,    l_layerProcessorInterface, l_size, l_index, jfirst_N71332) {
     l_layerProcessorInterface = 0
     l_size = jr_alen(AllBinaryLayerManager__uget_basicLayerProcessorArray(this))
     l_index = 0
-    jfirst_N71317 = 1
+    jfirst_N71332 = 1
     while (1) {
-        if ((!jfirst_N71317)) {
+        if ((!jfirst_N71332)) {
             l_index = ji((l_index + 1))
         }
-        jfirst_N71317 = 0
+        jfirst_N71332 = 0
         if ((!jt(jb((l_index < l_size))))) {
             break
         }
@@ -230,16 +230,16 @@ function AllBinaryLayerManager__m_process_0(this,    l_layerProcessorInterface, 
     return 0
     return 0
 }
-function AllBinaryLayerManager__m_cleanup_0(this,    l_layerProcessorInterface, l_size, l_index, jfirst_N71574) {
+function AllBinaryLayerManager__m_cleanup_0(this,    l_layerProcessorInterface, l_size, l_index, jfirst_N71589) {
     l_layerProcessorInterface = 0
     l_size = jr_alen(AllBinaryLayerManager__uget_basicLayerProcessorArray(this))
     l_index = 0
-    jfirst_N71574 = 1
+    jfirst_N71589 = 1
     while (1) {
-        if ((!jfirst_N71574)) {
+        if ((!jfirst_N71589)) {
             l_index = ji((l_index + 1))
         }
-        jfirst_N71574 = 0
+        jfirst_N71589 = 0
         if ((!jt(jb((l_index < l_size))))) {
             break
         }

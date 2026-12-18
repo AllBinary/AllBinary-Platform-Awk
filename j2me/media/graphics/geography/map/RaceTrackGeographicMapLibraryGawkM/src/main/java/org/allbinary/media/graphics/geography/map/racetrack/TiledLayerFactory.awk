@@ -47,7 +47,7 @@ function TiledLayerFactory__new_0(    this) {
     return this
     return 0
 }
-function TiledLayerFactory__m_getInstance_1__pO(this, p_raceTrackData,    l_raceTrackData, l_mapArray) {
+function TiledLayerFactory__m_getInstance_1__pO__xRaceTrackData(this, p_raceTrackData,    l_raceTrackData, l_mapArray) {
     l_raceTrackData = p_raceTrackData
     l_mapArray = jm_getMapArray_0(l_raceTrackData)
     if ((jexc != 0)) {
@@ -57,7 +57,7 @@ function TiledLayerFactory__m_getInstance_1__pO(this, p_raceTrackData,    l_race
     return 0
     return 0
 }
-function TiledLayerFactory__m_getMiniInstance_1__pO(this, p_raceTrackData,    l_raceTrackData, l_mapArray) {
+function TiledLayerFactory__m_getMiniInstance_1__pO__xRaceTrackData(this, p_raceTrackData,    l_raceTrackData, l_mapArray) {
     l_raceTrackData = p_raceTrackData
     l_mapArray = jm_getMapArray_0(l_raceTrackData)
     if ((jexc != 0)) {

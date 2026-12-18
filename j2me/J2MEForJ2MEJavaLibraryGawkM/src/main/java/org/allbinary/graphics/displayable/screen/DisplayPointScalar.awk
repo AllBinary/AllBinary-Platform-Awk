@@ -78,7 +78,7 @@ function DisplayPointScalar__m_processY_1__pI(this, p_value,    l_value) {
     return 0
     return 0
 }
-function DisplayPointScalar__m_process_1__pO(this, p_point,    l_point) {
+function DisplayPointScalar__m_process_1__pO__xGPoint(this, p_point,    l_point) {
     l_point = p_point
     return l_point
     return 0

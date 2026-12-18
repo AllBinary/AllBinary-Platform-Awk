@@ -68,7 +68,7 @@ function NullRTSLayer__m_getName_0(this) {
     return 0
     return 0
 }
-function NullRTSLayer__m_processInput_1__pO(this, p_layerManager,    l_layerManager) {
+function NullRTSLayer__m_processInput_1__pO__xAllBinaryLayerManager(this, p_layerManager,    l_layerManager) {
     l_layerManager = p_layerManager
     jthrow(RuntimeException__new_0())
     if ((jexc != 0)) {
@@ -101,7 +101,7 @@ function NullRTSLayer__m_getCurrentScrollSelectionForm_0(this) {
     return 0
     return 0
 }
-function NullRTSLayer__m_setCurrentScrollSelectionForm_1__pO(this, p_currentScrollSelectionForm,    l_currentScrollSelectionForm) {
+function NullRTSLayer__m_setCurrentScrollSelectionForm_1__pO__xScrollSelectionForm(this, p_currentScrollSelectionForm,    l_currentScrollSelectionForm) {
     l_currentScrollSelectionForm = p_currentScrollSelectionForm
     jthrow(RuntimeException__new_0())
     if ((jexc != 0)) {
@@ -126,7 +126,7 @@ function NullRTSLayer__m_getPlayerGameInput_0(this) {
     return 0
     return 0
 }
-function NullRTSLayer__m_onEvent_1__pO(this, p_eventObject,    l_eventObject) {
+function NullRTSLayer__m_onEvent_1__pO__xAllBinaryEventObject(this, p_eventObject,    l_eventObject) {
     l_eventObject = p_eventObject
     jthrow(RuntimeException__new_0())
     if ((jexc != 0)) {
@@ -135,7 +135,7 @@ function NullRTSLayer__m_onEvent_1__pO(this, p_eventObject,    l_eventObject) {
     return 0
     return 0
 }
-function NullRTSLayer__m_onDestroyed_1__pO(this, p_destroyedEvent,    l_destroyedEvent) {
+function NullRTSLayer__m_onDestroyed_1__pO__xDestroyedEvent(this, p_destroyedEvent,    l_destroyedEvent) {
     l_destroyedEvent = p_destroyedEvent
     jthrow(RuntimeException__new_0())
     if ((jexc != 0)) {
@@ -144,7 +144,7 @@ function NullRTSLayer__m_onDestroyed_1__pO(this, p_destroyedEvent,    l_destroye
     return 0
     return 0
 }
-function NullRTSLayer__m_processTick_1__pO(this, p_allBinaryLayerManager,    l_allBinaryLayerManager) {
+function NullRTSLayer__m_processTick_1__pO__xAllBinaryLayerManager(this, p_allBinaryLayerManager,    l_allBinaryLayerManager) {
     l_allBinaryLayerManager = p_allBinaryLayerManager
     jthrow(RuntimeException__new_0())
     if ((jexc != 0)) {
@@ -166,7 +166,7 @@ function NullRTSLayer__m_getRTSFormInput_0(this) {
     return 0
     return 0
 }
-function NullRTSLayer__m_add_1__pO(this, p_sound,    l_sound) {
+function NullRTSLayer__m_add_1__pO__xSound(this, p_sound,    l_sound) {
     l_sound = p_sound
     jthrow(RuntimeException__new_0())
     if ((jexc != 0)) {

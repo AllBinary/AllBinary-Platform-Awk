@@ -111,11 +111,11 @@ function AbFileSystem__m_readAsString_1__pS(this, p_fileName,    l_fileName, l_b
     if ((jexc != 0)) {
         return 0
     }
-    return jm_readAsString_2__hSA(this, l_fileName, l_bytes)
+    return jm_readAsString_2__hSA__xString_byteA(this, l_fileName, l_bytes)
     return 0
     return 0
 }
-function AbFileSystem__m_readAsString_2__pSA(this, p_fileName, p_bytes,    l_fileName, l_bytes, l_closeable, l_idFile, l_size, l_e, jsave_N70581) {
+function AbFileSystem__m_readAsString_2__pSA__xString_byteA(this, p_fileName, p_bytes,    l_fileName, l_bytes, l_closeable, l_idFile, l_size, l_e, jsave_N70581) {
     l_fileName = p_fileName
     l_bytes = p_bytes
     l_closeable = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())
@@ -128,7 +128,7 @@ function AbFileSystem__m_readAsString_2__pSA(this, p_fileName, p_bytes,    l_fil
             break
         }
         l_closeable = l_idFile
-        l_size = jm_read_1__hA(l_idFile, l_bytes)
+        l_size = jm_read_1__hA__xbyteA(l_idFile, l_bytes)
         if ((jexc != 0)) {
             break
         }
@@ -140,14 +140,14 @@ function AbFileSystem__m_readAsString_2__pSA(this, p_fileName, p_bytes,    l_fil
     if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
         l_e = jexc
         jexc = 0
-        jm_put_4__hSOSU(AbFileSystem__uget_logUtil(this), jgetf_EXCEPTION(AbFileSystem__uget_commonStrings(this)), this, jr_str(jr_lit("jls_44caf6cd209b48f2")), l_e)
+        jm_put_4__hSOSU__xString_0_String_0(AbFileSystem__uget_logUtil(this), jgetf_EXCEPTION(AbFileSystem__uget_commonStrings(this)), this, jr_str(jr_lit("jls_44caf6cd209b48f2")), l_e)
         if ((jexc != 0)) {
             return 0
         }
     }
     jsave_N70581 = jexc
     jexc = 0
-    jm_close_1__hO(this, l_closeable)
+    jm_close_1__hO__xAny(this, l_closeable)
     if ((jexc != 0)) {
         return 0
     }
@@ -161,7 +161,7 @@ function AbFileSystem__m_readAsString_2__pSA(this, p_fileName, p_bytes,    l_fil
     return 0
     return 0
 }
-function AbFileSystem__m_close_1__pO(this, p_closeable,    l_closeable, l_inputStream, l_e) {
+function AbFileSystem__m_close_1__pO__xAny(this, p_closeable,    l_closeable, l_inputStream, l_e) {
     l_closeable = p_closeable
     while (1) {
         if (jt(jb((l_closeable != 0)))) {
@@ -177,7 +177,7 @@ function AbFileSystem__m_close_1__pO(this, p_closeable,    l_closeable, l_inputS
     if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
         l_e = jexc
         jexc = 0
-        jm_put_4__hSOSU(AbFileSystem__uget_logUtil(this), jgetf_EXCEPTION(AbFileSystem__uget_commonStrings(this)), this, jgetf_CLOSE(AbFileSystem__uget_commonStrings(this)), l_e)
+        jm_put_4__hSOSU__xString_0_String_0(AbFileSystem__uget_logUtil(this), jgetf_EXCEPTION(AbFileSystem__uget_commonStrings(this)), this, jgetf_CLOSE(AbFileSystem__uget_commonStrings(this)), l_e)
         if ((jexc != 0)) {
             return 0
         }

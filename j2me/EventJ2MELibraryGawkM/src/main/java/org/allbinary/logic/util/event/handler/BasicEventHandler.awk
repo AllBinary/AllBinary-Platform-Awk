@@ -73,7 +73,7 @@ function BasicEventHandler__m_removeAllListeners_0(this) {
     return 0
     return 0
 }
-function BasicEventHandler__m_addListeners_1__pO(this, p_vector,    l_vector, l_eventListenerInterface, l_size, l_index, jfirst_N68515) {
+function BasicEventHandler__m_addListeners_1__pO__xBasicArrayList(this, p_vector,    l_vector, l_eventListenerInterface, l_size, l_index, jfirst_N68515) {
     l_vector = p_vector
     l_eventListenerInterface = 0
     l_size = jm_size_0(l_vector)
@@ -94,7 +94,7 @@ function BasicEventHandler__m_addListeners_1__pO(this, p_vector,    l_vector, l_
         if ((jexc != 0)) {
             break
         }
-        jm_addListenerInterface_1__hO(this, l_eventListenerInterface)
+        jm_addListenerInterface_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
         if ((jexc != 0)) {
             break
         }
@@ -105,7 +105,7 @@ function BasicEventHandler__m_addListeners_1__pO(this, p_vector,    l_vector, l_
     return 0
     return 0
 }
-function BasicEventHandler__m_removeListeners_1__pO(this, p_vector,    l_vector, l_eventListenerInterface, l_size, l_index, jfirst_N68815) {
+function BasicEventHandler__m_removeListeners_1__pO__xBasicArrayList(this, p_vector,    l_vector, l_eventListenerInterface, l_size, l_index, jfirst_N68815) {
     l_vector = p_vector
     l_eventListenerInterface = 0
     l_size = jm_size_0(l_vector)
@@ -126,7 +126,7 @@ function BasicEventHandler__m_removeListeners_1__pO(this, p_vector,    l_vector,
         if ((jexc != 0)) {
             break
         }
-        jm_removeListener_1__hO(this, l_eventListenerInterface)
+        jm_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
         if ((jexc != 0)) {
             break
         }
@@ -137,10 +137,10 @@ function BasicEventHandler__m_removeListeners_1__pO(this, p_vector,    l_vector,
     return 0
     return 0
 }
-function BasicEventHandler__m_addListenerSingleThreaded_1__pO(this, p_eventListenerInterface,    l_eventListenerInterface) {
+function BasicEventHandler__m_addListenerSingleThreaded_1__pO__xEventListenerInterface(this, p_eventListenerInterface,    l_eventListenerInterface) {
     l_eventListenerInterface = p_eventListenerInterface
-    if (jt(jnot(jm_contains_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)))) {
-        jm_add_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
+    if (jt(jnot(jm_contains_1__hO__xEventListenerInterface(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)))) {
+        jm_add_1__hO__xEventListenerInterface(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
         if ((jexc != 0)) {
             return 0
         }
@@ -148,10 +148,10 @@ function BasicEventHandler__m_addListenerSingleThreaded_1__pO(this, p_eventListe
     return 0
     return 0
 }
-function BasicEventHandler__m_addListenerInterface_1__pO(this, p_eventListenerInterface,    l_eventListenerInterface) {
+function BasicEventHandler__m_addListenerInterface_1__pO__xEventListenerInterface(this, p_eventListenerInterface,    l_eventListenerInterface) {
     l_eventListenerInterface = p_eventListenerInterface
-    if (jt(jnot(jm_contains_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)))) {
-        jm_add_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
+    if (jt(jnot(jm_contains_1__hO__xEventListenerInterface(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)))) {
+        jm_add_1__hO__xEventListenerInterface(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
         if ((jexc != 0)) {
             return 0
         }
@@ -159,25 +159,25 @@ function BasicEventHandler__m_addListenerInterface_1__pO(this, p_eventListenerIn
     return 0
     return 0
 }
-function BasicEventHandler__m_removeListenerSingleThreaded_1__pO(this, p_eventListenerInterface,    l_eventListenerInterface) {
+function BasicEventHandler__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface(this, p_eventListenerInterface,    l_eventListenerInterface) {
     l_eventListenerInterface = p_eventListenerInterface
-    jm_remove_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
+    jm_remove_1__hO__xEventListenerInterface(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function BasicEventHandler__m_removeListener_1__pO(this, p_eventListenerInterface,    l_eventListenerInterface) {
+function BasicEventHandler__m_removeListener_1__pO__xEventListenerInterface(this, p_eventListenerInterface,    l_eventListenerInterface) {
     l_eventListenerInterface = p_eventListenerInterface
-    jm_remove_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
+    jm_remove_1__hO__xEventListenerInterface(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function BasicEventHandler__m_fireEvent_1__pO(this, p_eventObject,    l_eventObject, l_eventListenerInterface, l_index, l_e) {
+function BasicEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject(this, p_eventObject,    l_eventObject, l_eventListenerInterface, l_index, l_e) {
     l_eventObject = p_eventObject
     l_eventListenerInterface = 0
     l_index = 0
@@ -187,7 +187,7 @@ function BasicEventHandler__m_fireEvent_1__pO(this, p_eventObject,    l_eventObj
             if ((jexc != 0)) {
                 break
             }
-            jm_process_2__hOO(this, l_eventObject, l_eventListenerInterface)
+            jm_process_2__hOO__xAllBinaryEventObject_EventListenerInterface(this, l_eventObject, l_eventListenerInterface)
             if ((jexc != 0)) {
                 break
             }
@@ -196,7 +196,7 @@ function BasicEventHandler__m_fireEvent_1__pO(this, p_eventObject,    l_eventObj
         if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
             l_e = jexc
             jexc = 0
-            jm_put_4__hSOSU(BasicEventHandler__uget_logUtil(this), jgetf_EXCEPTION(BasicEventHandler__uget_commonStrings(this)), this, jgetf_FIRE_EVENT(BasicEventHandler__uget_eventStrings(this)), l_e)
+            jm_put_4__hSOSU__xString_0_String_0(BasicEventHandler__uget_logUtil(this), jgetf_EXCEPTION(BasicEventHandler__uget_commonStrings(this)), this, jgetf_FIRE_EVENT(BasicEventHandler__uget_eventStrings(this)), l_e)
             if ((jexc != 0)) {
                 break
             }
@@ -212,10 +212,10 @@ function BasicEventHandler__m_fireEvent_1__pO(this, p_eventObject,    l_eventObj
     return 0
     return 0
 }
-function BasicEventHandler__m_process_2__pOO(this, p_eventObject, p_eventListenerInterface,    l_eventObject, l_eventListenerInterface) {
+function BasicEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface(this, p_eventObject, p_eventListenerInterface,    l_eventObject, l_eventListenerInterface) {
     l_eventObject = p_eventObject
     l_eventListenerInterface = p_eventListenerInterface
-    jm_onEvent_1__hO(l_eventListenerInterface, l_eventObject)
+    jm_onEvent_1__hO__xAllBinaryEventObject(l_eventListenerInterface, l_eventObject)
     if ((jexc != 0)) {
         return 0
     }
@@ -261,7 +261,7 @@ function BasicEventHandler__m_toString_0(this,    l_stringBuffer, l_eventListene
         if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
             l_e = jexc
             jexc = 0
-            jm_put_4__hSOSU(BasicEventHandler__uget_logUtil(this), jgetf_EXCEPTION(BasicEventHandler__uget_commonStrings(this)), this, jgetf_TOSTRING(BasicEventHandler__uget_commonStrings(this)), l_e)
+            jm_put_4__hSOSU__xString_0_String_0(BasicEventHandler__uget_logUtil(this), jgetf_EXCEPTION(BasicEventHandler__uget_commonStrings(this)), this, jgetf_TOSTRING(BasicEventHandler__uget_commonStrings(this)), l_e)
             if ((jexc != 0)) {
                 break
             }

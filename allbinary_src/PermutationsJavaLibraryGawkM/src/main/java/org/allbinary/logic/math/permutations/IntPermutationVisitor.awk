@@ -41,13 +41,13 @@ function IntPermutationVisitor__new_1(p_data,    this) {
     return this
     return 0
 }
-function IntPermutationVisitor__m_visit_1__pO(this, p_anyType,    l_anyType) {
+function IntPermutationVisitor__m_visit_1__pO__xAny(this, p_anyType,    l_anyType) {
     l_anyType = p_anyType
     jm_delete_2__hII(IntPermutationVisitor__uget_stringBuilder(this), 0, jm_length_0(IntPermutationVisitor__uget_stringBuilder(this)))
     if ((jexc != 0)) {
         return 0
     }
-    jm_print_2__hAO(this, IntPermutationVisitor__uget_data(this), IntPermutationVisitor__uget_stringBuilder(this))
+    jm_print_2__hAO__x0_StringMaker(this, IntPermutationVisitor__uget_data(this), IntPermutationVisitor__uget_stringBuilder(this))
     if ((jexc != 0)) {
         return 0
     }
@@ -55,20 +55,20 @@ function IntPermutationVisitor__m_visit_1__pO(this, p_anyType,    l_anyType) {
     return 0
     return 0
 }
-function IntPermutationVisitor__m_print_1__pA(this, p_data,    l_data, l_stringBuilder) {
+function IntPermutationVisitor__m_print_1__pA__xintA(this, p_data,    l_data, l_stringBuilder) {
     l_data = p_data
     l_stringBuilder = StringMaker__new_0()
     if ((jexc != 0)) {
         return 0
     }
-    jm_print_2__hAO(this, l_data, l_stringBuilder)
+    jm_print_2__hAO__xintA_StringMaker(this, l_data, l_stringBuilder)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function IntPermutationVisitor__m_print_2__pAO(this, p_data, p_stringBuilder,    l_data, l_stringBuilder, l_commonSeps, l_size, l_i, jfirst_N67422) {
+function IntPermutationVisitor__m_print_2__pAO__xintA_StringMaker(this, p_data, p_stringBuilder,    l_data, l_stringBuilder, l_commonSeps, l_size, l_i, jfirst_N67422) {
     l_data = p_data
     l_stringBuilder = p_stringBuilder
     l_commonSeps = CommonSeps__s_getInstance_0()

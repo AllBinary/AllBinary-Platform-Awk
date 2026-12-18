@@ -75,7 +75,7 @@ function MakeCountedPartsSingletonArrayFactory__s_getInstance_0() {
     return 0
     return 0
 }
-function MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA(this, p_partInterfaceArray,    l_partInterfaceArray, l_index, jfirst_N69594, l_countedBasicArrayList, l_layerInterfaceFactoryInterface, l_size, jfirst_N69846, l_stringBuffer, l_commonStrings, l_newPartInterfaceArray, l_newSize, jfirst_N70449) {
+function MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA__xPartInterfaceA(this, p_partInterfaceArray,    l_partInterfaceArray, l_index, jfirst_N69594, l_countedBasicArrayList, l_layerInterfaceFactoryInterface, l_size, jfirst_N69846, l_stringBuffer, l_commonStrings, l_newPartInterfaceArray, l_newSize, jfirst_N70449) {
     l_partInterfaceArray = p_partInterfaceArray
     MakeCountedPartsSingletonArrayFactory__uset_list(this, BasicArrayListD__new_0())
     if ((jexc != 0)) {
@@ -122,7 +122,7 @@ function MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA(this, p_partI
         if ((jexc != 0)) {
             break
         }
-        jm_add_1__hO(MakeCountedPartsSingletonArrayFactory__uget_list(this), CountedLayerInterfaceFactoryPart__new_2(0, l_layerInterfaceFactoryInterface))
+        jm_add_1__hO__xCountedLayerInterfaceFactoryPart(MakeCountedPartsSingletonArrayFactory__uget_list(this), CountedLayerInterfaceFactoryPart__new_2(0, l_layerInterfaceFactoryInterface))
         if ((jexc != 0)) {
             break
         }
@@ -154,7 +154,7 @@ function MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA(this, p_partI
     if ((jexc != 0)) {
         return 0
     }
-    jm_putF_3__hSOS(MakeCountedPartsSingletonArrayFactory__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_GET_INSTANCE(l_commonStrings))
+    jm_putF_3__hSOS__xString_0_String(MakeCountedPartsSingletonArrayFactory__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_GET_INSTANCE(l_commonStrings))
     if ((jexc != 0)) {
         return 0
     }

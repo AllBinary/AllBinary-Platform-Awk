@@ -47,11 +47,11 @@ function BasicRandomAIFactory__new_0(    this) {
     return this
     return 0
 }
-function BasicRandomAIFactory__m_getInstance_3__pOOO(this, p_hashtable, p_ownerLayerInterface, p_gameInput,    l_hashtable, l_ownerLayerInterface, l_gameInput, l_visitor, l_inputProbability) {
+function BasicRandomAIFactory__m_getInstance_3__pOOO__xABHashtable_AllBinaryLayer_GameInput(this, p_hashtable, p_ownerLayerInterface, p_gameInput,    l_hashtable, l_ownerLayerInterface, l_gameInput, l_visitor, l_inputProbability) {
     l_hashtable = p_hashtable
     l_ownerLayerInterface = p_ownerLayerInterface
     l_gameInput = p_gameInput
-    l_visitor = jm_get_1__hO(l_hashtable, BasicAI__sget_AI_VISITOR())
+    l_visitor = jm_get_1__hO__xAny(l_hashtable, BasicAI__sget_AI_VISITOR())
     if ((jexc != 0)) {
         return 0
     }
@@ -61,7 +61,7 @@ function BasicRandomAIFactory__m_getInstance_3__pOOO(this, p_hashtable, p_ownerL
             return 0
         }
     }
-    l_inputProbability = jm_get_1__hO(l_hashtable, InputProbability__sget_INPUT_PROBABILITY())
+    l_inputProbability = jm_get_1__hO__xAny(l_hashtable, InputProbability__sget_INPUT_PROBABILITY())
     if ((jexc != 0)) {
         return 0
     }

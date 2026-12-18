@@ -84,7 +84,7 @@ function GameCanvasPauseRunnable__m_processLoopSleep_0(this,    l_features, l_is
         if ((jexc != 0)) {
             return 0
         }
-        jm_put_4__hSOSU(GameCanvasPauseRunnable__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e)
+        jm_put_4__hSOSU__xString_0_String_0(GameCanvasPauseRunnable__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e)
         if ((jexc != 0)) {
             return 0
         }

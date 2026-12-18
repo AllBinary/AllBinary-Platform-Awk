@@ -54,7 +54,7 @@ function InputMappingEvent__new_1(p_anyType,    this) {
     return this
     return 0
 }
-function InputMappingEvent__m_setInputToGameKeyMapping_1__pO(this, p_inputToGameKeyMapping,    l_inputToGameKeyMapping) {
+function InputMappingEvent__m_setInputToGameKeyMapping_1__pO__xInputToGameKeyMapping(this, p_inputToGameKeyMapping,    l_inputToGameKeyMapping) {
     l_inputToGameKeyMapping = p_inputToGameKeyMapping
     InputMappingEvent__uset_inputToGameKeyMapping(this, l_inputToGameKeyMapping)
     return 0

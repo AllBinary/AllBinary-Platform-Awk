@@ -60,7 +60,7 @@ function ImageCaptionIndexedAnimationFactory__init_11(this, p_captionImage, p_sp
     }
     ImageCaptionIndexedAnimationFactory__initFields(this)
     if (jt(jb((l_animationBehaviorFactory == AnimationBehaviorFactory__s_getInstance_0())))) {
-        ForcedLogUtil__s_log_2__hSO(jr_str(jr_lit("jls_1fe83860bc76887c")), this)
+        ForcedLogUtil__s_log_2__hSO__xString_0(jr_str(jr_lit("jls_1fe83860bc76887c")), this)
         if ((jexc != 0)) {
             return 0
         }
@@ -91,7 +91,7 @@ function ImageCaptionIndexedAnimationFactory__new_11(p_captionImage, p_spriteMov
 }
 function ImageCaptionIndexedAnimationFactory__m_getInstance_1__pI(this, p_instanceId,    l_instanceId, l_scaledImage, l_animationInterface, l_sprite, l_movieIndexedAnimationInterface, l_player) {
     l_instanceId = p_instanceId
-    l_scaledImage = jm_createImage_5__hOIIII(ImageCaptionIndexedAnimationFactory__uget_animationFactoryImageScaleUtil(this), ImageCaptionIndexedAnimationFactory__uget_captionImage(this), jm_getWidth_0(ImageCaptionIndexedAnimationFactory__uget_captionImage(this)), jm_getHeight_0(ImageCaptionIndexedAnimationFactory__uget_captionImage(this)), jgetf_scaleWidth(ImageCaptionIndexedAnimationFactory__uget_scaleProperties(this)), jgetf_scaleHeight(ImageCaptionIndexedAnimationFactory__uget_scaleProperties(this)))
+    l_scaledImage = jm_createImage_5__hOIIII__x0_int_int_int_int(ImageCaptionIndexedAnimationFactory__uget_animationFactoryImageScaleUtil(this), ImageCaptionIndexedAnimationFactory__uget_captionImage(this), jm_getWidth_0(ImageCaptionIndexedAnimationFactory__uget_captionImage(this)), jm_getHeight_0(ImageCaptionIndexedAnimationFactory__uget_captionImage(this)), jgetf_scaleWidth(ImageCaptionIndexedAnimationFactory__uget_scaleProperties(this)), jgetf_scaleHeight(ImageCaptionIndexedAnimationFactory__uget_scaleProperties(this)))
     if ((jexc != 0)) {
         return 0
     }
@@ -99,7 +99,7 @@ function ImageCaptionIndexedAnimationFactory__m_getInstance_1__pI(this, p_instan
     if ((jexc != 0)) {
         return 0
     }
-    l_sprite = jm_createImage_5__hOIIII(ImageCaptionIndexedAnimationFactory__uget_animationFactorySpriteScaleUtil(this), ImageCaptionIndexedAnimationFactory__uget_spriteMovieImage(this), ImageCaptionIndexedAnimationFactory__uget_frameWidth(this), ImageCaptionIndexedAnimationFactory__uget_frameHeight(this), jgetf_scaleWidth(ImageCaptionIndexedAnimationFactory__uget_scaleProperties(this)), jgetf_scaleHeight(ImageCaptionIndexedAnimationFactory__uget_scaleProperties(this)))
+    l_sprite = jm_createImage_5__hOIIII__x0_int_int_int_int(ImageCaptionIndexedAnimationFactory__uget_animationFactorySpriteScaleUtil(this), ImageCaptionIndexedAnimationFactory__uget_spriteMovieImage(this), ImageCaptionIndexedAnimationFactory__uget_frameWidth(this), ImageCaptionIndexedAnimationFactory__uget_frameHeight(this), jgetf_scaleWidth(ImageCaptionIndexedAnimationFactory__uget_scaleProperties(this)), jgetf_scaleHeight(ImageCaptionIndexedAnimationFactory__uget_scaleProperties(this)))
     if ((jexc != 0)) {
         return 0
     }
@@ -121,7 +121,7 @@ function ImageCaptionIndexedAnimationFactory__m_getInstance_1__pI(this, p_instan
     return 0
     return 0
 }
-function ImageCaptionIndexedAnimationFactory__m_setInitialScale_1__pO(this, p_scaleProperties,    l_scaleProperties) {
+function ImageCaptionIndexedAnimationFactory__m_setInitialScale_1__pO__xScaleProperties(this, p_scaleProperties,    l_scaleProperties) {
     l_scaleProperties = p_scaleProperties
     ImageCaptionIndexedAnimationFactory__uset_scaleProperties(this, l_scaleProperties)
     return 0

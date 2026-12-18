@@ -66,13 +66,13 @@ function SimulatedBuildingPropertiesFactory__s_getInstance_0() {
     return 0
     return 0
 }
-function SimulatedBuildingPropertiesFactory__m_getEfficiencyPerLevel_1__pO(this, p_buildingLayer,    l_buildingLayer) {
+function SimulatedBuildingPropertiesFactory__m_getEfficiencyPerLevel_1__pO__xBuildingLayer(this, p_buildingLayer,    l_buildingLayer) {
     l_buildingLayer = p_buildingLayer
     return 0
     return 0
     return 0
 }
-function SimulatedBuildingPropertiesFactory__m_getDamageFloaters_1__pO(this, p_buildingLayer,    l_buildingLayer, l_damageFloaters) {
+function SimulatedBuildingPropertiesFactory__m_getDamageFloaters_1__pO__xBuildingLayer(this, p_buildingLayer,    l_buildingLayer, l_damageFloaters) {
     l_buildingLayer = p_buildingLayer
     l_damageFloaters = DamageFloaters__s_getInstance_0()
     if ((jexc != 0)) {
@@ -83,7 +83,7 @@ function SimulatedBuildingPropertiesFactory__m_getDamageFloaters_1__pO(this, p_b
     return 0
     return 0
 }
-function SimulatedBuildingPropertiesFactory__m_getHealthBar_1__pO(this, p_buildingLayer,    l_buildingLayer) {
+function SimulatedBuildingPropertiesFactory__m_getHealthBar_1__pO__xBuildingLayer(this, p_buildingLayer,    l_buildingLayer) {
     l_buildingLayer = p_buildingLayer
     return NullPaintable__s_getInstance_0()
     return 0
@@ -94,7 +94,7 @@ function SimulatedBuildingPropertiesFactory__m_getHashtable_0(this) {
     return 0
     return 0
 }
-function SimulatedBuildingPropertiesFactory__m_getTrackingEvent_1__pO(this, p_buildingLayer,    l_buildingLayer) {
+function SimulatedBuildingPropertiesFactory__m_getTrackingEvent_1__pO__xBuildingLayer(this, p_buildingLayer,    l_buildingLayer) {
     l_buildingLayer = p_buildingLayer
     return TrackingEvent__new_1(TrackingEventHandler__s_getInstance_0())
     return 0

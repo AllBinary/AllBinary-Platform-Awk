@@ -51,7 +51,7 @@ function TerrainPatrolAI__init_3(this, p_hashtable, p_ownerLayerInterface, p_gam
         return 0
     }
     TerrainPatrolAI__initFields(this)
-    jm_addListener_1__hO(TerrainEventHandler__s_getInstance_1__hO(l_ownerLayerInterface), TerrainPatrolAI__uget_terrainEventListener(this))
+    jm_addListener_1__hO(TerrainEventHandler__s_getInstance_1__hO__xAllBinaryLayer(l_ownerLayerInterface), TerrainPatrolAI__uget_terrainEventListener(this))
     if ((jexc != 0)) {
         return 0
     }
@@ -84,7 +84,7 @@ function TerrainPatrolAI__m_update_0(this) {
     return 0
     return 0
 }
-function TerrainPatrolAI__m_changeDirectionIfCliffReached_0(this,    l_list, l_size, l_index, jfirst_N71593, l_terrainEvent, l_basicTerrainInfo, l_angle) {
+function TerrainPatrolAI__m_changeDirectionIfCliffReached_0(this,    l_list, l_size, l_index, jfirst_N71651, l_terrainEvent, l_basicTerrainInfo, l_angle) {
     l_list = jm_getList_0(TerrainPatrolAI__uget_terrainEventListener(this))
     if ((jexc != 0)) {
         return 0
@@ -94,12 +94,12 @@ function TerrainPatrolAI__m_changeDirectionIfCliffReached_0(this,    l_list, l_s
         return 0
     }
     l_index = 0
-    jfirst_N71593 = 1
+    jfirst_N71651 = 1
     while (1) {
-        if ((!jfirst_N71593)) {
+        if ((!jfirst_N71651)) {
             l_index = ji((l_index + 1))
         }
-        jfirst_N71593 = 0
+        jfirst_N71651 = 0
         if ((!jt(jb((l_index < l_size))))) {
             break
         }
@@ -121,7 +121,7 @@ function TerrainPatrolAI__m_changeDirectionIfCliffReached_0(this,    l_list, l_s
                 break
             }
             if (jt(jnot(TerrainPatrolAI__uget_isFollowLimitedByTerrain(this)))) {
-                jm_putF_3__hSOS(TerrainPatrolAI__uget_logUtil(this), jr_str(jr_lit("jls_40777b450ae52fc8")), this, jr_str(jr_lit("jls_30aacec03300e913")))
+                jm_putF_3__hSOS__xString_0_String(TerrainPatrolAI__uget_logUtil(this), jr_str(jr_lit("jls_40777b450ae52fc8")), this, jr_str(jr_lit("jls_30aacec03300e913")))
                 if ((jexc != 0)) {
                     break
                 }

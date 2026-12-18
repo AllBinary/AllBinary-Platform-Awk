@@ -51,7 +51,7 @@ function ThirdPartyStore__new_1(p_name,    this) {
     return this
     return 0
 }
-function ThirdPartyStore__m_authorize_1__pO(this, p_clientInformationInterface,    l_clientInformationInterface) {
+function ThirdPartyStore__m_authorize_1__pO__xAbeClientInformationInterface(this, p_clientInformationInterface,    l_clientInformationInterface) {
     l_clientInformationInterface = p_clientInformationInterface
     return 0
     return 0

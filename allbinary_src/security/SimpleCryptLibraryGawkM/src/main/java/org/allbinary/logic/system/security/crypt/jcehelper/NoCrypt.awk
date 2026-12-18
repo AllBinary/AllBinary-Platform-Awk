@@ -47,13 +47,13 @@ function NoCrypt__new_0(    this) {
     return this
     return 0
 }
-function NoCrypt__m_encrypt_1__pA(this, p_array,    l_array) {
+function NoCrypt__m_encrypt_1__pA__xbyteA(this, p_array,    l_array) {
     l_array = p_array
     return l_array
     return 0
     return 0
 }
-function NoCrypt__m_decrypt_1__pA(this, p_array,    l_array) {
+function NoCrypt__m_decrypt_1__pA__xbyteA(this, p_array,    l_array) {
     l_array = p_array
     return l_array
     return 0

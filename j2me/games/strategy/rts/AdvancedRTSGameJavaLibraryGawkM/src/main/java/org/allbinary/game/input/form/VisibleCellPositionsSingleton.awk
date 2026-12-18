@@ -100,7 +100,7 @@ function VisibleCellPositionsSingleton__new_0(    this) {
     return this
     return 0
 }
-function VisibleCellPositionsSingleton__m_init_1__pO(this, p_simpleTiledLayer,    l_simpleTiledLayer, l_rows, l_columns) {
+function VisibleCellPositionsSingleton__m_init_1__pO__xSimpleTiledLayer(this, p_simpleTiledLayer,    l_simpleTiledLayer, l_rows, l_columns) {
     l_simpleTiledLayer = p_simpleTiledLayer
     VisibleCellPositionsSingleton__uset_paintSimpleTiledLayer(this, VisibleCellPositionsSingleton__uget_ALL_VISIBLE_TILEDLAYER(this))
     VisibleCellPositionsSingleton__uset_currentIndex(this, 0)
@@ -124,29 +124,29 @@ function VisibleCellPositionsSingleton__m_init_1__pO(this, p_simpleTiledLayer,  
     if ((jexc != 0)) {
         return 0
     }
-    jm_setSimpleTiledLayer_1__hO(this, l_simpleTiledLayer)
+    jm_setSimpleTiledLayer_1__hO__xSimpleTiledLayer(this, l_simpleTiledLayer)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function VisibleCellPositionsSingleton__m_onEvent_1__pO(this, p_eventObject,    l_eventObject) {
+function VisibleCellPositionsSingleton__m_onEvent_1__pO__xAllBinaryEventObject(this, p_eventObject,    l_eventObject) {
     l_eventObject = p_eventObject
-    ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
+    ForcedLogUtil__s_log_2__hSO__xString_0(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function VisibleCellPositionsSingleton__m_onBuildingEvent_1__pO(this, p_event,    l_event) {
+function VisibleCellPositionsSingleton__m_onBuildingEvent_1__pO__xRTSLayerEvent(this, p_event,    l_event) {
     l_event = p_event
     VisibleCellPositionsSingleton__uset_paintSimpleTiledLayer(this, VisibleCellPositionsSingleton__uget_simpleTiledLayer(this))
     return 0
     return 0
 }
-function VisibleCellPositionsSingleton__m_onMoveEvent_1__pO(this, p_scrollMapEvent,    l_scrollMapEvent) {
+function VisibleCellPositionsSingleton__m_onMoveEvent_1__pO__xScrollMapEvent(this, p_scrollMapEvent,    l_scrollMapEvent) {
     l_scrollMapEvent = p_scrollMapEvent
     jm_move_2__hII(this, jm_getDx_0(l_scrollMapEvent), jm_getDy_0(l_scrollMapEvent))
     if ((jexc != 0)) {
@@ -155,7 +155,7 @@ function VisibleCellPositionsSingleton__m_onMoveEvent_1__pO(this, p_scrollMapEve
     return 0
     return 0
 }
-function VisibleCellPositionsSingleton__m_addStationaryCellPositions_1__pO(this, p_list,    l_list, l_index, jfirst_N71092, l_cellPosition) {
+function VisibleCellPositionsSingleton__m_addStationaryCellPositions_1__pO__xBasicArrayList(this, p_list,    l_list, l_index, jfirst_N71092, l_cellPosition) {
     l_list = p_list
     l_index = ji((jm_size_0(l_list) - 1))
     jfirst_N71092 = 1
@@ -182,7 +182,7 @@ function VisibleCellPositionsSingleton__m_addStationaryCellPositions_1__pO(this,
     return 0
     return 0
 }
-function VisibleCellPositionsSingleton__m_removeStationaryCellPositions_1__pO(this, p_list,    l_list, l_index, jfirst_N71354, l_cellPosition) {
+function VisibleCellPositionsSingleton__m_removeStationaryCellPositions_1__pO__xBasicArrayList(this, p_list,    l_list, l_index, jfirst_N71354, l_cellPosition) {
     l_list = p_list
     l_index = ji((jm_size_0(l_list) - 1))
     jfirst_N71354 = 1
@@ -263,7 +263,7 @@ function VisibleCellPositionsSingleton__m_shouldProcess_0(this) {
     return 0
     return 0
 }
-function VisibleCellPositionsSingleton__m_addCellPositions_1__pO(this, p_list,    l_list, l_index, jfirst_N72216, l_cellPosition) {
+function VisibleCellPositionsSingleton__m_addCellPositions_1__pO__xBasicArrayList(this, p_list,    l_list, l_index, jfirst_N72216, l_cellPosition) {
     l_list = p_list
     l_index = ji((jm_size_0(l_list) - 1))
     jfirst_N72216 = 1
@@ -290,7 +290,7 @@ function VisibleCellPositionsSingleton__m_addCellPositions_1__pO(this, p_list,  
     return 0
     return 0
 }
-function VisibleCellPositionsSingleton__m_isVisible_1__pO(this, p_cellPosition,    l_cellPosition) {
+function VisibleCellPositionsSingleton__m_isVisible_1__pO__xCellPosition(this, p_cellPosition,    l_cellPosition) {
     l_cellPosition = p_cellPosition
     if (jt(jb((jr_aget(jr_aget(VisibleCellPositionsSingleton__uget_visibleCellPositions(this), jm_getRow_0(l_cellPosition)), jm_getColumn_0(l_cellPosition)) > 0)))) {
         return 1
@@ -310,16 +310,16 @@ function VisibleCellPositionsSingleton__m_move_2__pII(this, p_dx, p_dy,    l_dx,
     return 0
     return 0
 }
-function VisibleCellPositionsSingleton__m_paint_1__pO(this, p_graphics,    l_graphics) {
+function VisibleCellPositionsSingleton__m_paint_1__pO__xGraphics(this, p_graphics,    l_graphics) {
     l_graphics = p_graphics
-    jm_paint_2__hOA(VisibleCellPositionsSingleton__uget_paintSimpleTiledLayer(this), l_graphics, VisibleCellPositionsSingleton__uget_currentlyVisibleCellPositions(this))
+    jm_paint_2__hOA__xGraphics_0(VisibleCellPositionsSingleton__uget_paintSimpleTiledLayer(this), l_graphics, VisibleCellPositionsSingleton__uget_currentlyVisibleCellPositions(this))
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function VisibleCellPositionsSingleton__m_setSimpleTiledLayer_1__pO(this, p_simpleTiledLayer,    l_simpleTiledLayer) {
+function VisibleCellPositionsSingleton__m_setSimpleTiledLayer_1__pO__xSimpleTiledLayer(this, p_simpleTiledLayer,    l_simpleTiledLayer) {
     l_simpleTiledLayer = p_simpleTiledLayer
     VisibleCellPositionsSingleton__uset_simpleTiledLayer(this, l_simpleTiledLayer)
     return 0

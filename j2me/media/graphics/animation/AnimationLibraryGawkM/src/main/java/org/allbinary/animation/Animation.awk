@@ -71,18 +71,18 @@ function Animation__m_nextFrame_0(this) {
     return 0
     return 0
 }
-function Animation__m_paintXY_3__pOII(this, p_graphics, p_x, p_y,    l_graphics, l_x, l_y) {
+function Animation__m_paintXY_3__pOII__xGraphics_int_int(this, p_graphics, p_x, p_y,    l_graphics, l_x, l_y) {
     l_graphics = p_graphics
     l_x = p_x
     l_y = p_y
-    jm_setBasicColorP3_3__hOOI(Animation__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this), jm_getColor_0(this))
+    jm_setBasicColorP3_3__hOOI__xGraphics_0_int(Animation__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this), jm_getColor_0(this))
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function Animation__m_paintThreedXYZ_4__pOIII(this, p_graphics, p_x, p_y, p_z,    l_graphics, l_x, l_y, l_z) {
+function Animation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int(this, p_graphics, p_x, p_y, p_z,    l_graphics, l_x, l_y, l_z) {
     l_graphics = p_graphics
     l_x = p_x
     l_y = p_y
@@ -100,7 +100,7 @@ function Animation__m_getBasicColorP_0(this) {
     return 0
     return 0
 }
-function Animation__m_setBasicColorP_1__pO(this, p_basicColor,    l_basicColor) {
+function Animation__m_setBasicColorP_1__pO__xBasicColor(this, p_basicColor,    l_basicColor) {
     l_basicColor = p_basicColor
     Animation__uset_basicColor(this, l_basicColor)
     Animation__uset_colorP(this, jm_intValue_0(Animation__uget_basicColor(this)))
@@ -110,7 +110,7 @@ function Animation__m_setBasicColorP_1__pO(this, p_basicColor,    l_basicColor) 
     return 0
     return 0
 }
-function Animation__m_setBackgroundBasicColorP_1__pO(this, p_basicColor,    l_basicColor) {
+function Animation__m_setBackgroundBasicColorP_1__pO__xBasicColor(this, p_basicColor,    l_basicColor) {
     l_basicColor = p_basicColor
     return 0
     return 0
@@ -120,7 +120,7 @@ function Animation__m_getChangeBasicColor_0(this) {
     return 0
     return 0
 }
-function Animation__m_changeBasicColor_1__pO(this, p_basicColor,    l_basicColor) {
+function Animation__m_changeBasicColor_1__pO__xBasicColor(this, p_basicColor,    l_basicColor) {
     l_basicColor = p_basicColor
     Animation__uset_changeBasicColorP(this, l_basicColor)
     Animation__uset_changeColorP(this, jm_intValue_0(Animation__uget_changeBasicColorP(this)))
@@ -152,7 +152,7 @@ function Animation__m_setMaxScale_2__pDD(this, p_maxScaleX, p_maxScaleY,    l_ma
     return 0
     return 0
 }
-function Animation__m_set_1__pO(this, p_gl,    l_gl) {
+function Animation__m_set_1__pO__xGL(this, p_gl,    l_gl) {
     l_gl = p_gl
     return 0
     return 0

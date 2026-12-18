@@ -75,7 +75,7 @@ function ShaderUpdater__s_getInstance_0() {
     return 0
     return 0
 }
-function ShaderUpdater__m_onSurfaceCreated_2__pOO(this, p_gl, p_eglConfig,    l_gl, l_eglConfig) {
+function ShaderUpdater__m_onSurfaceCreated_2__pOO__xGL10_EGLConfig(this, p_gl, p_eglConfig,    l_gl, l_eglConfig) {
     l_gl = p_gl
     l_eglConfig = p_eglConfig
     return 0

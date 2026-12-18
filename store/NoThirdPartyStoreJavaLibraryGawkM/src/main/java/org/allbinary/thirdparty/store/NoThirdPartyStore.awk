@@ -48,7 +48,7 @@ function NoThirdPartyStore__new_0(    this) {
     return this
     return 0
 }
-function NoThirdPartyStore__m_authorize_1__pO(this, p_clientInformationInterface,    l_clientInformationInterface) {
+function NoThirdPartyStore__m_authorize_1__pO__xAbeClientInformationInterface(this, p_clientInformationInterface,    l_clientInformationInterface) {
     l_clientInformationInterface = p_clientInformationInterface
     jm_setAuthorized_1__hZ(this, 1)
     if ((jexc != 0)) {

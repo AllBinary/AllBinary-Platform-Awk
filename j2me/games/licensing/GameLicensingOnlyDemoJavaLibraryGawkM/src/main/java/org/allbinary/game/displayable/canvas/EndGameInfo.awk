@@ -68,7 +68,7 @@ function EndGameInfo__new_0(    this) {
     return this
     return 0
 }
-function EndGameInfo__m_update_2__pOO(this, p_gameInfo, p_myCanvas,    l_gameInfo, l_myCanvas) {
+function EndGameInfo__m_update_2__pOO__xGameInfo_MyCanvas(this, p_gameInfo, p_myCanvas,    l_gameInfo, l_myCanvas) {
     l_gameInfo = p_gameInfo
     l_myCanvas = p_myCanvas
     if (jt(jm_isLastLevel_0(l_gameInfo))) {

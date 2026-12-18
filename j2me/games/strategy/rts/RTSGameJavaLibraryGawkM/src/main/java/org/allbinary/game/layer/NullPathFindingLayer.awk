@@ -100,7 +100,7 @@ function NullPathFindingLayer__m_getHudPaintable_0(this) {
     return 0
     return 0
 }
-function NullPathFindingLayer__m_handleCost_1__pO(this, p_ownerLayer,    l_ownerLayer) {
+function NullPathFindingLayer__m_handleCost_1__pO__xPathFindingLayerInterface(this, p_ownerLayer,    l_ownerLayer) {
     l_ownerLayer = p_ownerLayer
     jthrow(RuntimeException__new_0())
     if ((jexc != 0)) {
@@ -125,7 +125,7 @@ function NullPathFindingLayer__m_getRTSLayer2LogHelper_0(this) {
     return 0
     return 0
 }
-function NullPathFindingLayer__m_setTarget_1__pO(this, p_targetGameLayer,    l_targetGameLayer) {
+function NullPathFindingLayer__m_setTarget_1__pO__xPathFindingLayerInterface(this, p_targetGameLayer,    l_targetGameLayer) {
     l_targetGameLayer = p_targetGameLayer
     jthrow(RuntimeException__new_0())
     if ((jexc != 0)) {
@@ -134,7 +134,7 @@ function NullPathFindingLayer__m_setTarget_1__pO(this, p_targetGameLayer,    l_t
     return 0
     return 0
 }
-function NullPathFindingLayer__m_init_2__pOO(this, p_geographicMapCellHistory, p_geographicMapCellPositionBasicArrayList,    l_geographicMapCellHistory, l_geographicMapCellPositionBasicArrayList) {
+function NullPathFindingLayer__m_init_2__pOO__xGeographicMapCellHistory_BasicArrayList(this, p_geographicMapCellHistory, p_geographicMapCellPositionBasicArrayList,    l_geographicMapCellHistory, l_geographicMapCellPositionBasicArrayList) {
     l_geographicMapCellHistory = p_geographicMapCellHistory
     l_geographicMapCellPositionBasicArrayList = p_geographicMapCellPositionBasicArrayList
     jthrow(RuntimeException__new_0())
@@ -144,7 +144,7 @@ function NullPathFindingLayer__m_init_2__pOO(this, p_geographicMapCellHistory, p
     return 0
     return 0
 }
-function NullPathFindingLayer__m_getMoveOutOfBuildAreaPath_1__pO(this, p_geographicMapCellPosition,    l_geographicMapCellPosition) {
+function NullPathFindingLayer__m_getMoveOutOfBuildAreaPath_1__pO__xGeographicMapCellPosition(this, p_geographicMapCellPosition,    l_geographicMapCellPosition) {
     l_geographicMapCellPosition = p_geographicMapCellPosition
     jthrow(RuntimeException__new_0())
     if ((jexc != 0)) {
@@ -153,7 +153,7 @@ function NullPathFindingLayer__m_getMoveOutOfBuildAreaPath_1__pO(this, p_geograp
     return 0
     return 0
 }
-function NullPathFindingLayer__m_setClosestGeographicMapCellHistory_1__pO(this, p_pathsList,    l_pathsList) {
+function NullPathFindingLayer__m_setClosestGeographicMapCellHistory_1__pO__xBasicArrayList(this, p_pathsList,    l_pathsList) {
     l_pathsList = p_pathsList
     jthrow(RuntimeException__new_0())
     if ((jexc != 0)) {
@@ -162,7 +162,7 @@ function NullPathFindingLayer__m_setClosestGeographicMapCellHistory_1__pO(this, 
     return 0
     return 0
 }
-function NullPathFindingLayer__m_teleportTo_1__pO(this, p_geographicMapCellPosition,    l_geographicMapCellPosition) {
+function NullPathFindingLayer__m_teleportTo_1__pO__xGeographicMapCellPosition(this, p_geographicMapCellPosition,    l_geographicMapCellPosition) {
     l_geographicMapCellPosition = p_geographicMapCellPosition
     jthrow(RuntimeException__new_0())
     if ((jexc != 0)) {
@@ -231,7 +231,7 @@ function NullPathFindingLayer__m_trackToDXY_2__pII(this, p_dx, p_dy,    l_dx, l_
     return 0
     return 0
 }
-function NullPathFindingLayer__m_buildingChase_2__pOO(this, p_allbinaryLayer, p_cellPosition,    l_allbinaryLayer, l_cellPosition) {
+function NullPathFindingLayer__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition(this, p_allbinaryLayer, p_cellPosition,    l_allbinaryLayer, l_cellPosition) {
     l_allbinaryLayer = p_allbinaryLayer
     l_cellPosition = p_cellPosition
     jthrow(RuntimeException__new_0())

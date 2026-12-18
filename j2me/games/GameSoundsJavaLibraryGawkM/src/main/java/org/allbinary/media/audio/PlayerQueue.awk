@@ -72,11 +72,11 @@ function PlayerQueue__new_1(p_max,    this) {
     return this
     return 0
 }
-function PlayerQueue__m_add_1__pO(this, p_sound,    l_sound, l_e) {
+function PlayerQueue__m_add_1__pO__xSound(this, p_sound,    l_sound, l_e) {
     l_sound = p_sound
     while (1) {
-        if (jt(jnot(jm_contains_1__hO(PlayerQueue__uget_list(this), l_sound)))) {
-            jm_add_1__hO(PlayerQueue__uget_list(this), l_sound)
+        if (jt(jnot(jm_contains_1__hO__xSound(PlayerQueue__uget_list(this), l_sound)))) {
+            jm_add_1__hO__xSound(PlayerQueue__uget_list(this), l_sound)
             if ((jexc != 0)) {
                 break
             }
@@ -86,7 +86,7 @@ function PlayerQueue__m_add_1__pO(this, p_sound,    l_sound, l_e) {
     if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
         l_e = jexc
         jexc = 0
-        PreLogUtil__s_put_3__hSOS(jgetf_EXCEPTION(PlayerQueue__uget_commonStrings(this)), this, jgetf_ADD(PlayerQueue__uget_commonStrings(this)))
+        PreLogUtil__s_put_3__hSOS__xString_0_String(jgetf_EXCEPTION(PlayerQueue__uget_commonStrings(this)), this, jgetf_ADD(PlayerQueue__uget_commonStrings(this)))
         if ((jexc != 0)) {
             return 0
         }
@@ -142,7 +142,7 @@ function PlayerQueue__m_process_0(this,    l_sound, l_played, l_e, l_resource) {
                 return 0
             }
         }
-        PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_EXCEPTION_LABEL(PlayerQueue__uget_commonStrings(this))), l_resource)), this, jgetf_PROCESS(PlayerQueue__uget_commonStrings(this)))
+        PreLogUtil__s_put_3__hSOS__xString_0_String(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_EXCEPTION_LABEL(PlayerQueue__uget_commonStrings(this))), l_resource)), this, jgetf_PROCESS(PlayerQueue__uget_commonStrings(this)))
         if ((jexc != 0)) {
             return 0
         }

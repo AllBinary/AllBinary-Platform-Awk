@@ -47,7 +47,7 @@ function AnalogLocationInputProcessor__new_0(    this) {
     return this
     return 0
 }
-function AnalogLocationInputProcessor__m_process_2__pOO(this, p_allbinaryLayerManager, p_analogLocationInput,    l_allbinaryLayerManager, l_analogLocationInput) {
+function AnalogLocationInputProcessor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInput(this, p_allbinaryLayerManager, p_analogLocationInput,    l_allbinaryLayerManager, l_analogLocationInput) {
     l_allbinaryLayerManager = p_allbinaryLayerManager
     l_analogLocationInput = p_analogLocationInput
     return 0

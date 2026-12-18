@@ -62,19 +62,19 @@ function ABCustomItem__new_3(p_label, p_backgroundBasicColor, p_foregroundBasicC
     return this
     return 0
 }
-function ABCustomItem__m_setOwner_1__pO(this, p_owner,    l_owner) {
+function ABCustomItem__m_setOwner_1__pO__xScreen(this, p_owner,    l_owner) {
     l_owner = p_owner
     return 0
     return 0
 }
-function ABCustomItem__m_paintXY_3__pOII(this, p_graphics, p_x, p_y,    l_graphics, l_x, l_y) {
+function ABCustomItem__m_paintXY_3__pOII__xGraphics_int_int(this, p_graphics, p_x, p_y,    l_graphics, l_x, l_y) {
     l_graphics = p_graphics
     l_x = p_x
     l_y = p_y
     return 0
     return 0
 }
-function ABCustomItem__m_paintUnselected_3__pOII(this, p_graphics, p_x, p_y,    l_graphics, l_x, l_y) {
+function ABCustomItem__m_paintUnselected_3__pOII__xGraphics_int_int(this, p_graphics, p_x, p_y,    l_graphics, l_x, l_y) {
     l_graphics = p_graphics
     l_x = p_x
     l_y = p_y
@@ -126,7 +126,7 @@ function ABCustomItem__m_getMinimumHeight_0(this) {
     return 0
     return 0
 }
-function ABCustomItem__m_preMeasurement_1__pO(this, p_graphics,    l_graphics) {
+function ABCustomItem__m_preMeasurement_1__pO__xGraphics(this, p_graphics,    l_graphics) {
     l_graphics = p_graphics
     return 0
     return 0

@@ -62,7 +62,7 @@ function ArcedMultiBeamWeaponPart__new_7(p_animationInterface, p_sourceLayerInte
     return this
     return 0
 }
-function ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO(this, p_allbinaryLayerManager, p_angle, p_otherAngle, p_weaponProperties, p_scoreableInterface,    l_allbinaryLayerManager, l_angle, l_otherAngle, l_weaponProperties, l_scoreableInterface, l_increment, l_minAngle, l_next, l_weaponLayer, l_index, jfirst_N73847) {
+function ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface(this, p_allbinaryLayerManager, p_angle, p_otherAngle, p_weaponProperties, p_scoreableInterface,    l_allbinaryLayerManager, l_angle, l_otherAngle, l_weaponProperties, l_scoreableInterface, l_increment, l_minAngle, l_next, l_weaponLayer, l_index, jfirst_N73862) {
     l_allbinaryLayerManager = p_allbinaryLayerManager
     l_angle = p_angle
     l_otherAngle = p_otherAngle
@@ -73,16 +73,16 @@ function ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO(this, p_allbinaryLay
     l_next = 0
     l_weaponLayer = 0
     l_index = 0
-    jfirst_N73847 = 1
+    jfirst_N73862 = 1
     while (1) {
-        if ((!jfirst_N73847)) {
+        if ((!jfirst_N73862)) {
             l_index = ji((l_index + 1))
         }
-        jfirst_N73847 = 0
+        jfirst_N73862 = 0
         if ((!jt(jb((l_index < ArcedMultiBeamWeaponPart__uget_total(this)))))) {
             break
         }
-        l_weaponLayer = jm_getInstanceWeaponLayer_8__hUIIIIIOO(ArcedMultiBeamWeaponPart__uget_weaponLayerCircularStaticPool(this), jm_getOwnerLayerInterface_0(this), jm_getX_0(ArcedMultiBeamWeaponPart__uget_relativeRelationship(this)), jm_getY_0(ArcedMultiBeamWeaponPart__uget_relativeRelationship(this)), 0, (ji((l_minAngle + l_increment))), l_otherAngle, l_weaponProperties, l_scoreableInterface)
+        l_weaponLayer = jm_getInstanceWeaponLayer_8__hUIIIIIOO__x0_int_int_int_int_int_WeaponProperties_ScoreableInterface(ArcedMultiBeamWeaponPart__uget_weaponLayerCircularStaticPool(this), jm_getOwnerLayerInterface_0(this), jm_getX_0(ArcedMultiBeamWeaponPart__uget_relativeRelationship(this)), jm_getY_0(ArcedMultiBeamWeaponPart__uget_relativeRelationship(this)), 0, (ji((l_minAngle + l_increment))), l_otherAngle, l_weaponProperties, l_scoreableInterface)
         if ((jexc != 0)) {
             break
         }

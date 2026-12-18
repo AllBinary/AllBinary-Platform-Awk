@@ -51,7 +51,7 @@ function AllBinaryOrientationSensor__initFields(this) {
     return 0
     return 0
 }
-function AllBinaryOrientationSensor__m_setCompleteMotionGestureInputEventListener_1__pO(this, p_completeMotionGestureInputEventListenerInterface,    l_completeMotionGestureInputEventListenerInterface) {
+function AllBinaryOrientationSensor__m_setCompleteMotionGestureInputEventListener_1__pO__xCompleteMotionGestureInputEventListenerInterface(this, p_completeMotionGestureInputEventListenerInterface,    l_completeMotionGestureInputEventListenerInterface) {
     l_completeMotionGestureInputEventListenerInterface = p_completeMotionGestureInputEventListenerInterface
     AllBinaryOrientationSensor__uset_listener(this, l_completeMotionGestureInputEventListenerInterface)
     return 0

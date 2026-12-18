@@ -96,16 +96,16 @@ function ImageCopyUtil__new_0(    this) {
     return this
     return 0
 }
-function ImageCopyUtil__m_createImageForRotation_1__pO(this, p_originalImage,    l_originalImage) {
+function ImageCopyUtil__m_createImageForRotation_1__pO__xImage(this, p_originalImage,    l_originalImage) {
     l_originalImage = p_originalImage
-    return jm_createImage_1__hO(this, l_originalImage)
+    return jm_createImage_1__hO__xImage(this, l_originalImage)
     return 0
     return 0
 }
-function ImageCopyUtil__m_createImage_1__pO(this, p_originalImage,    l_originalImage, l_image) {
+function ImageCopyUtil__m_createImage_1__pO__xImage(this, p_originalImage,    l_originalImage, l_image) {
     l_originalImage = p_originalImage
     if (jt(jnot(jm_isFeature_1__hU(ImageCopyUtil__uget_features(this), jgetf_POST_IMAGE_LOADING_MODIFICATION(ImageCopyUtil__uget_gameFeatureFactory(this)))))) {
-        jm_put_4__hSOSO(ImageCopyUtil__uget_logUtil(this), ImageCopyUtil__uget_NO_COPY(this), this, jgetf_CONSTRUCTOR(ImageCopyUtil__uget_commonStrings(this)), Exception__new_0())
+        jm_put_4__hSOSO__xString_0_String_Exception(ImageCopyUtil__uget_logUtil(this), ImageCopyUtil__uget_NO_COPY(this), this, jgetf_CONSTRUCTOR(ImageCopyUtil__uget_commonStrings(this)), Exception__new_0())
         if ((jexc != 0)) {
             return 0
         }
@@ -116,7 +116,7 @@ function ImageCopyUtil__m_createImage_1__pO(this, p_originalImage,    l_original
         return 0
     }
     if (jt(jm_isMutable_0(l_image))) {
-        jm_drawImage_4__hOIII(jm_getGraphics_0(l_image), l_originalImage, 0, 0, ImageCopyUtil__uget_anchor(this))
+        jm_drawImage_4__hOIII__xImage_int_int_int(jm_getGraphics_0(l_image), l_originalImage, 0, 0, ImageCopyUtil__uget_anchor(this))
         if ((jexc != 0)) {
             return 0
         }
@@ -130,12 +130,12 @@ function ImageCopyUtil__m_createImage_1__pO(this, p_originalImage,    l_original
     return 0
     return 0
 }
-function ImageCopyUtil__m_createImageScale_3__pODZ(this, p_originalImage, p_canvasScale, p_resize,    l_originalImage, l_canvasScale, l_resize, l_newWidth, l_newHeight, l_image, l_halfWidthDelta, l_halfHeightDelta, l_graphics) {
+function ImageCopyUtil__m_createImageScale_3__pODZ__xImage_float_boolean(this, p_originalImage, p_canvasScale, p_resize,    l_originalImage, l_canvasScale, l_resize, l_newWidth, l_newHeight, l_image, l_halfWidthDelta, l_halfHeightDelta, l_graphics) {
     l_originalImage = p_originalImage
     l_canvasScale = p_canvasScale
     l_resize = p_resize
     if (jt(jnot(jm_isFeature_1__hU(ImageCopyUtil__uget_features(this), jgetf_POST_IMAGE_LOADING_MODIFICATION(ImageCopyUtil__uget_gameFeatureFactory(this)))))) {
-        jm_put_4__hSOSO(ImageCopyUtil__uget_logUtil(this), ImageCopyUtil__uget_NO_COPY(this), this, jgetf_CONSTRUCTOR(ImageCopyUtil__uget_commonStrings(this)), Exception__new_0())
+        jm_put_4__hSOSO__xString_0_String_Exception(ImageCopyUtil__uget_logUtil(this), ImageCopyUtil__uget_NO_COPY(this), this, jgetf_CONSTRUCTOR(ImageCopyUtil__uget_commonStrings(this)), Exception__new_0())
         if ((jexc != 0)) {
             return 0
         }
@@ -174,7 +174,7 @@ function ImageCopyUtil__m_createImageScale_3__pODZ(this, p_originalImage, p_canv
         if ((jexc != 0)) {
             return 0
         }
-        jm_drawImage_4__hOIII(l_graphics, l_originalImage, l_halfWidthDelta, l_halfHeightDelta, ImageCopyUtil__uget_anchor(this))
+        jm_drawImage_4__hOIII__xImage_int_int_int(l_graphics, l_originalImage, l_halfWidthDelta, l_halfHeightDelta, ImageCopyUtil__uget_anchor(this))
         if ((jexc != 0)) {
             return 0
         }

@@ -67,7 +67,7 @@ function CustomMapGeneratorBaseFactory__new_0(    this) {
     return this
     return 0
 }
-function CustomMapGeneratorBaseFactory__m_create_1__pO(this, p_raceTrackGeographicMap,    l_raceTrackGeographicMap) {
+function CustomMapGeneratorBaseFactory__m_create_1__pO__xRaceTrackGeographicMap(this, p_raceTrackGeographicMap,    l_raceTrackGeographicMap) {
     l_raceTrackGeographicMap = p_raceTrackGeographicMap
     return CustomMapGeneratorBase__new_0()
     return 0

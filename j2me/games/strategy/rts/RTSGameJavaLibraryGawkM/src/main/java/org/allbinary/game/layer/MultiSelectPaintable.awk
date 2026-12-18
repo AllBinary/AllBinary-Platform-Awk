@@ -69,9 +69,9 @@ function MultiSelectPaintable__new_0(    this) {
     return this
     return 0
 }
-function MultiSelectPaintable__m_updateMeasurement_1__pO(this, p_graphics,    l_graphics, l_font) {
+function MultiSelectPaintable__m_updateMeasurement_1__pO__xGraphics(this, p_graphics,    l_graphics, l_font) {
     l_graphics = p_graphics
-    SelectionHudPaintable__m_updateMeasurement_1__hO(this, l_graphics)
+    SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics(this, l_graphics)
     if ((jexc != 0)) {
         return 0
     }
@@ -90,7 +90,7 @@ function MultiSelectPaintable__m_updateMeasurement_1__pO(this, p_graphics,    l_
     return 0
     return 0
 }
-function MultiSelectPaintable__m_update_1__pO(this, p_list,    l_list, l_size, l_index, jfirst_N77804, l_rtsLayer, l_COMMA_SEP, l_stringBuffer, jfirst_N78161, l_rootName) {
+function MultiSelectPaintable__m_update_1__pO__xBasicArrayList(this, p_list,    l_list, l_size, l_index, jfirst_N77819, l_rtsLayer, l_COMMA_SEP, l_stringBuffer, jfirst_N78176, l_rootName) {
     l_list = p_list
     jm_clear_0(this)
     if ((jexc != 0)) {
@@ -105,12 +105,12 @@ function MultiSelectPaintable__m_update_1__pO(this, p_list,    l_list, l_size, l
         return 0
     }
     l_index = ji((jm_size_0(l_list) - 1))
-    jfirst_N77804 = 1
+    jfirst_N77819 = 1
     while (1) {
-        if ((!jfirst_N77804)) {
+        if ((!jfirst_N77819)) {
             l_index = ji((l_index - 1))
         }
-        jfirst_N77804 = 0
+        jfirst_N77819 = 0
         if ((!jt(jb((l_index >= 0))))) {
             break
         }
@@ -137,12 +137,12 @@ function MultiSelectPaintable__m_update_1__pO(this, p_list,    l_list, l_size, l
         return 0
     }
     l_index = ji((jm_size_0(MultiSelectPaintable__uget_rootNameList(this)) - 1))
-    jfirst_N78161 = 1
+    jfirst_N78176 = 1
     while (1) {
-        if ((!jfirst_N78161)) {
+        if ((!jfirst_N78176)) {
             l_index = ji((l_index - 1))
         }
-        jfirst_N78161 = 0
+        jfirst_N78176 = 0
         if ((!jt(jb((l_index >= 0))))) {
             break
         }
@@ -179,13 +179,13 @@ function MultiSelectPaintable__m_clear_0(this) {
     return 0
     return 0
 }
-function MultiSelectPaintable__m_paint_1__pO(this, p_graphics,    l_graphics) {
+function MultiSelectPaintable__m_paint_1__pO__xGraphics(this, p_graphics,    l_graphics) {
     l_graphics = p_graphics
     jm_setColor_1__hI(l_graphics, MultiSelectPaintable__uget_backgroundColor(this))
     if ((jexc != 0)) {
         return 0
     }
-    jm_drawRect_4__hIUII(l_graphics, jm_getX_0(this), MultiSelectPaintable__uget_y(this), jm_getWidth_0(this), jm_getHeight_0(this))
+    jm_drawRect_4__hIUII__xint_0_int_int(l_graphics, jm_getX_0(this), MultiSelectPaintable__uget_y(this), jm_getWidth_0(this), jm_getHeight_0(this))
     if ((jexc != 0)) {
         return 0
     }
@@ -193,15 +193,15 @@ function MultiSelectPaintable__m_paint_1__pO(this, p_graphics,    l_graphics) {
     if ((jexc != 0)) {
         return 0
     }
-    jm_drawString_4__hSUUI(l_graphics, MultiSelectPaintable__uget_TOTAL(this), MultiSelectPaintable__uget_textX(this), MultiSelectPaintable__uget_y(this), 0)
+    jm_drawString_4__hSUUI__xString_0_0_int(l_graphics, MultiSelectPaintable__uget_TOTAL(this), MultiSelectPaintable__uget_textX(this), MultiSelectPaintable__uget_y(this), 0)
     if ((jexc != 0)) {
         return 0
     }
-    jm_drawChars_6__hAIIUUI(l_graphics, MultiSelectPaintable__uget_totalCharArray(this), 0, jm_getCurrentTotalDigits_0(jm_getPrimitiveLongUtil_0(this)), ji((MultiSelectPaintable__uget_textX(this) + MultiSelectPaintable__uget_totalWidth(this))), MultiSelectPaintable__uget_y(this), 0)
+    jm_drawChars_6__hAIIUUI__x0_int_int_0_0_int(l_graphics, MultiSelectPaintable__uget_totalCharArray(this), 0, jm_getCurrentTotalDigits_0(jm_getPrimitiveLongUtil_0(this)), ji((MultiSelectPaintable__uget_textX(this) + MultiSelectPaintable__uget_totalWidth(this))), MultiSelectPaintable__uget_y(this), 0)
     if ((jexc != 0)) {
         return 0
     }
-    jm_drawString_4__hSUII(l_graphics, MultiSelectPaintable__uget_rootNamesString(this), MultiSelectPaintable__uget_textX(this), MultiSelectPaintable__uget_textLine2Y(this), 0)
+    jm_drawString_4__hSUII__xString_0_int_int(l_graphics, MultiSelectPaintable__uget_rootNamesString(this), MultiSelectPaintable__uget_textX(this), MultiSelectPaintable__uget_textLine2Y(this), 0)
     if ((jexc != 0)) {
         return 0
     }

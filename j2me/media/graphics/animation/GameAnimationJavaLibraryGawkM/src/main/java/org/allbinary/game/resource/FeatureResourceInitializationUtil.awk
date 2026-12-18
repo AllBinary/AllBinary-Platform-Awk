@@ -77,7 +77,7 @@ function FeatureResourceInitializationUtil__m_init_1__pI(this, p_level,    l_lev
     if ((jexc != 0)) {
         return 0
     }
-    jm_putF_3__hSOS(FeatureResourceInitializationUtil__uget_logUtil(this), jgetf_START(l_commonStrings), this, jgetf_INIT(l_commonStrings))
+    jm_putF_3__hSOS__xString_0_String(FeatureResourceInitializationUtil__uget_logUtil(this), jgetf_START(l_commonStrings), this, jgetf_INIT(l_commonStrings))
     if ((jexc != 0)) {
         return 0
     }

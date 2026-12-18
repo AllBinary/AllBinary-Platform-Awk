@@ -63,21 +63,21 @@ function TouchButtonsPaintable__new_1(p_basicColor,    this) {
     return this
     return 0
 }
-function TouchButtonsPaintable__m_paint_1__pO(this, p_graphics,    l_graphics, l_list, l_touchButton, l_index, jfirst_N68955, jfirst_N69114) {
+function TouchButtonsPaintable__m_paint_1__pO__xGraphics(this, p_graphics,    l_graphics, l_list, l_touchButton, l_index, jfirst_N68982, jfirst_N69141) {
     l_graphics = p_graphics
     l_list = jm_getList_0(TouchButtonsPaintable__uget_touchButtonFactory(this))
     if ((jexc != 0)) {
         return 0
     }
-    jm_setBasicColorP3_3__hOOI(TouchButtonsPaintable__uget_basicSetColorUtil(this), l_graphics, TouchButtonsPaintable__uget_foregroundBasicColor(this), TouchButtonsPaintable__uget_foregroundColor(this))
+    jm_setBasicColorP3_3__hOOI__xGraphics_0_int(TouchButtonsPaintable__uget_basicSetColorUtil(this), l_graphics, TouchButtonsPaintable__uget_foregroundBasicColor(this), TouchButtonsPaintable__uget_foregroundColor(this))
     if ((jexc != 0)) {
         return 0
     }
     l_touchButton = 0
     l_index = jm_size_0(l_list)
-    jfirst_N68955 = 1
+    jfirst_N68982 = 1
     while (1) {
-        jfirst_N68955 = 0
+        jfirst_N68982 = 0
         if ((!jt(jb(((l_index = ji(l_index - 1)) >= 0))))) {
             break
         }
@@ -85,7 +85,7 @@ function TouchButtonsPaintable__m_paint_1__pO(this, p_graphics,    l_graphics, l
         if ((jexc != 0)) {
             break
         }
-        jm_paint_1__hO(l_touchButton, l_graphics)
+        jm_paint_1__hO__xGraphics(l_touchButton, l_graphics)
         if ((jexc != 0)) {
             break
         }
@@ -94,9 +94,9 @@ function TouchButtonsPaintable__m_paint_1__pO(this, p_graphics,    l_graphics, l
         return 0
     }
     l_index = jm_size_0(l_list)
-    jfirst_N69114 = 1
+    jfirst_N69141 = 1
     while (1) {
-        jfirst_N69114 = 0
+        jfirst_N69141 = 0
         if ((!jt(jb(((l_index = ji(l_index - 1)) >= 0))))) {
             break
         }
@@ -104,7 +104,7 @@ function TouchButtonsPaintable__m_paint_1__pO(this, p_graphics,    l_graphics, l
         if ((jexc != 0)) {
             break
         }
-        jm_paintHint_1__hO(l_touchButton, l_graphics)
+        jm_paintHint_1__hO__xGraphics(l_touchButton, l_graphics)
         if ((jexc != 0)) {
             break
         }

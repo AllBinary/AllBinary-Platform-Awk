@@ -75,12 +75,12 @@ function WaypointPathRunnableBase__m_setRunning_1__pZ(this, p_isRunning,    l_is
     return 0
     return 0
 }
-function WaypointPathRunnableBase__m_setThread_1__pO(this, p_thread,    l_thread) {
+function WaypointPathRunnableBase__m_setThread_1__pO__xThread(this, p_thread,    l_thread) {
     l_thread = p_thread
     return 0
     return 0
 }
-function WaypointPathRunnableBase__m_setTargetLayer_1__pO(this, p_waypointLayer,    l_waypointLayer) {
+function WaypointPathRunnableBase__m_setTargetLayer_1__pO__xPathFindingLayerInterface(this, p_waypointLayer,    l_waypointLayer) {
     l_waypointLayer = p_waypointLayer
     WaypointPathRunnableBase__uset_targetPathFindingLayer(this, l_waypointLayer)
     jm_setPriority_0(this)
@@ -94,7 +94,7 @@ function WaypointPathRunnableBase__m_setPriority_0(this,    l_pathFindingLayer, 
     l_pathFindingLayer = WaypointPathRunnableBase__uget_pathFindingLayer(this)
     l_targetLayer = WaypointPathRunnableBase__uget_targetPathFindingLayer(this)
     if (jt(jb((l_targetLayer != 0)))) {
-        l_distance = jm_getDistance_2__hOO(WaypointPathRunnableBase__uget_layerDistanceUtil(this), l_targetLayer, l_pathFindingLayer)
+        l_distance = jm_getDistance_2__hOO__xAllBinaryLayer_AllBinaryLayer(WaypointPathRunnableBase__uget_layerDistanceUtil(this), l_targetLayer, l_pathFindingLayer)
         if ((jexc != 0)) {
             return 0
         }
@@ -109,7 +109,7 @@ function WaypointPathRunnableBase__m_getTargetLayer_0(this) {
     return 0
     return 0
 }
-function WaypointPathRunnableBase__m_setUnitLayer_1__pO(this, p_unitLayer,    l_unitLayer) {
+function WaypointPathRunnableBase__m_setUnitLayer_1__pO__xPathFindingLayerInterface(this, p_unitLayer,    l_unitLayer) {
     l_unitLayer = p_unitLayer
     WaypointPathRunnableBase__uset_pathFindingLayer(this, l_unitLayer)
     return 0

@@ -67,7 +67,7 @@ function RTSLayerCompositePaintable__new_1(p_upgradableRTSLayerHudPaintable,    
     return this
     return 0
 }
-function RTSLayerCompositePaintable__m_update_1__pO(this, p_rtsLayer,    l_rtsLayer) {
+function RTSLayerCompositePaintable__m_update_1__pO__xRTSLayer(this, p_rtsLayer,    l_rtsLayer) {
     l_rtsLayer = p_rtsLayer
     if (jt(jm_isUpgradeable_0(l_rtsLayer))) {
         jm_setUpgradeCost_1__hS(this, jm_toString_0(jm_appendint_1__hU(jm_append_1__hS(StringMaker__new_0(), RTSLayerCompositePaintable__uget_UPGRADE(this)), ji(jm_getUpgradeCost_0(l_rtsLayer)))))
@@ -94,13 +94,13 @@ function RTSLayerCompositePaintable__m_update_1__pO(this, p_rtsLayer,    l_rtsLa
     return 0
     return 0
 }
-function RTSLayerCompositePaintable__m_paint_1__pO(this, p_graphics,    l_graphics) {
+function RTSLayerCompositePaintable__m_paint_1__pO__xGraphics(this, p_graphics,    l_graphics) {
     l_graphics = p_graphics
-    jm_drawString_4__hOIII(l_graphics, jm_getDownGradeCost_0(this), jgetf_textX(RTSLayerCompositePaintable__uget_upgradableRTSLayerHudPaintable(this)), jgetf_costY1(RTSLayerCompositePaintable__uget_upgradableRTSLayerHudPaintable(this)), 0)
+    jm_drawString_4__hOIII__x0_int_int_int(l_graphics, jm_getDownGradeCost_0(this), jgetf_textX(RTSLayerCompositePaintable__uget_upgradableRTSLayerHudPaintable(this)), jgetf_costY1(RTSLayerCompositePaintable__uget_upgradableRTSLayerHudPaintable(this)), 0)
     if ((jexc != 0)) {
         return 0
     }
-    jm_drawString_4__hOIII(l_graphics, jm_getUpgradeCost_0(this), jgetf_textX(RTSLayerCompositePaintable__uget_upgradableRTSLayerHudPaintable(this)), jgetf_costY(RTSLayerCompositePaintable__uget_upgradableRTSLayerHudPaintable(this)), 0)
+    jm_drawString_4__hOIII__x0_int_int_int(l_graphics, jm_getUpgradeCost_0(this), jgetf_textX(RTSLayerCompositePaintable__uget_upgradableRTSLayerHudPaintable(this)), jgetf_costY(RTSLayerCompositePaintable__uget_upgradableRTSLayerHudPaintable(this)), 0)
     if ((jexc != 0)) {
         return 0
     }

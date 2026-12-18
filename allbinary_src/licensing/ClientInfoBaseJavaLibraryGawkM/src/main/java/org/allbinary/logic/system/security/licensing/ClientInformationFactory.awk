@@ -56,7 +56,7 @@ function ClientInformationFactory__m_getInstance_0(this,    l_logUtil, l_commonS
     if ((jexc != 0)) {
         return 0
     }
-    jm_putF_3__hSOS(l_logUtil, jgetf_NOT_IMPLEMENTED(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings))
+    jm_putF_3__hSOS__xString_0_String(l_logUtil, jgetf_NOT_IMPLEMENTED(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings))
     if ((jexc != 0)) {
         return 0
     }

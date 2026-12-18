@@ -49,7 +49,7 @@ function ImageArrayRotationAnimation__init_4(this, p_imageArray, p_angleInfo, p_
         return 0
     }
     ImageArrayRotationAnimation__initFields(this)
-    jm_initImageArray_3__hAOI(this, l_imageArray, l_angleInfo, l_totalAngle)
+    jm_initImageArray_3__hAOI__xImageA_AngleInfo_int(this, l_imageArray, l_angleInfo, l_totalAngle)
     if ((jexc != 0)) {
         return 0
     }
@@ -66,7 +66,7 @@ function ImageArrayRotationAnimation__new_4(p_imageArray, p_angleInfo, p_totalAn
     return this
     return 0
 }
-function ImageArrayRotationAnimation__m_initImageArray_3__pAOI(this, p_imageArray, p_angleInfo, p_totalAngle,    l_imageArray, l_angleInfo, l_totalAngle) {
+function ImageArrayRotationAnimation__m_initImageArray_3__pAOI__xImageA_AngleInfo_int(this, p_imageArray, p_angleInfo, p_totalAngle,    l_imageArray, l_angleInfo, l_totalAngle) {
     l_imageArray = p_imageArray
     l_angleInfo = p_angleInfo
     l_totalAngle = p_totalAngle
@@ -87,9 +87,9 @@ function ImageArrayRotationAnimation__m_initImageArray_3__pAOI(this, p_imageArra
     return 0
     return 0
 }
-function ImageArrayRotationAnimation__m_setImageArray_1__pA(this, p_imageArray,    l_imageArray) {
+function ImageArrayRotationAnimation__m_setImageArray_1__pA__xImageA(this, p_imageArray,    l_imageArray) {
     l_imageArray = p_imageArray
-    ImageArrayBaseRotationAnimation__m_setImageArray_1__hA(this, l_imageArray)
+    ImageArrayBaseRotationAnimation__m_setImageArray_1__hA__xImageA(this, l_imageArray)
     if ((jexc != 0)) {
         return 0
     }

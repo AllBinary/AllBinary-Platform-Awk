@@ -66,7 +66,7 @@ function AnimationFrameToImageUtil__s_getInstance_0() {
     return 0
     return 0
 }
-function AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO(this, p_width, p_height, p_animationInterface,    l_width, l_height, l_animationInterface, l_image, l_graphics, l_tranlateX, l_tranlateY) {
+function AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO__xint_int_Animation(this, p_width, p_height, p_animationInterface,    l_width, l_height, l_animationInterface, l_image, l_graphics, l_tranlateX, l_tranlateY) {
     l_width = p_width
     l_height = p_height
     l_animationInterface = p_animationInterface
@@ -84,7 +84,7 @@ function AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO(this, p_width
     if ((jexc != 0)) {
         return 0
     }
-    jm_paintXY_3__hOII(l_animationInterface, l_graphics, 0, 0)
+    jm_paintXY_3__hOII__xGraphics_int_int(l_animationInterface, l_graphics, 0, 0)
     if ((jexc != 0)) {
         return 0
     }
@@ -96,7 +96,7 @@ function AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO(this, p_width
     return 0
     return 0
 }
-function AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO(this, p_width, p_height, p_animationInterface,    l_width, l_height, l_animationInterface, l_image, l_graphics) {
+function AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO__xint_int_Animation(this, p_width, p_height, p_animationInterface,    l_width, l_height, l_animationInterface, l_image, l_graphics) {
     l_width = p_width
     l_height = p_height
     l_animationInterface = p_animationInterface
@@ -108,7 +108,7 @@ function AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO(this, p_width, p_hei
     if ((jexc != 0)) {
         return 0
     }
-    jm_paintXY_3__hOII(l_animationInterface, l_graphics, 0, 0)
+    jm_paintXY_3__hOII__xGraphics_int_int(l_animationInterface, l_graphics, 0, 0)
     if ((jexc != 0)) {
         return 0
     }

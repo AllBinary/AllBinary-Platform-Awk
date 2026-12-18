@@ -61,16 +61,16 @@ function NoCompleteMotionGestureInputEventListener__new_0(    this) {
     return this
     return 0
 }
-function NoCompleteMotionGestureInputEventListener__m_onEvent_1__pO(this, p_eventObject,    l_eventObject) {
+function NoCompleteMotionGestureInputEventListener__m_onEvent_1__pO__xAllBinaryEventObject(this, p_eventObject,    l_eventObject) {
     l_eventObject = p_eventObject
-    ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
+    ForcedLogUtil__s_log_2__hSO__xString_0(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function NoCompleteMotionGestureInputEventListener__m_onCompleteMotionGestureInputEvent_1__pO(this, p_completeMotionGestureInputEvent,    l_completeMotionGestureInputEvent) {
+function NoCompleteMotionGestureInputEventListener__m_onCompleteMotionGestureInputEvent_1__pO__xCompleteMotionGestureInputEvent(this, p_completeMotionGestureInputEvent,    l_completeMotionGestureInputEvent) {
     l_completeMotionGestureInputEvent = p_completeMotionGestureInputEvent
     return 0
     return 0

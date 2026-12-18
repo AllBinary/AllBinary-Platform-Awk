@@ -65,7 +65,7 @@ function StartIntermissionProcessor__new_1(p_gameCanvas,    this) {
 }
 function StartIntermissionProcessor__m_process_0(this) {
     if (jt(jm_isElapsedTNT_1__hL(jm_getTimeDelayHelper_0(jm_getStartIntermissionInterface_0(StartIntermissionProcessor__uget_gameCanvas(this))), StartIntermissionProcessor__uget_WAIT(this)))) {
-        jm_putF_3__hSOS(StartIntermissionProcessor__uget_logUtil(this), jr_str(jr_lit("jls_2c1c1b752fb89f06")), this, jgetf_PROCESS(StartIntermissionProcessor__uget_commonStrings(this)))
+        jm_putF_3__hSOS__xString_0_String(StartIntermissionProcessor__uget_logUtil(this), jr_str(jr_lit("jls_2c1c1b752fb89f06")), this, jgetf_PROCESS(StartIntermissionProcessor__uget_commonStrings(this)))
         if ((jexc != 0)) {
             return 0
         }

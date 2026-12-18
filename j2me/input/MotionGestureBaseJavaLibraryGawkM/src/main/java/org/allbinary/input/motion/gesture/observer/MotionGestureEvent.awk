@@ -82,7 +82,7 @@ function MotionGestureEvent__init_3(this, p_source, p_id, p_motionGesture,    l_
     }
     MotionGestureEvent__initFields(this)
     MotionGestureEvent__uset_id(this, l_id)
-    jm_setMotionGesture_1__hO(this, l_motionGesture)
+    jm_setMotionGesture_1__hO__xMotionGestureInput(this, l_motionGesture)
     if ((jexc != 0)) {
         return 0
     }
@@ -104,7 +104,7 @@ function MotionGestureEvent__m_getMotionGesture_0(this) {
     return 0
     return 0
 }
-function MotionGestureEvent__m_setMotionGesture_1__pO(this, p_motionGesture,    l_motionGesture) {
+function MotionGestureEvent__m_setMotionGesture_1__pO__xMotionGestureInput(this, p_motionGesture,    l_motionGesture) {
     l_motionGesture = p_motionGesture
     MotionGestureEvent__uset_motionGesture(this, l_motionGesture)
     return 0
@@ -115,7 +115,7 @@ function MotionGestureEvent__m_getPreviousPoint_0(this) {
     return 0
     return 0
 }
-function MotionGestureEvent__m_setPreviousPoint_1__pO(this, p_previousPoint,    l_previousPoint) {
+function MotionGestureEvent__m_setPreviousPoint_1__pO__xGPoint(this, p_previousPoint,    l_previousPoint) {
     l_previousPoint = p_previousPoint
     MotionGestureEvent__uset_previousPoint(this, l_previousPoint)
     return 0
@@ -126,7 +126,7 @@ function MotionGestureEvent__m_getCurrentPoint_0(this) {
     return 0
     return 0
 }
-function MotionGestureEvent__m_setCurrentPoint_1__pO(this, p_currentPoint,    l_currentPoint) {
+function MotionGestureEvent__m_setCurrentPoint_1__pO__xGPoint(this, p_currentPoint,    l_currentPoint) {
     l_currentPoint = p_currentPoint
     MotionGestureEvent__uset_currentPoint(this, l_currentPoint)
     return 0

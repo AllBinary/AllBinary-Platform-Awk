@@ -70,12 +70,12 @@ function ImageCache__new_0(    this) {
     return this
     return 0
 }
-function ImageCache__m_addListener_1__pO(this, p_renderer,    l_renderer) {
+function ImageCache__m_addListener_1__pO__xAny(this, p_renderer,    l_renderer) {
     l_renderer = p_renderer
     return 0
     return 0
 }
-function ImageCache__m_getIndex_1__pO(this, p_key,    l_key, l_gdResources, l_resourceStringArray, l_size, l_index, jfirst_N75331) {
+function ImageCache__m_getIndex_1__pO__xAny(this, p_key,    l_key, l_gdResources, l_resourceStringArray, l_size, l_index, jfirst_N75556) {
     l_key = p_key
     l_gdResources = GDResources__s_getInstance_0()
     if ((jexc != 0)) {
@@ -84,12 +84,12 @@ function ImageCache__m_getIndex_1__pO(this, p_key,    l_key, l_gdResources, l_re
     l_resourceStringArray = jgetf_resourceStringArray(l_gdResources)
     l_size = jr_alen(l_resourceStringArray)
     l_index = 0
-    jfirst_N75331 = 1
+    jfirst_N75556 = 1
     while (1) {
-        if ((!jfirst_N75331)) {
+        if ((!jfirst_N75556)) {
             l_index = ji((l_index + 1))
         }
-        jfirst_N75331 = 0
+        jfirst_N75556 = 0
         if ((!jt(jb((l_index < l_size))))) {
             break
         }
@@ -100,7 +100,7 @@ function ImageCache__m_getIndex_1__pO(this, p_key,    l_key, l_gdResources, l_re
     if ((jexc != 0)) {
         return 0
     }
-    jm_putF_3__hSOS(ImageCache__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_1d069fa4ad133694"))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_key))), this, jgetf_RUN(ImageCache__uget_commonStrings(this)))
+    jm_putF_3__hSOS__xString_0_String(ImageCache__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_1d069fa4ad133694"))), jm_toString_1__hO__xAny(StringUtil__s_getInstance_0(), l_key))), this, jgetf_RUN(ImageCache__uget_commonStrings(this)))
     if ((jexc != 0)) {
         return 0
     }
@@ -150,7 +150,7 @@ function ImageCache__m_get_3__pSII(this, p_caller, p_width, p_height,    l_calle
                 }
                 ImageCache__uset_nextIndex(this, ji((ImageCache__uget_nextIndex(this) + 1)))
             }
-            jm_add_1__hO(jr_aget(ImageCache__uget_listOfList(this), l_foundIndex), l_image)
+            jm_add_1__hO__xImage(jr_aget(ImageCache__uget_listOfList(this), l_foundIndex), l_image)
             if ((jexc != 0)) {
                 return 0
             }
@@ -160,9 +160,9 @@ function ImageCache__m_get_3__pSII(this, p_caller, p_width, p_height,    l_calle
     return 0
     return 0
 }
-function ImageCache__m_getWithKey_1__pO(this, p_key,    l_key, l_image, l_resourceUtil, l_resourceInputStream, l_e) {
+function ImageCache__m_getWithKey_1__pO__xAny(this, p_key,    l_key, l_image, l_resourceUtil, l_resourceInputStream, l_e) {
     l_key = p_key
-    l_image = jm_getImage_1__hO(this, l_key)
+    l_image = jm_getImage_1__hO__xAny(this, l_key)
     if ((jexc != 0)) {
         return 0
     }
@@ -171,18 +171,18 @@ function ImageCache__m_getWithKey_1__pO(this, p_key,    l_key, l_image, l_resour
         if ((jexc != 0)) {
             return 0
         }
-        l_resourceInputStream = jm_getResourceAsStream_1__hO(l_resourceUtil, l_key)
+        l_resourceInputStream = jm_getResourceAsStream_1__hO__xString(l_resourceUtil, l_key)
         if ((jexc != 0)) {
             return 0
         }
         if (jt(jb((l_resourceInputStream == 0)))) {
-            jthrow(RuntimeException__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_04e16b5a80285ce1"))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_key)))))
+            jthrow(RuntimeException__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_04e16b5a80285ce1"))), jm_toString_1__hO__xAny(StringUtil__s_getInstance_0(), l_key)))))
             if ((jexc != 0)) {
                 return 0
             }
         }
         while (1) {
-            l_image = jm_createImageFromInputStream_2__hOO(this, l_key, l_resourceInputStream)
+            l_image = jm_createImageFromInputStream_2__hOO__xAny_InputStream(this, l_key, l_resourceInputStream)
             if ((jexc != 0)) {
                 break
             }
@@ -191,15 +191,11 @@ function ImageCache__m_getWithKey_1__pO(this, p_key,    l_key, l_image, l_resour
         if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
             l_e = jexc
             jexc = 0
-            jm_put_4__hSOSU(ImageCache__uget_logUtil(this), jr_str(jr_lit("jls_76750ffbe532dd46")), this, jgetf_GET(ImageCache__uget_commonStrings(this)), l_e)
+            jm_put_4__hSOSU__xString_0_String_0(ImageCache__uget_logUtil(this), jr_str(jr_lit("jls_76750ffbe532dd46")), this, jgetf_GET(ImageCache__uget_commonStrings(this)), l_e)
             if ((jexc != 0)) {
                 return 0
             }
-            jm_putF_3__hSOS(ImageCache__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_4ee0cde53ce6d175"))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_resourceInputStream))), this, jgetf_GET(ImageCache__uget_commonStrings(this)))
-            if ((jexc != 0)) {
-                return 0
-            }
-            jm_gc_0(ImageCache__uget_tsUtil(this))
+            jm_putF_3__hSOS__xString_0_String(ImageCache__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_4ee0cde53ce6d175"))), jm_toString_1__hO__xInputStream(StringUtil__s_getInstance_0(), l_resourceInputStream))), this, jgetf_GET(ImageCache__uget_commonStrings(this)))
             if ((jexc != 0)) {
                 return 0
             }
@@ -207,7 +203,11 @@ function ImageCache__m_getWithKey_1__pO(this, p_key,    l_key, l_image, l_resour
             if ((jexc != 0)) {
                 return 0
             }
-            jm_putF_3__hSOS(ImageCache__uget_logUtil(this), Memory__s_getInfo_0(), this, jgetf_GET(ImageCache__uget_commonStrings(this)))
+            jm_gc_0(ImageCache__uget_tsUtil(this))
+            if ((jexc != 0)) {
+                return 0
+            }
+            jm_putF_3__hSOS__xString_0_String(ImageCache__uget_logUtil(this), Memory__s_getInfo_0(), this, jgetf_GET(ImageCache__uget_commonStrings(this)))
             if ((jexc != 0)) {
                 return 0
             }
@@ -215,7 +215,7 @@ function ImageCache__m_getWithKey_1__pO(this, p_key,    l_key, l_image, l_resour
             if ((jexc != 0)) {
                 return 0
             }
-            l_image = jm_createImageFromInputStream_2__hOO(this, l_key, l_resourceInputStream)
+            l_image = jm_createImageFromInputStream_2__hOO__xAny_InputStream(this, l_key, l_resourceInputStream)
             if ((jexc != 0)) {
                 return 0
             }
@@ -230,7 +230,7 @@ function ImageCache__m_getWithKey_1__pO(this, p_key,    l_key, l_image, l_resour
                 return 0
             }
         }
-        jm_put_2__hOO(ImageCache__uget_hashtable(this), l_key, l_image)
+        jm_put_2__hOO__xAny_Image(ImageCache__uget_hashtable(this), l_key, l_image)
         if ((jexc != 0)) {
             return 0
         }

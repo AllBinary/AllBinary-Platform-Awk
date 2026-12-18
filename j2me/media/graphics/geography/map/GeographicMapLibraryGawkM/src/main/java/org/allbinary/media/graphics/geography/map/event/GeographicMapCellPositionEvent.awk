@@ -56,16 +56,16 @@ function GeographicMapCellPositionEvent__new_2(p_anyType, p_geographicMapCellPos
     return this
     return 0
 }
-function GeographicMapCellPositionEvent__m_init_1__pO(this, p_anyType,    l_anyType) {
+function GeographicMapCellPositionEvent__m_init_1__pO__xAny(this, p_anyType,    l_anyType) {
     l_anyType = p_anyType
-    jm_setSource_1__hO(this, l_anyType)
+    jm_setSource_1__hO__xAny(this, l_anyType)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function GeographicMapCellPositionEvent__m_setGeographicMapCellPosition_1__pO(this, p_geographicMapCellPosition,    l_geographicMapCellPosition) {
+function GeographicMapCellPositionEvent__m_setGeographicMapCellPosition_1__pO__xGeographicMapCellPosition(this, p_geographicMapCellPosition,    l_geographicMapCellPosition) {
     l_geographicMapCellPosition = p_geographicMapCellPosition
     GeographicMapCellPositionEvent__uset_geographicMapCellPosition(this, l_geographicMapCellPosition)
     return 0

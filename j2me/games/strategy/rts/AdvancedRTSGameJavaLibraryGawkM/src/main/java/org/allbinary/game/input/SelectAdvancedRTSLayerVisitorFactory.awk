@@ -67,7 +67,7 @@ function SelectAdvancedRTSLayerVisitorFactory__new_0(    this) {
     return this
     return 0
 }
-function SelectAdvancedRTSLayerVisitorFactory__m_create_1__pO(this, p_selectedRTSLayersPlayerGameInput,    l_selectedRTSLayersPlayerGameInput) {
+function SelectAdvancedRTSLayerVisitorFactory__m_create_1__pO__xSelectedRTSLayersPlayerGameInput(this, p_selectedRTSLayersPlayerGameInput,    l_selectedRTSLayersPlayerGameInput) {
     l_selectedRTSLayersPlayerGameInput = p_selectedRTSLayersPlayerGameInput
     return SelectAdvancedRTSLayerVisitor__new_1(l_selectedRTSLayersPlayerGameInput)
     return 0

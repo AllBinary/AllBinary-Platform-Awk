@@ -46,7 +46,7 @@ function NoZBasicConstantVelocityMovement__init_2(this, p_basicDecimal, p_veloci
         return 0
     }
     NoZBasicConstantVelocityMovement__initFields(this)
-    jm_setSpeedBasicDecimal_1__hO(this, l_basicDecimal)
+    jm_setSpeedBasicDecimal_1__hO__xBasicDecimal(this, l_basicDecimal)
     if ((jexc != 0)) {
         return 0
     }
@@ -64,7 +64,7 @@ function NoZBasicConstantVelocityMovement__new_2(p_basicDecimal, p_velocityPrope
     return this
     return 0
 }
-function NoZBasicConstantVelocityMovement__m_init_3__pOII(this, p_speedBasicDecimal, p_angle, p_otherAngle,    l_speedBasicDecimal, l_angle, l_otherAngle, l_angleFactory) {
+function NoZBasicConstantVelocityMovement__m_init_3__pOII__xBasicDecimal_int_int(this, p_speedBasicDecimal, p_angle, p_otherAngle,    l_speedBasicDecimal, l_angle, l_otherAngle, l_angleFactory) {
     l_speedBasicDecimal = p_speedBasicDecimal
     l_angle = p_angle
     l_otherAngle = p_otherAngle
@@ -73,14 +73,14 @@ function NoZBasicConstantVelocityMovement__m_init_3__pOII(this, p_speedBasicDeci
     if ((jexc != 0)) {
         return 0
     }
-    jm_setVelocityWithBigDecimal_3__hOUU(NoZBasicConstantVelocityMovement__uget_velocityProperties(this), l_speedBasicDecimal, jm_getAt_1__hI(l_angleFactory, l_angle), jm_getAt_1__hI(l_angleFactory, l_otherAngle))
+    jm_setVelocityWithBigDecimal_3__hOUU__xBasicDecimal_0_0(NoZBasicConstantVelocityMovement__uget_velocityProperties(this), l_speedBasicDecimal, jm_getAt_1__hI(l_angleFactory, l_angle), jm_getAt_1__hI(l_angleFactory, l_otherAngle))
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function NoZBasicConstantVelocityMovement__m_moveOutsideRadius_4__pOLII(this, p_layer, p_radius, p_angle, p_otherAngle,    l_layer, l_radius, l_angle, l_otherAngle, l_scaleFactorValue, l_xVector, l_yVector) {
+function NoZBasicConstantVelocityMovement__m_moveOutsideRadius_4__pOLII__xAllBinaryLayer_long_int_int(this, p_layer, p_radius, p_angle, p_otherAngle,    l_layer, l_radius, l_angle, l_otherAngle, l_scaleFactorValue, l_xVector, l_yVector) {
     l_layer = p_layer
     l_radius = p_radius
     l_angle = p_angle
@@ -104,7 +104,7 @@ function NoZBasicConstantVelocityMovement__m_moveOutsideRadius_4__pOLII(this, p_
     return 0
     return 0
 }
-function NoZBasicConstantVelocityMovement__m_process_1__pO(this, p_layer,    l_layer) {
+function NoZBasicConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer(this, p_layer,    l_layer) {
     l_layer = p_layer
     jm_moveDXYZ_3__hIII(l_layer, jm_getScaled_0(jm_getVelocityXBasicDecimalP_0(NoZBasicConstantVelocityMovement__uget_velocityProperties(this))), jm_getScaled_0(jm_getVelocityYBasicDecimalP_0(NoZBasicConstantVelocityMovement__uget_velocityProperties(this))), 0)
     if ((jexc != 0)) {
@@ -131,13 +131,13 @@ function NoZBasicConstantVelocityMovement__m_getVelocityProperties_0(this) {
     return 0
     return 0
 }
-function NoZBasicConstantVelocityMovement__m_setVelocityProperties_1__pO(this, p_velocityProperties,    l_velocityProperties) {
+function NoZBasicConstantVelocityMovement__m_setVelocityProperties_1__pO__xBasicVelocityProperties(this, p_velocityProperties,    l_velocityProperties) {
     l_velocityProperties = p_velocityProperties
     NoZBasicConstantVelocityMovement__uset_velocityProperties(this, l_velocityProperties)
     return 0
     return 0
 }
-function NoZBasicConstantVelocityMovement__m_setSpeedBasicDecimal_1__pO(this, p_speedBasicDecimal,    l_speedBasicDecimal) {
+function NoZBasicConstantVelocityMovement__m_setSpeedBasicDecimal_1__pO__xBasicDecimal(this, p_speedBasicDecimal,    l_speedBasicDecimal) {
     l_speedBasicDecimal = p_speedBasicDecimal
     NoZBasicConstantVelocityMovement__uset_speedBasicDecimal(this, l_speedBasicDecimal)
     return 0

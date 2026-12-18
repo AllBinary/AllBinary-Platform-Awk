@@ -51,7 +51,7 @@ function CollisionHelper__new_1(p_sourceLayerInterface,    this) {
     return this
     return 0
 }
-function CollisionHelper__m_isCollidable_1__pO(this, p_layerInterface,    l_layerInterface) {
+function CollisionHelper__m_isCollidable_1__pO__xCollidableCompositeLayer(this, p_layerInterface,    l_layerInterface) {
     l_layerInterface = p_layerInterface
     return 1
     return 0
@@ -62,7 +62,7 @@ function CollisionHelper__m_getOwnerLayerInterface_0(this) {
     return 0
     return 0
 }
-function CollisionHelper__m_setOwnerLayerInterface_1__pO(this, p_sourceLayerInterface,    l_sourceLayerInterface) {
+function CollisionHelper__m_setOwnerLayerInterface_1__pO__xAllBinaryLayer(this, p_sourceLayerInterface,    l_sourceLayerInterface) {
     l_sourceLayerInterface = p_sourceLayerInterface
     CollisionHelper__uset_sourceLayerInterface(this, l_sourceLayerInterface)
     return 0

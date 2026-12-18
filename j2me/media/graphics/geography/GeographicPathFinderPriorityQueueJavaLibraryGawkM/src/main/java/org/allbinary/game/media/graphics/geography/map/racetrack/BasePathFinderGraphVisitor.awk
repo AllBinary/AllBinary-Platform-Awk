@@ -57,14 +57,14 @@ function BasePathFinderGraphVisitor__new_4(p_geographicMapInterface, p_edgeMinim
     return this
     return 0
 }
-function BasePathFinderGraphVisitor__m_visit_3__pOOO(this, p_graph, p_startPathFindingNodeList, p_endPathFindingNodeList,    l_graph, l_startPathFindingNodeList, l_endPathFindingNodeList) {
+function BasePathFinderGraphVisitor__m_visit_3__pOOO__xAny_BasicArrayList_BasicArrayList(this, p_graph, p_startPathFindingNodeList, p_endPathFindingNodeList,    l_graph, l_startPathFindingNodeList, l_endPathFindingNodeList) {
     l_graph = p_graph
     l_startPathFindingNodeList = p_startPathFindingNodeList
     l_endPathFindingNodeList = p_endPathFindingNodeList
     return 0
     return 0
 }
-function BasePathFinderGraphVisitor__m_fixPath_3__pOOO(this, p_startPathFindingNodeList, p_endPathFindingNodeList, p_pathList,    l_startPathFindingNodeList, l_endPathFindingNodeList, l_pathList, l_startPathFindingNode, l_index, jfirst_N68980) {
+function BasePathFinderGraphVisitor__m_fixPath_3__pOOO__xBasicArrayList_BasicArrayList_BasicArrayList(this, p_startPathFindingNodeList, p_endPathFindingNodeList, p_pathList,    l_startPathFindingNodeList, l_endPathFindingNodeList, l_pathList, l_startPathFindingNode, l_index, jfirst_N68980) {
     l_startPathFindingNodeList = p_startPathFindingNodeList
     l_endPathFindingNodeList = p_endPathFindingNodeList
     l_pathList = p_pathList
@@ -87,7 +87,7 @@ function BasePathFinderGraphVisitor__m_fixPath_3__pOOO(this, p_startPathFindingN
         if ((jexc != 0)) {
             break
         }
-        jm_addAt_2__hIU(l_pathList, 0, jgetf_geographicMapCellPosition(l_startPathFindingNode))
+        jm_addAt_2__hIU__xint_0(l_pathList, 0, jgetf_geographicMapCellPosition(l_startPathFindingNode))
         if ((jexc != 0)) {
             break
         }
@@ -98,13 +98,13 @@ function BasePathFinderGraphVisitor__m_fixPath_3__pOOO(this, p_startPathFindingN
     return 0
     return 0
 }
-function BasePathFinderGraphVisitor__m_isValid_1__pO(this, p_graphPath,    l_graphPath) {
+function BasePathFinderGraphVisitor__m_isValid_1__pO__xAny(this, p_graphPath,    l_graphPath) {
     l_graphPath = p_graphPath
     return 0
     return 0
     return 0
 }
-function BasePathFinderGraphVisitor__m_getInvalidReason_1__pO(this, p_graphPath,    l_graphPath) {
+function BasePathFinderGraphVisitor__m_getInvalidReason_1__pO__xAny(this, p_graphPath,    l_graphPath) {
     l_graphPath = p_graphPath
     return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
     return 0

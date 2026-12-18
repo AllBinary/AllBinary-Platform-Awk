@@ -71,48 +71,48 @@ function SpecialGameInput__m_strafeRight_0(this) {
     return 0
     return 0
 }
-function SpecialGameInput__m_fire_2__pOO(this, p_layerManager, p_gameKeyEvent,    l_layerManager, l_gameKeyEvent) {
+function SpecialGameInput__m_fire_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this, p_layerManager, p_gameKeyEvent,    l_layerManager, l_gameKeyEvent) {
     l_layerManager = p_layerManager
     l_gameKeyEvent = p_gameKeyEvent
     return 0
     return 0
 }
-function SpecialGameInput__m_special1_2__pOO(this, p_layerManager, p_gameKeyEvent,    l_layerManager, l_gameKeyEvent) {
+function SpecialGameInput__m_special1_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this, p_layerManager, p_gameKeyEvent,    l_layerManager, l_gameKeyEvent) {
     l_layerManager = p_layerManager
     l_gameKeyEvent = p_gameKeyEvent
     return 0
     return 0
 }
-function SpecialGameInput__m_special2_2__pOO(this, p_layerManager, p_gameKeyEvent,    l_layerManager, l_gameKeyEvent) {
+function SpecialGameInput__m_special2_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this, p_layerManager, p_gameKeyEvent,    l_layerManager, l_gameKeyEvent) {
     l_layerManager = p_layerManager
     l_gameKeyEvent = p_gameKeyEvent
     return 0
     return 0
 }
-function SpecialGameInput__m_special3_2__pOO(this, p_layerManager, p_gameKeyEvent,    l_layerManager, l_gameKeyEvent) {
+function SpecialGameInput__m_special3_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this, p_layerManager, p_gameKeyEvent,    l_layerManager, l_gameKeyEvent) {
     l_layerManager = p_layerManager
     l_gameKeyEvent = p_gameKeyEvent
     return 0
     return 0
 }
-function SpecialGameInput__m_special4_2__pOO(this, p_layerManager, p_gameKeyEvent,    l_layerManager, l_gameKeyEvent) {
+function SpecialGameInput__m_special4_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this, p_layerManager, p_gameKeyEvent,    l_layerManager, l_gameKeyEvent) {
     l_layerManager = p_layerManager
     l_gameKeyEvent = p_gameKeyEvent
     return 0
     return 0
 }
-function SpecialGameInput__m_special5_2__pOO(this, p_layerManager, p_gameKeyEvent,    l_layerManager, l_gameKeyEvent) {
+function SpecialGameInput__m_special5_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this, p_layerManager, p_gameKeyEvent,    l_layerManager, l_gameKeyEvent) {
     l_layerManager = p_layerManager
     l_gameKeyEvent = p_gameKeyEvent
     return 0
     return 0
 }
-function SpecialGameInput__m_paint_1__pO(this, p_graphics,    l_graphics) {
+function SpecialGameInput__m_paint_1__pO__xGraphics(this, p_graphics,    l_graphics) {
     l_graphics = p_graphics
     return 0
     return 0
 }
-function SpecialGameInput__m_paintThreed_1__pO(this, p_graphics,    l_graphics) {
+function SpecialGameInput__m_paintThreed_1__pO__xGraphics(this, p_graphics,    l_graphics) {
     l_graphics = p_graphics
     return 0
     return 0

@@ -84,13 +84,13 @@ function TerrainEvent__m_getBasicTerrainInfo_0(this) {
     return 0
     return 0
 }
-function TerrainEvent__m_setBasicTerrainInfo_1__pO(this, p_basicTerrainInfo,    l_basicTerrainInfo) {
+function TerrainEvent__m_setBasicTerrainInfo_1__pO__xBasicTerrainInfo(this, p_basicTerrainInfo,    l_basicTerrainInfo) {
     l_basicTerrainInfo = p_basicTerrainInfo
     TerrainEvent__uset_basicTerrainInfo(this, l_basicTerrainInfo)
     return 0
     return 0
 }
-function TerrainEvent__m_setBasicTerrainInfoForCircularStaticPool_1__pO(this, p_basicTerrainInfo,    l_basicTerrainInfo) {
+function TerrainEvent__m_setBasicTerrainInfoForCircularStaticPool_1__pO__xBasicTerrainInfo(this, p_basicTerrainInfo,    l_basicTerrainInfo) {
     l_basicTerrainInfo = p_basicTerrainInfo
     TerrainEvent__uset_basicTerrainInfo(this, l_basicTerrainInfo)
     return 0

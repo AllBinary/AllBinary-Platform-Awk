@@ -47,17 +47,17 @@ function Paintable__new_0(    this) {
     return this
     return 0
 }
-function Paintable__m_setBasicColorP_1__pO(this, p_basicColor,    l_basicColor) {
+function Paintable__m_setBasicColorP_1__pO__xBasicColor(this, p_basicColor,    l_basicColor) {
     l_basicColor = p_basicColor
     return 0
     return 0
 }
-function Paintable__m_paint_1__pO(this, p_graphics,    l_graphics) {
+function Paintable__m_paint_1__pO__xGraphics(this, p_graphics,    l_graphics) {
     l_graphics = p_graphics
     return 0
     return 0
 }
-function Paintable__m_paintThreed_1__pO(this, p_graphics,    l_graphics) {
+function Paintable__m_paintThreed_1__pO__xGraphics(this, p_graphics,    l_graphics) {
     l_graphics = p_graphics
     return 0
     return 0

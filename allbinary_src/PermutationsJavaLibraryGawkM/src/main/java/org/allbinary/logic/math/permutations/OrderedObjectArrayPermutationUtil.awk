@@ -76,7 +76,7 @@ function OrderedObjectArrayPermutationUtil__new_0(    this) {
     return this
     return 0
 }
-function OrderedObjectArrayPermutationUtil__m_getNext_1__pA(this, p_data,    l_data, l_length, l_i, l_tsUtil, l_j) {
+function OrderedObjectArrayPermutationUtil__m_getNext_1__pA__xAnyA(this, p_data,    l_data, l_length, l_i, l_tsUtil, l_j) {
     l_data = p_data
     l_length = jr_alen(l_data)
     l_i = ji((l_length - 1))
@@ -97,14 +97,14 @@ function OrderedObjectArrayPermutationUtil__m_getNext_1__pA(this, p_data,    l_d
     if ((jexc != 0)) {
         return 0
     }
-    jm_swap_3__hAII(this, l_data, ji((l_i - 1)), ji((l_j - 1)))
+    jm_swap_3__hAII__xAnyA_int_int(this, l_data, ji((l_i - 1)), ji((l_j - 1)))
     if ((jexc != 0)) {
         return 0
     }
     l_i = ji((l_i + 1))
     l_j = l_length
     while (jt(jb((l_i < l_j)))) {
-        jm_swap_3__hAII(this, l_data, ji((l_i - 1)), ji((l_j - 1)))
+        jm_swap_3__hAII__xAnyA_int_int(this, l_data, ji((l_i - 1)), ji((l_j - 1)))
         if ((jexc != 0)) {
             break
         }
@@ -117,7 +117,7 @@ function OrderedObjectArrayPermutationUtil__m_getNext_1__pA(this, p_data,    l_d
     return 0
     return 0
 }
-function OrderedObjectArrayPermutationUtil__m_swap_3__pAII(this, p_data, p_a, p_b,    l_data, l_a, l_b, l_temp) {
+function OrderedObjectArrayPermutationUtil__m_swap_3__pAII__xAnyA_int_int(this, p_data, p_a, p_b,    l_data, l_a, l_b, l_temp) {
     l_data = p_data
     l_a = p_a
     l_b = p_b
@@ -157,7 +157,7 @@ function OrderedObjectArrayPermutationUtil__m_factorial_1__pI(this, p_dataLength
     return 0
     return 0
 }
-function OrderedObjectArrayPermutationUtil__m_generate_2__pAO(this, p_data, p_visitor,    l_data, l_visitor, l_iterations, l_count, jfirst_N68318) {
+function OrderedObjectArrayPermutationUtil__m_generate_2__pAO__xAnyA_Visitor(this, p_data, p_visitor,    l_data, l_visitor, l_iterations, l_count, jfirst_N68318) {
     l_data = p_data
     l_visitor = p_visitor
     l_iterations = jm_factorial_1__hI(this, jr_alen(l_data))
@@ -182,7 +182,7 @@ function OrderedObjectArrayPermutationUtil__m_generate_2__pAO(this, p_data, p_vi
         if ((!jt(jb((l_count < jlsub(l_iterations, 1)))))) {
             break
         }
-        jm_getNext_1__hA(this, l_data)
+        jm_getNext_1__hA__xAnyA(this, l_data)
         if ((jexc != 0)) {
             break
         }
@@ -240,11 +240,11 @@ function OrderedObjectArrayPermutationUtil__s_main_1__pA(p_args,    l_args, l_TO
     if ((jexc != 0)) {
         return 0
     }
-    jm_visit_1__hA(l_permutationVisitor, l_data)
+    jm_visit_1__hA__xAnyA(l_permutationVisitor, l_data)
     if ((jexc != 0)) {
         return 0
     }
-    jm_generate_2__hAO(OrderedObjectArrayPermutationUtil__s_getInstance_0(), l_data, l_permutationVisitor)
+    jm_generate_2__hAO__xAnyA_ObjectPermutationVisitor(OrderedObjectArrayPermutationUtil__s_getInstance_0(), l_data, l_permutationVisitor)
     if ((jexc != 0)) {
         return 0
     }

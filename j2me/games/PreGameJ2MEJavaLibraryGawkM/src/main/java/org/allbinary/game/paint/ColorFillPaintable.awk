@@ -54,7 +54,7 @@ function ColorFillPaintable__new_1(p_basicColor,    this) {
     return this
     return 0
 }
-function ColorFillPaintable__m_paint_1__pO(this, p_graphics,    l_graphics) {
+function ColorFillPaintable__m_paint_1__pO__xGraphics(this, p_graphics,    l_graphics) {
     l_graphics = p_graphics
     jm_setColor_1__hU(l_graphics, ColorFillPaintable__uget_colorP(this))
     if ((jexc != 0)) {

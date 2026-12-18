@@ -58,7 +58,7 @@ function ConstantVelocityNotifyViewChangeMovement__new_0(    this) {
     return this
     return 0
 }
-function ConstantVelocityNotifyViewChangeMovement__m_init_3__pOII(this, p_speedBasicDecimal, p_angle, p_otherAngle,    l_speedBasicDecimal, l_angle, l_otherAngle, l_angleFactory) {
+function ConstantVelocityNotifyViewChangeMovement__m_init_3__pOII__xBasicDecimal_int_int(this, p_speedBasicDecimal, p_angle, p_otherAngle,    l_speedBasicDecimal, l_angle, l_otherAngle, l_angleFactory) {
     l_speedBasicDecimal = p_speedBasicDecimal
     l_angle = p_angle
     l_otherAngle = p_otherAngle
@@ -67,14 +67,14 @@ function ConstantVelocityNotifyViewChangeMovement__m_init_3__pOII(this, p_speedB
     if ((jexc != 0)) {
         return 0
     }
-    jm_setVelocityWithBigDecimal_3__hOUU(ConstantVelocityNotifyViewChangeMovement__uget_basicVelocityProperties(this), l_speedBasicDecimal, jm_getAt_1__hI(l_angleFactory, l_angle), jm_getAt_1__hI(l_angleFactory, l_otherAngle))
+    jm_setVelocityWithBigDecimal_3__hOUU__xBasicDecimal_0_0(ConstantVelocityNotifyViewChangeMovement__uget_basicVelocityProperties(this), l_speedBasicDecimal, jm_getAt_1__hI(l_angleFactory, l_angle), jm_getAt_1__hI(l_angleFactory, l_otherAngle))
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function ConstantVelocityNotifyViewChangeMovement__m_moveOutsideRadius_4__pOLII(this, p_layer, p_radius, p_angle, p_otherAngle,    l_layer, l_radius, l_angle, l_otherAngle, l_scaleFactorValue, l_xVector, l_yVector, l_zVector) {
+function ConstantVelocityNotifyViewChangeMovement__m_moveOutsideRadius_4__pOLII__xAllBinaryLayer_long_int_int(this, p_layer, p_radius, p_angle, p_otherAngle,    l_layer, l_radius, l_angle, l_otherAngle, l_scaleFactorValue, l_xVector, l_yVector, l_zVector) {
     l_layer = p_layer
     l_radius = p_radius
     l_angle = p_angle
@@ -102,7 +102,7 @@ function ConstantVelocityNotifyViewChangeMovement__m_moveOutsideRadius_4__pOLII(
     return 0
     return 0
 }
-function ConstantVelocityNotifyViewChangeMovement__m_process_1__pO(this, p_layer,    l_layer, l_x, l_y, l_z) {
+function ConstantVelocityNotifyViewChangeMovement__m_process_1__pO__xAllBinaryGameLayer(this, p_layer,    l_layer, l_x, l_y, l_z) {
     l_layer = p_layer
     l_x = jm_getScaled_0(jm_getVelocityXBasicDecimalP_0(ConstantVelocityNotifyViewChangeMovement__uget_basicVelocityProperties(this)))
     if ((jexc != 0)) {

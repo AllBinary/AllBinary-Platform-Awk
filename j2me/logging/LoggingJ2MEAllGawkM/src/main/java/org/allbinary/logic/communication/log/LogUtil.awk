@@ -76,7 +76,7 @@ function LogUtil__new_0(    this) {
     return this
     return 0
 }
-function LogUtil__m_putL_1__pO(this, p_log,    l_log, l_specialMessage, l_anyType, l_functionName, l_exception) {
+function LogUtil__m_putL_1__pO__xLog(this, p_log,    l_log, l_specialMessage, l_anyType, l_functionName, l_exception) {
     l_log = p_log
     l_specialMessage = jm_getSpecialMessage_0(l_log)
     if ((jexc != 0)) {
@@ -94,14 +94,14 @@ function LogUtil__m_putL_1__pO(this, p_log,    l_log, l_specialMessage, l_anyTyp
     if ((jexc != 0)) {
         return 0
     }
-    jm_put_4__hSOSO(this, l_specialMessage, l_anyType, l_functionName, l_exception)
+    jm_put_4__hSOSO__xString_Any_String_Any(this, l_specialMessage, l_anyType, l_functionName, l_exception)
     if ((jexc != 0)) {
         return 0
     }
     return 0
     return 0
 }
-function LogUtil__m_putF_3__pSOS(this, p_specialMessage, p_anyType, p_functionName,    l_specialMessage, l_anyType, l_functionName, l_className, l_message) {
+function LogUtil__m_putF_3__pSOS__xString_Any_String(this, p_specialMessage, p_anyType, p_functionName,    l_specialMessage, l_anyType, l_functionName, l_className, l_message) {
     l_specialMessage = p_specialMessage
     l_anyType = p_anyType
     l_functionName = p_functionName
@@ -110,7 +110,7 @@ function LogUtil__m_putF_3__pSOS(this, p_specialMessage, p_anyType, p_functionNa
         return 0
     }
     if (jt(jb((jr_classNameOf(l_anyType) != 0)))) {
-        l_className = jr_newString1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_classNameOf(l_anyType)), jgetf_COLON(CommonSeps__s_getInstance_0())), Integer__s_toHexString_1__hI(jm_hashCode_1__hO(TsUtil__s_getInstance_0(), l_anyType)))))
+        l_className = jr_newString1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_classNameOf(l_anyType)), jgetf_COLON(CommonSeps__s_getInstance_0())), Integer__s_toHexString_1__hI(jm_hashCode_1__hO__xAny(TsUtil__s_getInstance_0(), l_anyType)))))
         if ((jexc != 0)) {
             return 0
         }
@@ -149,7 +149,7 @@ function LogUtil__m_putFS_3__pSSS(this, p_specialMessage, p_className, p_functio
     return 0
     return 0
 }
-function LogUtil__m_put_4__pSOSO(this, p_specialMessage, p_anyType, p_functionName, p_exception,    l_specialMessage, l_anyType, l_functionName, l_exception, l_className, l_hashCodeValue, l_hexString, l_message) {
+function LogUtil__m_put_4__pSOSO__xString_Any_String_Any(this, p_specialMessage, p_anyType, p_functionName, p_exception,    l_specialMessage, l_anyType, l_functionName, l_exception, l_className, l_hashCodeValue, l_hexString, l_message) {
     l_specialMessage = p_specialMessage
     l_anyType = p_anyType
     l_functionName = p_functionName
@@ -159,7 +159,7 @@ function LogUtil__m_put_4__pSOSO(this, p_specialMessage, p_anyType, p_functionNa
         return 0
     }
     if (jt(jb((jr_classNameOf(l_anyType) != 0)))) {
-        l_hashCodeValue = jm_hashCode_1__hO(TsUtil__s_getInstance_0(), l_anyType)
+        l_hashCodeValue = jm_hashCode_1__hO__xAny(TsUtil__s_getInstance_0(), l_anyType)
         if ((jexc != 0)) {
             return 0
         }
@@ -172,7 +172,7 @@ function LogUtil__m_put_4__pSOSO(this, p_specialMessage, p_anyType, p_functionNa
             return 0
         }
     }
-    l_message = jm_get_4__hSSSO(LogUtil__uget_logFormatUtil(this), l_className, l_functionName, l_specialMessage, l_exception)
+    l_message = jm_get_4__hSSSO__xString_String_String_Any(LogUtil__uget_logFormatUtil(this), l_className, l_functionName, l_specialMessage, l_exception)
     if ((jexc != 0)) {
         return 0
     }

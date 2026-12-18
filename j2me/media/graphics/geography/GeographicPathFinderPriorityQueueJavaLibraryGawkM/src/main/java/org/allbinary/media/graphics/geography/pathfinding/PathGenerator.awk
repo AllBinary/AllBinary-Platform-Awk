@@ -67,17 +67,17 @@ function PathGenerator__new_0(    this) {
     return this
     return 0
 }
-function PathGenerator__m_init_2__pOI(this, p_geographicMapInterface, p_totalPaths,    l_geographicMapInterface, l_totalPaths) {
+function PathGenerator__m_init_2__pOI__xAny_int(this, p_geographicMapInterface, p_totalPaths,    l_geographicMapInterface, l_totalPaths) {
     l_geographicMapInterface = p_geographicMapInterface
     l_totalPaths = p_totalPaths
     return 0
     return 0
 }
-function PathGenerator__m_getInstanceNoCache_3__pOOI(this, p_geographicMapInterface, p_pathFindingInfo, p_totalPaths,    l_geographicMapInterface, l_pathFindingInfo, l_totalPaths, l_geographicMapCellPositionBasicArrayList) {
+function PathGenerator__m_getInstanceNoCache_3__pOOI__xBasicGeographicMap_PathFindingInfo_int(this, p_geographicMapInterface, p_pathFindingInfo, p_totalPaths,    l_geographicMapInterface, l_pathFindingInfo, l_totalPaths, l_geographicMapCellPositionBasicArrayList) {
     l_geographicMapInterface = p_geographicMapInterface
     l_pathFindingInfo = p_pathFindingInfo
     l_totalPaths = p_totalPaths
-    l_geographicMapCellPositionBasicArrayList = jm_create_3__hOOI(this, l_geographicMapInterface, l_pathFindingInfo, l_totalPaths)
+    l_geographicMapCellPositionBasicArrayList = jm_create_3__hOOI__xBasicGeographicMap_PathFindingInfo_int(this, l_geographicMapInterface, l_pathFindingInfo, l_totalPaths)
     if ((jexc != 0)) {
         return 0
     }
@@ -85,7 +85,7 @@ function PathGenerator__m_getInstanceNoCache_3__pOOI(this, p_geographicMapInterf
     return 0
     return 0
 }
-function PathGenerator__m_createList_4__pOOOI(this, p_geographicMapInterface, p_geographicMapCellHistory, p_pathFindingInfo, p_totalPaths,    l_geographicMapInterface, l_geographicMapCellHistory, l_pathFindingInfo, l_totalPaths) {
+function PathGenerator__m_createList_4__pOOOI__xBasicGeographicMap_GeographicMapCellHistory_PathFindingInfo_int(this, p_geographicMapInterface, p_geographicMapCellHistory, p_pathFindingInfo, p_totalPaths,    l_geographicMapInterface, l_geographicMapCellHistory, l_pathFindingInfo, l_totalPaths) {
     l_geographicMapInterface = p_geographicMapInterface
     l_geographicMapCellHistory = p_geographicMapCellHistory
     l_pathFindingInfo = p_pathFindingInfo
@@ -97,7 +97,7 @@ function PathGenerator__m_createList_4__pOOOI(this, p_geographicMapInterface, p_
     return 0
     return 0
 }
-function PathGenerator__m_create_3__pOOI(this, p_geographicMapInterface, p_pathFindingInfo, p_totalPaths,    l_geographicMapInterface, l_pathFindingInfo, l_totalPaths, l_startPathFindingNodeList, l_endPathFindingNodeList, l_geographicPathFinderInterface, l_geographicMapCellPositionBasicArrayList) {
+function PathGenerator__m_create_3__pOOI__xBasicGeographicMap_PathFindingInfo_int(this, p_geographicMapInterface, p_pathFindingInfo, p_totalPaths,    l_geographicMapInterface, l_pathFindingInfo, l_totalPaths, l_startPathFindingNodeList, l_endPathFindingNodeList, l_geographicPathFinderInterface, l_geographicMapCellPositionBasicArrayList) {
     l_geographicMapInterface = p_geographicMapInterface
     l_pathFindingInfo = p_pathFindingInfo
     l_totalPaths = p_totalPaths
@@ -113,7 +113,7 @@ function PathGenerator__m_create_3__pOOI(this, p_geographicMapInterface, p_pathF
     if ((jexc != 0)) {
         return 0
     }
-    l_geographicMapCellPositionBasicArrayList = jm_searchTotalPath_3__hOOI(l_geographicPathFinderInterface, l_startPathFindingNodeList, l_endPathFindingNodeList, l_totalPaths)
+    l_geographicMapCellPositionBasicArrayList = jm_searchTotalPath_3__hOOI__xBasicArrayList_BasicArrayList_int(l_geographicPathFinderInterface, l_startPathFindingNodeList, l_endPathFindingNodeList, l_totalPaths)
     if ((jexc != 0)) {
         return 0
     }
@@ -121,7 +121,7 @@ function PathGenerator__m_create_3__pOOI(this, p_geographicMapInterface, p_pathF
     return 0
     return 0
 }
-function PathGenerator__m_createN_4__pOOIO(this, p_geographicMapInterface, p_pathFindingInfo, p_totalPaths, p_multipassState,    l_geographicMapInterface, l_pathFindingInfo, l_totalPaths, l_multipassState, l_startPathFindingNodeList, l_endPathFindingNodeList, l_geographicPathFinderInterface, l_geographicMapCellPositionBasicArrayList) {
+function PathGenerator__m_createN_4__pOOIO__xBasicGeographicMap_PathFindingInfo_int_MultipassState(this, p_geographicMapInterface, p_pathFindingInfo, p_totalPaths, p_multipassState,    l_geographicMapInterface, l_pathFindingInfo, l_totalPaths, l_multipassState, l_startPathFindingNodeList, l_endPathFindingNodeList, l_geographicPathFinderInterface, l_geographicMapCellPositionBasicArrayList) {
     l_geographicMapInterface = p_geographicMapInterface
     l_pathFindingInfo = p_pathFindingInfo
     l_totalPaths = p_totalPaths
@@ -138,7 +138,7 @@ function PathGenerator__m_createN_4__pOOIO(this, p_geographicMapInterface, p_pat
     if ((jexc != 0)) {
         return 0
     }
-    l_geographicMapCellPositionBasicArrayList = jm_searchTotalPathN_4__hOOIO(l_geographicPathFinderInterface, l_startPathFindingNodeList, l_endPathFindingNodeList, l_totalPaths, l_multipassState)
+    l_geographicMapCellPositionBasicArrayList = jm_searchTotalPathN_4__hOOIO__xBasicArrayList_BasicArrayList_int_MultipassState(l_geographicPathFinderInterface, l_startPathFindingNodeList, l_endPathFindingNodeList, l_totalPaths, l_multipassState)
     if ((jexc != 0)) {
         return 0
     }
@@ -146,7 +146,7 @@ function PathGenerator__m_createN_4__pOOIO(this, p_geographicMapInterface, p_pat
     return 0
     return 0
 }
-function PathGenerator__m_isValid_2__pOO(this, p_pathList, p_geographicMapCellHistory,    l_pathList, l_geographicMapCellHistory) {
+function PathGenerator__m_isValid_2__pOO__xBasicArrayList_GeographicMapCellHistory(this, p_pathList, p_geographicMapCellHistory,    l_pathList, l_geographicMapCellHistory) {
     l_pathList = p_pathList
     l_geographicMapCellHistory = p_geographicMapCellHistory
     jthrow(RuntimeException__new_0())
