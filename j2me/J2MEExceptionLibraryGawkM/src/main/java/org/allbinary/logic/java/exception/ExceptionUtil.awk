@@ -78,19 +78,22 @@ function ExceptionUtil__new_0(    this) {
 }
 function ExceptionUtil__m_getStackTrace_1__pO__xThrowable(this, p_e,    l_e, l_bs, l_output) {
     l_e = p_e
-    l_bs = ByteArrayOutputStream__new_0()
-    if ((jexc != 0)) {
-        return 0
+    if (jt(jb((l_e != 0)))) {
+        l_bs = ByteArrayOutputStream__new_0()
+        if ((jexc != 0)) {
+            return 0
+        }
+        jm_printStackTrace_0(l_e)
+        if ((jexc != 0)) {
+            return 0
+        }
+        l_output = jm_toString_0(l_bs)
+        if ((jexc != 0)) {
+            return 0
+        }
+        return jr_newString1(l_output)
     }
-    jm_printStackTrace_0(l_e)
-    if ((jexc != 0)) {
-        return 0
-    }
-    l_output = jm_toString_0(l_bs)
-    if ((jexc != 0)) {
-        return 0
-    }
-    return jr_newString1(l_output)
+    return ExceptionUtil__uget_NONE(this)
     return 0
     return 0
 }

@@ -74,7 +74,7 @@ function AllBinaryLayer__init_3(this, p_name, p_rectangle, p_viewPosition,    l_
     }
     AllBinaryLayer__initFields(this)
     l_localName = 0
-    l_localName = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_name), jgetf_COLON(CommonSeps__s_getInstance_0())), Integer__s_toHexString_1__hI(jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this))))
+    l_localName = jm_toString_0(jm_append_1__hU(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_name), jgetf_COLON(CommonSeps__s_getInstance_0())), Integer__s_toHexString_1__hI(jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this))))
     if ((jexc != 0)) {
         return 0
     }
@@ -190,6 +190,10 @@ function AllBinaryLayer__m_onChangeEvent_1__pO__xViewPositionEvent(this, p_layer
 }
 function AllBinaryLayer__m_paintThreed_1__pO__xGraphics(this, p_graphics,    l_graphics) {
     l_graphics = p_graphics
+    return 0
+    return 0
+}
+function AllBinaryLayer__m_release_0(this) {
     return 0
     return 0
 }
@@ -313,7 +317,7 @@ function AllBinaryLayer__m_toStringAppend_1__pO__xStringMaker(this, p_stringBuff
     if ((jexc != 0)) {
         return 0
     }
-    jm_append_1(l_stringBuffer, jr_strOf(AllBinaryLayer__sget_TYPE()))
+    jm_append_1__hO(l_stringBuffer, AllBinaryLayer__sget_TYPE())
     if ((jexc != 0)) {
         return 0
     }

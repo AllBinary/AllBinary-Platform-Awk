@@ -477,6 +477,10 @@ function DiveAndDirectionalTrackingAI__m_onDestroyed_1__pO__xDestroyedEvent(this
         if ((jexc != 0)) {
             return 0
         }
+        jm_clear_0(DiveAndDirectionalTrackingAI__uget_list(this))
+        if ((jexc != 0)) {
+            return 0
+        }
     }
     return 0
     return 0
